@@ -590,6 +590,7 @@
         const subjectRegistry = {
             'arabic_g1_t1': { unitsCount: 4 },
             'arabic_g1_t2': { unitsCount: 4 },
+            'primary/g1/pri_g1_t1_math': { unitsCount: 9 },
             'primary/g2/pri_g2_t1_arabic': { unitsCount: 4 },
             'primary/g2/pri_g2_t2_arabic': { unitsCount: 4 },
             'primary/g2/pri_g2_t1_english': { unitsCount: 5 },
@@ -698,16 +699,59 @@
 
         function selectTerm(termName) { simulateLoading(() => { if(pathHistory.length > 2) pathHistory = pathHistory.slice(0,2); pathHistory.push({ step: 'term', value: termName }); renderSubjects(); pushFlowState(); }); }
 
+const gradeNumbers = { 'الصف الأول': 1, 'الصف الثاني': 2, 'الصف الثالث': 3, 'الصف الرابع': 4, 'الصف الخامس': 5, 'الصف السادس': 6 };
+        const subjectMeta = {
+            'اللغة العربية': { code: 'arabic', icon: 'fa-language' },
+            'الرياضيات': { code: 'math', icon: 'fa-subscript' },
+            'التربية الدينية': { code: 'religion', icon: 'fa-quran' },
+            'اللغة الإنجليزية': { code: 'english', icon: 'fa-font' },
+            'العلوم': { code: 'science', icon: 'fa-flask' },
+            'الدراسات الاجتماعية': { code: 'social', icon: 'fa-landmark' }
+        };
+        /* توزيع المواد على الصفوف: ابتدائي (عربي، رياضيات، دين، إنجليزي) + علوم ودراسات من رابعة، إعدادي كل المواد */
+        function subjectsFor(dept, cls) {
+            const g = gradeNumbers[cls];
+            if (!g) return null;
+            if (dept === 'الابتدائية') {
+                const base = ['اللغة العربية', 'الرياضيات', 'التربية الدينية', 'اللغة الإنجليزية'];
+                if (g >= 4) return base.concat(['العلوم', 'الدراسات الاجتماعية']);
+                return base;
+            }
+            if (dept === 'الإعدادية') return ['اللغة العربية', 'الرياضيات', 'التربية الدينية', 'اللغة الإنجليزية', 'العلوم', 'الدراسات الاجتماعية'];
+            return null;
+        }
+        function fileCodeFor(dept, cls, term, subjectName) {
+            const g = gradeNumbers[cls]; const subj = subjectMeta[subjectName];
+            if (!g || !subj) return null;
+            const t = term === 'الترم الثاني' ? 't2' : 't1';
+            if (dept === 'الابتدائية') {
+                if (g === 1 && subj.code === 'arabic') return 'arabic_g1_' + t;
+                return 'primary/g' + g + '/pri_g' + g + '_' + t + '_' + subj.code;
+            }
+            if (dept === 'الإعدادية') return 'prep/g' + g + '/pre_g' + g + '_' + t + '_' + subj.code;
+            return null;
+        }
+        /* المواد الجاهزة فعلاً على الموقع (شرح + مراجعة + امتحان) */
+        const builtFiles = {
+            'arabic_g1_t1': true, 'arabic_g1_t2': true,
+            'primary/g1/pri_g1_t1_math': true,
+            'primary/g2/pri_g2_t2_arabic': true, 'primary/g2/pri_g2_t2_english': true
+        };
+
         function renderSubjects() {
             updateBreadcrumb();
             const dept = pathHistory[0].value; const cls = pathHistory[1].value; const term = pathHistory[2].value;
 
             if (dept === 'التمريض (فني)' && cls === 'الصف الثاني' && term === 'الترم الثاني') {
                 flowContent.innerHTML = `<button class="option-btn" onclick="selectSubject('تمريض الباطنة والجراحة')"><i class="fas fa-heartbeat"></i> تمريض الباطنة والجراحة</button>`;
-            } else if (dept === 'الابتدائية' && cls === 'الصف الأول') {
-                flowContent.innerHTML = `<button class="option-btn" onclick="selectSubject('اللغة العربية')"><i class="fas fa-language"></i> اللغة العربية</button><button class="option-btn" onclick="selectSubject('الرياضيات')"><i class="fas fa-subscript"></i> الرياضيات</button><button class="option-btn" onclick="selectSubject('اللغة الإنجليزية')"><i class="fas fa-font"></i> اللغة الإنجليزية</button>`;
-            } else if (dept === 'الابتدائية' && cls === 'الصف الثاني') {
-                flowContent.innerHTML = `<button class="option-btn" onclick="selectSubject('اللغة العربية')"><i class="fas fa-book"></i> اللغة العربية</button><button class="option-btn" onclick="selectSubject('اللغة الإنجليزية')"><i class="fas fa-font"></i> اللغة الإنجليزية</button>`;
+                return;
+            }
+            const list = subjectsFor(dept, cls);
+            if (list) {
+                flowContent.innerHTML = list.map(name => {
+                    const meta = subjectMeta[name];
+                    return `<button class="option-btn" onclick="selectSubject('${name}')"><i class="fas ${meta.icon}"></i> ${name}</button>`;
+                }).join('');
             } else {
                 flowContent.innerHTML = `<div style="grid-column: 1 / -1; text-align: center; padding: 40px;"><i class="fas fa-tools" style="font-size: 3rem; color: #ccc; margin-bottom: 15px;"></i><h3 style="color: var(--text-muted);">جاري تجهيز وإضافة المواد لهذا القسم قريباً...</h3></div>`;
             }
@@ -720,48 +764,26 @@
             flowContent.innerHTML = `<button class="option-btn" onclick="selectAction('شرح المنهج')"><i class="fas fa-chalkboard-teacher"></i> شرح المنهج</button><button class="option-btn" onclick="selectAction('المراجعات والتلاخيص')"><i class="fas fa-book-open"></i> المراجعات والتلاخيص</button><button class="option-btn" onclick="selectAction('الامتحان الذكي')"><i class="fas fa-laptop-code"></i> بنك الأسئلة والامتحانات</button>`;
         }
 
-        function selectAction(actionName) {
+function selectAction(actionName) {
             simulateLoading(() => {
                 if(pathHistory.length > 4) pathHistory = pathHistory.slice(0,4);
                 pathHistory.push({ step: 'action', value: actionName });
                 pushFlowState();
                 updateBackButtonVisibility();
-                const subject = pathHistory[3].value; const action = pathHistory[4].value; const term = pathHistory[2].value;
+                const dept = pathHistory[0].value; const cls = pathHistory[1].value; const term = pathHistory[2].value;
+                const subject = pathHistory[3].value; const action = pathHistory[4].value;
 
-                if (subject === 'اللغة العربية') {
-                    const cls = pathHistory[1].value;
-                    const termCode = term === 'الترم الثاني' ? 't2' : 't1';
-                    let fileCode;
-                    if (cls === 'الصف الأول') {
-                        fileCode = 'arabic_g1_' + termCode;
-                    } else if (cls === 'الصف الثاني') {
-                        fileCode = 'primary/g2/pri_g2_' + termCode + '_arabic';
-                    }
-                    if (action === 'شرح المنهج') { renderUnits(fileCode); } 
-                    else if (action === 'المراجعات والتلاخيص') { renderUnits(fileCode + '_revision', true); }
-                    else if (action === 'الامتحان الذكي') { window.location.href = `exam.html?subject=${fileCode}_revision`; }
-                } else if (subject === 'تمريض الباطنة والجراحة') {
-                    if (action === 'المراجعات والتلاخيص') { renderNursingChapters(); } 
-                    else if (action === 'الامتحان الذكي') { window.location.href = `exam.html?subject=nursing_g2_t2`; } 
+                if (subject === 'تمريض الباطنة والجراحة') {
+                    if (action === 'المراجعات والتلاخيص') { renderNursingChapters(); }
+                    else if (action === 'الامتحان الذكي') { window.location.href = `exam.html?subject=nursing_g2_t2`; }
                     else { alert('شرح المنهج لهذا القسم قيد التجهيز...'); }
-                } else if (subject === 'اللغة الإنجليزية') {
-                    const cls = pathHistory[1].value;
-                    const termCode = term === 'الترم الثاني' ? 't2' : 't1';
-                    let fileCode;
-                    if (cls === 'الصف الثاني') {
-                        fileCode = 'primary/g2/pri_g2_' + termCode + '_english';
-                    }
-                    if (!fileCode) {
-                        alert('هذا القسم غير متوفر حالياً للصف المحدد.');
-                        return;
-                    }
-                    if (action === 'شرح المنهج') {
-                        renderUnits(fileCode);
-                    } else if (action === 'المراجعات والتلاخيص') {
-                        renderUnits(fileCode + '_revision', true);
-                    } else if (action === 'الامتحان الذكي') {
-                        window.location.href = `exam.html?subject=${fileCode}_revision`; }
-                } else { alert('هذا القسم قيد التجهيز حالياً...'); }
+                    return;
+                }
+                const fileCode = fileCodeFor(dept, cls, term, subject);
+                if (!fileCode || !builtFiles[fileCode]) { alert('هذه المادة قيد التجهيز حالياً... تابعنا قريباً!'); return; }
+                if (action === 'شرح المنهج') { renderUnits(fileCode); }
+                else if (action === 'المراجعات والتلاخيص') { renderUnits(fileCode + '_revision', true); }
+                else if (action === 'الامتحان الذكي') { window.location.href = `exam.html?subject=${fileCode}_revision`; }
             });
         }
 
