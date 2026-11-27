@@ -6,7 +6,7 @@ window.lessonData = {
             "id": 1,
             "title": "الفصل الأول: الأعداد حتى ١٠",
             "description": "نتعلم في هذا الفصل: العد وكتابة الأعداد من صفر إلى ١٠، مكونات كل عدد، مقارنة الأعداد (أكبر من، أصغر من، يساوي)، وترتيب الأعداد (قبل، بعد، بين).",
-            "pdf": "data/pdfs/primary/g1/math/ch1.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch1.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -27,7 +27,7 @@ window.lessonData = {
             "id": 2,
             "title": "الفصل الثاني: ما هو الموقع؟",
             "description": "نتعلم في هذا الفصل وصف موقع الأشياء: أمام وخلف، أعلى وأسفل، يمين ويسار، والترتيب بالأعداد: الأول، الثاني، الثالث...",
-            "pdf": "data/pdfs/primary/g1/math/ch2.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch2.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -48,7 +48,7 @@ window.lessonData = {
             "id": 3,
             "title": "الفصل الثالث: الجمع",
             "description": "نتعلم في هذا الفصل جمع عددين حتى ١٠ بالعد على الصور والأصابع، وخاصية جمع الصفر، وحل المسائل الكلامية على الجمع.",
-            "pdf": "data/pdfs/primary/g1/math/ch3.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch3.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -69,7 +69,7 @@ window.lessonData = {
             "id": 4,
             "title": "الفصل الرابع: الطرح",
             "description": "نتعلم في هذا الفصل طرح عددين حتى ١٠، وخاصية طرح الصفر، وإيجاد الفرق بين عددين، وحل المسائل الكلامية على الطرح.",
-            "pdf": "data/pdfs/primary/g1/math/ch4.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch4.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -90,7 +90,7 @@ window.lessonData = {
             "id": 5,
             "title": "الفصل الخامس: مقارنة الأطوال",
             "description": "نتعلم في هذا الفصل مقارنة الأطوال بطريقتين: بمحاذاة أحد الطرفين، وباستخدام أدوات القياس مثل الشريط أو أصابع اليد أو قلم الرصاص.",
-            "pdf": "data/pdfs/primary/g1/math/ch5.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch5.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -111,7 +111,7 @@ window.lessonData = {
             "id": 6,
             "title": "الفصل السادس: تمثيل البيانات",
             "description": "نتعلم في هذا الفصل تمثيل البيانات بالصور: نعد الأشياء ونرتبها في صف، ونضع علامة على كل عنصر، ونلون من الأسفل إلى الأعلى.",
-            "pdf": "data/pdfs/primary/g1/math/ch6.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch6.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -132,7 +132,7 @@ window.lessonData = {
             "id": 7,
             "title": "الفصل السابع: الأعداد الأكبر من ١٠",
             "description": "نتعلم في هذا الفصل الأعداد من ١١ إلى ٢٠ وأسماءها، وتحليل كل عدد إلى عشرة وعدد: مثل ١٤ = ١٠ و٤.",
-            "pdf": "data/pdfs/primary/g1/math/ch7.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch7.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -153,7 +153,7 @@ window.lessonData = {
             "id": 8,
             "title": "الفصل الثامن: قراءة الساعة",
             "description": "نتعلم في هذا الفصل قراءة الوقت على الساعة: العقرب القصير يشير إلى الساعة والعقرب الطويل يشير إلى الدقائق، وقراءة الساعة الكاملة والساعة ونصف.",
-            "pdf": "data/pdfs/primary/g1/math/ch8.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch8.pdf",
             "vid": "",
             "extraTabs": [
                 {
@@ -174,7 +174,7 @@ window.lessonData = {
             "id": 9,
             "title": "الفصل التاسع: العمليات التي تتضمن ٣ أعداد",
             "description": "نتعلم في هذا الفصل جمع وطرح ثلاثة أعداد بالترتيب من اليمين إلى اليسار: نجمع أو نطرح أول عددين ثم نكمل مع العدد الثالث.",
-            "pdf": "data/pdfs/primary/g1/math/ch9.pdf",
+            "pdf": "https://drive.google.com/viewer?embedded=true&url=https%3A%2F%2Fmanhaaji.com%2Fdata%2Fpdfs%2Fprimary%2Fg1%2Fmath%2Fch9.pdf",
             "vid": "",
             "extraTabs": [
                 {
