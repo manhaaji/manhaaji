@@ -435,10 +435,11 @@
                     </div>
 
                     <div class="lesson-left-col">
+                        ${videoUrl ? `
                         <h3 style="color: var(--primary); font-size: 1.2rem; margin-bottom: 15px;"><i class="fa-solid fa-circle-play"></i> الشرح المرئي (فيديو)</h3>
                         <div class="media-wrapper vid-box">
                             <iframe src="${videoUrl}" allowfullscreen loading="lazy"></iframe>
-                        </div>
+                        </div>` : ''}
 
                         ${extraTabsNav ? `
                         <div class="custom-tabs-container" style="margin-top: 30px;">
