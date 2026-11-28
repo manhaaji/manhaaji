@@ -19,7 +19,8 @@ window.revisionData = {
     }
   ],
   "chaptersTitles": {
-    "1": "Unit 1: Welcome to My School"
+    "1": "Unit 1: Welcome to My School",
+    "2": "Unit 2: The Garden of Colors and Shapes"
   },
   "chapters": [
     null,
@@ -570,6 +571,556 @@ window.revisionData = {
             "هـ": "٥"
           },
           "exp": "Sit down=نجلس، Stand up=نقف، Open your books=نفتح الكتاب، Hello=تحية، Goodbye=وداع."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "What color is the grass?",
+          "options": [
+            "green",
+            "blue",
+            "red"
+          ],
+          "a_ar": "green",
+          "exp": "The grass is green."
+        },
+        {
+          "q_ar": "What color is the sky?",
+          "options": [
+            "blue",
+            "yellow",
+            "green"
+          ],
+          "a_ar": "blue",
+          "exp": "The sky is blue."
+        },
+        {
+          "q_ar": "What color is the sun?",
+          "options": [
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "a_ar": "yellow",
+          "exp": "The sun is yellow."
+        },
+        {
+          "q_ar": "In the dialog, the flower is:",
+          "options": [
+            "red",
+            "blue",
+            "green"
+          ],
+          "a_ar": "red",
+          "exp": "Maya: Yes, the flower is red."
+        },
+        {
+          "q_ar": "\"I can see a ___\" — ما معنى العبارة؟",
+          "options": [
+            "أستطيع أن أرى",
+            "لا أرى",
+            "أريد أن أسمع"
+          ],
+          "a_ar": "أستطيع أن أرى",
+          "exp": "I can see = أستطيع أن أرى."
+        },
+        {
+          "q_ar": "Which word begins with Ss?",
+          "options": [
+            "sun",
+            "tree",
+            "ant"
+          ],
+          "a_ar": "sun",
+          "exp": "sun تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "Which word begins with Aa?",
+          "options": [
+            "apple",
+            "spoon",
+            "grass"
+          ],
+          "a_ar": "apple",
+          "exp": "apple تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "\"spider\" begins with:",
+          "options": [
+            "S",
+            "A",
+            "T"
+          ],
+          "a_ar": "S",
+          "exp": "spider تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "\"arrow\" begins with:",
+          "options": [
+            "A",
+            "S",
+            "I"
+          ],
+          "a_ar": "A",
+          "exp": "arrow تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "Which shape is round?",
+          "options": [
+            "circle",
+            "square",
+            "triangle"
+          ],
+          "a_ar": "circle",
+          "exp": "الدائرة circle مستديرة."
+        },
+        {
+          "q_ar": "How many sides does a triangle have?",
+          "options": [
+            "3",
+            "4",
+            "2"
+          ],
+          "a_ar": "3",
+          "exp": "The triangle has 3 sides."
+        },
+        {
+          "q_ar": "How many sides does a rectangle have?",
+          "options": [
+            "4",
+            "3",
+            "5"
+          ],
+          "a_ar": "4",
+          "exp": "The rectangle has 4 sides."
+        },
+        {
+          "q_ar": "\"What shape is this?\" — \"This is a ___.\" (مربع)",
+          "options": [
+            "square",
+            "circle",
+            "triangle"
+          ],
+          "a_ar": "square",
+          "exp": "This is a square."
+        },
+        {
+          "q_ar": "Which one can you see in the garden?",
+          "options": [
+            "butterfly",
+            "desk",
+            "bag"
+          ],
+          "a_ar": "butterfly",
+          "exp": "الفراشة من أشياء الحديقة."
+        },
+        {
+          "q_ar": "Which one is NOT in the garden?",
+          "options": [
+            "chair",
+            "tree",
+            "flower"
+          ],
+          "a_ar": "chair",
+          "exp": "الكرسي ليس في الحديقة."
+        },
+        {
+          "q_ar": "\"The butterfly is ___ near the tree.\"",
+          "options": [
+            "flying",
+            "sitting",
+            "sleeping"
+          ],
+          "a_ar": "flying",
+          "exp": "The butterfly is flying."
+        },
+        {
+          "q_ar": "Which two words begin with Ss?",
+          "options": [
+            "sun and star",
+            "sun and ant",
+            "star and apple"
+          ],
+          "a_ar": "sun and star",
+          "exp": "sun و star تبدأان بحرف Ss."
+        },
+        {
+          "q_ar": "Which two words begin with Aa?",
+          "options": [
+            "ant and axe",
+            "ant and sun",
+            "axe and tree"
+          ],
+          "a_ar": "ant and axe",
+          "exp": "ant و axe تبدأان بحرف Aa."
+        },
+        {
+          "q_ar": "Which word does NOT begin with Ss?",
+          "options": [
+            "apple",
+            "snake",
+            "spoon"
+          ],
+          "a_ar": "apple",
+          "exp": "apple تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "Which word does NOT begin with Aa?",
+          "options": [
+            "spider",
+            "arrow",
+            "ant"
+          ],
+          "a_ar": "spider",
+          "exp": "spider تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "The leaves of a tree are usually:",
+          "options": [
+            "green",
+            "red",
+            "blue"
+          ],
+          "a_ar": "green",
+          "exp": "أوراق الشجر خضراء."
+        },
+        {
+          "q_ar": "\"What color is the square?\" — \"The square is ___.\" (أزرق)",
+          "options": [
+            "blue",
+            "yellow",
+            "red"
+          ],
+          "a_ar": "blue",
+          "exp": "The square is blue."
+        },
+        {
+          "q_ar": "Which word means فراشة؟",
+          "options": [
+            "butterfly",
+            "bird",
+            "flower"
+          ],
+          "a_ar": "butterfly",
+          "exp": "butterfly = فراشة."
+        },
+        {
+          "q_ar": "Which word means نجمة؟",
+          "options": [
+            "star",
+            "sun",
+            "snake"
+          ],
+          "a_ar": "star",
+          "exp": "star = نجمة."
+        },
+        {
+          "q_ar": "Which word means تفاحة؟",
+          "options": [
+            "apple",
+            "ant",
+            "axe"
+          ],
+          "a_ar": "apple",
+          "exp": "apple = تفاحة."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "The grass is green.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "The grass is green."
+        },
+        {
+          "q_ar": "The sky is yellow.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The sky is blue."
+        },
+        {
+          "q_ar": "\"sun\" begins with the letter S.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "sun تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "\"ant\" begins with the letter S.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "ant تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "A circle is round.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "الدائرة مستديرة."
+        },
+        {
+          "q_ar": "A triangle has 4 sides.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "المثلث له 3 أضلاع."
+        },
+        {
+          "q_ar": "A rectangle has 4 sides.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "The rectangle has 4 sides."
+        },
+        {
+          "q_ar": "You can see a butterfly in the garden.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "الفراشة من أشياء الحديقة."
+        },
+        {
+          "q_ar": "\"spoon\" begins with the letter A.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "spoon تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "\"axe\" begins with the letter A.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "axe تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "The sun is yellow.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "The sun is yellow."
+        },
+        {
+          "q_ar": "A chair is a shape.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "الكرسي ليس شكلًا هندسيًا."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: The grass is ___.",
+          "a_ar": "green",
+          "exp": "The grass is green."
+        },
+        {
+          "q_ar": "أكمل: The sky is ___.",
+          "a_ar": "blue",
+          "exp": "The sky is blue."
+        },
+        {
+          "q_ar": "أكمل: The sun is ___.",
+          "a_ar": "yellow",
+          "exp": "The sun is yellow."
+        },
+        {
+          "q_ar": "أكمل: The flower is ___.",
+          "a_ar": "red",
+          "exp": "The flower is red."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___un",
+          "a_ar": "S",
+          "exp": "sun تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___tar",
+          "a_ar": "S",
+          "exp": "star تبدأ بحرف Ss."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___pple",
+          "a_ar": "A",
+          "exp": "apple تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___nt",
+          "a_ar": "A",
+          "exp": "ant تبدأ بحرف Aa."
+        },
+        {
+          "q_ar": "أكمل: The triangle has ___ sides.",
+          "a_ar": "3",
+          "exp": "The triangle has 3 sides."
+        },
+        {
+          "q_ar": "أكمل: The rectangle has ___ sides.",
+          "a_ar": "4",
+          "exp": "The rectangle has 4 sides."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "sky"
+            },
+            {
+              "id": "ب",
+              "text": "butterfly"
+            },
+            {
+              "id": "ج",
+              "text": "grass"
+            },
+            {
+              "id": "د",
+              "text": "flower"
+            },
+            {
+              "id": "هـ",
+              "text": "bird"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "زهرة"
+            },
+            {
+              "id": "٢",
+              "text": "سماء"
+            },
+            {
+              "id": "٣",
+              "text": "طائر"
+            },
+            {
+              "id": "٤",
+              "text": "فراشة"
+            },
+            {
+              "id": "٥",
+              "text": "عشب"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "١",
+            "هـ": "٣"
+          },
+          "exp": "sky=سماء، butterfly=فراشة، grass=عشب، flower=زهرة، bird=طائر."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بالحرف الذي تبدأ به:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "sun"
+            },
+            {
+              "id": "ب",
+              "text": "apple"
+            },
+            {
+              "id": "ج",
+              "text": "snake"
+            },
+            {
+              "id": "د",
+              "text": "arrow"
+            },
+            {
+              "id": "هـ",
+              "text": "spider"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "Aa"
+            },
+            {
+              "id": "٢",
+              "text": "Ss"
+            },
+            {
+              "id": "٣",
+              "text": "Aa"
+            },
+            {
+              "id": "٤",
+              "text": "Ss"
+            },
+            {
+              "id": "٥",
+              "text": "Ss"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "١",
+            "ج": "٤",
+            "د": "٣",
+            "هـ": "٥"
+          },
+          "exp": "sun/snake/spider تبدأ بـ Ss، وapple/arrow تبدأ بـ Aa."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل اللون بالشيء الذي يوصفه:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "green"
+            },
+            {
+              "id": "ب",
+              "text": "blue"
+            },
+            {
+              "id": "ج",
+              "text": "yellow"
+            },
+            {
+              "id": "د",
+              "text": "red"
+            },
+            {
+              "id": "هـ",
+              "text": "square"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "الشمس"
+            },
+            {
+              "id": "٢",
+              "text": "العشب"
+            },
+            {
+              "id": "٣",
+              "text": "شكل له 4 أضلاع متساوية"
+            },
+            {
+              "id": "٤",
+              "text": "السماء"
+            },
+            {
+              "id": "٥",
+              "text": "الزهرة في الحوار"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "١",
+            "د": "٥",
+            "هـ": "٣"
+          },
+          "exp": "green=العشب، blue=السماء، yellow=الشمس، red=الزهرة، square=مربع."
         }
       ]
     }
