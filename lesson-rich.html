@@ -222,7 +222,7 @@ function init(){
     document.getElementById('pdfCard').style.display='block'; }
   document.getElementById('doneBox').style.display='block';
   document.getElementById('revBtn').onclick = ()=>location.href = `revision.html?subject=${REV}&ch=${unit.id}`;
-  const prevU = D.units.find(u=>u.id===unit.id-1), nextU = D.units.find(u=>u.id===unit.id+1);
+  const _ids=D.units.map(u=>u.id).sort((a,b)=>a-b); const prevU=D.units.find(u=>u.id===[..._ids].reverse().find(x=>x<unit.id)), nextU=D.units.find(u=>u.id===_ids.find(x=>x>unit.id));
   if(prevU){ const b=document.getElementById('prevUnit'); b.style.display='inline-block'; b.onclick=()=>location.search=`?subject=${SUBJ}&rev=${REV}&ch=${prevU.id}`; }
   if(nextU){ const b=document.getElementById('nextUnit'); b.style.display='inline-block'; b.onclick=()=>location.search=`?subject=${SUBJ}&rev=${REV}&ch=${nextU.id}`; }
   build();
