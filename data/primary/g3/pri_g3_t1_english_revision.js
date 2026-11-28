@@ -22,7 +22,8 @@ window.revisionData = {
     "1": "Unit 1: Let's Learn Together!",
     "2": "Unit 2: My Family and I",
     "3": "Unit 3: New Adventures",
-    "4": "Unit 4: Let’s Tell Stories!"
+    "4": "Unit 4: Let’s Tell Stories!",
+    "5": "Unit 5: Together Is Better"
   },
   "chapters": [
     null,
@@ -3845,6 +3846,967 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "pp.70, 74, 78."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Who are the two children in “Having Fun”?",
+          "options": [
+            "Mona and Karim",
+            "Ali and Sara",
+            "Omar and Leila",
+            "Hady and Salma"
+          ],
+          "a_ar": "Mona and Karim",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "What does their mother ask them to do?",
+          "options": [
+            "Play outside",
+            "Do some chores",
+            "Go shopping",
+            "Watch TV"
+          ],
+          "a_ar": "Do some chores",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "What do Mona and Karim tidy up first?",
+          "options": [
+            "The bedroom",
+            "The garden",
+            "The living room",
+            "The kitchen"
+          ],
+          "a_ar": "The living room",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "How do Mona and Karim do the chores?",
+          "options": [
+            "They take turns.",
+            "They do nothing.",
+            "They argue.",
+            "They work together."
+          ],
+          "a_ar": "They work together.",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "What does their mother say at the end?",
+          "options": [
+            "“Good job, team!”",
+            "“Try again!”",
+            "“It’s still messy!”",
+            "“Goodbye!”"
+          ],
+          "a_ar": "“Good job, team!”",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "Which word is in the Lesson 1 vocabulary?",
+          "options": [
+            "paint",
+            "donate",
+            "swim",
+            "travel"
+          ],
+          "a_ar": "donate",
+          "exp": "pp.83-84."
+        },
+        {
+          "q_ar": "Number 5 in the vocabulary is:",
+          "options": [
+            "plant",
+            "share",
+            "win",
+            "cheer"
+          ],
+          "a_ar": "win",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "Number 7 in the vocabulary is:",
+          "options": [
+            "donate",
+            "care",
+            "clean",
+            "plant"
+          ],
+          "a_ar": "plant",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "Who went to the park in Lesson 2?",
+          "options": [
+            "Omar, Youssef, and Ziad",
+            "Mona and Karim",
+            "Hady and Salma",
+            "Sara and Ali"
+          ],
+          "a_ar": "Omar, Youssef, and Ziad",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "What did they see at the park?",
+          "options": [
+            "a lake",
+            "a big puddle",
+            "a lion",
+            "a train"
+          ],
+          "a_ar": "a big puddle",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "What did Omar find?",
+          "options": [
+            "a bag",
+            "a key",
+            "a piece of wood",
+            "a ball"
+          ],
+          "a_ar": "a piece of wood",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "What came by and wagged its tail?",
+          "options": [
+            "a cat",
+            "a bird",
+            "a horse",
+            "a dog"
+          ],
+          "a_ar": "a dog",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“g” has a hard sound when followed by:",
+          "options": [
+            "a, o, or u",
+            "e, i, or y",
+            "t or p",
+            "m or n"
+          ],
+          "a_ar": "a, o, or u",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Which word has a hard “g”?",
+          "options": [
+            "huge",
+            "dog",
+            "giraffe",
+            "Egypt"
+          ],
+          "a_ar": "dog",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Salma and Youssef had a ____ at school.",
+          "options": [
+            "test",
+            "party",
+            "project",
+            "trip"
+          ],
+          "a_ar": "project",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "At first, Salma and Youssef couldn’t ____ on what to do.",
+          "options": [
+            "sleep",
+            "cheer",
+            "plant",
+            "agree"
+          ],
+          "a_ar": "agree",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Who wrote in the project?",
+          "options": [
+            "Salma",
+            "Youssef",
+            "their teacher",
+            "Karim"
+          ],
+          "a_ar": "Salma",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Who drew in the project?",
+          "options": [
+            "Mona",
+            "Youssef",
+            "Salma",
+            "their teacher"
+          ],
+          "a_ar": "Youssef",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "What did their teacher say?",
+          "options": [
+            "“Well done!”",
+            "“Be quiet!”",
+            "“Good job!”",
+            "“Try again!”"
+          ],
+          "a_ar": "“Good job!”",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Action verbs are words that show what someone ____.",
+          "options": [
+            "sees",
+            "has",
+            "wears",
+            "does"
+          ],
+          "a_ar": "does",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Which word is an action verb?",
+          "options": [
+            "fixes",
+            "happy",
+            "green",
+            "big"
+          ],
+          "a_ar": "fixes",
+          "exp": "p.89 (derived)."
+        },
+        {
+          "q_ar": "The students ____ the questions together.",
+          "options": [
+            "plan",
+            "answer",
+            "help",
+            "fix"
+          ],
+          "a_ar": "answer",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Omar ____ his friend with homework.",
+          "options": [
+            "plans",
+            "agrees",
+            "helps",
+            "fixes"
+          ],
+          "a_ar": "helps",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "They ____ the broken chair in class.",
+          "options": [
+            "plan",
+            "find",
+            "agree",
+            "fix"
+          ],
+          "a_ar": "fix",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "We ____ the trip before the school holiday.",
+          "options": [
+            "plan",
+            "find",
+            "fix",
+            "answer"
+          ],
+          "a_ar": "plan",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Mariam ____ a book in the library.",
+          "options": [
+            "fixes",
+            "finds",
+            "agrees",
+            "plans"
+          ],
+          "a_ar": "finds",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "We put a comma after:",
+          "options": [
+            "he, she, it",
+            "in, on, at",
+            "Then, First, Finally",
+            "the, a, an"
+          ],
+          "a_ar": "Then, First, Finally",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "Who played football at school?",
+          "options": [
+            "Mona and Karim",
+            "Hady and Salma",
+            "Ziad and Sara",
+            "Omar and his friends"
+          ],
+          "a_ar": "Omar and his friends",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "What did the coach say?",
+          "options": [
+            "“Work as a team!”",
+            "“Run faster!”",
+            "“Go home!”",
+            "“Stop!”"
+          ],
+          "a_ar": "“Work as a team!”",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "Who scored the goal?",
+          "options": [
+            "Ziad",
+            "Karim",
+            "Omar",
+            "the coach"
+          ],
+          "a_ar": "Karim",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "“g” usually makes a soft sound when followed by:",
+          "options": [
+            "b or d",
+            "s or t",
+            "e, i, or y",
+            "a, o, or u"
+          ],
+          "a_ar": "e, i, or y",
+          "exp": "p.93."
+        },
+        {
+          "q_ar": "Which word has a soft “g”?",
+          "options": [
+            "game",
+            "goat",
+            "gum",
+            "giraffe"
+          ],
+          "a_ar": "giraffe",
+          "exp": "p.93."
+        },
+        {
+          "q_ar": "Which word has a soft “g”?",
+          "options": [
+            "huge",
+            "hug",
+            "dog",
+            "big"
+          ],
+          "a_ar": "huge",
+          "exp": "p.93."
+        },
+        {
+          "q_ar": "Which word has a soft “g”?",
+          "options": [
+            "mug",
+            "magic",
+            "make",
+            "map"
+          ],
+          "a_ar": "magic",
+          "exp": "p.93."
+        },
+        {
+          "q_ar": "Ahmed and Mariam ____ clothes to people.",
+          "options": [
+            "clean",
+            "win",
+            "donate",
+            "plant"
+          ],
+          "a_ar": "donate",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "Laila ____ a tree near her house.",
+          "options": [
+            "donates",
+            "cleans",
+            "wins",
+            "plants"
+          ],
+          "a_ar": "plants",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "In the dialog, what is Omar helping clean?",
+          "options": [
+            "the park",
+            "the school",
+            "the street",
+            "the library"
+          ],
+          "a_ar": "the park",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "What does Omar say they can donate to the school library?",
+          "options": [
+            "flowers",
+            "books",
+            "clothes",
+            "toys"
+          ],
+          "a_ar": "books",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Plant means:",
+          "options": [
+            "to clean a street",
+            "to win a game",
+            "to put a flower or tree in the ground",
+            "to give things to help people"
+          ],
+          "a_ar": "to put a flower or tree in the ground",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "Donate means:",
+          "options": [
+            "to put a flower or tree in the ground",
+            "to cheer",
+            "to share ideas",
+            "to give things to help people"
+          ],
+          "a_ar": "to give things to help people",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "What do Hady and Salma plant?",
+          "options": [
+            "trees near the school",
+            "flowers at home",
+            "a garden in the park",
+            "books"
+          ],
+          "a_ar": "trees near the school",
+          "exp": "p.96."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Mona and Karim do the chores together.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.85."
+        },
+        {
+          "q_ar": "Their mother says, “Try again!” at the end.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She says “Good job, team!” (p.85)."
+        },
+        {
+          "q_ar": "The house looks clean at the end of the story.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.85."
+        },
+        {
+          "q_ar": "“Share” is one of the vocabulary words.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "Omar, Youssef, and Ziad went to the park.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "The puddle was too small to jump over.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It was too big to jump over (p.87)."
+        },
+        {
+          "q_ar": "Youssef and Ziad helped Omar make a good bridge.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“g” in “dog” is a hard sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Salma and Youssef agreed at first.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "At first, they couldn’t agree (p.88)."
+        },
+        {
+          "q_ar": "Salma wrote and Youssef drew.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Action verbs show what someone does.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "“plan” is an action verb.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "We use a question mark at the end of a question.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "Omar and his friends played football at school.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "Omar passed to Karim, and Karim scored.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "The team won alone.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They didn’t win alone — they won together (p.91)."
+        },
+        {
+          "q_ar": "“g” in “giraffe” is a soft sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.93."
+        },
+        {
+          "q_ar": "“g” in “game” is a soft sound.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is a hard sound (pp.87, 93)."
+        },
+        {
+          "q_ar": "Ahmed and Mariam donate clothes to people.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "Hady and Salma first plant trees, then clean the street.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "First, they clean the street. Then, they plant trees (p.96)."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Who are the two children in “Having Fun”?",
+          "a_ar": "Mona and Karim",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "What do they tidy up first?",
+          "a_ar": "The living room",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "What does their mother say at the end?",
+          "a_ar": "Good job, team!",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "Complete: There were ____ plants everywhere. (green - big - good)",
+          "a_ar": "green",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Complete: They saw a ____ puddle.",
+          "a_ar": "big",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Complete: Youssef and Ziad helped him make a ____ bridge.",
+          "a_ar": "good",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Rearrange: m g u",
+          "a_ar": "gum",
+          "exp": "p.87 (derived)."
+        },
+        {
+          "q_ar": "Rearrange: g n e e r",
+          "a_ar": "green",
+          "exp": "p.87 (derived)."
+        },
+        {
+          "q_ar": "Complete: The students ____ the questions together. (answer – help)",
+          "a_ar": "answer",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Complete: We ____ the trip before the school holiday. (plan – find)",
+          "a_ar": "plan",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Complete: Mariam ____ a book in the library. (finds – agrees)",
+          "a_ar": "finds",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Rewrite: at first they didn’t agree",
+          "a_ar": "At first, they didn’t agree.",
+          "exp": "p.90 (derived)."
+        },
+        {
+          "q_ar": "Who scored the goal in “We win together!”?",
+          "a_ar": "Karim",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "What did the coach tell the team to do?",
+          "a_ar": "Work as a team",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "Rearrange: f f a g i r e",
+          "a_ar": "giraffe",
+          "exp": "p.93 (derived)."
+        },
+        {
+          "q_ar": "Rearrange: g e u h",
+          "a_ar": "huge",
+          "exp": "p.93 (derived)."
+        },
+        {
+          "q_ar": "Complete: pa_e (soft g)",
+          "a_ar": "g: page",
+          "exp": "p.93 (derived)."
+        },
+        {
+          "q_ar": "What do Hady and Salma clean?",
+          "a_ar": "the street",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "What do they donate?",
+          "a_ar": "clothes and toys",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "Plant means: to put a flower or ____ in the ground.",
+          "a_ar": "tree",
+          "exp": "p.96."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the vocabulary word with its number:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "clean"
+            },
+            {
+              "id": "ب",
+              "text": "tidy up the bed"
+            },
+            {
+              "id": "ج",
+              "text": "share"
+            },
+            {
+              "id": "د",
+              "text": "care"
+            },
+            {
+              "id": "ه",
+              "text": "win"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "3"
+            },
+            {
+              "id": "٢",
+              "text": "5"
+            },
+            {
+              "id": "٣",
+              "text": "2"
+            },
+            {
+              "id": "٤",
+              "text": "4"
+            },
+            {
+              "id": "٥",
+              "text": "1"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.83-84."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "plant"
+            },
+            {
+              "id": "ب",
+              "text": "donate"
+            },
+            {
+              "id": "ج",
+              "text": "Then"
+            },
+            {
+              "id": "د",
+              "text": "First"
+            },
+            {
+              "id": "ه",
+              "text": "Finally"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to talk about what happens next"
+            },
+            {
+              "id": "٢",
+              "text": "the last event in a story"
+            },
+            {
+              "id": "٣",
+              "text": "to give things to help people"
+            },
+            {
+              "id": "٤",
+              "text": "the first event in a story"
+            },
+            {
+              "id": "٥",
+              "text": "to put a flower or tree in the ground"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.96, 75 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its “g” sound:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "dog"
+            },
+            {
+              "id": "ب",
+              "text": "giraffe"
+            },
+            {
+              "id": "ج",
+              "text": "good"
+            },
+            {
+              "id": "د",
+              "text": "huge"
+            },
+            {
+              "id": "ه",
+              "text": "gum"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "hard /g/ (o)"
+            },
+            {
+              "id": "٢",
+              "text": "hard /g/ (u)"
+            },
+            {
+              "id": "٣",
+              "text": "soft /dʒ/"
+            },
+            {
+              "id": "٤",
+              "text": "soft /dʒ/ (e)"
+            },
+            {
+              "id": "٥",
+              "text": "hard /g/"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.87, 93 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the character with the action:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Mona and Karim"
+            },
+            {
+              "id": "ب",
+              "text": "Omar"
+            },
+            {
+              "id": "ج",
+              "text": "Karim"
+            },
+            {
+              "id": "د",
+              "text": "Hady and Salma"
+            },
+            {
+              "id": "ه",
+              "text": "Laila"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "scored the goal"
+            },
+            {
+              "id": "٢",
+              "text": "plants a tree near her house"
+            },
+            {
+              "id": "٣",
+              "text": "found a piece of wood"
+            },
+            {
+              "id": "٤",
+              "text": "clean the street"
+            },
+            {
+              "id": "٥",
+              "text": "tidy up the living room"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.85, 87, 91, 94, 96."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the action verb with the sentence:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "helps"
+            },
+            {
+              "id": "ب",
+              "text": "solve"
+            },
+            {
+              "id": "ج",
+              "text": "finds"
+            },
+            {
+              "id": "د",
+              "text": "fixes"
+            },
+            {
+              "id": "ه",
+              "text": "agree"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "Youssef finds a good idea."
+            },
+            {
+              "id": "٢",
+              "text": "They agree on what to do."
+            },
+            {
+              "id": "٣",
+              "text": "They solve the problem together."
+            },
+            {
+              "id": "٤",
+              "text": "Salma fixes the poster."
+            },
+            {
+              "id": "٥",
+              "text": "Salma helps Youssef with the project."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.89."
         }
       ]
     }

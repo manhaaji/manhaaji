@@ -3017,6 +3017,654 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 5,
+      "title": "Unit 5: Together Is Better",
+      "description": "الوحدة الخامسة: معًا أفضل. العمل الجماعي والمهام المنزلية، أفعال الحركة، نطق حرف g الصلب /g/ والناعم /dʒ/، علامات الترقيم، وحوارات عن خدمة المجتمع. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u5.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص82",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 5: Together Is Better</b><br><b>Speaking:</b> retell events from the short stories and dialogs; pronounce words with hard and soft “g” sounds correctly.<br><b>Listening:</b> identify different chores and teamwork actions; recognize different action verbs.<br><b>Reading:</b> read short stories and dialogs that include teamwork expressions, action verbs, and words with hard and soft “g” sounds.<br><b>Writing:</b> write simple sentences about teamwork and how to help; write simple sentences using action verbs and correct punctuation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🧹 Lesson 1: Teamwork & Chores — ص83-86",
+          "steps": [
+            {
+              "title": "Vocabulary — ص83-84",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/01-teamwork-and-chores.mp3",
+                  "label": "🎧 Listen, repeat, and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, repeat, and say</b><br>1. clean<br>2. tidy up the bed<br>3. share<br>4. care<br>5. win<br>6. cheer<br>7. plant<br>8. donate"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "clean",
+                    "tidy up the bed",
+                    "share",
+                    "care",
+                    "win",
+                    "cheer",
+                    "plant",
+                    "donate"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Read and number the sentences</b> (8 is given)<br>• Ahmed donates clothes. (8)<br>• The boys win the football match.<br>• Lina hugs her friend because she cares.<br>• The boys cheer for Omar in his football match.<br>• Sara shares food with her sister.<br>• You should tidy up your bed."
+                },
+                {
+                  "t": "reveal",
+                  "q": "The boys win the football match.",
+                  "a": "5 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Lina hugs her friend because she cares.",
+                  "a": "4 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "The boys cheer for Omar in his football match.",
+                  "a": "6 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Sara shares food with her sister.",
+                  "a": "3 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "You should tidy up your bed.",
+                  "a": "2 (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Having Fun — ص85-86",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/02-having-fun.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Having Fun</b><br>Mona and Karim are at home. Their mother asks them to do some chores. First, they tidy up the living room. Then, they clean the table and the floor. Mona and Karim work together and share the chores. They are happy to help. Finally, the house looks clean. Their mother smiles and says, “Good job, team!”"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Choose the correct answer</b><br>1. Who are the two children in the story? a. Ali and Sara b. Mona and Karim c. Omar and Leila<br>2. What does their mother ask them to do? a. Go shopping b. Watch TV c. Do some chores<br>3. What do they tidy up first? a. The kitchen b. The bedroom c. The living room<br>4. How do Mona and Karim do the chores? a. They take turns. b. They work together. c. They do nothing.<br>5. What does their mother say at the end? a. “Try again!” b. “Good job, team!” c. “It’s still messy!”"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. Mona and Karim ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "c. Do some chores ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "c. The living room ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b. They work together. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "b. “Good job, team!” ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Write a sentence about helping at home</b><br>Example: I wash the dishes. (Open writing; teach-only.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏫 Lesson 2: Teamwork at School — ص87-90",
+          "steps": [
+            {
+              "title": "Listening and Speaking — ص87",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/03-teamwork-at-school.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "Omar, Youssef, and Ziad went to the park. There were green plants everywhere. They saw a big puddle. It was too big to jump over. Omar found a piece of wood. Youssef and Ziad helped him make a good bridge. They crossed over the bridge and played. A dog came by and wagged its tail. They were happy."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/04-phonics-hard-g.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Hard “g” = /g/ sound</b><br>“g” has a hard sound when followed by (a, o, or u) or at the end of a word.<br>Example: game - dog"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "game",
+                    "dog",
+                    "gum",
+                    "good",
+                    "green",
+                    "big"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Listen and fill in the missing letter</b> 1. _ u m • 2. d o _ • 3. _ o o d • 4. _ r e e n • 5. b i _<br><b>2. Rearrange the letters to make a word</b> 1. m g u • 2. g d o • 3. o g o d • 4. g n e e r • 5. g i b"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. _ u m",
+                  "a": "g: gum (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. d o _",
+                  "a": "g: dog (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. _ o o d",
+                  "a": "g: good (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. _ r e e n",
+                  "a": "g: green (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. b i _",
+                  "a": "g: big (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.1 m g u",
+                  "a": "gum (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.2 g d o",
+                  "a": "dog (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.3 o g o d",
+                  "a": "good (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.4 g n e e r",
+                  "a": "green (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.5 g i b",
+                  "a": "big (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "We Share, We Care — ص88",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/05-we-share-we-care.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read and underline the problem and solution in the story</b><br><b>We Share, We Care</b><br>Salma and Youssef had a project at school. At first, they couldn’t agree on what to do. Then, they started to share ideas. Salma wrote, and Youssef drew. When Salma felt tired, Youssef helped her. They showed care and worked well together. Finally, they finished the project. Their teacher was happy and said, “Good job!”"
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: Action Verbs — ص89-90",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Action Verbs</b><br>Action verbs are words that show what someone does. They tell us about an action.<br>Example:<br>• Salma helps Youssef with the project.<br>• They solve the problem together.<br>• Youssef finds a good idea.<br>• They work as a team.<br>• They plan their project first.<br>• Salma fixes the poster.<br>• They agree on what to do."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "helps",
+                    "solve",
+                    "finds",
+                    "work",
+                    "plan",
+                    "fixes",
+                    "agree"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Choose the correct verb from the brackets</b><br>1. The students (answer – help) the questions together.<br>2. Omar (helps – fixes) his friend with homework.<br>3. They (fix – plan) the broken chair in class.<br>4. We (plan – find) the trip before the school holiday.<br>5. Mariam (finds – agrees) a book in the library."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "answer ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "helps ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "fix ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "plan ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "finds ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Write a sentence using an action verb</b> Example: I help my mother with chores at home.<br><b>4. Write one sentence about how Salma and Youssef worked together</b> Example: Salma and Youssef worked together and shared ideas. (Open writing; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip:</b> We use capital letters at the beginning of the sentence. We use periods at the end of the sentence, or question marks at the end of the questions. We put a comma (,) after (Then - First - Finally)."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Rewrite each sentence with correct capital letters and punctuation</b><br>a. salma and youssef had a project at school<br>b. at first they didn’t agree<br>c. then they started to share ideas<br>d. salma wrote and youssef drew<br>e. they showed care and worked well together"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Salma and Youssef had a project at school. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "At first, they didn’t agree. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "Then, they started to share ideas. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "Salma wrote and Youssef drew. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "They showed care and worked well together. (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⚽ Lesson 3: Teamwork in Sports — ص91-93",
+          "steps": [
+            {
+              "title": "We win together! — ص91-92",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/06-we-win-together.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the story and circle the action verbs</b><br><b>We win together!</b><br>Omar and his friends played football at school. At first, they all wanted to score. Then, their coach said, “Work as a team!” They started to pass the ball and help each other. Omar passed to Karim, and Karim scored. Everyone cheered. They didn’t win alone — they won together. Teamwork made the game fun and fair."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Answer the questions</b><br>a. Who played football at school?<br>b. What did the coach tell the team to do?<br>c. Who scored the goal?<br>d. How did the team feel after the goal?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Omar and his friends ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "“Work as a team!” ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "Karim ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Rewrite each sentence with the correct capital letters and punctuation</b><br>a. omar and his friends played football at school<br>b. they all wanted to score<br>c. everyone cheered when karim scored"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Omar and his friends played football at school. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "They all wanted to score. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "Everyone cheered when Karim scored. (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Put the sentences in the correct order</b><br>• They started to pass the ball and help each other.<br>• Omar passed to Karim, and Karim scored.<br>• Omar and his friends played football at school.<br>• Their coach said, “Work as a team!”"
+                },
+                {
+                  "t": "reveal",
+                  "q": "They started to pass the ball and help each other.",
+                  "a": "3 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Omar passed to Karim, and Karim scored.",
+                  "a": "4 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Omar and his friends played football at school.",
+                  "a": "1 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Their coach said, “Work as a team!”",
+                  "a": "2 (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: Soft “g” = /dʒ/ — ص93",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/07-phonics-soft-g.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Soft “g” = /dʒ/ sound</b><br>“g” usually makes a soft sound /dʒ/ when it is followed by (e, i, or y).<br>Examples: giraffe, Egypt, page, huge"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "giraffe",
+                    "Egypt",
+                    "page",
+                    "huge"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Listen and fill in the missing letter</b> 1. _ iraffe • 2. E _ ypt • 3. pa _ e • 4. hu _ e<br><b>2. Rearrange the letters to make a word</b> 1. f f a g i r e • 2. t p y e g • 3. g e p a • 4. g e u h<br><b>3. Choose the correct word that has the soft “g” sound</b><br>1. game - giraffe - goat<br>2. garden - Egypt - good<br>3. page - gate - pen<br>4. hug - huge - house<br>5. make - magic - map"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.1",
+                  "a": "g: giraffe (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.2",
+                  "a": "g: Egypt (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.3",
+                  "a": "g: page (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.4",
+                  "a": "g: huge (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.1",
+                  "a": "giraffe (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.2",
+                  "a": "Egypt (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.3",
+                  "a": "page (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.4",
+                  "a": "huge (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "giraffe (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "Egypt (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "page (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4",
+                  "a": "huge (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.5",
+                  "a": "magic (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌳 Lesson 4: I Help My Community! — ص94-98",
+          "steps": [
+            {
+              "title": "Listening and Speaking — ص94-95",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/08-i-help-my-community.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "• Ahmed and Mariam <b>donate</b> clothes to people.<br>• Laila <b>plants</b> a tree near her house."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the dialog in pairs</b><br><b>Sara:</b> Hello, Omar. What are you doing?<br><b>Omar:</b> I am helping clean the park.<br><b>Sara:</b> That is great! Can I help, too?<br><b>Omar:</b> Yes! Let’s work together.<br><b>Sara:</b> We can plant flowers.<br><b>Omar:</b> And we can donate books to the school library."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Complete the following dialog, and practice with a friend</b><br><b>Student A:</b> Hello! Who do you help at school?<br><b>Student B:</b> I help my friends at school.<br><b>Student A:</b> What does she do to help her community?<br><b>Student B:</b> She donates old books to the library.<br><b>Student A:</b> What do you do in the garden?<br><b>Student B:</b> We ______ in the garden.<br><b>Student A:</b> What do they do ______?<br><b>Student B:</b> They clean the classroom every day.<br><b>Students A:</b> What do you do to help your community?<br><b>Students B:</b> ______ (Open answers; teach-only.)"
+                }
+              ]
+            },
+            {
+              "title": "We Help Our Neighborhood! — ص96-97",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/09-we-help-our-neighborhood.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the story and circle the action verbs</b><br><b>We Help Our Neighborhood!</b><br>Hady and Salma want to help their neighborhood. They work as a team. First, they clean the street. Then, they plant trees near the school. After that, they donate clothes and toys to children. Everyone is happy. Their teacher says, “Well done!” Teamwork makes the community better. Hady and Salma smile. They are proud to help."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Vocabulary</b><br>• <b>plant:</b> to put a flower or tree in the ground<br>• <b>donate:</b> to give things to help people"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Answer the questions</b><br>1. Who are the two children in the story?<br>2. What do Hady and Salma clean?<br>3. What do they plant?<br>4. What do they donate?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Hady and Salma ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "the street ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "trees ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "clothes and toys ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Put the sentences in the correct order</b><br>• Hady and Salma want to help their neighborhood.<br>• They donate clothes and toys to children.<br>• They are proud to help.<br>• They plant trees near the school.<br>• First, they clean the street."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Hady and Salma want to help their neighborhood.",
+                  "a": "1 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "First, they clean the street.",
+                  "a": "2 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "They plant trees near the school.",
+                  "a": "3 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "They donate clothes and toys to children.",
+                  "a": "4 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "They are proud to help.",
+                  "a": "5 (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Rewrite each sentence with the correct capital letters and punctuation</b><br>1. hady and salma want to help their neighborhood<br>2. first they clean the street<br>3. they plant trees near the school<br>4. finally everyone is happy<br>5. they are proud to help"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Hady and Salma want to help their neighborhood. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "First, they clean the street. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "They plant trees near the school. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "Finally, everyone is happy. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "They are proud to help. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Draw and Write — ص98",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>5. Draw a picture of yourself and a friend as a team helping out in the community, and write a sentence about it</b><br>Example: We clean the streets. (Drawing and open writing; teach-only.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⭐ Self-Assessment — ص98",
+          "steps": [
+            {
+              "title": "Self-Assessment",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> (Not yet / Sometimes / Always)<br>• I can work well with others and share ideas.<br>• I can do simple chores at home or school.<br>• I can give my time to help my community.<br>• I can help others by being kind.<br>• I can use action verbs (e.g., help, plan, fix) in sentences."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
