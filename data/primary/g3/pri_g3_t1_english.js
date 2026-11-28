@@ -2050,7 +2050,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📝 Review 1: Units 1, 2 and 3 — ص63-65",
+          "title": "📝 Review 1: Units 1, 2 and 3 — ص63-66",
           "steps": [
             {
               "title": "Review 1 — ص63-64",
@@ -2310,6 +2310,102 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>9. Write 3-4 sentences about a landmark you visited in Egypt.</b> (Open writing; teach-only.)"
+                }
+              ]
+            },
+            {
+              "title": "Review 1 — ص66",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>10. Let’s practice sentences</b><br>a. Write a sentence using the present tense.<br>b. Write a sentence using the past tense.<br>c. Write a sentence using an adjective. (Open writing; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>11. Choose the correct word</b> (worried - polite - helpful - happy - sad)<br>a. You can’t find your bag.<br>b. You laugh and smile.<br>c. You carry books for a friend.<br>d. You say “please” and “thank you.”<br>e. Your ice cream falls."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "worried (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "happy (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "helpful (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "polite (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "sad (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>12. Match the word to the action</b><br>Actions: You help your little brother tie his shoes. • You retry after making a mistake. • You share your pencils with a classmate. • You listen quietly when someone is talking. • You clean your table after lunch.<br>Words: a. Kind • b. Clean • c. Try again • d. Polite • e. Helpful"
+                },
+                {
+                  "t": "reveal",
+                  "q": "You help your little brother tie his shoes.",
+                  "a": "e. Helpful (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "You retry after making a mistake.",
+                  "a": "c. Try again (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "You share your pencils with a classmate.",
+                  "a": "a. Kind (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "You listen quietly when someone is talking.",
+                  "a": "d. Polite (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "You clean your table after lunch.",
+                  "a": "b. Clean (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>13. Complete the sentences</b> (happy - rock - stuck - helped - found)<br>a. Salma saw her hat near a ______.<br>b. Aziz ______ Ahmed in the garden.<br>c. Ali ______ a stick under the couch.<br>d. The toy car was ______ under the couch.<br>e. Salma was ______ when she found her hat."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "rock (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "helped (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "found (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "stuck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "happy (derived) ✓"
                 }
               ]
             }
