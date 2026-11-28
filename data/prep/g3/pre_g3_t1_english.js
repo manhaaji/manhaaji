@@ -3955,5 +3955,878 @@ window.richLessonData = {
      ]
     }
    ]
+  },
+{
+   "id": 6,
+   "title": "الوحدة السادسة: Why Do We Like Stories? (مع Review 2)",
+   "description": "في هذه الوحدة: نص «The Power of Stories»، واستماع علي وعمر «The Story That Helped Me»، وقصة «The Clever Fox» وعناصر القصة، وقصة «The School Garden Project» (الفصل السادس)، وحوار «The Power of Stories»، والكلام المنقول (Reported Speech)، وكتابة قصة «My Own Story»، وركن التقييم، وReview 2 (الوحدات 4-6).",
+   "vid": "",
+   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u6.pdf",
+   "sections": [
+    {
+     "title": "🎯 Unit 6 Learning Outcomes",
+     "steps": [
+      {
+       "title": "What you will learn",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> identify main ideas and details in informational and fictional texts about stories; understand the elements of a story (setting, conflict, climax, solution); recognize the purpose of stories in shaping thinking and values.<br><b>Listening:</b> understand main ideas and details in conversations about stories; identify how stories can help in real-life situations.<br><b>Speaking:</b> retell stories using sequence words clearly; share opinions on the value of stories; present a personal story clearly and confidently.<br><b>Writing:</b> write a short narrative story using correct sequence words and tenses; use target vocabulary related to stories; plan and structure stories with a clear beginning, middle, and end.<br><b>Language:</b> use reported speech to retell what others have said; apply the present simple and past simple accurately in storytelling; use sequence words to structure oral and written narratives."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📖 Lesson 1: The Power of Stories",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Is reading stories just for fun? Why or why not?<br>2. Describe a situation when a story helped you see a problem in a new way."
+        }
+       ]
+      },
+      {
+       "title": "Reading: Stories shape our Thinking",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/01-reading-the-power-of-stories.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "📚",
+         "text": "Reading stories can greatly improve the way we think and understand the world around us. Through stories, we enter the minds of different characters, face their challenges, and see how they respond to difficult situations. This allows us to explore various types of problems—emotional, social, or even moral—without having to go through them ourselves.\n\nStories also introduce us to different points of view, cultures, and lifestyles. As we read, we begin to develop empathy and learn that problems can have more than one solution. Seeing how characters solve conflicts or make decisions helps us think about our own lives and think critically about our choices.\n\nMoreover, stories spark our imagination and make learning more enjoyable. We often remember lessons better when they are part of a story. That's why many of us love reading stories—they entertain us, teach us important life skills, and help us grow mentally and emotionally. In the end, reading stories is not just fun; it's also a powerful way to become wiser and more aware of the world.",
+         "note": "How do stories help our imagination?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "various",
+          "moral",
+          "empathy",
+          "aware",
+          "spark",
+          "critically"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "How do stories help our imagination?",
+         "a": "✓ (إجابة مقترحة) They spark our imagination and make learning more enjoyable; we enter the minds of characters and explore different situations."
+        }
+       ]
+      },
+      {
+       "title": "Think about this",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. What is the benefit of reading stories?",
+         "a": "✓ (إجابة مقترحة) They improve how we think and understand the world, teach life skills, and help us grow mentally and emotionally."
+        },
+        {
+         "t": "reveal",
+         "q": "2. How do stories increase our awareness?",
+         "a": "✓ (إجابة مقترحة) They show us different points of view, cultures and lifestyles, and different solutions to problems."
+        },
+        {
+         "t": "reveal",
+         "q": "3. Why do many people enjoy reading stories?",
+         "a": "✓ (إجابة مقترحة) They entertain us, teach us important life skills and help us learn more enjoyably."
+        },
+        {
+         "t": "think",
+         "html": "4. In your opinion, what is the most valuable lesson a person can learn from reading stories? (open)"
+        },
+        {
+         "t": "reveal",
+         "q": "5. How does reading stories help people become more understanding of others?",
+         "a": "✓ (إجابة مقترحة) By showing different points of view, stories help us develop empathy."
+        }
+       ]
+      },
+      {
+       "title": "Vocabulary",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Words: various – moral – empathy – aware – spark – critically"
+        },
+        {
+         "t": "reveal",
+         "q": "1. Knowing or noticing something means being ___",
+         "a": "✓ (إجابة مقترحة) aware"
+        },
+        {
+         "t": "reveal",
+         "q": "2. In a careful and thoughtful way; not just accepting things as they are",
+         "a": "✓ (إجابة مقترحة) critically"
+        },
+        {
+         "t": "reveal",
+         "q": "3. To start or cause something to happen is to ___",
+         "a": "✓ (إجابة مقترحة) spark"
+        },
+        {
+         "t": "reveal",
+         "q": "4. ___ is related to what is right or wrong in behavior.",
+         "a": "✓ (إجابة مقترحة) Moral"
+        },
+        {
+         "t": "reveal",
+         "q": "5. The ability to understand and share someone else's feelings is defined as ___",
+         "a": "✓ (إجابة مقترحة) empathy"
+        },
+        {
+         "t": "reveal",
+         "q": "6. Different kinds or types; many and not the same means ___",
+         "a": "✓ (إجابة مقترحة) various"
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Model: What do you enjoy about reading stories? — I enjoy learning from characters' mistakes and lessons.<br><b>Topic: The importance of Reading Stories</b><br>1. <b>Think:</b> Is reading stories useful?<br>2. <b>Pair:</b> Why is reading stories important? How is reading stories important in learning, developing imagination and personality?<br>3. <b>Share:</b> Your ideas with the class."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🎧 Lesson 2: The Story That Helped Me",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Do you remember a story you read? What was it about?<br>2. What moral have you learned from it?"
+        }
+       ]
+      },
+      {
+       "title": "Listening: Ali and Omar",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/02-listen-ali-omar.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🎙️",
+         "text": "Omar: Hey Ali, you looked really calm during the class debate today. I thought you'd be nervous about speaking up.\nAli: Honestly, I was nervous at first. But I remembered a story I read last month that helped me.\nOmar: Really? What was it?\nAli: It was a narrative story where the main character stayed calm and respectful even when people were being unfair. That stuck with me.\nOmar: So how did that help you today?\nAli: Well, during the debate, someone strongly disagreed with me. Normally, I might get upset. But I took a deep breath and responded calmly.\nOmar: That's smart. So reading that story actually helped you in real life.\nAli: Exactly. It taught me that staying respectful and calm can make your argument stronger. Stories can really teach you more than you expect.\nOmar: I guess I need to read more! Do you have any recommendations?",
+         "note": "Audio script, Lesson 2 page 88 Exercise 2 (book appendix p107-108)."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "honestly",
+          "unfair",
+          "stuck",
+          "debate",
+          "recommendations"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 1. Ali felt confident during the class debate from the beginning.",
+         "a": "✓ (إجابة مقترحة) F (he was nervous at first)"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 2. Ali got angry when someone disagreed with him.",
+         "a": "✓ (إجابة مقترحة) F"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 3. The story Ali read affected how he reacted.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 4. The story was about a man who shouted to win arguments.",
+         "a": "✓ (إجابة مقترحة) F (the character stayed calm and respectful)"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 5. Omar was interested in reading after the conversation.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "1. What helped Ali stay calm during the debate?",
+         "a": "✓ (إجابة مقترحة) b. A story he read."
+        },
+        {
+         "t": "reveal",
+         "q": "2. What lesson did Ali learn from the story?",
+         "a": "✓ (إجابة مقترحة) d. To stay calm and respectful."
+        }
+       ]
+      },
+      {
+       "title": "Language in use: Reported speech",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Tip — Reported statements:</b> when we report what someone said without quoting their exact words, we use reported speech. Pronouns change depending on who is speaking and to whom (Nour said that she was happy). Present sentences change into past (\"I play tennis\" → He said that he played tennis). Time expressions change: today → that day; yesterday → the day before / the previous day; tomorrow → the following day / the day after; now → then; here → there.<br>Direct: She said, \"I love reading stories.\" Reported: She said that she loved reading stories."
+        },
+        {
+         "t": "reveal",
+         "q": "1. Omar said that you ___ (look) really calm during the class debate today.",
+         "a": "✓ (إجابة مقترحة) looked"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Ali told Omar that, during the debate, someone strongly disagreed with ___ (me).",
+         "a": "✓ (إجابة مقترحة) him"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Omar said he ___ (guess) he ___ (need) to read more.",
+         "a": "✓ (إجابة مقترحة) guessed / needed"
+        },
+        {
+         "t": "reveal",
+         "q": "Report 1. Sara said, \"I will visit my grandmother tomorrow.\"",
+         "a": "✓ (إجابة مقترحة) Sara said that she would visit her grandmother the following day."
+        },
+        {
+         "t": "reveal",
+         "q": "Report 2. \"I played football yesterday,\" said Omar.",
+         "a": "✓ (إجابة مقترحة) Omar said that he had played football the day before."
+        },
+        {
+         "t": "reveal",
+         "q": "Report 3. My friend said, \"We are going to the park today.\"",
+         "a": "✓ (إجابة مقترحة) My friend said that they were going to the park that day."
+        },
+        {
+         "t": "reveal",
+         "q": "Report 4. Malak said, \"I can help you with your project.\"",
+         "a": "✓ (إجابة مقترحة) Malak said that she could help me with my project."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 1. Ayman said Rodayna she could go shopping.",
+         "a": "✓ (إجابة مقترحة) Ayman told Rodayna she could go shopping. (or: Ayman said that Rodayna could go shopping)"
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 2. Dr. Salwa said I lived in Sohag two years before.",
+         "a": "✓ (إجابة مقترحة) Dr. Salwa said she had lived in Sohag two years before."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 3. The students said they will go on a journey to Dahab in Sinai.",
+         "a": "✓ (إجابة مقترحة) The students said they would go on a journey to Dahab in Sinai."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 4. Hana said that she is studying science then.",
+         "a": "✓ (إجابة مقترحة) Hana said that she was studying science then."
+        },
+        {
+         "t": "reveal",
+         "q": "1. Sama ___ Rody helped her understand the lessons.",
+         "a": "✓ (إجابة مقترحة) b. told"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Abdulrahman said his father would buy a bike for ___",
+         "a": "✓ (إجابة مقترحة) him (the answer options are unclear in the print; derived)"
+        },
+        {
+         "t": "reveal",
+         "q": "3. \"___ can help you, mom,\" said Ahmed.",
+         "a": "✓ (إجابة مقترحة) a. I (derived; options garbled in OCR)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📕 Lesson 3: Elements of a Story - The Clever Fox",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Which kind of story do you like?<br>2. Which kind of story talks about challenges?"
+        },
+        {
+         "t": "teach",
+         "html": "<b>Tip 1 — Types of stories:</b> <b>Fiction:</b> stories made up with imaginary characters. <b>Non-fiction:</b> true stories based on real events and characters. <b>Folk stories:</b> traditional stories with lessons. <b>Adventure stories:</b> exciting journeys by brave characters. <b>Comic stories:</b> funny stories full of humor. <b>Historical stories:</b> based on real events from the past. <b>Fables:</b> short tales that teach a moral, often with talking animals."
+        }
+       ]
+      },
+      {
+       "title": "Reading: The Clever Fox",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/03-reading-the-clever-fox.mp3",
+         "label": "🎧 Listen to the story"
+        },
+        {
+         "t": "story",
+         "emoji": "🦊",
+         "text": "Once upon a time in a far away forest, there was a clever fox who lived in the forest. One day, he saw a crow with a piece of cheese in her beak. The fox wanted the cheese very much. He smiled and said, \"Good morning, beautiful bird!\" The crow looked down and listened.\n\n\"Your voice must be as sweet as your looks,\" the fox continued. \"Can you sing a song to help me feel happy?\" The crow was happy and sang a song. As soon as she opened her beak, the cheese fell down. The fox quickly caught it and ran away.",
+         "note": "How was the crow after he started to sing? Why?"
+        },
+        {
+         "t": "reveal",
+         "q": "How was the crow after she started to sing? Why?",
+         "a": "✓ (إجابة مقترحة) She was happy when she started to sing, but she lost her cheese because she opened her beak (the fox caught it)."
+        }
+       ]
+      },
+      {
+       "title": "Story elements",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Tip 2 — Story Elements:</b> 1. Setting: where and when the story happens. 2. Characters: people or animals in a story. 3. Conflict: the problem in the story. 4. Solution: how the problem ends."
+        },
+        {
+         "t": "reveal",
+         "q": "1. setting",
+         "a": "✓ (إجابة مقترحة) \"Once upon a time in a far away forest\""
+        },
+        {
+         "t": "reveal",
+         "q": "2. characters",
+         "a": "✓ (إجابة مقترحة) The clever fox and the crow."
+        },
+        {
+         "t": "reveal",
+         "q": "3. conflict",
+         "a": "✓ (إجابة مقترحة) \"The fox wanted the cheese very much.\""
+        },
+        {
+         "t": "reveal",
+         "q": "4. solution",
+         "a": "✓ (إجابة مقترحة) The fox praised the crow's voice, she sang, the cheese fell, and the fox caught it and ran away."
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "In groups, choose a well-known story (e.g., Jack and the Beanstalk, Cinderella). Read it together. Then, take turns retelling the story using sequence words like: First,... Next,... Then,... After that,... Finally,...<br>In small groups, create a simple story map using a graphic organizer. Add details like: Who? Where? What happened? How did it end? Tell your group's story to the class and write it down."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Six: Looking Forward",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What makes someone a good leader at school?<br>2. Do you think students can make big changes in their communities? Why or why not?<br>3. What change would you like to see in your school next year?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Chapter Six",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/04-story-school-garden-ch6.mp3",
+         "label": "🎧 Listen to the story"
+        },
+        {
+         "t": "story",
+         "emoji": "🌱",
+         "text": "The next year, Zeina was chosen president of the student council. She learned a lot from the garden project, especially about being a real leader. It didn't mean doing everything alone. It meant helping others and being honest when things were hard.\n\nNow, her ambition was bigger than just a garden. She wanted to help students believe they could change their school—and maybe the world.\n\n\"Everyone has something special to offer,\" she told new students. \"When we work together with respect and determination, we can solve any problem.\"\n\nThe garden continued to grow. Students added more plants, painted benches, and created quiet spaces for reading. It became a symbol of what students could do together.\n\nZeina had learned that growth doesn't happen only in plants. It also happens in people—especially when they show courage to try something new and strength when things go wrong. She knew she still had more to learn. But she also knew something very important: Small ideas can lead to big changes—when people believe in them.",
+         "note": "When can small ideas lead to big changes?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "ambition",
+          "special",
+          "symbol",
+          "courage"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "When can small ideas lead to big changes?",
+         "a": "✓ (إجابة مقترحة) When people believe in them."
+        }
+       ]
+      },
+      {
+       "title": "Read together again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "Match: 1. ambition 2. special 3. symbol 4. courage",
+         "a": "✓ (إجابة مقترحة) ambition → a strong desire to achieve something big; special → valuable in a different way; symbol → a sign of something; courage → bravery to do something new or scary."
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 1. Zeina wanted to help students believe they could change their school.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 2. The students added swings and toys to the garden.",
+         "a": "✓ (إجابة مقترحة) F"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 3. Zeina learned that growth happens only in plants not in people.",
+         "a": "✓ (إجابة مقترحة) F"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 4. Zeina was chosen student council president the next year.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "1. What new role did Zeina take on at school?",
+         "a": "✓ (إجابة مقترحة) She became president of the student council."
+        },
+        {
+         "t": "reveal",
+         "q": "2. How did Zeina describe \"real\" leadership?",
+         "a": "✓ (إجابة مقترحة) Not doing everything alone, but helping others and being honest when things were hard."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What was Zeina's new goal for the school?",
+         "a": "✓ (إجابة مقترحة) To help students believe they could change their school, and maybe the world."
+        },
+        {
+         "t": "reveal",
+         "q": "4. How did the garden continue to grow?",
+         "a": "✓ (إجابة مقترحة) Students added more plants, painted benches and created quiet spaces for reading."
+        },
+        {
+         "t": "reveal",
+         "q": "5. What happens when a leader helps others feel strong and valuable?",
+         "a": "✓ (إجابة مقترحة) Students believe in themselves and work together with respect and determination (open answer)."
+        }
+       ]
+      },
+      {
+       "title": "Critical thinking",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Why do you think Zeina's leadership helped other students?<br>2. What does the garden symbolize in the story, and how can that idea apply to real life?<br>3. Do you think small ideas really can lead to big changes? (open)"
+        },
+        {
+         "t": "reveal",
+         "q": "Model answer 2",
+         "a": "✓ (إجابة مقترحة) The garden symbolizes what students can do together; in real life small projects can improve a community."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "💬 Lesson 5: Let's Talk - The Power of Stories",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "- What makes a story interesting to you: characters, setting, message, or something else?<br>- Can stories teach us something important? Give an example."
+        }
+       ]
+      },
+      {
+       "title": "Conversation: The Power of Stories",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/05-dialogue-power-of-stories.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🗣️",
+         "text": "Sarah: I have asked my teacher why we enjoy stories so much.\nAmal: What did she say?\nSarah: She says that stories help us see the world from various points of view.\nAmal: That's true. I read that stories often teach a moral or a life lesson.\nSarah: Yes! My older brother has told me that every good story has conflicts and a clear solution.\nAmal: My friend says that reading stories helps people think more critically about choices and actions.\nSarah: I agree. One of our classmates has mentioned that stories let us understand someone else's point of view, even if we've never lived like they have.\nAmal: Exactly. Our teacher reminds us that even fun or fictional stories can carry deep messages.\nSarah: She also explains that stories are powerful because they stay with us and help us grow.",
+         "note": "What makes reading stories so powerful?"
+        },
+        {
+         "t": "reveal",
+         "q": "What makes reading stories so powerful?",
+         "a": "✓ (إجابة مقترحة) They stay with us, help us see various points of view, teach morals and help us grow."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What did Sarah's teacher say about why we enjoy stories?",
+         "a": "✓ (إجابة مقترحة) That stories help us see the world from various points of view."
+        },
+        {
+         "t": "think",
+         "html": "2. In your opinion, how can stories help us understand different points of view?<br>3. Do you think that conflicts and solutions are important in a story? Why or why not? (open)"
+        },
+        {
+         "t": "teach",
+         "html": "<b>Conversation Tip:</b> When discussing stories or ideas, try sharing personal experiences or examples. It helps make the conversation more exciting.<br><b>Real Talk Tip:</b> When someone shares a story, listen carefully to understand their points of view. That's how real connections are made."
+        }
+       ]
+      },
+      {
+       "title": "Pass the Microphone Game",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "How to play: The teacher asks a question related to the story of \"The Clever Fox\" (Example: Retell the story using two other animals). Every student takes a turn to answer. The student passes the turn to another student, who answers the same question orally."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✏️ Lesson 6: My Own Story - Writing a Story",
+     "steps": [
+      {
+       "title": "Before you write: Let's get ready",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Target language:</b> Omar said it was an interesting story. Ali told Omar that stories could teach him more than he expected."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "point of view",
+          "conflict",
+          "critically",
+          "aware",
+          "various",
+          "respond",
+          "calm"
+         ]
+        },
+        {
+         "t": "teach",
+         "html": "<b>Tip — Writing a Story:</b> Choose an interesting title. Plan your story: Beginning (introduce the setting and characters); Middle (show the problem or exciting events); Ending (solve the problem and give a clear ending). Use clear and simple language. Use sequence words (First, then, after that, finally) to show order. Add a lesson or message: good stories often teach something. Check your writing: spelling, grammar, and if the events make sense."
+        }
+       ]
+      },
+      {
+       "title": "Writing: The Dog and his Shadow",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Complete with: bridge – bone – greedy – mouth – barked – stream"
+        },
+        {
+         "t": "story",
+         "emoji": "🐕",
+         "text": "One sunny afternoon, a hungry dog was lucky to find a tasty bone. He proudly carried it in his mouth, tail wagging as he was walking across a wooden bridge over a sparkling stream. As he was walking, he looked down into the water and saw another dog in the water carrying a bone in its mouth. The bone seemed bigger. Being greedy, he wanted the other bone. He barked to frighten the other dog. The bone fell into the stream. The dog was sad when he discovered that it was himself not another dog or bone.",
+         "note": "The Dog and his Shadow (completed; blanks derived from context)."
+        },
+        {
+         "t": "reveal",
+         "q": "Blanks",
+         "a": "✓ (إجابة مقترحة) (1) bone (2) mouth (3) bridge (4) stream (5) greedy (6) barked"
+        },
+        {
+         "t": "think",
+         "html": "<b>Your task:</b> Write your story of about (110 words). Follow the story writing tips. You can use: Once upon a time, there was ... One day, something strange happened ... Finally, everything changed ..."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✅ Assessment Corner + Self-Reflection",
+     "steps": [
+      {
+       "title": "A. Vocabulary",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Words: conflicts – sparked – aware – responded"
+        },
+        {
+         "t": "reveal",
+         "q": "1. The story ___ his interest in studying history.",
+         "a": "✓ (إجابة مقترحة) sparked"
+        },
+        {
+         "t": "reveal",
+         "q": "2. I called Salma, but she ___ nervously.",
+         "a": "✓ (إجابة مقترحة) responded"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Young people should be ___ of how technology is important.",
+         "a": "✓ (إجابة مقترحة) aware"
+        },
+        {
+         "t": "reveal",
+         "q": "4. My dad advised me to avoid ___ with my classmates.",
+         "a": "✓ (إجابة مقترحة) conflicts"
+        }
+       ]
+      },
+      {
+       "title": "B. Language",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. Once upon a time, there ___ (be) a brave knight.",
+         "a": "✓ (إجابة مقترحة) was"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Every night, he ___ (check) the castle walls.",
+         "a": "✓ (إجابة مقترحة) checked"
+        },
+        {
+         "t": "reveal",
+         "q": "3. One day, he ___ (see) a dragon flying over the hills.",
+         "a": "✓ (إجابة مقترحة) saw"
+        }
+       ]
+      },
+      {
+       "title": "C. Speaking: dialog between Omar and Laila",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Omar: Hi Laila! Do you like reading stories?<br>Laila: Yes, I love it! Stories are fun and they have many benefits.<br>Omar: (1) ___<br>Laila: First, they teach us important morals in life, like honesty and courage.<br>Omar: (2) ___. And we can read stories about various places and people, right?<br>Laila: Exactly! We also learn how characters deal with conflict and difficult situations. Can you tell me a benefit for reading stories?<br>Omar: (3) ___<br>Laila: Yes, and they show us how to solve problems in smart ways.<br>Omar: So reading stories can help us develop our mind and become better people.<br>Laila: (4) ___!"
+        },
+        {
+         "t": "reveal",
+         "q": "(1)",
+         "a": "✓ (إجابة مقترحة) What are some of these benefits?"
+        },
+        {
+         "t": "reveal",
+         "q": "(2)",
+         "a": "✓ (إجابة مقترحة) That's great / I agree, morals are very important"
+        },
+        {
+         "t": "reveal",
+         "q": "(3)",
+         "a": "✓ (إجابة مقترحة) They help us see different points of view and think critically."
+        },
+        {
+         "t": "reveal",
+         "q": "(4)",
+         "a": "✓ (إجابة مقترحة) Exactly / Well said"
+        }
+       ]
+      },
+      {
+       "title": "Self-Reflection",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> I can find the main ideas and details in the stories I read. I can understand the parts of a story, like the setting and conflict. I can explain how stories can help us think and learn.<br><b>Listening:</b> I can understand the main ideas in conversations about stories. I can find examples of how stories help in real life when I listen.<br><b>Speaking:</b> I can retell a story using sequence words. I can share my opinions about stories and what I learned from them. I can present my own story clearly to others.<br><b>Writing:</b> I can write a short story using sequence words and correct tenses. I can use new words from the unit when writing stories. I can plan and write a story with a clear beginning, middle, and end.<br><b>Life Skills and Core Values:</b> I can show empathy and respect when discussing stories with others. I can work with others and share ideas during storytelling activities. I can use stories to help me think about solving problems and making good choices."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🔁 Review 2 (Units 4-6)",
+     "steps": [
+      {
+       "title": "Lesson 1: Listening and dialog",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/06-review-listen-sarah.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "🎙️",
+         "text": "Sarah spends six hours daily on her phone watching videos and playing games. Her grades have dropped, and she feels tired often. Her teacher suggests setting limits and balancing screen time with reading and sports. Sarah decides to use her phone only for one hour on weekdays and two hours on weekends. She plans to join the school library and play basketball after school.",
+         "note": "Audio script, Review 2, Lesson 1 page 100 Exercise 1 (book appendix p108)."
+        },
+        {
+         "t": "reveal",
+         "q": "1. Sarah spends ___ on her phone daily.",
+         "a": "✓ (إجابة مقترحة) b. 6 hours"
+        },
+        {
+         "t": "reveal",
+         "q": "2. What does Sarah's teacher suggest?",
+         "a": "✓ (إجابة مقترحة) c. Setting limits and balance activities"
+        },
+        {
+         "t": "reveal",
+         "q": "3. What activities does Sarah plan to do?",
+         "a": "✓ (إجابة مقترحة) b. Join the library and play basketball"
+        },
+        {
+         "t": "teach",
+         "html": "Finish the dialog. Sandy: Hi Basma, I heard you're working on a technology project with your group. Basma: (1) ___ Sandy: That sounds interesting! What exactly are you creating? Basma: We're designing eco-friendly fertilizers for modern agriculture. Sandy: Wow, that's really practical! But I noticed you're always on your phone. Isn't that a distraction? Basma: (2) ___. I've set a schedule. Sandy: A schedule? (3) ___? Basma: Yes, it's important because it would help me stay more focused."
+        },
+        {
+         "t": "reveal",
+         "q": "(1)",
+         "a": "✓ (إجابة مقترحة) Yes, we're working on it for the school science fair."
+        },
+        {
+         "t": "reveal",
+         "q": "(2)",
+         "a": "✓ (إجابة مقترحة) Yes, it can be, but I try to control it"
+        },
+        {
+         "t": "reveal",
+         "q": "(3)",
+         "a": "✓ (إجابة مقترحة) Do you think it will help you balance your screen time"
+        },
+        {
+         "t": "story",
+         "emoji": "📄",
+         "text": "Today's teenagers are growing up in a world controlled by screens and digital technology. While this modern technology offers many benefits, it also presents significant challenges. Students spend hours scrolling through social media, often losing focus on their studies and physical activities.\n\nExperts warn that too much screen time can negatively impact mental health and sleep routines. Many teenagers spend so much time on their phones or computers that they forget to take part in real-life activities around them. This can cause health problems and lower their school results.\n\nHowever, technology also provides opportunities for learning and creativity. Students can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills. The key is learning to control technology rather than letting it control you.",
+         "note": "Read the text, then answer the questions."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What is the main idea of the passage?",
+         "a": "✓ (إجابة مقترحة) b. Digital technology has both positive and negative effects on teenagers."
+        },
+        {
+         "t": "reveal",
+         "q": "2. According to the passage, what do experts warn about too much screen time?",
+         "a": "✓ (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What opportunities does technology provide for students according to the passage?",
+         "a": "✓ (إجابة مقترحة) They can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills."
+        },
+        {
+         "t": "reveal",
+         "q": "4. How might teenagers feel when they spend too much time on screens? Why?",
+         "a": "✓ (إجابة مقترحة) Tired and unfocused, because it can affect mental health and sleep and make them lose focus."
+        },
+        {
+         "t": "think",
+         "html": "5. What do you think will happen if students don't learn to control their technology use? (open)"
+        }
+       ]
+      },
+      {
+       "title": "Lesson 2: Listening and language",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u6/07-review-listen-ahmed.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "🎙️",
+         "text": "Ahmed wants to improve his study habits. He thinks carefully about his goals and creates a weekly schedule. He plans to study math for two hours, read English books for one hour, and exercise for thirty minutes daily. Ahmed believes good planning helps him stay focused and reduces stress. He writes down his tasks and checks them when completed. This method makes him feel proud and confident about his progress.",
+         "note": "Audio script, Review 2, Lesson 2 page 101 Exercise 1 (book appendix p108)."
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 1. Ahmed wants to improve his study habits.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 2. Ahmed plans to study math for three hours daily.",
+         "a": "✓ (إجابة مقترحة) F (two hours)"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 3. Ahmed believes good planning increases his stress.",
+         "a": "✓ (إجابة مقترحة) F (it reduces stress)"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 4. Ahmed writes down his tasks and checks them off.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 5. Ahmed feels proud and confident about his progress.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "1. Students who show great ___ can overcome difficult challenges.",
+         "a": "✓ (إجابة مقترحة) b. determination"
+        },
+        {
+         "t": "reveal",
+         "q": "2. The opposite of \"fair\" is \"___\".",
+         "a": "✓ (إجابة مقترحة) b. unfair"
+        },
+        {
+         "t": "reveal",
+         "q": "3. The suffix \"-ful\" in \"helpful\" means \"___\".",
+         "a": "✓ (إجابة مقترحة) b. full of"
+        },
+        {
+         "t": "reveal",
+         "q": "4. Many ___ believe that technology can improve education.",
+         "a": "✓ (إجابة مقترحة) a. experts"
+        },
+        {
+         "t": "reveal",
+         "q": "5. You ___ turn off your phone during exams.",
+         "a": "✓ (إجابة مقترحة) d. mustn't (derived; the sentence is garbled, the choice fits prohibition; \"must\" is also possible if the original is \"You ___ turn off\")"
+        }
+       ]
+      },
+      {
+       "title": "The Story and writing",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "A1. What happens when a leader makes people feel confident and important?",
+         "a": "✓ (إجابة مقترحة) They believe in themselves and work together, so the group becomes stronger."
+        },
+        {
+         "t": "reveal",
+         "q": "A2. What did Zeina understand about being honest as a leader?",
+         "a": "✓ (إجابة مقترحة) Being honest with others and with yourself helps people trust you."
+        },
+        {
+         "t": "reveal",
+         "q": "B1. Nancy enjoyed ___",
+         "a": "✓ (إجابة مقترحة) c. growing food"
+        },
+        {
+         "t": "reveal",
+         "q": "B2. Being ___ helped Zeina become a good leader.",
+         "a": "✓ (إجابة مقترحة) d. honest"
+        },
+        {
+         "t": "think",
+         "html": "Write from 100 to 110 words: \"A Short Story: The Day I Learned to Balance Technology and Life\". (open)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }]
 };

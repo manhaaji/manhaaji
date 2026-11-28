@@ -20,7 +20,7 @@ window.revisionData = {
  ],
  "chaptersTitles": {
   "1": "الوحدة الأولى: Personal Identity",
-     "2": "الوحدة الثانية: Communication with Family and Friends",    "3": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",    "4": "الوحدة الرابعة: Screen Time",    "5": "الوحدة الخامسة: Design Thinking"
+     "2": "الوحدة الثانية: Communication with Family and Friends",    "3": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",    "4": "الوحدة الرابعة: Screen Time",    "5": "الوحدة الخامسة: Design Thinking",    "6": "الوحدة السادسة: Why Do We Like Stories? (مع Review 2)"
  },
  "chapters": [
   null,
@@ -4286,6 +4286,871 @@ window.revisionData = {
       "د": "٥"
      },
      "exp": "Sequence adverbs (derived)"
+    }
+   ]
+  },
+{
+   "mcq": [
+    {
+     "q_ar": "Reading stories can improve the way we ......",
+     "options": [
+      "think and understand the world",
+      "drive",
+      "count"
+     ],
+     "a_ar": "think and understand the world",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Stories introduce us to different ......",
+     "options": [
+      "points of view, cultures, and lifestyles",
+      "only one culture",
+      "only history"
+     ],
+     "a_ar": "points of view, cultures, and lifestyles",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Reading stories helps us develop ......",
+     "options": [
+      "empathy",
+      "fear",
+      "anger"
+     ],
+     "a_ar": "empathy",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Stories ...... our imagination.",
+     "options": [
+      "spark",
+      "stop",
+      "hide"
+     ],
+     "a_ar": "spark",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "'Empathy' is the ability to ......",
+     "options": [
+      "understand and share someone else's feelings",
+      "run fast",
+      "write fast"
+     ],
+     "a_ar": "understand and share someone else's feelings",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Moral' is related to what is ......",
+     "options": [
+      "right or wrong in behavior",
+      "hot or cold",
+      "big or small"
+     ],
+     "a_ar": "right or wrong in behavior",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Various' means ......",
+     "options": [
+      "different kinds or types",
+      "only one",
+      "very big"
+     ],
+     "a_ar": "different kinds or types",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Critically' means ......",
+     "options": [
+      "in a careful and thoughtful way",
+      "quickly",
+      "loudly"
+     ],
+     "a_ar": "in a careful and thoughtful way",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "What helped Ali stay calm during the debate?",
+     "options": [
+      "A story he read",
+      "His teacher's advice",
+      "His friend's support"
+     ],
+     "a_ar": "A story he read",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "The lesson Ali learned was to ......",
+     "options": [
+      "stay calm and respectful",
+      "shout louder",
+      "avoid speaking"
+     ],
+     "a_ar": "stay calm and respectful",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Reported speech: \"I play tennis\" → He said that he ......",
+     "options": [
+      "played tennis",
+      "plays tennis",
+      "will play tennis"
+     ],
+     "a_ar": "played tennis",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "In reported speech 'tomorrow' becomes ......",
+     "options": [
+      "the following day",
+      "the day before",
+      "then"
+     ],
+     "a_ar": "the following day",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "In reported speech 'yesterday' becomes ......",
+     "options": [
+      "the day before",
+      "that day",
+      "there"
+     ],
+     "a_ar": "the day before",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "In reported speech 'now' becomes ......",
+     "options": [
+      "then",
+      "here",
+      "today"
+     ],
+     "a_ar": "then",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "In reported speech 'here' becomes ......",
+     "options": [
+      "there",
+      "then",
+      "now"
+     ],
+     "a_ar": "there",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: Sama ...... Rody helped her understand the lessons.",
+     "options": [
+      "told",
+      "said to",
+      "asks"
+     ],
+     "a_ar": "told",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Sara said, \"I will visit my grandmother tomorrow.\" → Sara said that she ......",
+     "options": [
+      "would visit her grandmother the following day",
+      "will visit her grandmother tomorrow",
+      "visited her grandmother"
+     ],
+     "a_ar": "would visit her grandmother the following day",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "'Fables' are short tales that teach a moral, often with ......",
+     "options": [
+      "talking animals",
+      "real events",
+      "jokes only"
+     ],
+     "a_ar": "talking animals",
+     "exp": "Types of stories"
+    },
+    {
+     "q_ar": "'Non-fiction' stories are ......",
+     "options": [
+      "true stories based on real events",
+      "made-up stories",
+      "funny stories"
+     ],
+     "a_ar": "true stories based on real events",
+     "exp": "Types of stories"
+    },
+    {
+     "q_ar": "'Adventure stories' are ......",
+     "options": [
+      "exciting journeys by brave characters",
+      "true stories",
+      "traditional lessons"
+     ],
+     "a_ar": "exciting journeys by brave characters",
+     "exp": "Types of stories"
+    },
+    {
+     "q_ar": "The setting of a story is ......",
+     "options": [
+      "where and when it happens",
+      "the problem",
+      "the characters"
+     ],
+     "a_ar": "where and when it happens",
+     "exp": "Story elements"
+    },
+    {
+     "q_ar": "The conflict is ......",
+     "options": [
+      "the problem in the story",
+      "how it ends",
+      "who is in it"
+     ],
+     "a_ar": "the problem in the story",
+     "exp": "Story elements"
+    },
+    {
+     "q_ar": "The solution is ......",
+     "options": [
+      "how the problem ends",
+      "where it happens",
+      "the title"
+     ],
+     "a_ar": "how the problem ends",
+     "exp": "Story elements"
+    },
+    {
+     "q_ar": "In The Clever Fox, the fox wanted the ......",
+     "options": [
+      "cheese",
+      "bird",
+      "forest"
+     ],
+     "a_ar": "cheese",
+     "exp": "Clever Fox"
+    },
+    {
+     "q_ar": "The cheese fell when the crow opened her ......",
+     "options": [
+      "beak",
+      "wing",
+      "bag"
+     ],
+     "a_ar": "beak",
+     "exp": "Clever Fox"
+    },
+    {
+     "q_ar": "In chapter six, Zeina was chosen ......",
+     "options": [
+      "president of the student council",
+      "a teacher",
+      "a gardener only"
+     ],
+     "a_ar": "president of the student council",
+     "exp": "Garden ch6"
+    },
+    {
+     "q_ar": "Real leadership means ......",
+     "options": [
+      "helping others and being honest",
+      "doing everything alone",
+      "giving orders"
+     ],
+     "a_ar": "helping others and being honest",
+     "exp": "Garden ch6"
+    },
+    {
+     "q_ar": "The garden became a ...... of what students could do together.",
+     "options": [
+      "symbol",
+      "problem",
+      "secret"
+     ],
+     "a_ar": "symbol",
+     "exp": "Garden ch6"
+    },
+    {
+     "q_ar": "'Ambition' means ......",
+     "options": [
+      "a strong desire to achieve something big",
+      "bravery",
+      "a sign of something"
+     ],
+     "a_ar": "a strong desire to achieve something big",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Courage' means ......",
+     "options": [
+      "bravery to do something new or scary",
+      "a sign of something",
+      "a strong desire"
+     ],
+     "a_ar": "bravery to do something new or scary",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Sarah says her teacher explained that stories help us see the world from various ......",
+     "options": [
+      "points of view",
+      "places",
+      "seasons"
+     ],
+     "a_ar": "points of view",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "Conversation Tip: share personal ...... to make the conversation more exciting.",
+     "options": [
+      "experiences or examples",
+      "secrets",
+      "problems only"
+     ],
+     "a_ar": "experiences or examples",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "In The Dog and his Shadow, the dog saw another dog in the ......",
+     "options": [
+      "water",
+      "tree",
+      "house"
+     ],
+     "a_ar": "water",
+     "exp": "Writing"
+    },
+    {
+     "q_ar": "The dog lost the bone because he was ......",
+     "options": [
+      "greedy",
+      "hungry only",
+      "sleepy"
+     ],
+     "a_ar": "greedy",
+     "exp": "Writing"
+    },
+    {
+     "q_ar": "Sarah plans to use her phone only ...... on weekdays.",
+     "options": [
+      "one hour",
+      "six hours",
+      "ten minutes"
+     ],
+     "a_ar": "one hour",
+     "exp": "Review 2"
+    },
+    {
+     "q_ar": "The suffix \"-ful\" in \"helpful\" means ......",
+     "options": [
+      "full of",
+      "not",
+      "without"
+     ],
+     "a_ar": "full of",
+     "exp": "Review 2"
+    },
+    {
+     "q_ar": "The opposite of \"fair\" is ......",
+     "options": [
+      "unfair",
+      "honest",
+      "confident"
+     ],
+     "a_ar": "unfair",
+     "exp": "Review 2"
+    }
+   ],
+   "tf": [
+    {
+     "q_ar": "Reading stories is only for fun.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It also teaches and helps us grow."
+    },
+    {
+     "q_ar": "Stories help us develop empathy.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Ali felt confident in the class debate from the beginning.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "He was nervous at first."
+    },
+    {
+     "q_ar": "The story Ali read affected how he reacted in the debate.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Reported speech changes present tense into past.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Tip"
+    },
+    {
+     "q_ar": "'Today' becomes 'that day' in reported speech.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Tip"
+    },
+    {
+     "q_ar": "'Ayman said Rodayna she could go shopping' is correct.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Ayman told Rodayna..."
+    },
+    {
+     "q_ar": "The conflict of a story is the problem.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Story elements"
+    },
+    {
+     "q_ar": "The setting is the people in the story.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It is where and when it happens."
+    },
+    {
+     "q_ar": "In The Clever Fox, the crow lost her cheese.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Clever Fox"
+    },
+    {
+     "q_ar": "The fox helped the crow keep her cheese.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "He took it."
+    },
+    {
+     "q_ar": "Zeina was chosen president of the student council.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch6"
+    },
+    {
+     "q_ar": "The students added swings and toys to the garden.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "They added plants, painted benches and quiet spaces."
+    },
+    {
+     "q_ar": "Zeina learned that growth happens only in plants.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Also in people."
+    },
+    {
+     "q_ar": "Small ideas can lead to big changes when people believe in them.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch6"
+    },
+    {
+     "q_ar": "Sarah's teacher says stories help us see the world from various points of view.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "A good story has conflicts and a clear solution.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "The dog in the story was greedy.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Writing"
+    },
+    {
+     "q_ar": "Ahmed plans to study math for three hours daily.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Two hours."
+    },
+    {
+     "q_ar": "Sarah spends six hours daily on her phone.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Review 2"
+    }
+   ],
+   "text": [
+    {
+     "q_ar": "Complete: Knowing or noticing something means being ......",
+     "a_ar": "aware",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: To start or cause something to happen is to ......",
+     "a_ar": "spark",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: The ability to understand and share someone else's feelings is ......",
+     "a_ar": "empathy",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: Different kinds or types means ......",
+     "a_ar": "various",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: The story ...... his interest in studying history.",
+     "a_ar": "sparked",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: I called Salma, but she ...... nervously.",
+     "a_ar": "responded",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: My dad advised me to avoid ...... with my classmates.",
+     "a_ar": "conflicts",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: Once upon a time, there ...... (be) a brave knight.",
+     "a_ar": "was",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: Every night, he ...... (check) the castle walls.",
+     "a_ar": "checked",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: One day, he ...... (see) a dragon flying over the hills.",
+     "a_ar": "saw",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: Omar said that you ...... (look) really calm.",
+     "a_ar": "looked",
+     "exp": "Reported speech"
+    },
+    {
+     "q_ar": "Complete: Malak said that she ...... help me with my project.",
+     "a_ar": "could",
+     "exp": "Reported speech"
+    },
+    {
+     "q_ar": "Complete: The students said they ...... go on a journey to Dahab.",
+     "a_ar": "would",
+     "exp": "Reported speech"
+    },
+    {
+     "q_ar": "Complete: A short tale that teaches a moral, often with talking animals, is a ......",
+     "a_ar": "fable",
+     "exp": "Types of stories"
+    },
+    {
+     "q_ar": "Complete: The garden became a ...... of what students could do together.",
+     "a_ar": "symbol",
+     "exp": "Garden ch6"
+    },
+    {
+     "q_ar": "Complete: A strong desire to achieve something big is an ......",
+     "a_ar": "ambition",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: The dog, being ......, wanted the other bone.",
+     "a_ar": "greedy",
+     "exp": "Writing"
+    }
+   ],
+   "matching": [
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "aware"
+      },
+      {
+       "id": "ب",
+       "text": "critically"
+      },
+      {
+       "id": "ج",
+       "text": "spark"
+      },
+      {
+       "id": "د",
+       "text": "empathy"
+      },
+      {
+       "id": "هـ",
+       "text": "various"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "in a careful and thoughtful way"
+      },
+      {
+       "id": "٢",
+       "text": "the ability to understand and share feelings"
+      },
+      {
+       "id": "٣",
+       "text": "knowing or noticing something"
+      },
+      {
+       "id": "٤",
+       "text": "different kinds or types"
+      },
+      {
+       "id": "٥",
+       "text": "to start or cause something to happen"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 1"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "ambition"
+      },
+      {
+       "id": "ب",
+       "text": "special"
+      },
+      {
+       "id": "ج",
+       "text": "symbol"
+      },
+      {
+       "id": "د",
+       "text": "courage"
+      },
+      {
+       "id": "هـ",
+       "text": "moral"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "a sign of something"
+      },
+      {
+       "id": "٢",
+       "text": "related to what is right or wrong in behavior"
+      },
+      {
+       "id": "٣",
+       "text": "valuable in a different way"
+      },
+      {
+       "id": "٤",
+       "text": "a strong desire to achieve something big"
+      },
+      {
+       "id": "٥",
+       "text": "bravery to do something new or scary"
+      }
+     ],
+     "answer": {
+      "ج": "١",
+      "هـ": "٢",
+      "ب": "٣",
+      "أ": "٤",
+      "د": "٥"
+     },
+     "exp": "Vocab Lesson 4 (last pair from Lesson 1)"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each type of story with its description:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "Fiction"
+      },
+      {
+       "id": "ب",
+       "text": "Non-fiction"
+      },
+      {
+       "id": "ج",
+       "text": "Folk stories"
+      },
+      {
+       "id": "د",
+       "text": "Fables"
+      },
+      {
+       "id": "هـ",
+       "text": "Comic stories"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "true stories based on real events"
+      },
+      {
+       "id": "٢",
+       "text": "short tales that teach a moral, often with talking animals"
+      },
+      {
+       "id": "٣",
+       "text": "stories made up with imaginary characters"
+      },
+      {
+       "id": "٤",
+       "text": "funny stories full of humor"
+      },
+      {
+       "id": "٥",
+       "text": "traditional stories with lessons"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Types of stories"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each story element with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "Setting"
+      },
+      {
+       "id": "ب",
+       "text": "Characters"
+      },
+      {
+       "id": "ج",
+       "text": "Conflict"
+      },
+      {
+       "id": "د",
+       "text": "Solution"
+      },
+      {
+       "id": "هـ",
+       "text": "Moral"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "how the problem ends"
+      },
+      {
+       "id": "٢",
+       "text": "where and when the story happens"
+      },
+      {
+       "id": "٣",
+       "text": "the lesson of the story"
+      },
+      {
+       "id": "٤",
+       "text": "the problem in the story"
+      },
+      {
+       "id": "٥",
+       "text": "people or animals in a story"
+      }
+     ],
+     "answer": {
+      "د": "١",
+      "أ": "٢",
+      "هـ": "٣",
+      "ج": "٤",
+      "ب": "٥"
+     },
+     "exp": "Story elements (last pair derived)"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match the direct speech time word with its reported form:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "today"
+      },
+      {
+       "id": "ب",
+       "text": "yesterday"
+      },
+      {
+       "id": "ج",
+       "text": "tomorrow"
+      },
+      {
+       "id": "د",
+       "text": "now"
+      },
+      {
+       "id": "هـ",
+       "text": "here"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "there"
+      },
+      {
+       "id": "٢",
+       "text": "that day"
+      },
+      {
+       "id": "٣",
+       "text": "the following day"
+      },
+      {
+       "id": "٤",
+       "text": "the day before"
+      },
+      {
+       "id": "٥",
+       "text": "then"
+      }
+     ],
+     "answer": {
+      "هـ": "١",
+      "أ": "٢",
+      "ج": "٣",
+      "ب": "٤",
+      "د": "٥"
+     },
+     "exp": "Reported speech"
     }
    ]
   }]
