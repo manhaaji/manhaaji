@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معاينة: شرح بالخطوات | منصة منهجي</title>
+<link rel="icon" type="image/png" href="../images/logo.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root { --primary:#0056b3; --secondary:#00a8cc; --accent:#ff6b6b; --dark:#2c3e50; --light:#f4f7f6; --white:#fff; --success:#28a745; --gradient:linear-gradient(135deg,#0056b3,#00a8cc); }
+* { box-sizing:border-box; }
+body { font-family:'Cairo',sans-serif; background:var(--light); margin:0; color:var(--dark); }
+header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,0,0,.05); display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000; }
+.logo-area { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.custom-logo { width:60px; height:60px; object-fit:contain; }
+.logo-text h1 { font-family:'Poppins'; font-size:1.4rem; color:var(--primary); margin:0; }
+.logo-text p { font-size:.72rem; color:#7f8c8d; font-weight:600; margin:0; }
+.header-btn { background:var(--light); color:var(--primary); border:1px solid var(--secondary); padding:8px 15px; border-radius:20px; font-weight:600; cursor:pointer; font-family:'Cairo'; font-size:.9rem; }
+.container { max-width:760px; margin:16px auto; padding:0 12px 40px; }
+.hero { background:var(--gradient); color:#fff; padding:20px; border-radius:16px; text-align:center; margin-bottom:16px; box-shadow:0 8px 15px rgba(0,0,0,.1); }
+.hero h2 { font-size:1.45rem; margin:0 0 8px; }
+.hero p { font-size:.9rem; margin:0; opacity:.92; line-height:1.7; background:rgba(0,0,0,.15); padding:8px 14px; border-radius:10px; }
+.stage-label { display:inline-block; background:#fff; color:var(--primary); font-weight:800; border-radius:20px; padding:3px 14px; font-size:.8rem; margin-bottom:8px; }
+.media-card { background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 4px 14px rgba(0,0,0,.08); margin-bottom:14px; }
+.media-card iframe { width:100%; border:none; display:block; }
+.media-card .vid iframe { aspect-ratio:16/9; }
+.pdf-toggle { width:100%; background:#e8f5e9; color:var(--success); border:none; padding:13px; font-family:'Cairo'; font-weight:800; font-size:1rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; }
+.pdf-holder { display:none; height:65vh; }
+.pdf-holder.open { display:block; }
+.pdf-holder iframe { height:100%; }
+/* -------- رحلة الخطوات -------- */
+.journey { position:relative; padding-right:18px; margin-top:22px; }
+.journey::before { content:""; position:absolute; right:27px; top:8px; bottom:8px; width:4px; background:linear-gradient(#00a8cc,#0056b3); border-radius:4px; opacity:.25; }
+.step-card { position:relative; background:#fff; border-radius:16px; padding:16px 18px; margin-bottom:18px; box-shadow:0 4px 14px rgba(0,0,0,.06); border:1px solid #eef5fc; animation:up .5s ease both; }
+@keyframes up { from{opacity:0; transform:translateY(14px);} to{opacity:1; transform:none;} }
+.step-num { position:absolute; right:-18px; top:14px; width:38px; height:38px; border-radius:50%; background:var(--gradient); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.05rem; box-shadow:0 4px 10px rgba(0,86,179,.3); border:3px solid #fff; }
+.step-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+.step-ico { font-size:1.5rem; }
+.step-title { color:var(--primary); font-weight:800; font-size:1.15rem; margin:0; }
+.step-idea { font-size:.98rem; line-height:1.8; color:#444; }
+.step-idea b { color:var(--primary); }
+.example-chip { background:#e8f5e9; border:1px dashed var(--success); color:#1e7e34; border-radius:10px; padding:9px 14px; margin-top:10px; font-weight:800; font-size:1rem; display:flex; align-items:center; gap:8px; }
+.example-chip::before { content:"✏️"; }
+.kv { display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:#f8f9fa; border-radius:10px; padding:9px 12px; margin-top:8px; font-size:.95rem; }
+.kv b { color:var(--primary); }
+.kv .rel { background:var(--secondary); color:#fff; border-radius:12px; padding:2px 10px; font-size:.75rem; font-weight:700; }
+.sec-banner { background:var(--gradient); color:#fff; border-radius:14px; padding:13px 18px; font-weight:800; font-size:1.1rem; margin:26px 0 14px; display:flex; align-items:center; gap:10px; box-shadow:0 4px 12px rgba(0,86,179,.25); }
+.done-box { text-align:center; background:#fff; border-radius:16px; padding:26px 18px; margin-top:26px; box-shadow:0 4px 14px rgba(0,0,0,.06); }
+.done-box i { font-size:3rem; color:var(--success); }
+.done-box h3 { color:var(--primary); margin:10px 0 6px; }
+.done-box p { color:#7f8c8d; font-size:.92rem; margin:0 0 14px; }
+.btn-rev { background:var(--accent); color:#fff; border:none; padding:11px 26px; border-radius:24px; font-family:'Cairo'; font-weight:800; font-size:1rem; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html" class="logo-area">
+    <img src="../images/logo.webp" alt="شعار منهجي" class="custom-logo">
+    <div class="logo-text"><h1>Manhaaji</h1><p>طريقك لفهم المنهج وإتقان العلم</p></div>
+  </a>
+  <button class="header-btn" onclick="location.href='../index.html'"><i class="fas fa-home"></i> الرئيسية</button>
+</header>
+<div class="container">
+  <div class="hero">
+    <span class="stage-label" id="pageTitle"></span>
+    <h2 id="unitTitle">...</h2>
+    <p id="unitDesc"></p>
+  </div>
+  <div class="media-card"><div class="vid"><iframe id="vidFrame" allowfullscreen loading="lazy"></iframe></div></div>
+  <div class="media-card">
+    <button class="pdf-toggle" onclick="document.getElementById('pdfHolder').classList.toggle('open')"><i class="fas fa-file-pdf"></i> ملزمة الفصل (PDF) — اضغط للفتح</button>
+    <div class="pdf-holder" id="pdfHolder"><iframe id="pdfFrame" loading="lazy"></iframe></div>
+  </div>
+  <div class="journey" id="journey"></div>
+  <div class="done-box">
+    <i class="fas fa-trophy"></i>
+    <h3>خلصت شرح الفصل، يا بطل!</h3>
+    <p>جاهز تختبر نفسك في تدريبات الفصل؟</p>
+    <button class="btn-rev" onclick="location.href='../revision.html?subject=primary/g1/pri_g1_t1_math_revision&ch=1'">تدريبات الفصل <i class="fas fa-arrow-left"></i></button>
+  </div>
+</div>
+<script src="../data/primary/g1/pri_g1_t1_math.js"></script>
+<script>
+const unit = window.lessonData.units[0];
+document.getElementById('pageTitle').innerText = window.lessonData.pageTitle;
+document.getElementById('unitTitle').innerText = unit.title;
+document.getElementById('unitDesc').innerText = unit.description;
+let v = unit.vid||'';
+if (v.includes('watch?v=')) v = v.replace('watch?v=','embed/').split('&')[0];
+document.getElementById('vidFrame').src = v;
+document.getElementById('pdfFrame').src = unit.pdf;
+const ICONS = ['🔢','🧮','➕','📏','📊','⏰','⭐','🎯','✅','📌','🧠','💡'];
+const AD='٠١٢٣٤٥٦٧٨٩'; const ad = n => String(n).split('').map(c=>AD[+c]).join('');
+function blocks(t){ const g=[]; let c=null; t.split('\n').forEach(l=>{ l=l.trim(); if(!l)return;
+  if(l.startsWith('[')&&l.endsWith(']')){ c={title:l.slice(1,-1),lines:[]}; g.push(c);} else if(c) c.lines.push(l); }); return g; }
+const J = document.getElementById('journey');
+let step = 0, iconI = 0;
+const ico = () => ICONS[(iconI++) % ICONS.length];
+function stepCard(title, inner){
+  step++;
+  const d = document.createElement('div'); d.className='step-card'; d.style.animationDelay=(step*0.05)+'s';
+  d.innerHTML = `<div class="step-num">${ad(step)}</div><div class="step-head"><span class="step-ico">${ico()}</span><h3 class="step-title">${title}</h3></div>${inner}`;
+  J.appendChild(d);
+}
+function banner(t, ic){ const b=document.createElement('div'); b.className='sec-banner'; b.innerHTML=`<span>${ic}</span> ${t}`; J.appendChild(b); }
+/* المرحلة ١: المفاهيم من تبويب أهم النقاط */
+blocks(unit.extraTabs[0].content).forEach(g=>{
+  banner(g.title, '📚');
+  g.lines.forEach(l=>{
+    const p = l.split('|').map(x=>x.trim());
+    if(p.length===3) stepCard(p[0], `<div class="kv"><b>${p[0]}</b><span class="rel">${p[1]}</span><span>${p[2]}</span></div>`);
+  });
+});
+/* المرحلة ٢: التلخيص */
+blocks(unit.extraTabs[1].content).forEach(g=>{
+  banner(g.title, '📖');
+  g.lines.forEach(l=>{
+    const i = l.indexOf(':');
+    if(i>0) stepCard(l.slice(0,i), `<div class="step-idea">${l.slice(i+1).trim()}</div>`);
+  });
+});
+/* المرحلة ٣: القواعد مع الأمثلة */
+blocks(unit.extraTabs[2].content).forEach(g=>{
+  banner(g.title, '💡');
+  let cur = null;
+  g.lines.forEach(l=>{
+    if(l.startsWith('*')){ cur = l.replaceAll('*','').trim(); }
+    else if(l.startsWith('-')){
+      const body = l.slice(1).trim(); const parts = body.split('=');
+      const idea = parts[0].trim(); const ex = parts.slice(1).join('=').trim();
+      stepCard(cur||'قاعدة', `<div class="step-idea">${idea}</div>` + (ex?`<div class="example-chip">${ex}</div>`:''));
+      cur = null;
+    }
+  });
+});
+</script>
+</body>
+</html>
