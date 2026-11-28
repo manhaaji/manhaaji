@@ -16,7 +16,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u1/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u1/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -386,7 +386,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u1/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u1/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -727,7 +727,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u1/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u1/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -1010,7 +1010,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u1/04-lesson4.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u1/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {
@@ -1630,7 +1630,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u2/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u2/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -2044,7 +2044,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u2/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u2/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -2380,7 +2380,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u2/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u2/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -2745,7 +2745,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u2/04-lesson4.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u2/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {
@@ -3232,7 +3232,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u3/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u3/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -3503,7 +3503,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u3/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u3/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -3803,7 +3803,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u3/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u3/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -4075,7 +4075,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_social/u3/04-lesson4.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_social/u3/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {

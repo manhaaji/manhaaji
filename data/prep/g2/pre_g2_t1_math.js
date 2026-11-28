@@ -16,7 +16,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/01-intro1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/01-intro1.mp3",
                   "label": "🎧 استمع: مقدمة الوحدة الأولى"
                 },
                 {
@@ -39,7 +39,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/02-lesson11.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/02-lesson11.mp3",
                   "label": "🎧 استمع: الأعداد الحقيقية"
                 },
                 {
@@ -331,7 +331,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/03-lesson12.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/03-lesson12.mp3",
                   "label": "🎧 استمع: الفترات والعمليات عليها"
                 },
                 {
@@ -537,7 +537,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/04-lesson13.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/04-lesson13.mp3",
                   "label": "🎧 استمع: العمليات على الأعداد الحقيقية"
                 },
                 {
@@ -850,7 +850,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/05-lesson14.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/05-lesson14.mp3",
                   "label": "🎧 استمع: قوانين الجذور التربيعية والتكعيبية"
                 },
                 {
@@ -1131,7 +1131,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/06-lesson15.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/06-lesson15.mp3",
                   "label": "🎧 استمع: قوانين الأسس في الأعداد الحقيقية"
                 },
                 {
@@ -1405,7 +1405,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u1/07-unitassess1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u1/07-unitassess1.mp3",
                   "label": "🎧 استمع: تقييم الوحدة الأولى"
                 },
                 {
@@ -1531,7 +1531,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u2/01-intro2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u2/01-intro2.mp3",
                   "label": "🎧 استمع: مقدمة الوحدة الثانية"
                 },
                 {
@@ -1558,7 +1558,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u2/02-lesson21.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u2/02-lesson21.mp3",
                   "label": "🎧 استمع: التحليل بإخراج العامل المشترك الأكبر"
                 },
                 {
@@ -1951,7 +1951,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u2/03-lesson22.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u2/03-lesson22.mp3",
                   "label": "🎧 استمع: تحليل ثلاثية الحدود"
                 },
                 {
@@ -2296,7 +2296,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u2/04-lesson23.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u2/04-lesson23.mp3",
                   "label": "🎧 استمع: تحليل الحالات الخاصة"
                 },
                 {
@@ -2749,7 +2749,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u2/05-lesson24.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u2/05-lesson24.mp3",
                   "label": "🎧 استمع: التحليل بالتقسيم"
                 },
                 {
@@ -3142,7 +3142,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u2/06-unitassess2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u2/06-unitassess2.mp3",
                   "label": "🎧 استمع: تقييم الوحدة الثانية"
                 },
                 {
@@ -3290,7 +3290,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/01-lesson31.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/01-lesson31.mp3",
                   "label": "🎧 استمع: التطابق"
                 },
                 {
@@ -3634,7 +3634,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/02-lesson32.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/02-lesson32.mp3",
                   "label": "🎧 استمع: نظرية فيثاغورس وعكسها"
                 },
                 {
@@ -4071,7 +4071,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/03-lesson33.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/03-lesson33.mp3",
                   "label": "🎧 استمع: تطبيقات التوازي"
                 },
                 {
@@ -4305,7 +4305,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/04-lesson34.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/04-lesson34.mp3",
                   "label": "🎧 استمع: متوسطات المثلث"
                 },
                 {
@@ -4534,7 +4534,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/05-lesson35.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/05-lesson35.mp3",
                   "label": "🎧 استمع: المثلث المتساوي الساقين"
                 },
                 {
@@ -4891,7 +4891,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/06-lesson36.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/06-lesson36.mp3",
                   "label": "🎧 استمع: الزوايا الداخلة والخارجة للمضلعات"
                 },
                 {
@@ -5172,7 +5172,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u3/07-unit3assess.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u3/07-unit3assess.mp3",
                   "label": "🎧 استمع: تقييم الوحدة الثالثة"
                 },
                 {
@@ -5294,7 +5294,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u4/01-ascending-cumulative.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u4/01-ascending-cumulative.mp3",
                   "label": "🎧 استمع: الجدول التكراري المتجمع الصاعد"
                 },
                 {
@@ -5347,7 +5347,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u4/02-cumulative-table.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u4/02-cumulative-table.mp3",
                   "label": "🎧 استمع: تكوين الجدول المتجمع الصاعد"
                 },
                 {
@@ -5548,7 +5548,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u4/03-central-tendency-intervals.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u4/03-central-tendency-intervals.mp3",
                   "label": "🎧 استمع: مقاييس النزعة المركزية"
                 },
                 {
@@ -5856,7 +5856,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u4/04-unit-review.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u4/04-unit-review.mp3",
                   "label": "🎧 استمع: مراجعة الوحدة"
                 },
                 {
@@ -5967,7 +5967,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g2/pre_g2_t1_math/u4/05-unit-activity.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g2/pre_g2_t1_math/u4/05-unit-activity.mp3",
                   "label": "🎧 استمع: نشاط الوحدة"
                 },
                 {

@@ -58,7 +58,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/01-greetings.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/01-greetings.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -82,7 +82,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/02-dialog-name.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/02-dialog-name.mp3",
                   "label": "🎧 Listen to the dialog"
                 },
                 {
@@ -213,7 +213,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/03-phonics-short-a.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/03-phonics-short-a.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -362,7 +362,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/04-vocabulary-classroom-objects.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/04-vocabulary-classroom-objects.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -451,7 +451,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/05-where-is-the.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/05-where-is-the.mp3",
                   "label": "🎧 Listening and Speaking: Where is the…?"
                 },
                 {
@@ -485,7 +485,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/06-phonics-short-e-i.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/06-phonics-short-e-i.mp3",
                   "label": "🎧 Phonics Focus: Short \"e\" and \"i\" sounds"
                 },
                 {
@@ -534,7 +534,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u1/07-write-pen-ten-hen.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/07-write-pen-ten-hen.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -741,7 +741,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/01-vocabulary-colors-shapes.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/01-vocabulary-colors-shapes.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -803,7 +803,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/02-dialog-colors-shapes.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/02-dialog-colors-shapes.mp3",
                   "label": "🎧 Say and Write: What color is this?"
                 },
                 {
@@ -920,7 +920,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/03-phonics-short-o-u.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/03-phonics-short-o-u.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -1073,7 +1073,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/04-vocabulary-numbers.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/04-vocabulary-numbers.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -1127,7 +1127,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/05-dialog-how-many.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/05-dialog-how-many.mp3",
                   "label": "🎧 Practice Classroom Phrases"
                 },
                 {
@@ -1250,7 +1250,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/06-phonics-long-a.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/06-phonics-long-a.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -1329,7 +1329,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u2/07-count-by-tens.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u2/07-count-by-tens.mp3",
                   "label": "🎧 Listen, read, and say"
                 },
                 {
@@ -1460,7 +1460,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u3/01-vocabulary-actions.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u3/01-vocabulary-actions.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -1591,7 +1591,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u3/02-vocabulary-routines.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u3/02-vocabulary-routines.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -1618,7 +1618,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u3/03-dialog-classroom.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u3/03-dialog-classroom.mp3",
                   "label": "🎧 In pairs, ask and answer"
                 },
                 {
@@ -1706,7 +1706,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u3/05-phonics-initial-sounds.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u3/05-phonics-initial-sounds.mp3",
                   "label": "🎧 Find and Circle: first sounds"
                 },
                 {
@@ -1749,7 +1749,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u3/04-reading-my-classroom.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u3/04-reading-my-classroom.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -2004,7 +2004,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u3/06-review-listen-and-repeat.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u3/06-review-listen-and-repeat.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -2259,7 +2259,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u4/01-vocabulary-family.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u4/01-vocabulary-family.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -2284,7 +2284,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u4/02-dialog-family-tree.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u4/02-dialog-family-tree.mp3",
                   "label": "🎧 Family Tree Game"
                 },
                 {
@@ -2408,7 +2408,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u4/03-phonics-long-o-u.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u4/03-phonics-long-o-u.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -2509,7 +2509,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u4/04-vocabulary-routines.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u4/04-vocabulary-routines.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -2615,7 +2615,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u4/05-dialog-sentence-chain.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u4/05-dialog-sentence-chain.mp3",
                   "label": "🎧 Complete the Sentence Game"
                 },
                 {
@@ -2658,7 +2658,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u4/06-phonics-th.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u4/06-phonics-th.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -2835,7 +2835,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u5/01-vocabulary-home.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u5/01-vocabulary-home.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -2930,7 +2930,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u5/02-dialog-where-is-the-lamp.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u5/02-dialog-where-is-the-lamp.mp3",
                   "label": "🎧 Where is the lamp?"
                 },
                 {
@@ -3064,7 +3064,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u5/03-phonics-th.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u5/03-phonics-th.mp3",
                   "label": "🎧 Repeat after your teacher"
                 },
                 {
@@ -3152,7 +3152,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u5/04-vocabulary-actions.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u5/04-vocabulary-actions.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -3204,7 +3204,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u5/05-dialog-who-helps.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u5/05-dialog-who-helps.mp3",
                   "label": "🎧 Listen and describe / Practice"
                 },
                 {
@@ -3320,7 +3320,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u5/06-phonics-sh.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u5/06-phonics-sh.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -3511,7 +3511,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u6/01-vocabulary-rooms.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u6/01-vocabulary-rooms.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -3617,7 +3617,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u6/02-listen-and-number.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u6/02-listen-and-number.mp3",
                   "label": "🎧 Listen, repeat, and number"
                 },
                 {
@@ -3651,7 +3651,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u6/03-dialog-ask-and-answer.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u6/03-dialog-ask-and-answer.mp3",
                   "label": "🎧 Ask and answer questions in pairs"
                 },
                 {
@@ -3680,7 +3680,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u6/04-dialog-guessing-game.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u6/04-dialog-guessing-game.mp3",
                   "label": "🎧 Listen to your teacher giving clues"
                 },
                 {
@@ -3783,7 +3783,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u6/05-phonics-ch.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u6/05-phonics-ch.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -3979,7 +3979,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g2/pri_g2_t1_english/u6/07-review-describe-and-guess.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u6/07-review-describe-and-guess.mp3",
                   "label": "🎧 Describe and Guess Game"
                 },
                 {

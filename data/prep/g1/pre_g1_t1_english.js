@@ -34,7 +34,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u1/01-reading-blog.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u1/01-reading-blog.mp3",
                   "label": "🎧 Listen to the blog post"
                 },
                 {
@@ -167,7 +167,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u1/02-listening-ayman.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u1/02-listening-ayman.mp3",
                   "label": "🎧 Listen to Ayman's talk"
                 },
                 {
@@ -223,7 +223,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u1/03-listening-hybrid-bus.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u1/03-listening-hybrid-bus.mp3",
                   "label": "🎧 Listen to the social media post"
                 },
                 {
@@ -341,7 +341,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u1/04-reading-email.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u1/04-reading-email.mp3",
                   "label": "🎧 Listen to the email"
                 },
                 {
@@ -451,7 +451,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u1/05-story-magic-classroom.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u1/05-story-magic-classroom.mp3",
                   "label": "🎧 Listen to the story"
                 },
                 {
@@ -551,7 +551,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u1/06-writing-email-listen.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u1/06-writing-email-listen.mp3",
                   "label": "🎧 Listen and check"
                 },
                 {
@@ -759,7 +759,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u2/01-reading-learning-styles.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u2/01-reading-learning-styles.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -840,7 +840,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u2/02-listening-learn-to-learn.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u2/02-listening-learn-to-learn.mp3",
                   "label": "🎧 Listen to the audio text"
                 },
                 {
@@ -894,7 +894,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u2/03-listening-ahmed.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u2/03-listening-ahmed.mp3",
                   "label": "🎧 Listen to Ahmed's talk"
                 },
                 {
@@ -1035,7 +1035,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u2/04-reading-learning-together.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u2/04-reading-learning-together.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -1155,7 +1155,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u2/05-story-magic-classroom-ch2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u2/05-story-magic-classroom-ch2.mp3",
                   "label": "🎧 Listen to the story"
                 },
                 {
@@ -1488,7 +1488,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/01-reading-samira-moussa.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/01-reading-samira-moussa.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -1570,7 +1570,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/02-listening-noha-blog.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/02-listening-noha-blog.mp3",
                   "label": "🎧 Listen to Noha's blog post"
                 },
                 {
@@ -1624,7 +1624,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/03-listening-ahmed-el-mansy.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/03-listening-ahmed-el-mansy.mp3",
                   "label": "🎧 Listen to the dialog"
                 },
                 {
@@ -1771,7 +1771,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/04-reading-gamal-hemdan.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/04-reading-gamal-hemdan.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -1868,7 +1868,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/05-story-magic-classroom-ch3.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/05-story-magic-classroom-ch3.mp3",
                   "label": "🎧 Listen to the story"
                 },
                 {
@@ -1976,7 +1976,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/06-reading-mohamed-ghoniem.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/06-reading-mohamed-ghoniem.mp3",
                   "label": "🎧 Listen to the completed text"
                 },
                 {
@@ -2198,7 +2198,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/07-review1-monorail.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/07-review1-monorail.mp3",
                   "label": "🎧 Listen: The Cairo Monorail Project"
                 },
                 {
@@ -2246,7 +2246,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u3/08-review1-digital-learning.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u3/08-review1-digital-learning.mp3",
                   "label": "🎧 Listen: Digital learning"
                 },
                 {
@@ -2466,7 +2466,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u4/01-reading-youssef.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u4/01-reading-youssef.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -2550,7 +2550,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u4/02-listening-smart-choices.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u4/02-listening-smart-choices.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -2604,7 +2604,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u4/03-listening-akmal-blog.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u4/03-listening-akmal-blog.mp3",
                   "label": "🎧 Listen to Akmal's blog post"
                 },
                 {
@@ -2739,7 +2739,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u4/04-reading-wise-decision.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u4/04-reading-wise-decision.mp3",
                   "label": "🎧 Listen to the dialog"
                 },
                 {
@@ -2846,7 +2846,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u4/05-story-dream-team-ch1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u4/05-story-dream-team-ch1.mp3",
                   "label": "🎧 Listen to the story"
                 },
                 {
@@ -3201,7 +3201,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u5/01-reading-future-career-ad.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u5/01-reading-future-career-ad.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -3293,7 +3293,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u5/02-listening-malek-post.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u5/02-listening-malek-post.mp3",
                   "label": "🎧 Listen to Malek's post"
                 },
                 {
@@ -3349,7 +3349,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u5/03-interview-dr-el-baz.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u5/03-interview-dr-el-baz.mp3",
                   "label": "🎧 Listen to the interview"
                 },
                 {
@@ -3494,7 +3494,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u5/04-reading-omar-future-plans.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u5/04-reading-omar-future-plans.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -3602,7 +3602,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u5/05-story-dream-team-ch2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u5/05-story-dream-team-ch2.mp3",
                   "label": "🎧 Listen to the story"
                 },
                 {
@@ -3880,7 +3880,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/01-reading-global-citizen-handbook.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/01-reading-global-citizen-handbook.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -3957,7 +3957,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/02-listening-mariam-zaid.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/02-listening-mariam-zaid.mp3",
                   "label": "🎧 Listen to Mariam and Zaid"
                 },
                 {
@@ -4018,7 +4018,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/03-listening-hani-global-citizen.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/03-listening-hani-global-citizen.mp3",
                   "label": "🎧 Listen to the text about Hani"
                 },
                 {
@@ -4136,7 +4136,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/04-reading-global-responsibility-oceans.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/04-reading-global-responsibility-oceans.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -4247,7 +4247,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/05-story-dream-team-ch3.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/05-story-dream-team-ch3.mp3",
                   "label": "🎧 Listen to the story"
                 },
                 {
@@ -4487,7 +4487,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/06-review2-new-alamein.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/06-review2-new-alamein.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {
@@ -4595,7 +4595,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_english/u6/07-review2-planning-career.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_english/u6/07-review2-planning-career.mp3",
                   "label": "🎧 Listen to the text"
                 },
                 {

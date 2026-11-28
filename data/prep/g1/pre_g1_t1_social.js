@@ -39,7 +39,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u1/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u1/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول: قارة إفريقيا"
         }
        ]
@@ -287,7 +287,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u2/01-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u2/01-lesson2.mp3",
          "label": "🎧 استمع للدرس الثانى: مظاهر سطح قارة إفريقيا"
         }
        ]
@@ -541,7 +541,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u3/01-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u3/01-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث: نهر النيل والحضارات القديمة فى إفريقيا"
         }
        ]
@@ -863,7 +863,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u4/02-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u4/02-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول: عصر الدولة القديمة"
         }
        ]
@@ -1131,7 +1131,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u5/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u5/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثانى: عصر الدولة الوسطى"
         }
        ]
@@ -1399,7 +1399,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u6/02-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u6/02-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث: عصر الدولة الحديثة"
         }
        ]
@@ -1726,7 +1726,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u7/03-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u7/03-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول: نظم الغابات فى إفريقيا"
         }
        ]
@@ -2041,7 +2041,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u8/03-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u8/03-lesson2.mp3",
          "label": "🎧 استمع للدرس الثانى: نظم الحشائش والصحارى الحارة"
         }
        ]
@@ -2352,7 +2352,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u9/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u9/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث: النظم البيئية المائية فى إفريقيا"
         }
        ]
@@ -2745,7 +2745,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u10/04-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u10/04-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول: انتشار الإسلام فى إفريقيا"
         }
        ]
@@ -3203,7 +3203,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_social/u11/04-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_social/u11/04-lesson2.mp3",
          "label": "🎧 استمع للدرس الثانى: دور مصر الحضارى فى قارة إفريقيا"
         }
        ]

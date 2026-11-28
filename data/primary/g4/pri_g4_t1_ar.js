@@ -16,7 +16,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/01-story.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/01-story.mp3",
                   "label": "🎧 استمع للنص"
                 },
                 {
@@ -116,7 +116,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/02-reading1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/02-reading1.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -583,7 +583,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/03-reading2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/03-reading2.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -931,7 +931,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/04-nasheed.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/04-nasheed.mp3",
                   "label": "🎧 استمع للنشيد"
                 },
                 {
@@ -1114,7 +1114,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/07-eval-listen.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/07-eval-listen.mp3",
                   "label": "🎧 استمع لنص التقييم"
                 },
                 {
@@ -1230,7 +1230,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/05-aware.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/05-aware.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1279,7 +1279,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u1/06-family.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u1/06-family.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1364,7 +1364,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/01-story.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/01-story.mp3",
                   "label": "🎧 استمع للنص"
                 },
                 {
@@ -1449,7 +1449,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/02-reading1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/02-reading1.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1811,7 +1811,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/03-reading2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/03-reading2.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -2151,7 +2151,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/04-poem.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/04-poem.mp3",
                   "label": "🎧 استمع للنص الشعري"
                 },
                 {
@@ -2355,7 +2355,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/05-eval-listen.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/05-eval-listen.mp3",
                   "label": "🎧 استمع لنص التقييم"
                 },
                 {
@@ -2466,7 +2466,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/06-awareness.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/06-awareness.mp3",
                   "label": "🎧 استمع لقصة التوعية"
                 },
                 {
@@ -2510,7 +2510,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u2/07-family.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u2/07-family.mp3",
                   "label": "🎧 استمع لقصة الأسرة"
                 },
                 {
@@ -2574,7 +2574,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/01-story.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/01-story.mp3",
                   "label": "🎧 استمع للنص"
                 },
                 {
@@ -2684,7 +2684,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/02-reading1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/02-reading1.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -3020,7 +3020,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/03-reading2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/03-reading2.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -3310,7 +3310,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/04-poem.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/04-poem.mp3",
                   "label": "🎧 استمع للنص الشعري"
                 },
                 {
@@ -3518,7 +3518,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/05-eval-listen.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/05-eval-listen.mp3",
                   "label": "🎧 استمع لنص التقييم"
                 },
                 {
@@ -3628,7 +3628,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/06-awareness.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/06-awareness.mp3",
                   "label": "🎧 استمع لقصة التوعية"
                 },
                 {
@@ -3677,7 +3677,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_ar/u3/07-family.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_ar/u3/07-family.mp3",
                   "label": "🎧 استمع لقصة الأسرة"
                 },
                 {

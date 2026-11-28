@@ -45,7 +45,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u1/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u1/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول: تركيب الذرة"
         }
        ]
@@ -536,7 +536,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u2/01-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u2/01-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني: الجدول الدوري لتصنيف العناصر"
         }
        ]
@@ -943,7 +943,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u3/01-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u3/01-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث: المادة وخصائصها"
         }
        ]
@@ -1312,7 +1312,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u4/01-lesson4.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u4/01-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع: الروابط الكيميائية"
         }
        ]
@@ -1655,7 +1655,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u5/01-lesson5.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u5/01-lesson5.mp3",
          "label": "🎧 استمع للدرس الأول: القوى الكهربية"
         }
        ]
@@ -2053,7 +2053,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u6/01-lesson6.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u6/01-lesson6.mp3",
          "label": "🎧 استمع للدرس الثاني: القوى المغناطيسية"
         }
        ]
@@ -2342,7 +2342,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u7/01-lesson7.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u7/01-lesson7.mp3",
          "label": "🎧 استمع للدرس الثالث: قوى الجاذبية"
         }
        ]
@@ -2710,7 +2710,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u8/01-lesson8.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u8/01-lesson8.mp3",
          "label": "🎧 استمع للدرس الأول: الخلايا والحياة"
         }
        ]
@@ -3048,7 +3048,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u9/01-lesson9.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u9/01-lesson9.mp3",
          "label": "🎧 استمع للدرس الثانى: الصفات العامة للكائنات الحية"
         }
        ]
@@ -3372,7 +3372,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u10/01-lesson10.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u10/01-lesson10.mp3",
          "label": "🎧 استمع للدرس الثالث: الميكروبات"
         }
        ]
@@ -3684,7 +3684,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u11/01-lesson11.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u11/01-lesson11.mp3",
          "label": "🎧 استمع للدرس الأول: الأرض والنظام الشمسى"
         }
        ]
@@ -3987,7 +3987,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_science/u12/01-lesson12.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_science/u12/01-lesson12.mp3",
          "label": "🎧 استمع للدرس الثانى: خسوف القمر"
         }
        ]

@@ -53,7 +53,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u1/01-lesson1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u1/01-lesson1.mp3",
                   "label": "🎧 استمع للدرس الأول: أنواع التفاعلات الكيميائية"
                 }
               ]
@@ -775,7 +775,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u2/02-lesson2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u2/02-lesson2.mp3",
                   "label": "🎧 استمع للدرس الثاني: تفاعلات الاحتراق والتلوث البيئى"
                 }
               ]
@@ -1319,7 +1319,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u3/03-lesson3.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u3/03-lesson3.mp3",
                   "label": "🎧 استمع للدرس الثالث: التدخين ومخاطره"
                 }
               ]
@@ -1794,7 +1794,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u4/04-lesson4.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u4/04-lesson4.mp3",
                   "label": "🎧 استمع للدرس الأول: التيار الكهربى"
                 }
               ]
@@ -2352,7 +2352,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u5/01-lesson2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u5/01-lesson2.mp3",
                   "label": "🎧 استمع للدرس الثاني: الدوائر الكهربية"
                 },
                 {
@@ -2867,7 +2867,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u6/01-lesson3.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u6/01-lesson3.mp3",
                   "label": "🎧 استمع للدرس الثالث: القوى الكهربية والمغناطيسية"
                 },
                 {
@@ -3457,7 +3457,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u7/01-lesson1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u7/01-lesson1.mp3",
                   "label": "🎧 استمع للدرس الأول: الوراثة وتنوع الصفات"
                 },
                 {
@@ -3888,7 +3888,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u7/02-assess1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u7/02-assess1.mp3",
                   "label": "🎧 استمع لأسئلة تقييم الدرس الأول"
                 },
                 {
@@ -4031,7 +4031,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u8/01-lesson2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u8/01-lesson2.mp3",
                   "label": "🎧 استمع للدرس الثاني: الانتخاب الطبيعي والانتخاب الصناعي"
                 },
                 {
@@ -4383,7 +4383,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u8/02-assess2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u8/02-assess2.mp3",
                   "label": "🎧 استمع لأسئلة تقييم الدرس الثاني"
                 },
                 {
@@ -4535,7 +4535,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u9/01-lesson1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u9/01-lesson1.mp3",
                   "label": "🎧 استمع للدرس الأول: السجل الحفري"
                 },
                 {
@@ -4981,7 +4981,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_science/u10/01-lesson2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_science/u10/01-lesson2.mp3",
                   "label": "🎧 استمع للدرس الثاني: الأزمنة الجيولوجية"
                 },
                 {

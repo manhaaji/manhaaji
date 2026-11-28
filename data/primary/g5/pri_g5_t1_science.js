@@ -25,7 +25,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u1/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u1/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -155,7 +155,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u1/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u1/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -317,7 +317,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u1/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u1/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -442,7 +442,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u1/04-lesson4.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u1/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         }
        ]
@@ -603,7 +603,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u1/05-ithrai.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u1/05-ithrai.mp3",
          "label": "🎧 استمع للركن الإثرائي"
         },
         {
@@ -730,7 +730,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u2/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u2/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -836,7 +836,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u2/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u2/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -1011,7 +1011,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u2/03-ithrai.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u2/03-ithrai.mp3",
          "label": "🎧 استمع للركن الإثرائي"
         },
         {
@@ -1118,7 +1118,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u3/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u3/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -1261,7 +1261,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u3/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u3/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -1436,7 +1436,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u3/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u3/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -1531,7 +1531,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u3/04-lesson4.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u3/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {
@@ -1668,7 +1668,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u3/05-lesson5.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u3/05-lesson5.mp3",
          "label": "🎧 استمع للدرس الخامس"
         },
         {
@@ -1813,7 +1813,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u3/06-ithrai.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u3/06-ithrai.mp3",
          "label": "🎧 استمع للركن الإثرائي"
         },
         {
@@ -1937,7 +1937,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u4/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u4/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -2111,7 +2111,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u4/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u4/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -2267,7 +2267,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u4/03-ithrai.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u4/03-ithrai.mp3",
          "label": "🎧 استمع للركن الإثرائي"
         },
         {
@@ -2407,7 +2407,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u5/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u5/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -2519,7 +2519,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u5/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u5/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -2761,7 +2761,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u5/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u5/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -2955,7 +2955,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u6/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u6/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -3084,7 +3084,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u6/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u6/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -3189,7 +3189,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u6/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u6/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -3382,7 +3382,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u7/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u7/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -3508,7 +3508,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u7/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u7/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -3614,7 +3614,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u7/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u7/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -3799,7 +3799,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u8/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u8/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -3913,7 +3913,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u8/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u8/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -4014,7 +4014,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u8/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u8/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -4251,7 +4251,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u9/01-lesson1.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u9/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -4357,7 +4357,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u9/02-lesson2.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u9/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -4458,7 +4458,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u9/03-lesson3.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u9/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -4635,7 +4635,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u9/04-enrichment8.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u9/04-enrichment8.mp3",
          "label": "🎧 استمع إلى ركن إثرائي الفصل ٨"
         },
         {
@@ -4721,7 +4721,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_science/u9/05-enrichment9.mp3",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u9/05-enrichment9.mp3",
          "label": "🎧 استمع إلى ركن إثرائي الفصل ٩"
         },
         {

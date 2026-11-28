@@ -34,7 +34,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u1/01-vocabulary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u1/01-vocabulary.mp3",
                   "label": "🎧 Listen, look and repeat"
                 },
                 {
@@ -78,7 +78,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u1/02-listening-a-day-in-egypt.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u1/02-listening-a-day-in-egypt.mp3",
                   "label": "🎧 Listen: A Day in Egypt"
                 },
                 {
@@ -175,7 +175,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u1/03-text-ras-mohamed.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u1/03-text-ras-mohamed.mp3",
                   "label": "🎧 Read and listen: The Beauty of Ras Mohamed"
                 },
                 {
@@ -400,7 +400,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u1/04-conversation-know-egypt.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u1/04-conversation-know-egypt.mp3",
                   "label": "🎧 Listen to the conversation"
                 },
                 {
@@ -462,7 +462,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u1/05-pronunciation-er.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u1/05-pronunciation-er.mp3",
                   "label": "🎧 Pronunciation: the /er/ sound"
                 },
                 {
@@ -547,7 +547,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u1/06-email-fady.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u1/06-email-fady.mp3",
                   "label": "🎧 Listen and read: Fady's email"
                 },
                 {
@@ -791,7 +791,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u2/01-vocabulary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -833,7 +833,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u2/02-dialog-grandpas-garden.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/02-dialog-grandpas-garden.mp3",
                   "label": "🎧 Listen: Laila and her grandpa"
                 },
                 {
@@ -961,7 +961,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u2/03-text-weather-in-egypt.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/03-text-weather-in-egypt.mp3",
                   "label": "🎧 Read and listen: Weather in Egypt"
                 },
                 {
@@ -1119,7 +1119,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u2/04-text-nile-river.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/04-text-nile-river.mp3",
                   "label": "🎧 Read and listen: The Nile River"
                 },
                 {
@@ -1229,7 +1229,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u2/05-pronunciation-e-i.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/05-pronunciation-e-i.mp3",
                   "label": "🎧 Pronunciation: /e/ and /ɪ/"
                 },
                 {
@@ -1299,7 +1299,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u2/06-text-wadi-el-rayan.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/06-text-wadi-el-rayan.mp3",
                   "label": "🎧 Read and listen: Unforgettable Trip to Wadi El Rayan"
                 },
                 {
@@ -1504,7 +1504,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u3/01-vocabulary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u3/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -1565,7 +1565,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u3/02-dialog-community-jobs.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u3/02-dialog-community-jobs.mp3",
                   "label": "🎧 Listen: Omar, Youssef and Salma"
                 },
                 {
@@ -1737,7 +1737,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u3/03-dialog-helping-community.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u3/03-dialog-helping-community.mp3",
                   "label": "🎧 Listen: Mariam, Hadi and Nour"
                 },
                 {
@@ -1897,7 +1897,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u3/04-text-the-proud-rose.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u3/04-text-the-proud-rose.mp3",
                   "label": "🎧 Listen: The Proud Rose"
                 },
                 {
@@ -2012,7 +2012,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u3/05-pronunciation-syllables-stress.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u3/05-pronunciation-syllables-stress.mp3",
                   "label": "🎧 Listen and clap"
                 },
                 {
@@ -2060,7 +2060,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u3/06-text-biography-el-sayed.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u3/06-text-biography-el-sayed.mp3",
                   "label": "🎧 Listen: Dr. Mostafa El Sayed"
                 },
                 {
@@ -2437,7 +2437,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/01-vocabulary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -2498,7 +2498,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/02-dialog-ancient-materials.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/02-dialog-ancient-materials.mp3",
                   "label": "🎧 Listen: Nour and Omar"
                 },
                 {
@@ -2631,7 +2631,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/03-text-use-energy-wisely.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/03-text-use-energy-wisely.mp3",
                   "label": "🎧 Listen: Let's Use Energy Wisely!"
                 },
                 {
@@ -2791,7 +2791,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/04-text-gifts-from-under-the-ground.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/04-text-gifts-from-under-the-ground.mp3",
                   "label": "🎧 Listen: Gifts from under the Ground"
                 },
                 {
@@ -2900,7 +2900,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/05-pronunciation-oo-sounds.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/05-pronunciation-oo-sounds.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -2983,7 +2983,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/06-text-man-made-resources.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/06-text-man-made-resources.mp3",
                   "label": "🎧 Listen: Omar's research project"
                 },
                 {
@@ -3049,7 +3049,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u4/07-text-the-high-dam.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u4/07-text-the-high-dam.mp3",
                   "label": "🎧 Listen: The High Dam"
                 },
                 {
@@ -3211,7 +3211,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/01-vocabulary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -3266,7 +3266,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/02-text-grand-egyptian-museum.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/02-text-grand-egyptian-museum.mp3",
                   "label": "🎧 Listen: The Grand Egyptian Museum"
                 },
                 {
@@ -3389,7 +3389,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/03-text-al-galala.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/03-text-al-galala.mp3",
                   "label": "🎧 Listen: Al Galala City"
                 },
                 {
@@ -3642,7 +3642,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/04-story-bundle-of-sticks.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/04-story-bundle-of-sticks.mp3",
                   "label": "🎧 Listen: The Bundle of Sticks"
                 },
                 {
@@ -3751,7 +3751,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/05-pronunciation-ed-sounds.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/05-pronunciation-ed-sounds.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -3880,7 +3880,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/06-text-benban-solar-park.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/06-text-benban-solar-park.mp3",
                   "label": "🎧 Listen: Why I Think Benban Is Important"
                 },
                 {
@@ -4003,7 +4003,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u5/07-text-lotus-chalice.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u5/07-text-lotus-chalice.mp3",
                   "label": "🎧 Listen: Lotus Chalice"
                 },
                 {
@@ -4164,7 +4164,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u6/01-vocabulary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u6/01-vocabulary.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -4240,7 +4240,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g6/pri_g6_t1_english/u6/02-story-the-water-savers.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u6/02-story-the-water-savers.mp3",
                   "label": "🎧 Listen: The Water Savers"
                 },
                 {

@@ -16,7 +16,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/01-intro.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/01-intro.mp3",
                   "label": "🎧 استمع: ماذا سنتعلم في هذه الوحدة؟"
                 },
                 {
@@ -62,7 +62,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/02-lesson11.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/02-lesson11.mp3",
                   "label": "🎧 استمع: التناسب"
                 },
                 {
@@ -425,7 +425,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/03-lesson12.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/03-lesson12.mp3",
                   "label": "🎧 استمع: تطبيقات النسبة والتناسب"
                 },
                 {
@@ -764,7 +764,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/04-lesson13.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/04-lesson13.mp3",
                   "label": "🎧 استمع: المجموعات والعمليات عليها"
                 },
                 {
@@ -1081,7 +1081,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/05-lesson14.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/05-lesson14.mp3",
                   "label": "🎧 استمع: العمليات على الأعداد الصحيحة"
                 },
                 {
@@ -1463,7 +1463,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/06-lesson15.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/06-lesson15.mp3",
                   "label": "🎧 استمع: العمليات على الأعداد النسبية"
                 },
                 {
@@ -1750,7 +1750,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u1/07-unit1assess.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u1/07-unit1assess.mp3",
                   "label": "🎧 استمع: تقييم الوحدة الأولى"
                 },
                 {
@@ -1856,7 +1856,7 @@ window.richLessonData = {
          "blocks": [
           {
            "t": "audio",
-           "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u2/01-intro2.mp3",
+           "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u2/01-intro2.mp3",
            "label": "🎧 استمع: مقدمة الوحدة الثانية"
           },
           {
@@ -1883,7 +1883,7 @@ window.richLessonData = {
          "blocks": [
           {
            "t": "audio",
-           "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u2/02-lesson21.mp3",
+           "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u2/02-lesson21.mp3",
            "label": "🎧 استمع: التعبيرات والصيغ الرياضية"
           },
           {
@@ -2230,7 +2230,7 @@ window.richLessonData = {
          "blocks": [
           {
            "t": "audio",
-           "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u2/03-lesson22.mp3",
+           "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u2/03-lesson22.mp3",
            "label": "🎧 استمع: المعادلات الخطية"
           },
           {
@@ -2539,7 +2539,7 @@ window.richLessonData = {
          "blocks": [
           {
            "t": "audio",
-           "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u2/04-unit2assess.mp3",
+           "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u2/04-unit2assess.mp3",
            "label": "🎧 استمع: تقييم الوحدة الثانية"
           },
           {
@@ -2645,7 +2645,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/01-intro.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/01-intro.mp3",
                   "label": "🎧 استمع: ماذا سنتعلم في هذه الوحدة؟"
                 },
                 {
@@ -2683,7 +2683,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/02-lesson1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/02-lesson1.mp3",
                   "label": "🎧 استمع: تنظيم البيانات"
                 },
                 {
@@ -2996,7 +2996,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/03-lesson2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/03-lesson2.mp3",
                   "label": "🎧 استمع: الوسط الحسابي"
                 },
                 {
@@ -3201,7 +3201,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/04-lesson3.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/04-lesson3.mp3",
                   "label": "🎧 استمع: القطاعات الدائرية"
                 },
                 {
@@ -3424,7 +3424,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/05-unit-assessment.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/05-unit-assessment.mp3",
                   "label": "🎧 استمع: تقويم الوحدة الثالثة"
                 },
                 {
@@ -3538,7 +3538,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/06-review.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/06-review.mp3",
                   "label": "🎧 استمع: مراجعة الوحدة الثالثة"
                 },
                 {
@@ -3597,7 +3597,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u3/07-summary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u3/07-summary.mp3",
                   "label": "🎧 استمع: خلاصة الوحدة"
                 },
                 {
@@ -3630,7 +3630,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/01-intro.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/01-intro.mp3",
        "label": "🎧 استمع: ماذا سنتعلم في هذه الوحدة؟"
       },
       {
@@ -3668,7 +3668,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/02-lesson1.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/02-lesson1.mp3",
        "label": "🎧 استمع: أنواع الزوايا والعلاقات بينها"
       },
       {
@@ -4055,7 +4055,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/03-lesson2.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/03-lesson2.mp3",
        "label": "🎧 استمع: التوازي"
       },
       {
@@ -4341,7 +4341,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/04-lesson3.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/04-lesson3.mp3",
        "label": "🎧 استمع: المثلث"
       },
       {
@@ -4597,7 +4597,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/05-lesson4.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/05-lesson4.mp3",
        "label": "🎧 استمع: الأشكال الرباعية"
       },
       {
@@ -4880,7 +4880,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/06-lesson5.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/06-lesson5.mp3",
        "label": "🎧 استمع: المضلعات"
       },
       {
@@ -5125,7 +5125,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/07-lesson6.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/07-lesson6.mp3",
        "label": "🎧 استمع: الإحداثيات"
       },
       {
@@ -5364,7 +5364,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/08-unit-assessment.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/08-unit-assessment.mp3",
        "label": "🎧 استمع: تقويم الوحدة الرابعة"
       },
       {
@@ -5482,7 +5482,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/09-review.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/09-review.mp3",
        "label": "🎧 استمع: مراجعة الوحدة الرابعة"
       },
       {
@@ -5576,7 +5576,7 @@ window.richLessonData = {
      "blocks": [
       {
        "t": "audio",
-       "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g1/pre_g1_t1_math/u4/10-summary.mp3",
+       "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g1/pre_g1_t1_math/u4/10-summary.mp3",
        "label": "🎧 استمع: خلاصة الوحدة"
       },
       {

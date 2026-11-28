@@ -1050,7 +1050,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/01-intro.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/01-intro.mp3",
                   "label": "🎧 استمع: ماذا سنتعلم في هذه الوحدة؟"
                 },
                 {
@@ -1088,7 +1088,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/02-lesson1.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/02-lesson1.mp3",
                   "label": "🎧 استمع: الدالة التربيعية"
                 },
                 {
@@ -1383,7 +1383,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/03-lesson2.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/03-lesson2.mp3",
                   "label": "🎧 استمع: أصفار دوال كثيرات الحدود"
                 },
                 {
@@ -1676,7 +1676,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/04-lesson3.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/04-lesson3.mp3",
                   "label": "🎧 استمع: دوال الكسور الجبرية النسبية"
                 },
                 {
@@ -2013,7 +2013,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/05-lesson4.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/05-lesson4.mp3",
                   "label": "🎧 استمع: المجال المشترك وتساوي الدوال"
                 },
                 {
@@ -2252,7 +2252,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/06-lesson5.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/06-lesson5.mp3",
                   "label": "🎧 استمع: العمليات على الكسور الجبرية النسبية"
                 },
                 {
@@ -2645,7 +2645,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/07-unit-assessment.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/07-unit-assessment.mp3",
                   "label": "🎧 استمع: تقويم الوحدة"
                 },
                 {
@@ -2745,7 +2745,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/08-review.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/08-review.mp3",
                   "label": "🎧 استمع: مراجعة الوحدة الثانية"
                 },
                 {
@@ -2804,7 +2804,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u2/09-summary.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/09-summary.mp3",
                   "label": "🎧 استمع: خلاصة الوحدة"
                 },
                 {
@@ -2857,7 +2857,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u4/01-measures-intro.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/01-measures-intro.mp3",
                   "label": "🎧 استمع: مقاييس التشتت"
                 },
                 {
@@ -2925,7 +2925,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u4/02-range.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/02-range.mp3",
                   "label": "🎧 استمع: المدى"
                 },
                 {
@@ -2995,7 +2995,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u4/03-iqr.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/03-iqr.mp3",
                   "label": "🎧 استمع: المدى الربيعي"
                 },
                 {
@@ -3045,7 +3045,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u4/04-standard-deviation.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/04-standard-deviation.mp3",
                   "label": "🎧 استمع: الانحراف المعياري"
                 },
                 {
@@ -3467,7 +3467,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_math/u4/05-unit-activity.mp3",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/05-unit-activity.mp3",
                   "label": "🎧 استمع: نشاط الوحدة"
                 },
                 {
