@@ -5115,7 +5115,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.2 How did Zeina try to get money for the project?",
-                  "a": "She worked hard and tried to raise money for the project herself. (suggested answer - low confidence, story text is in Unit 3)"
+                  "a": "She asked the local community for donations, and was honest about how the money would be used. (Chapter Three: \"Zeina showed initiative by asking local community for donations. She was always honest about how the money would be used.\")"
                 },
                 {
                   "t": "reveal",
@@ -5306,12 +5306,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.2 What did Zeina understand about being honest as a leader?",
-                  "a": "She understood that honesty builds trust and makes people respect and follow their leader. (suggested answer - low confidence, story text is in Unit 6)"
+                  "a": "She understood that being honest with others and with yourself helps people trust you; she talked about her limits and did not pretend to be perfect."
                 },
                 {
                   "t": "reveal",
                   "q": "B.1 Nancy enjoyed ........",
-                  "a": "a. writing stories (low confidence - story text is in Unit 6)"
+                  "a": "c. growing food (Chapter Five: Nancy discovered a love for growing food and wanted to study agriculture.)"
                 },
                 {
                   "t": "reveal",

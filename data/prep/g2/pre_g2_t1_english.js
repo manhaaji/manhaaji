@@ -2238,7 +2238,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.2 Amal was a ____ girl living in a village.",
-                  "a": "d. a, b & c ✓ (low confidence: the story only says curious)  (إجابة مقترحة)"
+                  "a": "b. curious (Chapter One: \"there lived a curious girl named Amal.\")"
                 },
                 {
                   "t": "reveal",
@@ -4720,8 +4720,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A2. Amal was a ........ girl living in village.",
-                  "a": "(Suggested answer) b. curious",
-                  "exp": "Chapter One: \"there lived a curious girl named Amal.\" The book may intend d (a, b & c); only \"curious\" is stated in Chapter One."
+                  "a": "b. curious",
+                  "exp": "Chapter One: \"there lived a curious girl named Amal.\" Only \"curious\" is stated in the story."
                 },
                 {
                   "t": "reveal",
