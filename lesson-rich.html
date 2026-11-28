@@ -65,6 +65,8 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 .done-box h3 { color:var(--primary); margin:10px 0 6px; }
 .done-box p { color:#7f8c8d; font-size:.92rem; margin:0 0 14px; }
 .btn-rev { background:var(--accent); color:#fff; border:none; padding:11px 26px; border-radius:24px; font-family:'Cairo'; font-weight:800; font-size:1rem; cursor:pointer; }
+.unit-nav { display:flex; gap:10px; justify-content:center; margin-top:12px; flex-wrap:wrap; }
+.btn-nav { background:#5c6bc0; font-size:.95rem; padding:10px 20px; }
 #toTop { position:fixed; bottom:18px; left:14px; width:46px; height:46px; border-radius:50%; background:var(--gradient); color:#fff; border:none; font-size:1.15rem; cursor:pointer; box-shadow:0 6px 16px rgba(0,86,179,.4); display:none; z-index:950; }
 #overlay { position:fixed; inset:0; background:rgba(0,0,0,.45); opacity:0; pointer-events:none; transition:.3s; z-index:1100; }
 #overlay.open { opacity:1; pointer-events:auto; }
@@ -174,6 +176,10 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
     <h3>خلصت شرح الوحدة، يا بطل!</h3>
     <p>جاهز تختبر نفسك في تدريبات الوحدة؟</p>
     <button class="btn-rev" id="revBtn">تدريبات الوحدة <i class="fas fa-arrow-left"></i></button>
+    <div class="unit-nav">
+      <button class="btn-rev btn-nav" id="prevUnit" style="display:none"><i class="fas fa-arrow-right"></i> الوحدة السابقة</button>
+      <button class="btn-rev btn-nav" id="nextUnit" style="display:none">الوحدة التالية <i class="fas fa-arrow-left"></i></button>
+    </div>
   </div>
 </div>
 <button id="toTop" title="العودة للأعلى"><i class="fas fa-arrow-up"></i></button>
@@ -216,6 +222,9 @@ function init(){
     document.getElementById('pdfCard').style.display='block'; }
   document.getElementById('doneBox').style.display='block';
   document.getElementById('revBtn').onclick = ()=>location.href = `revision.html?subject=${REV}&ch=${unit.id}`;
+  const prevU = D.units.find(u=>u.id===unit.id-1), nextU = D.units.find(u=>u.id===unit.id+1);
+  if(prevU){ const b=document.getElementById('prevUnit'); b.style.display='inline-block'; b.onclick=()=>location.search=`?subject=${SUBJ}&rev=${REV}&ch=${prevU.id}`; }
+  if(nextU){ const b=document.getElementById('nextUnit'); b.style.display='inline-block'; b.onclick=()=>location.search=`?subject=${SUBJ}&rev=${REV}&ch=${nextU.id}`; }
   build();
 }
 /* ---------- عارض البلوكات ---------- */
