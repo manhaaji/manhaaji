@@ -591,6 +591,8 @@
             'arabic_g1_t1': { unitsCount: 4 },
             'arabic_g1_t2': { unitsCount: 4 },
             'primary/g1/pri_g1_t1_math': { unitsCount: 9 },
+            'primary/g1/pri_g1_t1_ar': { unitsCount: 4 },
+            'primary/g2/pri_g2_t1_ar': { unitsCount: 1 },
             'primary/g2/pri_g2_t1_arabic': { unitsCount: 4 },
             'primary/g2/pri_g2_t2_arabic': { unitsCount: 4 },
             'primary/g2/pri_g2_t1_english': { unitsCount: 5 },
@@ -735,8 +737,16 @@ const gradeNumbers = { 'الصف الأول': 1, 'الصف الثاني': 2, 'ا
         const builtFiles = {
             'arabic_g1_t1': true, 'arabic_g1_t2': true,
             'primary/g1/pri_g1_t1_math': true,
+            'primary/g2/pri_g2_t1_arabic': true,
             'primary/g2/pri_g2_t2_arabic': true, 'primary/g2/pri_g2_t2_english': true
         };
+
+        /* المواد التي لها شرح تفاعلي غني (lesson-rich) */
+        const richFiles = {
+            'arabic_g1_t1': 'primary/g1/pri_g1_t1_ar',
+            'primary/g2/pri_g2_t1_arabic': 'primary/g2/pri_g2_t1_ar'
+        };
+        const richCodes = new Set(Object.values(richFiles));
 
         function renderSubjects() {
             updateBreadcrumb();
@@ -781,17 +791,19 @@ function selectAction(actionName) {
                 }
                 const fileCode = fileCodeFor(dept, cls, term, subject);
                 if (!fileCode || !builtFiles[fileCode]) { alert('هذه المادة قيد التجهيز حالياً... تابعنا قريباً!'); return; }
-                if (action === 'شرح المنهج') { renderUnits(fileCode); }
-                else if (action === 'المراجعات والتلاخيص') { renderUnits(fileCode + '_revision', true); }
-                else if (action === 'الامتحان الذكي') { window.location.href = `exam.html?subject=${fileCode}_revision`; }
+                const dataCode = richFiles[fileCode] || fileCode;
+                if (action === 'شرح المنهج') { renderUnits(dataCode); }
+                else if (action === 'المراجعات والتلاخيص') { renderUnits(dataCode + '_revision', true); }
+                else if (action === 'الامتحان الذكي') { window.location.href = `exam.html?subject=${dataCode}_revision`; }
             });
         }
 
         function renderUnits(subjectCode, isRevision = false) {
             updateBreadcrumb();
-            const targetPage = isRevision ? 'revision.html' : 'lesson.html';
-            const param = isRevision ? 'ch' : 'unit';
             const normalizedCode = subjectCode.replace(/_revision$/, '');
+            const isRich = typeof richCodes !== 'undefined' && richCodes.has(normalizedCode);
+            const targetPage = isRevision ? 'revision.html' : (isRich ? 'lesson-rich.html' : 'lesson.html');
+            const param = (isRevision || isRich) ? 'ch' : 'unit';
             const subjectConfig = subjectRegistry[normalizedCode] || { unitsCount: 4 };
             const unitsCount = subjectConfig.unitsCount;
             const isEnglish = normalizedCode.toLowerCase().includes('english');
