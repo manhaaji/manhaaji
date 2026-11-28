@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: المعاملة الطيبة",
       "description": "نتعلم في هذه الوحدة: قصة استماع «يوم جميل»، وقصتَي قراءة «كلماتي الجميلة» و«أحب أصدقائي»، ونشيد «الطفل المهذب»، والمفرد والمثنى وأسماء الإشارة، وتحليل الكلمات إلى مقاطع صوتية، وقصة «القطة والكلب».",
       "vid": "",
-      "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/arabic/u1.pdf",
       "sections": [
         {
           "title": "📖 قصة الاستماع",
@@ -500,7 +500,7 @@ window.richLessonData = {
         "title": "الوحدة الثانية: عادات صحية",
         "description": "نتعلم في هذه الوحدة: قصة استماع «أرتب حياتي»، وقصتَي قراءة «أسناني قوية» و«طعامي الصحي»، ونشيد «البطل الصغير»، وأسماء الإشارة للبعيد (ذلك – تلك)، وظرف الزمان وظرف المكان، واللام الشمسية واللام القمرية، وكتابة البطاقة التعريفية، وقصة «غزال في ورطة».",
         "vid": "",
-        "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf",
+        "pdf": "https://manhaaji.com/data/pdfs/primary/g2/arabic/u2.pdf",
         "sections": [
             {
                 "title": "📖 قصة الاستماع",
@@ -1112,7 +1112,7 @@ window.richLessonData = {
         "title": "الوحدة الثالثة: الرياضة والتكنولوجيا",
         "description": "نتعلم في هذه الوحدة: قصة استماع «الرياضة لنا جميعا»، وقصتَي قراءة «حسام والكمبيوتر» و«في النادي»، ونشيد «رياضتي»، وأسلوب الأمر وأسلوب النهي، والأسماء الموصولة (الذي – التي)، والحروف المتشابهة في النطق، ومراجعة اللام الشمسية والقمرية، ومراجعة البطاقة التعريفية، وقصة «هيا نلعب».",
         "vid": "",
-        "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf",
+        "pdf": "https://manhaaji.com/data/pdfs/primary/g2/arabic/u3.pdf",
         "sections": [
             {
                 "title": "📖 قصة الاستماع",

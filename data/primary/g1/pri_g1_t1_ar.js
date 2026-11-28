@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: أسرتي",
       "description": "نتعلم في هذه الوحدة: قصة «أميرة وأسرتها السعيدة» ونشيد «أسرتي»، والحروف: أ – ب – م – ح – ج – د – خ – ت، وقصة القارئ الصغير «أحب أسرتي».",
       "vid": "",
-      "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/arabic/u1.pdf",
       "sections": [
         {
           "title": "📖 قصة الاستماع والنشيد",
@@ -606,7 +606,7 @@ window.richLessonData = {
       "title": "الوحدة الثانية: حيواناتي",
       "description": "نتعلم في هذه الوحدة: قصة «عالم الحيوان» ونشيد «لوحتي الجديدة»، والحروف: ل – س – ن – ر – ف – ك – ق، وقصة القارئ الصغير «ماذا تأكل؟».",
       "vid": "",
-      "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/arabic/u2.pdf",
       "sections": [
         {
           "title": "📖 قصة الاستماع والنشيد",
@@ -1149,7 +1149,7 @@ window.richLessonData = {
       "title": "الوحدة الثالثة: أجزاء جسمي",
       "description": "نتعلم في هذه الوحدة: قصة «صندوق جدتي» ونشيد «أحب جسمي»، والحروف: ي – ع – ش – و – ه – ذ – ظ، وقصة القارئ الصغير «هذا جسمي».",
       "vid": "",
-      "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/arabic/u3.pdf",
       "sections": [
         {
           "title": "📖 قصة الاستماع والنشيد",
@@ -1673,7 +1673,7 @@ window.richLessonData = {
       "title": "الوحدة الرابعة: مدرستي",
       "description": "نتعلم في هذه الوحدة: قصة «يوم في المدرسة» ونشيد «أحب مدرستي»، والحروف: ز – ط – ص – ض – ث – غ، وقصة القارئ الصغير «هذه مدرستي».",
       "vid": "",
-      "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/arabic/u4.pdf",
       "sections": [
         {
           "title": "📖 قصة الاستماع والنشيد",
