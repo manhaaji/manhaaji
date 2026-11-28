@@ -3215,6 +3215,687 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 6,
+      "title": "Unit 6: The Talking Earth",
+      "description": "الوحدة السادسة: The Talking Earth للكاتبة Jean Craighead George. مفردات القصة والتعريفات والشخصيات، قصة Billie Wind في الإيفرجليدز، أسئلة الفهم وترتيب الأحداث وكسر الشفرة، ثم Review 2 والمسرد Glossary. كل النصوص منقولة من كتاب الوزارة 2026/27 ص92-111.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g5/english/u6.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص92",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 6: The Talking Earth</b><br>By: Jean Craighead George<br><br><b>Speaking</b><br>• Ask and answer questions about the story<br><br><b>Reading</b><br>• Answer comprehension questions about the story<br>• Analyze the elements of the story<br>• Answer critical thinking questions about the story<br><br><b>Writing</b><br>• Rewrite the story from the heroine's perspective, demonstrating comprehension, and creative narrative skills"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌿 Vocabulary and characters — ص93-94",
+          "steps": [
+            {
+              "title": "Story Vocabulary — ص93",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u6/01-vocabulary.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Story Vocabulary</b><br>• <b>canoe</b><br>• <b>The Earth</b><br>• <b>Everglades</b><br>• <b>alligator</b><br>• <b>owl</b><br>• <b>National Park</b><br>• <b>shell</b><br>• <b>scientist</b><br>• <b>swamp</b><br>• <b>splash</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "canoe",
+                    "The Earth",
+                    "Everglades",
+                    "alligator",
+                    "owl",
+                    "National Park",
+                    "shell",
+                    "scientist",
+                    "swamp",
+                    "splash"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Definitions and characters — ص94",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Definitions</b><br><b>native:</b> the first person who lived in a place<br><b>tribe:</b> a group of people who live together and share the same language, culture, and history<br><b>elders:</b> older people who are wise and respected<br><b>shelter:</b> a safe place that protects someone from bad weather or danger<br><b>survive:</b> to stay alive, especially in dangerous situations<br><b>attack:</b> to try to hurt someone<br><b>struggle:</b> to have a hard time doing something<br><b>wisdom:</b> using what you know to make good choices<br><b>disappointed:</b> feeling sad because something didn't happen as expected<br><b>hoot:</b> the sound an owl makes<br><b>the wild:</b> a place in nature where animals and plants live freely<br><b>pack:</b> put things together to carry or take with you<br><b>swamp:</b> wet, muddy area of land that has a lot of water, trees, and plants"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Characters</b><br>Billie Wind • Billie’s family • The elders"
+                },
+                {
+                  "t": "reveal",
+                  "q": "native",
+                  "a": "the first person who lived in a place ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "tribe",
+                  "a": "a group of people who live together and share the same language, culture, and history ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "elders",
+                  "a": "older people who are wise and respected ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "shelter",
+                  "a": "a safe place that protects someone from bad weather or danger ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "survive",
+                  "a": "to stay alive, especially in dangerous situations ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "attack",
+                  "a": "to try to hurt someone ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "struggle",
+                  "a": "to have a hard time doing something ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📖 The Story: The Talking Earth — ص95-99",
+          "steps": [
+            {
+              "title": "Read the story",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u6/02-story-the-talking-earth.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>The Talking Earth</b><br>By: Jean Craighead George<br><br>Billie Wind was a young Native American girl who lived in Florida. She loved science and dreamed of becoming a scientist when she grew up. But her family believed that the Earth could \"talk\" and share wisdom with those who listened to it. They said the wind, the water, and the animals all had something to teach. Billie did not believe this. She thought these were just old stories with no real meaning.<br><br>One day, Billie Wind told the elders of her tribe that she did not believe that the Earth could talk. The elders were disappointed. They told Billie that if she did not believe what they said, then she should go into the Everglades National Park alone and listen to the Earth. Only then would she understand. Billie did not want to go, but she had no choice. She packed her canoe and went into the Everglades, not sure what she might find.<br><br>At first, Billie struggled to survive in the Everglades. She had no shelter, no food, and no one to help her. The swamp was full of strange sounds, and she felt afraid. At night, she heard alligators splashing in the water and owls hooting in the trees. She wished she was back home, safe and warm. But slowly, she started to pay attention to the world around her.<br><br>She watched the animals closely and saw how they survived. The alligators waited patiently for their food instead of wasting energy. The turtles hid in their shells when danger was near. The birds warned each other when an animal came to attack. Billie realized that nature had its own way of teaching. She learned how to catch fish, make a fire, and find shelter, just like the animals did.<br><br>After many days in the wild, Billie Wind was no longer afraid. She learned how to survive, but more importantly, she learned how to listen. The Earth did talk, not with words, but through the sounds of the wind, the movements of animals, and the changes in the land. Everything in nature was connected, and if people did not take care of it, the balance would be broken."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "❓ After reading — ص100-105",
+          "steps": [
+            {
+              "title": "Characters — ص100",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look, read, and match.</b> 1, 2, 3 (pictures) with: a. Billie’s family b. The elders c. Billie Wind<br><br><b>Read the descriptions. Then, write the correct character.</b><br>1. They believed that the Earth could talk and share wisdom.<br>2. She learned how to catch fish, make a fire, and find shelter.<br>3. They told Billie to go into the Everglades National Park alone and listen to the Earth."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Billie’s family ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Billie Wind ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "The elders ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Crack the code to find the hidden message.</b> (A=1, B=2, C=3, ... Z=26)<br>9 16 18 15 13 9 19 5 20 15 11 5 5 16 13 25 19 3 8 15 15 12 3 12 5 1 14"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Hidden message",
+                  "a": "I PROMISE TO KEEP MY SCHOOL CLEAN (decoded with the printed code) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think:</b> What do you think would happen if Billie didn’t go to the Everglades?"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary — ص101",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and write.</b> (six pictures)<br><br><b>Choose the correct answer from a, b, c or d.</b><br>1. Billie loved science and dreamed of becoming a ____ when she grew up. a. driver b. scientist c. firefighter d. police officer<br>2. Billie saw some ____ hooting in the trees. a. turtles b. dogs c. alligators d. owls<br>3. The turtles hid in their ____ when danger was near. a. seas b. lakes c. shells d. plants<br>4. Billie had no shelter in the Everglades, so she struggled to ____ . a. survive b. pack c. teach d. attack"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. scientist ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "d. owls ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "c. shells ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "a. survive ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete the text using the words in the box.</b> hooting - swamp - shells<br>Billie packed her canoe to go into the Everglades. The (1)____ was full of strange sounds. At night, she heard alligators splashing in the water and owls (2)____ in the trees. The turtles hid in their (3)____ when danger was near. The birds warned each other when an animal came to attack. Billie realized that nature had its own way of teaching."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "swamp ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "hooting ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "shells ✓"
+                }
+              ]
+            },
+            {
+              "title": "Events — ص102-103",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and put the events in order.</b><br>• Billie felt afraid when she first stayed alone in the Everglades.<br>• Billie went to the Everglades to listen to the Earth, as the elders told her.<br>• Billie learned how to survive by watching the animals and learned how to catch fish and make fire.<br>• Billie told the elders that she didn't believe that the Earth could talk.<br>• Billie started to listen to the world around her and pay attention to nature.<br>• Billie realized that the Earth talks through nature, like the wind and animals, not with words."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Order (derived from the story)",
+                  "a": "1 Billie told the elders that she didn't believe that the Earth could talk. 2 Billie went to the Everglades to listen to the Earth, as the elders told her. 3 Billie felt afraid when she first stayed alone. 4 Billie started to listen to the world around her and pay attention to nature. 5 Billie learned how to survive by watching the animals and learned how to catch fish and make fire. 6 Billie realized that the Earth talks through nature, like the wind and animals, not with words. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write T (True) or F (False).</b><br>1. Billie Wind was a young Egyptian girl.<br>2. Billie dreamed of becoming a scientist.<br>3. At first, Billie didn’t believe that the Earth could talk.<br>4. Billie heard hippos splashing in the water at night.<br>5. Turtles hid in their shells when danger was near.<br>6. Billie didn’t learn anything at the end of her journey.<br>7. Everything in nature was connected.<br>8. Billie went to the desert to listen to the Earth."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "F (she was a Native American girl) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "F (alligators) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.",
+                  "a": "F ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.",
+                  "a": "F (the Everglades) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and number the pictures.</b><br>1. Billie saw alligators, turtles, and birds and learned how they survive.<br>2. Billie’s family believed that the wind, the water, and the animals all had something to teach.<br>3. The swamp was full of strange sounds, and Billie wished she was back home.<br>4. Billie learned how to catch fish and make a fire.<br><br><b>Answer questions about the story.</b><br>1. Where did Billie Wind live?<br>2. How did Billie feel when she was alone in the Everglades?<br>3. What lesson did Billie learn from nature?<br>4. Why did the elders send Billie into the Everglades?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "In Florida. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "She felt afraid. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Everything in nature was connected, and if people did not take care of it, the balance would be broken. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "So she would listen to the Earth and understand (derived from the story). ✓"
+                }
+              ]
+            },
+            {
+              "title": "Summary and story parts — ص104",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete the summary with the words in the box.</b> catch - elders – Earth - Everglades - alligators<br>Billie Wind was a young Native American girl who loved science. She did not believe that the Earth could “talk” like the (1)____ said. To prove her wrong, they sent her to the (2)____ alone. At first, Billie struggled, but she learned from the animals. She heard (3)____ splashing in the water. In the end, Billie realized that the (4)____ did talk in a different way. She learned how to (5)____ fish and make fire like the animals."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "elders ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "Everglades ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "alligators ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4)",
+                  "a": "Earth ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5)",
+                  "a": "catch ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and number.</b> 1. Beginning 2. Middle 3. End<br>a. Billie went into the Everglades alone. At first, she was scared, but then she watched the animals and learned how they survive.<br>b. Billie understood that nature could talk through the wind, animals, and nature.<br>c. Billie didn’t believe that the Earth could talk. She thought it was just an old story, but her family believed it was true."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Beginning",
+                  "a": "c (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Middle",
+                  "a": "a (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. End",
+                  "a": "b (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Imagine that you are Billie. Write about your journey in the Everglades.</b>"
+                }
+              ]
+            },
+            {
+              "title": "Quick Review — ص105",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Find and circle the words.</b> (word search; teach-only)<br><br><b>Complete the sequence from the box.</b> nature had its own way of teaching – respect the land – the Earth could talk<br>1. Billie didn’t believe that ____ .<br>2. She went into the Everglades and realized that ____ .<br>3. She promised to teach others to ____ ."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "the Earth could talk ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "nature had its own way of teaching ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "respect the land ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>What should people do to help nature? Check the right action.</b><br>• People should take care of everything in nature.<br>• People should harm nature.<br>• People should be scientists."
+                },
+                {
+                  "t": "reveal",
+                  "q": "The right action",
+                  "a": "People should take care of everything in nature. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔁 Review 2 — ص106-108",
+          "steps": [
+            {
+              "title": "Exercises — ص106",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c, or d.</b><br>1. Gold and copper are valuable ____ . a. foods b. animals c. resources d. plants<br>2. Children like to play sports at the ____ . a. bakery b. club c. restaurant d. supermarket<br>3. Farmers plant food in the ____ . a. main square b. barn c. cottage d. field<br>4. ____ fuel is used to generate electricity. a. wind b. solar c. fossil d. water"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "c. resources ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "b. club ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "d. field ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "c. fossil ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write the correct form of the word(s) between brackets.</b><br>1. The book is ____ (much) interesting than the movie.<br>2. Adam eats bread ____ (in) dinnertime.<br>3. The yellow dress is ____ (good) than the blue one.<br>4. I always go to the park ____ (on) the afternoons."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "more ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "at ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "better ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "in ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Look and write using the word between brackets.</b> (picture exercise: He went to the club ... (March 17th) ... (more than))<br><b>Look and answer the questions.</b> (picture exercise: pencil cases and bags)"
+                }
+              ]
+            },
+            {
+              "title": "Reading and writing — ص107-108",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text and answer the questions.</b><br>Mineral resources like gold, iron, and copper are found under the earth. People use these minerals to make things we need every day, such as buildings and cars. Some minerals, like diamonds, are shiny and used to make jewelry. Others, like copper, help electricity flow. These resources are very important, but they take a long time to form, so we must use them wisely. Recycling and preserving nature help protect our mineral resources for the future!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>A. Choose the correct answer from a, b, c, or d.</b><br>1. Diamonds are shiny and used in ____ . a. electricity b. pencils c. jewelry d. buildings<br>2. The underlined pronoun “them” refers to ____ . a. mineral resources b. buildings c. cars d. devices<br><b>B. Answer the following questions:</b><br>1. What does the text mainly talk about?<br>2. How do people use mineral resources in daily life?<br>3. Why should we use mineral resources wisely?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A1",
+                  "a": "c. jewelry ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A2",
+                  "a": "a. mineral resources ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B1",
+                  "a": "Mineral resources like gold, iron, and copper (derived). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B2",
+                  "a": "They use them to make things we need every day, such as buildings and cars; diamonds for jewelry; copper helps electricity flow. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B3",
+                  "a": "Because they take a long time to form. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write a paragraph of (40-60) words about places in your neighborhood.</b><br><br><b>Look and complete the mind map.</b> Story Elements: Setting, Moral, Characters<br><b>Write a new ending for the story.</b> Billie didn’t go to the Everglades."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Glossary — ص109-111",
+          "steps": [
+            {
+              "title": "Nature and Health — ص109",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Nature</b><br><b>Trunk:</b> The main, thick part of a tree<br><b>Branch:</b> A part that grows from a tree’s trunk where leaves grow<br><b>Shade:</b> A dark shadow created when sunlight is blocked<br><b>Crown:</b> A special hat worn by kings or queens<br><b>Leaf:</b> A flat, green part of a plant or tree<br><b>Pond:</b> A body of water, usually smaller than a lake<br><b>Well:</b> A deep hole dug in the ground to find water<br><b>Flies:</b> Small insects with thin wings<br><b>Leaped:</b> Jumped high and far in one movement<br><b>Peaceful:</b> Calm and quiet<br><b>Safely:</b> Protected from danger<br><br><b>Health</b><br><b>Fit:</b> Being healthy and strong through exercise<br><b>Muscles:</b> The part in your body that helps you move<br><b>Lungs:</b> Organs in your chest that help you breathe<br><b>Stressed:</b> Feeling unhappy or tired<br><b>Mental health:</b> How you feel and think<br><b>Heart:</b> Organ that pumps blood in the body<br><b>Blood vessels:</b> Tubes that carry blood"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trunk",
+                  "a": "The main, thick part of a tree ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Branch",
+                  "a": "A part that grows from a tree’s trunk where leaves grow ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Shade",
+                  "a": "A dark shadow created when sunlight is blocked ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Crown",
+                  "a": "A special hat worn by kings or queens ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Leaf",
+                  "a": "A flat, green part of a plant or tree ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fit",
+                  "a": "Being healthy and strong through exercise ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Muscles",
+                  "a": "The part in your body that helps you move ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Lungs",
+                  "a": "Organs in your chest that help you breathe ✓"
+                }
+              ]
+            },
+            {
+              "title": "Food, Culture and Places — ص109-110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Food and Culture</b><br><b>Koshari:</b> A tasty Egyptian meal made with rice, pasta, lentils, and sauces<br><b>Recipe:</b> A set of steps for preparing food<br><b>Ingredients:</b> The items used to make a dish<br><b>Onions:</b> A vegetable often used in cooking, especially for crispy topping in Koshari<br><b>Pasta:</b> A type of food made from flour and water, usually shaped into noodles<br><b>Lentils:</b> Small legumes used in many Egyptian dishes<br><b>Chickpeas:</b> A round, beige legume used in Koshari and other meals<br><b>Basbousa:</b> A traditional Middle Eastern dessert made from semolina and syrup<br><br><b>Community</b><br><b>Restaurant:</b> A place where people go to eat food<br><b>Supermarket:</b> A large store where people buy groceries<br><b>Club:</b> A place where people play sports and socialize<br><b>Bakery:</b> A place where bread, cakes, and pastries are made<br><b>Coffee shop:</b> A place to relax and drink coffee<br><b>Theme park:</b> A place with rides and games for fun<br><b>Village:</b> A small community or group of houses"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Koshari",
+                  "a": "A tasty Egyptian meal made with rice, pasta, lentils, and sauces ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Recipe",
+                  "a": "A set of steps for preparing food ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ingredients",
+                  "a": "The items used to make a dish ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Onions",
+                  "a": "A vegetable often used in cooking, especially for crispy topping in Koshari ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Restaurant",
+                  "a": "A place where people go to eat food ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Supermarket",
+                  "a": "A large store where people buy groceries ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Club",
+                  "a": "A place where people play sports and socialize ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Bakery",
+                  "a": "A place where bread, cakes, and pastries are made ✓"
+                }
+              ]
+            },
+            {
+              "title": "Resources, Weather and Projects — ص110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Natural Resources</b><br><b>Minerals:</b> Natural substances found in the earth<br><b>Cotton:</b> A soft fiber used to make cloth<br><b>Fossil fuel:</b> Fuels like coal and oil formed from ancient remains<br><b>Soil:</b> The top layer of earth in which plants grow<br><b>Electricity:</b> Power used to run machines and lights<br><b>Sunlight:</b> Light from the sun, important for life<br><b>Wind:</b> Moving air that can be used for energy<br><br><b>Weather</b><br><b>Sandstorm:</b> A severe wind that carries sand through the air<br><b>Thunderstorm:</b> A storm with lightning and thunder<br><b>Flood:</b> A large amount of water covering dry land<br><b>Drought:</b> A long time without rain<br><b>Wildfire:</b> A fire that spreads quickly in forests<br><b>Heat wave:</b> A period of extremely hot weather<br><b>Khamsin:</b> A hot, dry, and dusty wind in Egypt<br><br><b>Project Types</b><br><b>Flyer:</b> A short printed paper used to give information or advertise something<br><b>Menu:</b> A list of food and drinks you can choose from at a restaurant or coffee shop<br><b>Poster:</b> A large printed paper used to display information visually<br><b>Collage:</b> A piece of art made by sticking pictures together"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Minerals",
+                  "a": "Natural substances found in the earth ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Cotton",
+                  "a": "A soft fiber used to make cloth ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fossil fuel",
+                  "a": "Fuels like coal and oil formed from ancient remains ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Soil",
+                  "a": "The top layer of earth in which plants grow ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Sandstorm",
+                  "a": "A severe wind that carries sand through the air ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Thunderstorm",
+                  "a": "A storm with lightning and thunder ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Flood",
+                  "a": "A large amount of water covering dry land ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Drought",
+                  "a": "A long time without rain ✓"
+                }
+              ]
+            },
+            {
+              "title": "Literature and Writing — ص111",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Literature</b><br><b>Story:</b> A narrative with characters, setting, and events<br><b>Moral:</b> The lesson or message in a story<br><b>Characters:</b> The people or animals in a story<br><b>Setting:</b> The time and place where a story happens<br><b>Plot:</b> The sequence of events in a story<br><b>Climax:</b> The most exciting part of the story<br><b>Ending:</b> How the story finishes<br><b>Narrative:</b> A type of writing that tells a story<br><br><b>General</b><br>Important: Something that matters a lot<br>Role: The part someone or something plays in a situation<br>Help: To make something easier or better<br>Protect: To keep something safe from harm<br><br><b>Writing Types</b><br>Paragraph: A group of sentences about one idea<br>First-Person Narrative: Writing from the \"I\" perspective (e.g., Ali’s story about his health habits)<br>Object-Perspective Narrative: Writing from the point of view of a non-living thing (e.g., mining materials)<br>Fiction Story: Imaginative writing with characters, setting, plot, climax, and ending<br>Non-Fiction Text: Real information about people, jobs, or places (e.g., healthcare workers)<br>Descriptive Paragraph: Describing people, places, or ideas using adjectives and details<br>Research Notes: Brief facts gathered for writing about a city or topic<br>Story Summary: Retelling the story in brief with beginning, middle, and end"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Story",
+                  "a": "A narrative with characters, setting, and events ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Moral",
+                  "a": "The lesson or message in a story ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Characters",
+                  "a": "The people or animals in a story ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Setting",
+                  "a": "The time and place where a story happens ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Plot",
+                  "a": "The sequence of events in a story ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Climax",
+                  "a": "The most exciting part of the story ✓"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

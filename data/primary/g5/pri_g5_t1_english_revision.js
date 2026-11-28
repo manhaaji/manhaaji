@@ -23,7 +23,8 @@ window.revisionData = {
     "2": "Unit 2: My Healthy Body",
     "3": "Unit 3: When Nature Changes",
     "4": "Unit 4: My Community",
-    "5": "Unit 5: Our World, Our Resources"
+    "5": "Unit 5: Our World, Our Resources",
+    "6": "Unit 6: The Talking Earth"
   },
   "chapters": [
     null,
@@ -4829,6 +4830,967 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.86 (last two derived)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Billie Wind was a young ____ girl who lived in Florida.",
+          "options": [
+            "Native American",
+            "Egyptian",
+            "Chinese",
+            "Canadian"
+          ],
+          "a_ar": "Native American",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Billie loved science and dreamed of becoming a ____ .",
+          "options": [
+            "police officer",
+            "scientist",
+            "driver",
+            "firefighter"
+          ],
+          "a_ar": "scientist",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Billie’s family believed that the ____ could “talk”.",
+          "options": [
+            "canoe",
+            "elders",
+            "Earth",
+            "owls"
+          ],
+          "a_ar": "Earth",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Billie’s family said the wind, the water, and the ____ all had something to teach.",
+          "options": [
+            "books",
+            "cars",
+            "clocks",
+            "animals"
+          ],
+          "a_ar": "animals",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Billie thought these were just old stories with no real ____ .",
+          "options": [
+            "meaning",
+            "names",
+            "wind",
+            "water"
+          ],
+          "a_ar": "meaning",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "The elders were ____ when Billie said she did not believe.",
+          "options": [
+            "surprised and glad",
+            "disappointed",
+            "happy",
+            "proud"
+          ],
+          "a_ar": "disappointed",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "The elders told Billie to go into the Everglades National Park ____ .",
+          "options": [
+            "with friends",
+            "by car",
+            "alone",
+            "with her family"
+          ],
+          "a_ar": "alone",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "Billie packed her ____ and went into the Everglades.",
+          "options": [
+            "car",
+            "bag of gold",
+            "tent",
+            "canoe"
+          ],
+          "a_ar": "canoe",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "At first, Billie had no shelter, no food, and no one to ____ her.",
+          "options": [
+            "help",
+            "see",
+            "teach",
+            "hear"
+          ],
+          "a_ar": "help",
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "At night, Billie heard ____ splashing in the water.",
+          "options": [
+            "dogs",
+            "alligators",
+            "hippos",
+            "turtles"
+          ],
+          "a_ar": "alligators",
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "Billie heard ____ hooting in the trees.",
+          "options": [
+            "alligators",
+            "dogs",
+            "owls",
+            "turtles"
+          ],
+          "a_ar": "owls",
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "The turtles hid in their ____ when danger was near.",
+          "options": [
+            "seas",
+            "lakes",
+            "plants",
+            "shells"
+          ],
+          "a_ar": "shells",
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "The birds ____ each other when an animal came to attack.",
+          "options": [
+            "warned",
+            "hid",
+            "fed",
+            "taught"
+          ],
+          "a_ar": "warned",
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "The alligators waited ____ for their food.",
+          "options": [
+            "quickly",
+            "patiently",
+            "angrily",
+            "noisily"
+          ],
+          "a_ar": "patiently",
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "Billie learned how to catch fish, make a fire, and find ____ .",
+          "options": [
+            "cotton",
+            "friends",
+            "shelter",
+            "gold"
+          ],
+          "a_ar": "shelter",
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "After many days in the wild, Billie was no longer ____ .",
+          "options": [
+            "happy",
+            "hungry",
+            "alone",
+            "afraid"
+          ],
+          "a_ar": "afraid",
+          "exp": "p.99."
+        },
+        {
+          "q_ar": "The Earth talks through the wind, the movements of animals, and the changes in the ____ .",
+          "options": [
+            "land",
+            "words",
+            "books",
+            "songs"
+          ],
+          "a_ar": "land",
+          "exp": "p.99."
+        },
+        {
+          "q_ar": "If people did not take care of nature, the ____ would be broken.",
+          "options": [
+            "tribe",
+            "balance",
+            "canoe",
+            "shell"
+          ],
+          "a_ar": "balance",
+          "exp": "p.99."
+        },
+        {
+          "q_ar": "“Native” means ____ .",
+          "options": [
+            "to stay alive",
+            "a place to hide",
+            "the first person who lived in a place",
+            "older people who are wise"
+          ],
+          "a_ar": "the first person who lived in a place",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Elders” are ____ .",
+          "options": [
+            "young children",
+            "animals",
+            "scientists",
+            "older people who are wise and respected"
+          ],
+          "a_ar": "older people who are wise and respected",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Shelter” is ____ .",
+          "options": [
+            "a safe place that protects someone from bad weather or danger",
+            "the sound an owl makes",
+            "to try to hurt someone",
+            "feeling sad"
+          ],
+          "a_ar": "a safe place that protects someone from bad weather or danger",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Survive” means ____ .",
+          "options": [
+            "a wet muddy area",
+            "to stay alive, especially in dangerous situations",
+            "to try to hurt someone",
+            "to carry things"
+          ],
+          "a_ar": "to stay alive, especially in dangerous situations",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Attack” means ____ .",
+          "options": [
+            "to pack things",
+            "a safe place",
+            "to try to hurt someone",
+            "to stay alive"
+          ],
+          "a_ar": "to try to hurt someone",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Struggle” means ____ .",
+          "options": [
+            "to stay alive",
+            "to hoot",
+            "to listen",
+            "to have a hard time doing something"
+          ],
+          "a_ar": "to have a hard time doing something",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Wisdom” is ____ .",
+          "options": [
+            "using what you know to make good choices",
+            "a wet muddy area",
+            "the sound an owl makes",
+            "a group of people"
+          ],
+          "a_ar": "using what you know to make good choices",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Hoot” is ____ .",
+          "options": [
+            "to try to hurt",
+            "the sound an owl makes",
+            "a place to hide",
+            "a kind of boat"
+          ],
+          "a_ar": "the sound an owl makes",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Swamp” is a ____ area of land with a lot of water, trees, and plants.",
+          "options": [
+            "snowy",
+            "sandy",
+            "wet, muddy",
+            "dry"
+          ],
+          "a_ar": "wet, muddy",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Pack” means ____ .",
+          "options": [
+            "to hurt someone",
+            "to stay alive",
+            "to feel sad",
+            "put things together to carry or take with you"
+          ],
+          "a_ar": "put things together to carry or take with you",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Tribe” is ____ .",
+          "options": [
+            "a group of people who live together and share the same language, culture, and history",
+            "an old person",
+            "a safe place",
+            "a kind of animal"
+          ],
+          "a_ar": "a group of people who live together and share the same language, culture, and history",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Disappointed” means ____ .",
+          "options": [
+            "feeling sleepy",
+            "feeling sad because something didn't happen as expected",
+            "feeling very happy",
+            "feeling hungry"
+          ],
+          "a_ar": "feeling sad because something didn't happen as expected",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "Who told Billie to go into the Everglades alone?",
+          "options": [
+            "her teacher",
+            "her brother",
+            "the elders",
+            "her friends"
+          ],
+          "a_ar": "the elders",
+          "exp": "p.100."
+        },
+        {
+          "q_ar": "Which is the hidden message?",
+          "options": [
+            "I love my school",
+            "Keep Egypt clean",
+            "Save water",
+            "I promise to keep my school clean"
+          ],
+          "a_ar": "I promise to keep my school clean",
+          "exp": "p.100 (decoded)."
+        },
+        {
+          "q_ar": "The swamp was full of ____ sounds.",
+          "options": [
+            "strange",
+            "quiet",
+            "happy",
+            "silent"
+          ],
+          "a_ar": "strange",
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "In Review 2: Gold and copper are valuable ____ .",
+          "options": [
+            "plants",
+            "resources",
+            "foods",
+            "animals"
+          ],
+          "a_ar": "resources",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "In Review 2: ____ fuel is used to generate electricity.",
+          "options": [
+            "solar",
+            "water",
+            "fossil",
+            "wind"
+          ],
+          "a_ar": "fossil",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "In Review 2: Diamonds are shiny and used in ____ .",
+          "options": [
+            "electricity",
+            "pencils",
+            "buildings",
+            "jewelry"
+          ],
+          "a_ar": "jewelry",
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "In Review 2, the pronoun “them” refers to ____ .",
+          "options": [
+            "mineral resources",
+            "buildings",
+            "cars",
+            "devices"
+          ],
+          "a_ar": "mineral resources",
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "Glossary: A moral is ____ .",
+          "options": [
+            "the people in a story",
+            "the lesson or message in a story",
+            "the most exciting part",
+            "how the story finishes"
+          ],
+          "a_ar": "the lesson or message in a story",
+          "exp": "p.111."
+        },
+        {
+          "q_ar": "Glossary: The climax is ____ .",
+          "options": [
+            "the setting",
+            "the ending",
+            "the most exciting part of the story",
+            "the lesson"
+          ],
+          "a_ar": "the most exciting part of the story",
+          "exp": "p.111."
+        },
+        {
+          "q_ar": "Glossary: A collage is ____ .",
+          "options": [
+            "a list of food",
+            "a short printed paper",
+            "a story",
+            "a piece of art made by sticking pictures together"
+          ],
+          "a_ar": "a piece of art made by sticking pictures together",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Glossary: Khamsin is ____ .",
+          "options": [
+            "a hot, dry, and dusty wind in Egypt",
+            "a kind of food",
+            "a place to eat",
+            "a storm with lightning"
+          ],
+          "a_ar": "a hot, dry, and dusty wind in Egypt",
+          "exp": "p.110."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Billie Wind lived in Florida.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Billie believed that the Earth could talk.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She did not believe it at first (p.95)."
+        },
+        {
+          "q_ar": "The elders were disappointed.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "Billie wanted to go to the Everglades.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She did not want to go but had no choice (p.96)."
+        },
+        {
+          "q_ar": "Billie went to the Everglades alone.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "At first, Billie struggled to survive.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "Billie heard hippos splashing in the water.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She heard alligators (p.97)."
+        },
+        {
+          "q_ar": "Billie felt afraid at night.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "The turtles hid in their shells when danger was near.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "Billie learned how to catch fish and make a fire.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "Billie went to the desert to listen to the Earth.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She went to the Everglades (p.96)."
+        },
+        {
+          "q_ar": "The Earth talks with words.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Not with words, but through the sounds of the wind, the animals, and the land (p.99)."
+        },
+        {
+          "q_ar": "Everything in nature is connected.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.99."
+        },
+        {
+          "q_ar": "The story is by Jean Craighead George.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.92."
+        },
+        {
+          "q_ar": "“Survive” means to stay alive.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "“Hoot” is the sound a turtle makes.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is the sound an owl makes (p.94)."
+        },
+        {
+          "q_ar": "A swamp is a wet, muddy area with a lot of water, trees, and plants.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "Mineral resources take a long time to form.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "A story setting is the time and place where the story happens.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.111."
+        },
+        {
+          "q_ar": "Billie’s family believed that the wind, the water, and the animals all had something to teach.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.95."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Where did Billie Wind live?",
+          "a_ar": "Florida",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "What did Billie dream of becoming?",
+          "a_ar": "a scientist",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Who told Billie to go into the Everglades National Park alone?",
+          "a_ar": "the elders",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "What did Billie pack to go into the Everglades?",
+          "a_ar": "her canoe",
+          "exp": "p.96."
+        },
+        {
+          "q_ar": "How did Billie feel when she was alone in the Everglades?",
+          "a_ar": "afraid",
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "What did Billie hear at night in the water?",
+          "a_ar": "alligators splashing",
+          "exp": "p.97."
+        },
+        {
+          "q_ar": "What did the turtles do when danger was near?",
+          "a_ar": "hid in their shells",
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "What did Billie learn how to do? (3)",
+          "a_ar": "catch fish, make a fire, and find shelter",
+          "exp": "p.98."
+        },
+        {
+          "q_ar": "How does the Earth talk?",
+          "a_ar": "through the sounds of the wind, the movements of animals, and the changes in the land",
+          "exp": "p.99."
+        },
+        {
+          "q_ar": "What would happen if people did not take care of nature?",
+          "a_ar": "the balance would be broken",
+          "exp": "p.99."
+        },
+        {
+          "q_ar": "Who believed that the Earth could talk and share wisdom?",
+          "a_ar": "Billie’s family",
+          "exp": "p.100."
+        },
+        {
+          "q_ar": "Decode: 9 16 18 15 13 9 19 5 (A=1 ... Z=26)",
+          "a_ar": "I PROMISE",
+          "exp": "p.100 (derived with the printed code)."
+        },
+        {
+          "q_ar": "أكمل: Billie packed her canoe to go into the Everglades. The ____ was full of strange sounds.",
+          "a_ar": "swamp",
+          "exp": "p.101."
+        },
+        {
+          "q_ar": "أكمل: ... and owls ____ in the trees.",
+          "a_ar": "hooting",
+          "exp": "p.101."
+        },
+        {
+          "q_ar": "أكمل: Billie Wind did not believe that the Earth could talk like the ____ said.",
+          "a_ar": "elders",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "أكمل: She learned how to ____ fish and make fire like the animals.",
+          "a_ar": "catch",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "What does “wisdom” mean?",
+          "a_ar": "using what you know to make good choices",
+          "exp": "p.94."
+        },
+        {
+          "q_ar": "أكمل: Diamonds are shiny and used in ____ . (Review 2)",
+          "a_ar": "jewelry",
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "أكمل: The yellow dress is ____ (good) than the blue one.",
+          "a_ar": "better",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "What is the Glossary meaning of “plot”?",
+          "a_ar": "the sequence of events in a story",
+          "exp": "p.111."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "native"
+            },
+            {
+              "id": "ب",
+              "text": "elders"
+            },
+            {
+              "id": "ج",
+              "text": "shelter"
+            },
+            {
+              "id": "د",
+              "text": "survive"
+            },
+            {
+              "id": "ه",
+              "text": "attack"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a safe place that protects someone from bad weather or danger"
+            },
+            {
+              "id": "٢",
+              "text": "to try to hurt someone"
+            },
+            {
+              "id": "٣",
+              "text": "older people who are wise and respected"
+            },
+            {
+              "id": "٤",
+              "text": "to stay alive, especially in dangerous situations"
+            },
+            {
+              "id": "٥",
+              "text": "the first person who lived in a place"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.94."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "struggle"
+            },
+            {
+              "id": "ب",
+              "text": "wisdom"
+            },
+            {
+              "id": "ج",
+              "text": "hoot"
+            },
+            {
+              "id": "د",
+              "text": "pack"
+            },
+            {
+              "id": "ه",
+              "text": "swamp"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the sound an owl makes"
+            },
+            {
+              "id": "٢",
+              "text": "wet, muddy area of land with a lot of water, trees, and plants"
+            },
+            {
+              "id": "٣",
+              "text": "using what you know to make good choices"
+            },
+            {
+              "id": "٤",
+              "text": "put things together to carry or take with you"
+            },
+            {
+              "id": "٥",
+              "text": "to have a hard time doing something"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.94."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the character with the description:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Billie’s family"
+            },
+            {
+              "id": "ب",
+              "text": "Billie Wind"
+            },
+            {
+              "id": "ج",
+              "text": "The elders"
+            },
+            {
+              "id": "د",
+              "text": "The alligators"
+            },
+            {
+              "id": "ه",
+              "text": "The turtles"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "told Billie to go into the Everglades alone"
+            },
+            {
+              "id": "٢",
+              "text": "hid in their shells when danger was near"
+            },
+            {
+              "id": "٣",
+              "text": "learned how to catch fish, make a fire, and find shelter"
+            },
+            {
+              "id": "٤",
+              "text": "waited patiently for their food"
+            },
+            {
+              "id": "٥",
+              "text": "believed that the Earth could talk and share wisdom"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.98, 100."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the story element with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Moral"
+            },
+            {
+              "id": "ب",
+              "text": "Characters"
+            },
+            {
+              "id": "ج",
+              "text": "Setting"
+            },
+            {
+              "id": "د",
+              "text": "Plot"
+            },
+            {
+              "id": "ه",
+              "text": "Climax"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the time and place where a story happens"
+            },
+            {
+              "id": "٢",
+              "text": "the most exciting part of the story"
+            },
+            {
+              "id": "٣",
+              "text": "the people or animals in a story"
+            },
+            {
+              "id": "٤",
+              "text": "the sequence of events in a story"
+            },
+            {
+              "id": "٥",
+              "text": "the lesson or message in a story"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.111."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the Glossary word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Flyer"
+            },
+            {
+              "id": "ب",
+              "text": "Poster"
+            },
+            {
+              "id": "ج",
+              "text": "Collage"
+            },
+            {
+              "id": "د",
+              "text": "Menu"
+            },
+            {
+              "id": "ه",
+              "text": "Recipe"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a piece of art made by sticking pictures together"
+            },
+            {
+              "id": "٢",
+              "text": "a set of steps for preparing food"
+            },
+            {
+              "id": "٣",
+              "text": "a large printed paper used to display information visually"
+            },
+            {
+              "id": "٤",
+              "text": "a list of food and drinks you can choose from"
+            },
+            {
+              "id": "٥",
+              "text": "a short printed paper used to give information or advertise something"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.109-110."
         }
       ]
     }
