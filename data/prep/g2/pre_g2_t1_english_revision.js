@@ -20,7 +20,12 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Gen Alpha",
-    "2": "Unit 2: My Digital Footprint",    "3": "Unit 3: Facing Challenges (with Review 1)",    "4": "Unit 4: Art and Expression",    "5": "Unit 5: Around the World",    "6": "Unit 6: Young Innovators (with Review 2)"
+    "2": "Unit 2: My Digital Footprint",
+    "3": "Unit 3: Facing Challenges (with Review 1)",
+    "4": "Unit 4: Art and Expression",
+    "5": "Unit 5: Around the World",
+    "6": "Unit 6: Young Innovators (with Review 2)",
+    "7": "Review 1 and Review 2"
   },
   "chapters": [
     null,
@@ -912,7 +917,7 @@ window.revisionData = {
         }
       ]
     },
-{
+    {
       "mcq": [
         {
           "q_ar": "A digital footprint is ____.",
@@ -1800,7 +1805,7 @@ window.revisionData = {
         }
       ]
     },
-{
+    {
       "mcq": [
         {
           "q_ar": "Soha struggled most with ____.",
@@ -2708,7 +2713,7 @@ window.revisionData = {
         }
       ]
     },
-{
+    {
       "mcq": [
         {
           "q_ar": "An artwork is anything an artist makes to express ____.",
@@ -3606,7 +3611,7 @@ window.revisionData = {
         }
       ]
     },
-{
+    {
       "mcq": [
         {
           "q_ar": "Rokaya is a travel ____.",
@@ -4504,7 +4509,7 @@ window.revisionData = {
         }
       ]
     },
-{
+    {
       "mcq": [
         {
           "q_ar": "The first step in making an invention is to find a ____.",
@@ -5401,5 +5406,828 @@ window.revisionData = {
           "exp": "Lesson 3 and 5 (definitions derived)."
         }
       ]
-    }]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "What can Gen Alpha do before writing?",
+          "options": [
+            "Scroll screens",
+            "Drive cars",
+            "Cook meals"
+          ],
+          "a_ar": "Scroll screens",
+          "exp": "Review 1, listening."
+        },
+        {
+          "q_ar": "How do Alphas prefer to communicate?",
+          "options": [
+            "Using images and emojis",
+            "Through long letters",
+            "With radio messages"
+          ],
+          "a_ar": "Using images and emojis",
+          "exp": "Review 1, listening."
+        },
+        {
+          "q_ar": "What do Gen Alpha children still need help with?",
+          "options": [
+            "Balancing screen time",
+            "Finding Wi-Fi",
+            "Taking selfies"
+          ],
+          "a_ar": "Balancing screen time",
+          "exp": "Review 1, listening."
+        },
+        {
+          "q_ar": "What makes them \"digital natives\"?",
+          "options": [
+            "They learn technology naturally.",
+            "They avoid technology.",
+            "They prefer newspapers."
+          ],
+          "a_ar": "They learn technology naturally.",
+          "exp": "Review 1, listening."
+        },
+        {
+          "q_ar": "What did the teacher warn about in the dialog?",
+          "options": [
+            "Neglecting offline skills",
+            "Watching TV",
+            "Using too many pencils"
+          ],
+          "a_ar": "Neglecting offline skills",
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "Which subject is discussed in the Gen Alpha dialog?",
+          "options": [
+            "ICT",
+            "History",
+            "Music"
+          ],
+          "a_ar": "ICT",
+          "exp": "Mrs. Noura told them in ICT class."
+        },
+        {
+          "q_ar": "Your ........ footprint includes posts you choose to share.",
+          "options": [
+            "active",
+            "passive",
+            "hidden"
+          ],
+          "a_ar": "active",
+          "exp": "Review 1, Lesson 2."
+        },
+        {
+          "q_ar": "Your ........ footprint includes hidden data collected by websites.",
+          "options": [
+            "passive",
+            "active",
+            "public"
+          ],
+          "a_ar": "passive",
+          "exp": "Review 1, Lesson 2."
+        },
+        {
+          "q_ar": "While I ........, I fell down.",
+          "options": [
+            "was running",
+            "ran",
+            "am running"
+          ],
+          "a_ar": "was running",
+          "exp": "Past Continuous after While."
+        },
+        {
+          "q_ar": "They ........ football when it started to rain.",
+          "options": [
+            "were playing",
+            "played",
+            "play"
+          ],
+          "a_ar": "were playing",
+          "exp": "Action in progress."
+        },
+        {
+          "q_ar": "She broke her leg while she ........ .",
+          "options": [
+            "was skating",
+            "skated",
+            "is skating"
+          ],
+          "a_ar": "was skating",
+          "exp": "Past Continuous."
+        },
+        {
+          "q_ar": "When the teacher arrived, we ........ loudly.",
+          "options": [
+            "were talking",
+            "talks",
+            "are talking"
+          ],
+          "a_ar": "were talking",
+          "exp": "Past Continuous."
+        },
+        {
+          "q_ar": "I ........ a strange noise while I was trying to sleep.",
+          "options": [
+            "heard",
+            "hear",
+            "was hearing"
+          ],
+          "a_ar": "heard",
+          "exp": "Past Simple for the shorter action."
+        },
+        {
+          "q_ar": "The students were studying when the fire alarm ........ .",
+          "options": [
+            "went off",
+            "goes off",
+            "was going off"
+          ],
+          "a_ar": "went off",
+          "exp": "Past Simple interrupts."
+        },
+        {
+          "q_ar": "Many kids use apps to ........ with friends through short videos.",
+          "options": [
+            "communicate",
+            "brainstorm",
+            "disappoint"
+          ],
+          "a_ar": "communicate",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "A good online ........ includes time for both learning and fun.",
+          "options": [
+            "balance",
+            "moral",
+            "notification"
+          ],
+          "a_ar": "balance",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "Showing ........ means understanding how others feel.",
+          "options": [
+            "empathy",
+            "distraction",
+            "background"
+          ],
+          "a_ar": "empathy",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "What did Amal decide to build for the Creative Fair?",
+          "options": [
+            "A talking robot",
+            "A toy car",
+            "A computer game"
+          ],
+          "a_ar": "A talking robot",
+          "exp": "Story: The Little Inventor, Chapter One."
+        },
+        {
+          "q_ar": "What did Dina dream of becoming?",
+          "options": [
+            "A sculptor",
+            "A writer",
+            "A musician"
+          ],
+          "a_ar": "A sculptor",
+          "exp": "Review 2, listening."
+        },
+        {
+          "q_ar": "Where was Dina's final artwork displayed?",
+          "options": [
+            "In the city gallery",
+            "At school",
+            "In her home"
+          ],
+          "a_ar": "In the city gallery",
+          "exp": "Review 2, listening."
+        },
+        {
+          "q_ar": "Dina's final piece became a symbol of ........ .",
+          "options": [
+            "hope",
+            "nature",
+            "agriculture"
+          ],
+          "a_ar": "hope",
+          "exp": "Review 2, listening."
+        },
+        {
+          "q_ar": "My brother's artwork is ........ than mine.",
+          "options": [
+            "better",
+            "good",
+            "best"
+          ],
+          "a_ar": "better",
+          "exp": "Comparative."
+        },
+        {
+          "q_ar": "She decided to study biomedical engineering ........ she wanted to help people.",
+          "options": [
+            "because",
+            "but",
+            "although"
+          ],
+          "a_ar": "because",
+          "exp": "Gives the reason."
+        },
+        {
+          "q_ar": "The ancient Egyptians developed new methods for ........ in the Nile Valley.",
+          "options": [
+            "agriculture",
+            "innovation",
+            "tradition"
+          ],
+          "a_ar": "agriculture",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "The Great Pyramids are an ........ example of ancient architecture.",
+          "options": [
+            "impressive",
+            "hidden",
+            "biomedical"
+          ],
+          "a_ar": "impressive",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "What did mother use to check if she was walking too much?",
+          "options": [
+            "A wristband",
+            "A special phone",
+            "A map"
+          ],
+          "a_ar": "A wristband",
+          "exp": "Review 2 text."
+        },
+        {
+          "q_ar": "What helped Amir get more energy when he was tired?",
+          "options": [
+            "Seeing pictures of Mt. Fuji",
+            "Drinking water",
+            "The map on the phone"
+          ],
+          "a_ar": "Seeing pictures of Mt. Fuji",
+          "exp": "Review 2 text."
+        },
+        {
+          "q_ar": "Which word is a synonym of \"impressive\" in context?",
+          "options": [
+            "amazing",
+            "hidden",
+            "tiny"
+          ],
+          "a_ar": "amazing",
+          "exp": "Vocabulary (suggested)."
+        },
+        {
+          "q_ar": "They packed food, water, notebooks and a ........ .",
+          "options": [
+            "compass",
+            "boss",
+            "island"
+          ],
+          "a_ar": "compass",
+          "exp": "Hidden Island story."
+        },
+        {
+          "q_ar": "Hany thought that ........ means caring for others and helping them shine.",
+          "options": [
+            "leadership",
+            "island",
+            "boss"
+          ],
+          "a_ar": "leadership",
+          "exp": "Hidden Island story."
+        },
+        {
+          "q_ar": "Which sentence is correct?",
+          "options": [
+            "Ahmed's project is more impressive than Yara's.",
+            "Ahmed's project is impressivest than Yara's.",
+            "Ahmed's project is most impressive than Yara's."
+          ],
+          "a_ar": "Ahmed's project is more impressive than Yara's.",
+          "exp": "Comparative of a long adjective."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Gen Alpha were born since 2010.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening text."
+        },
+        {
+          "q_ar": "Alphas communicate more through long text messages than images.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They use images and emojis more than text."
+        },
+        {
+          "q_ar": "Gen Alpha children never need help with screen time.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They still need help to balance screen time."
+        },
+        {
+          "q_ar": "Ali's little sister edits videos at the age of 7.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "The teacher said children must neglect offline skills.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They mustn't neglect them."
+        },
+        {
+          "q_ar": "An active footprint is data you choose to share.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "A passive footprint is data collected without your action.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "\"While I was running, I fell down\" uses Past Continuous and Past Simple.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Amal built a toy car for the Creative Fair.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "A talking robot."
+        },
+        {
+          "q_ar": "Amal's best friend Yara encouraged her.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Chapter One."
+        },
+        {
+          "q_ar": "Amal felt proud because she won a prize.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She felt proud because she was honest, used digital tools responsibly and showed empathy."
+        },
+        {
+          "q_ar": "Dina dreamed of becoming a painter.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "A sculptor."
+        },
+        {
+          "q_ar": "Dina's first model was perfect.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It was not perfect, but she got positive feedback."
+        },
+        {
+          "q_ar": "Dina's final piece was displayed in the city gallery.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening text."
+        },
+        {
+          "q_ar": "The family in the Mount Fuji text travelled to Tokyo.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Text."
+        },
+        {
+          "q_ar": "Mother's wristband is a piece of biomedical technology.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Text."
+        },
+        {
+          "q_ar": "Father used a wristband to find his way to Mount Fuji.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He used a special phone with a map."
+        },
+        {
+          "q_ar": "\"Although it was raining, we went to the park\" has the same meaning as \"It was raining, but we went to the park\".",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Although and but show contrast."
+        },
+        {
+          "q_ar": "\"I woke up late, so I missed the bus\" uses so for a result.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Because gives a reason; so gives a result."
+        },
+        {
+          "q_ar": "On the Hidden Island the friends found strange plants and colorful birds.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Chapter Two."
+        },
+        {
+          "q_ar": "Hany said leadership is about being the loudest.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is about caring for others and helping them shine."
+        },
+        {
+          "q_ar": "Ancient Egypt is famous for its rich culture.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Review 2, Lesson 2."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: Gen Alpha are true ........ .",
+          "a_ar": "digital natives",
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "أكمل: Alphas communicate more through images and ........ than text.",
+          "a_ar": "emojis",
+          "exp": "Listening text."
+        },
+        {
+          "q_ar": "أكمل: Every online action leaves a digital ........ .",
+          "a_ar": "footprint",
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "أكمل: Your ........ footprint includes posts you choose to share.",
+          "a_ar": "active",
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "أكمل: Your passive footprint includes hidden data ........ by websites.",
+          "a_ar": "collected",
+          "exp": "Review 1."
+        },
+        {
+          "q_ar": "أكمل: While I ........ (run), I fell down.",
+          "a_ar": "was running",
+          "exp": "Past Continuous."
+        },
+        {
+          "q_ar": "أكمل: When the fire alarm ........ (go off), the students were studying.",
+          "a_ar": "went off",
+          "exp": "Past Simple."
+        },
+        {
+          "q_ar": "أكمل: Amal decided to build a talking ........ .",
+          "a_ar": "robot",
+          "exp": "Chapter One."
+        },
+        {
+          "q_ar": "أكمل: Dina was always full of ........ .",
+          "a_ar": "imagination",
+          "exp": "Review 2, listening."
+        },
+        {
+          "q_ar": "أكمل: Her first ........ was not perfect.",
+          "a_ar": "model",
+          "exp": "Review 2, listening."
+        },
+        {
+          "q_ar": "أكمل: She believes that with passion and ........, anyone can achieve their dreams.",
+          "a_ar": "innovation",
+          "exp": "Review 2, listening."
+        },
+        {
+          "q_ar": "أكمل: My brother's artwork is ........ (good) than mine.",
+          "a_ar": "better",
+          "exp": "Comparative."
+        },
+        {
+          "q_ar": "أكمل: Ahmed's project is ........ impressive than Yara's. (opposite of more)",
+          "a_ar": "less",
+          "exp": "Review 2."
+        },
+        {
+          "q_ar": "أكمل: Many pharaohs built tombs, full of amazing ........ .",
+          "a_ar": "treasures",
+          "exp": "Review 2, Lesson 2."
+        },
+        {
+          "q_ar": "أكمل: Their secrets often remain ........ .",
+          "a_ar": "mysterious",
+          "exp": "Review 2, Lesson 2."
+        },
+        {
+          "q_ar": "أكمل: Efforts are made to ........ understanding of this ancient civilization.",
+          "a_ar": "promote",
+          "exp": "Review 2, Lesson 2."
+        },
+        {
+          "q_ar": "أكمل: They packed food, water, notebooks and a ........ .",
+          "a_ar": "compass",
+          "exp": "Hidden Island."
+        },
+        {
+          "q_ar": "أكمل: Malik drew maps for the ........ .",
+          "a_ar": "island",
+          "exp": "Hidden Island."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "a",
+              "text": "Empathy"
+            },
+            {
+              "id": "b",
+              "text": "Balance"
+            },
+            {
+              "id": "c",
+              "text": "Digital footprint"
+            },
+            {
+              "id": "d",
+              "text": "Emojis"
+            },
+            {
+              "id": "e",
+              "text": "Creative Fair"
+            }
+          ],
+          "colB": [
+            {
+              "id": "1",
+              "text": "The path or history of your activities online"
+            },
+            {
+              "id": "2",
+              "text": "Showing understanding and sharing the feelings of others"
+            },
+            {
+              "id": "3",
+              "text": "An event where people gather to show creative work"
+            },
+            {
+              "id": "4",
+              "text": "A situation in which different things are of equal or proper weight or amount"
+            },
+            {
+              "id": "5",
+              "text": "Small digital images or icons used to express ideas or emotions"
+            }
+          ],
+          "answer": {
+            "a": "2",
+            "b": "4",
+            "c": "1",
+            "d": "5",
+            "e": "3"
+          },
+          "exp": "Meanings from the book's glossary."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "a",
+              "text": "Compass"
+            },
+            {
+              "id": "b",
+              "text": "Capital"
+            },
+            {
+              "id": "c",
+              "text": "Challenge"
+            },
+            {
+              "id": "d",
+              "text": "Courage"
+            },
+            {
+              "id": "e",
+              "text": "Culture"
+            }
+          ],
+          "colB": [
+            {
+              "id": "1",
+              "text": "The main city of a country"
+            },
+            {
+              "id": "2",
+              "text": "Being brave when facing difficulties"
+            },
+            {
+              "id": "3",
+              "text": "An instrument used for navigation and finding direction"
+            },
+            {
+              "id": "4",
+              "text": "The ideas, customs, and social behavior of a particular society"
+            },
+            {
+              "id": "5",
+              "text": "A difficult situation or task"
+            }
+          ],
+          "answer": {
+            "a": "3",
+            "b": "1",
+            "c": "5",
+            "d": "2",
+            "e": "4"
+          },
+          "exp": "Meanings from the book's glossary."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "a",
+              "text": "Deadline"
+            },
+            {
+              "id": "b",
+              "text": "Curious"
+            },
+            {
+              "id": "c",
+              "text": "Gallery"
+            },
+            {
+              "id": "d",
+              "text": "Determination"
+            },
+            {
+              "id": "e",
+              "text": "Discouraged"
+            }
+          ],
+          "colB": [
+            {
+              "id": "1",
+              "text": "Wanting to know or learn something"
+            },
+            {
+              "id": "2",
+              "text": "Feeling upset or losing confidence"
+            },
+            {
+              "id": "3",
+              "text": "A room or building for the display or sale of artworks"
+            },
+            {
+              "id": "4",
+              "text": "The latest time or date by which something must be completed"
+            },
+            {
+              "id": "5",
+              "text": "Not giving up, even when there are difficulties"
+            }
+          ],
+          "answer": {
+            "a": "4",
+            "b": "1",
+            "c": "3",
+            "d": "5",
+            "e": "2"
+          },
+          "exp": "Meanings from the book's glossary."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the sentence beginning with its tense:",
+          "colA": [
+            {
+              "id": "a",
+              "text": "While I was running, I fell down."
+            },
+            {
+              "id": "b",
+              "text": "I woke up late, so I missed the bus."
+            },
+            {
+              "id": "c",
+              "text": "Although it was raining, we went to the park."
+            },
+            {
+              "id": "d",
+              "text": "My brother's artwork is better than mine."
+            },
+            {
+              "id": "e",
+              "text": "Gen Alpha are true digital natives."
+            }
+          ],
+          "colB": [
+            {
+              "id": "1",
+              "text": "Contrast with although"
+            },
+            {
+              "id": "2",
+              "text": "Present Simple"
+            },
+            {
+              "id": "3",
+              "text": "Result with so"
+            },
+            {
+              "id": "4",
+              "text": "Comparative"
+            },
+            {
+              "id": "5",
+              "text": "Past Continuous + Past Simple"
+            }
+          ],
+          "answer": {
+            "a": "5",
+            "b": "3",
+            "c": "1",
+            "d": "4",
+            "e": "2"
+          },
+          "exp": "Grammar points from Review 1 and 2."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the character with the story:",
+          "colA": [
+            {
+              "id": "a",
+              "text": "Amal"
+            },
+            {
+              "id": "b",
+              "text": "Dina"
+            },
+            {
+              "id": "c",
+              "text": "Hany"
+            },
+            {
+              "id": "d",
+              "text": "Amir"
+            },
+            {
+              "id": "e",
+              "text": "Ali"
+            }
+          ],
+          "colB": [
+            {
+              "id": "1",
+              "text": "The Adventure of the Hidden Island"
+            },
+            {
+              "id": "2",
+              "text": "Gen Alpha dialog"
+            },
+            {
+              "id": "3",
+              "text": "The Little Inventor"
+            },
+            {
+              "id": "4",
+              "text": "Mount Fuji trip text"
+            },
+            {
+              "id": "5",
+              "text": "Review 2 listening, a young sculptor"
+            }
+          ],
+          "answer": {
+            "a": "3",
+            "b": "5",
+            "c": "1",
+            "d": "4",
+            "e": "2"
+          },
+          "exp": "Review 1 and Review 2."
+        }
+      ]
+    }
+  ]
 };
