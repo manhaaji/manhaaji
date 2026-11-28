@@ -59,6 +59,7 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 .step-nav { display:flex; justify-content:space-between; margin-top:12px; }
 .sn { background:none; border:none; color:var(--secondary); font-family:'Cairo'; font-weight:800; font-size:.85rem; cursor:pointer; padding:4px 6px; }
 .sn:disabled { color:#c3d2e0; cursor:default; }
+.img-credit{font-size:.68rem;color:#7a8a99;text-align:center;margin-top:4px;direction:ltr;font-family:'Poppins',sans-serif}.img-credit a{color:#7a8a99;text-decoration:none}
 .sec-banner { background:var(--gradient); color:#fff; border-radius:14px; padding:13px 18px; font-weight:800; font-size:1.1rem; margin:26px 0 14px; display:flex; align-items:center; gap:10px; box-shadow:0 4px 12px rgba(0,86,179,.25); scroll-margin-top:150px; }
 .done-box { text-align:center; background:#fff; border-radius:16px; padding:26px 18px; margin-top:26px; box-shadow:0 4px 14px rgba(0,0,0,.06); scroll-margin-top:150px; }
 .done-box i { font-size:3rem; color:var(--success); }
@@ -280,7 +281,7 @@ function renderBlock(b){
       (b.snds?`<div class="aud-row">${b.snds.map(s=>audBtnHtml(s[1],s[0],true)).join('')}</div>`:'');
     case 'compare': return `<div class="compare-box">${b.left}<span class="cmp-sym">${b.sym}</span>${b.right}</div>`;
     case 'audio': return `<div class="aud-row">${audBtnHtml(b.src,b.label||'🎧 استمع')}${b.sub?`<span class="aud-sub">${b.sub}</span>`:''}</div>`;
-    case 'img': return `<figure class="img-fig"><img src="${b.src}" alt="${b.alt||''}" loading="lazy" onerror="this.parentNode.remove()"><figcaption>${b.alt||''}</figcaption></figure>`;
+    case 'img': return `<figure class="img-fig"><img src="${b.src}" alt="${b.alt||''}" loading="lazy" onerror="this.parentNode.remove()"><figcaption>${b.alt||''}</figcaption>${b.credit?`<div class="img-credit"><a href="${b.curl||'#'}" target="_blank" rel="noopener">📷 ${b.credit}</a></div>`:''}</figure>`;
     default: return '';
   }
 }

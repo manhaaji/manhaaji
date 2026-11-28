@@ -184,7 +184,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u1-s2-t2-b1.webp",
-                  "alt": "ميناء روتردام في هولندا"
+                  "alt": "ميناء روتردام في هولندا",
+                  "credit": "AgainErick · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Waalhaven_pier_6_-_Port_of_Rotterdam_-_container_terminal_and_cranes.jpg"
                 },
                 {
                   "t": "think",
@@ -833,7 +835,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s1-t2-b1.webp",
-                  "alt": "الملك سرجون الأول"
+                  "alt": "الملك سرجون الأول",
+                  "credit": "ALFGRN · CC BY-SA 2.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Sargon_of_Akkad_and_dignitaries.jpg"
                 },
                 {
                   "t": "chips",
@@ -860,7 +864,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s1-t3-b0.webp",
-                  "alt": "لوحة حمورابي"
+                  "alt": "لوحة حمورابي",
+                  "credit": "Fred Romero from Paris, France · CC BY 2.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg"
                 },
                 {
                   "t": "think",
@@ -920,7 +926,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s2-t1-b0.webp",
-                  "alt": "الهرم المدرج"
+                  "alt": "الهرم المدرج",
+                  "credit": "Alli Khalil · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_19.jpg"
                 }
               ]
             },
@@ -942,7 +950,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s2-t2-b2.webp",
-                  "alt": "الأبجدية الفينيقية القديمة"
+                  "alt": "الأبجدية الفينيقية القديمة",
+                  "credit": "Onceinawhile · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Beirut_%E2%80%93_Ahiram_sarcophagus_inscription_1.jpg"
                 },
                 {
                   "t": "teach",
@@ -1147,12 +1157,16 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s5-t1-b0.webp",
-                  "alt": "زراعة المدرجات في بلاد اليمن"
+                  "alt": "زراعة المدرجات في بلاد اليمن",
+                  "credit": "Rod Waddington from Kergunyah, Australia · CC BY-SA 2.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Haraz_Mountains,_Yemen_(12633745063).jpg"
                 },
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s5-t1-b0-1.webp",
-                  "alt": "الخناجر اليمنية"
+                  "alt": "الخناجر اليمنية",
+                  "credit": "Bernard Gagnon · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Jambiya.jpg"
                 }
               ]
             },
@@ -1170,7 +1184,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s5-t2-b1.webp",
-                  "alt": "معبد برَّان (جزء من عرش الملكة بلقيس)"
+                  "alt": "معبد برَّان (جزء من عرش الملكة بلقيس)",
+                  "credit": "Bernard Gagnon · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Bar%27an_temple_1986-1.jpg"
                 },
                 {
                   "t": "teach",
@@ -1366,7 +1382,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s9-t0-b0.webp",
-                  "alt": "صناعة الخزف"
+                  "alt": "صناعة الخزف",
+                  "credit": "No machine-readable author provided. Asteiner assumed (based on copyright claims). · CC BY 2.5",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Porcelain_Workshop,_Jingdezhen,_Jiangxi,_China.jpg"
                 },
                 {
                   "t": "teach",
@@ -1375,7 +1393,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s9-t0-b1.webp",
-                  "alt": "سور الصين العظيم"
+                  "alt": "سور الصين العظيم",
+                  "credit": "CEphoto, Uwe Aranas · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-01.jpg"
                 },
                 {
                   "t": "teach",
@@ -1559,7 +1579,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u2-s10-t3-b2.webp",
-                  "alt": "تاج محل، جوهرة العمارة الإسلامية في الهند"
+                  "alt": "تاج محل، جوهرة العمارة الإسلامية في الهند",
+                  "credit": "Yann; edited by King of Hearts · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
                 },
                 {
                   "t": "think",
@@ -1769,7 +1791,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s1-t1-b0.webp",
-                  "alt": "الغابات المدارية"
+                  "alt": "الغابات المدارية",
+                  "credit": "Vyacheslav Argenberg · CC BY 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Tropical_rainforest,_Koh_Chang,_Thailand.jpg"
                 },
                 {
                   "t": "reveal",
@@ -1792,7 +1816,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s1-t2-b0.webp",
-                  "alt": "أشجار الخيزران (البامبو)"
+                  "alt": "أشجار الخيزران (البامبو)",
+                  "credit": "Basile Morin · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg"
                 }
               ]
             }
@@ -1811,7 +1837,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s2-t0-b0.webp",
-                  "alt": "طائر أبو منجل"
+                  "alt": "طائر أبو منجل",
+                  "credit": "Giles Laurent · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:030_Black-headed_ibis_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg"
                 },
                 {
                   "t": "teach",
@@ -1820,7 +1848,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s2-t0-b1.webp",
-                  "alt": "أشجار الزان"
+                  "alt": "أشجار الزان",
+                  "credit": "Vitaly Repin · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Beech_forest_Molla,_Sweden_-_2021.jpg"
                 },
                 {
                   "t": "think",
@@ -1842,7 +1872,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s2-t1-b0.webp",
-                  "alt": "أشجار الصنوبر"
+                  "alt": "أشجار الصنوبر",
+                  "credit": "Vyacheslav Argenberg · CC BY 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Ergaki,_Taiga_in_Siberia,_Dark_coniferous_forest,_Sayan_Mountains,_Russia.jpg"
                 },
                 {
                   "t": "chips",
@@ -1935,7 +1967,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s4-t1-b0.webp",
-                  "alt": "الطاووس الهندي"
+                  "alt": "الطاووس الهندي",
+                  "credit": "Jebulon · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Paonroue.JPG"
                 },
                 {
                   "t": "teach",
@@ -1944,7 +1978,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s4-t1-b1.webp",
-                  "alt": "الجاموس البري في آسيا"
+                  "alt": "الجاموس البري في آسيا",
+                  "credit": "Tisha Mukherjee · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Wild_water_buffalo_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_07.jpg"
                 },
                 {
                   "t": "reveal",
@@ -1962,7 +1998,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s4-t1-b4.webp",
-                  "alt": "التندرا"
+                  "alt": "التندرا",
+                  "credit": "Daniel Case · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Mountain_and_tundra_landscape_in_Ivvavik_National_Park,_YT.jpg"
                 }
               ]
             },
@@ -1980,7 +2018,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s4-t2-b1.webp",
-                  "alt": "الغزال"
+                  "alt": "الغزال",
+                  "credit": "Charles J. Sharp · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Maroccan_dorcas_gazelle_(Gazella_dorcas_massaesyla).jpg"
                 },
                 {
                   "t": "teach",
@@ -1989,7 +2029,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s4-t2-b2.webp",
-                  "alt": "الرنة"
+                  "alt": "الرنة",
+                  "credit": "Alexandre Buisse (Nattfodd) · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:20070818-0001-strolling_reindeer.jpg"
                 },
                 {
                   "t": "chips",
@@ -2097,7 +2139,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s6-t1-b0.webp",
-                  "alt": "نهر الدانوب"
+                  "alt": "نهر الدانوب",
+                  "credit": "Uoaei1 · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_Panorama_02.jpg"
                 },
                 {
                   "t": "teach",
@@ -2153,7 +2197,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s7-t1-b2.webp",
-                  "alt": "تلوث البحر المتوسط"
+                  "alt": "تلوث البحر المتوسط",
+                  "credit": "VariousPhotography · CC0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Marine_debris_and_plastic_waste_on_beach.jpg"
                 },
                 {
                   "t": "teach",
@@ -2170,7 +2216,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s7-t1-b5.webp",
-                  "alt": "أشجار المانجروف"
+                  "alt": "أشجار المانجروف",
+                  "credit": "Armusaofficial · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Mangrove_Islet.jpg"
                 },
                 {
                   "t": "reveal",
@@ -2197,7 +2245,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s7-t2-b1.webp",
-                  "alt": "الأعاصير"
+                  "alt": "الأعاصير",
+                  "credit": "NOAA image · Public domain",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Tropical_Cyclone_Batsirai_approaching_Madagascar_NOAA-20_satellite_image_2_February_2022.png"
                 },
                 {
                   "t": "teach",
@@ -2206,7 +2256,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u3-s7-t2-b2.webp",
-                  "alt": "الانهيارات الجليدية"
+                  "alt": "الانهيارات الجليدية",
+                  "credit": "Chagai at English Wikipedia · Public domain",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg"
                 }
               ]
             },
@@ -2404,7 +2456,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s0-t0-b2.webp",
-                  "alt": "المسرح الروماني بالإسكندرية"
+                  "alt": "المسرح الروماني بالإسكندرية",
+                  "credit": "isawnyu · CC BY 2.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Odeon_at_Kom_el_Dikka_(I).jpg"
                 }
               ]
             }
@@ -2427,7 +2481,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s1-t0-b1.webp",
-                  "alt": "معبد البارثينون في أثينا"
+                  "alt": "معبد البارثينون في أثينا",
+                  "credit": "A.Savin · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg"
                 },
                 {
                   "t": "teach",
@@ -2495,7 +2551,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s2-t0-b1.webp",
-                  "alt": "أرسطو"
+                  "alt": "أرسطو",
+                  "credit": "After Lysippos · Public domain",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
                 },
                 {
                   "t": "teach",
@@ -2504,7 +2562,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s2-t0-b2.webp",
-                  "alt": "معبد البارثينون"
+                  "alt": "معبد البارثينون",
+                  "credit": "A.Savin · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_35_Parthenon.jpg"
                 }
               ]
             },
@@ -2522,7 +2582,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s2-t1-b1.webp",
-                  "alt": "الإسكندر الأكبر"
+                  "alt": "الإسكندر الأكبر",
+                  "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:The_Alexander_Mosaic_depicting_the_Battle_of_Issus_between_Alexander_the_Great_%26_Darius_III_of_Persia,_from_the_House_of_the_Faun_in_Pompeii,_Naples_Archaeological_Museum_(15045954695).jpg"
                 }
               ]
             },
@@ -2659,7 +2721,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s4-t0-b1.webp",
-                  "alt": "الكولوسيوم الروماني"
+                  "alt": "الكولوسيوم الروماني",
+                  "credit": "Diliff · CC BY-SA 2.5",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg"
                 },
                 {
                   "t": "teach",
@@ -2693,7 +2757,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s4-t1-b3.webp",
-                  "alt": "مدرجات الكولوسيوم بروما"
+                  "alt": "مدرجات الكولوسيوم بروما",
+                  "credit": "Colin · CC BY-SA 3.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Colosseum_interior_2012.jpg"
                 }
               ]
             },
@@ -2724,7 +2790,9 @@ window.richLessonData = {
                 {
                   "t": "img",
                   "src": "images/social/prep2/u4-s4-t3-b1.webp",
-                  "alt": "دير الأنبا أنطونيوس بمحافظة البحر الأحمر"
+                  "alt": "دير الأنبا أنطونيوس بمحافظة البحر الأحمر",
+                  "credit": "Alena Belova for Exhibo · CC BY-SA 4.0",
+                  "curl": "https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Anthony_-_Monastic_building.jpg"
                 },
                 {
                   "t": "teach",
