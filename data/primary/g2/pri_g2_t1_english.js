@@ -2573,6 +2573,682 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 5,
+      "title": "Unit 5: My Home",
+      "description": "الوحدة الخامسة: بيتي. أثاث البيت وغرفه (table, chair, bed, door, window, lamp, cup, plate, kitchen, bedroom, bathroom, living room)، وحروف الجر للمكان on / under / next to / in، وعبارتا there is / there are، وأفعال البيت بالمضارع البسيط (cook, clean, eat, sleep, watch, read, wash, sit, help)، وصوتا th (mother, father, brother, this, that) و sh (sheep, ship, shop, fish, dish, brush).",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u5.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الخامسة: My Home",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes — ص64",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 5: My Home</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple sentences to describe rooms and furniture<br>• Use \"there is\" and \"there are\" correctly to describe items at home<br>• Answer and ask questions about location<br>• Recognize and repeat phonics sounds for \"sh\" and \"th\" words clearly in context<br><br><b>Listening</b><br>• Recognize household items and their locations<br>• Follow simple questions and answers about home<br>• Recognize prepositions of place in context<br><br><b>Reading</b><br>• Recognize vocabulary for home items and rooms<br>• Match sentences or words to pictures of household items and rooms<br>• Identify information about home arrangements in simple sentences<br><br><b>Writing</b><br>• Label pictures of rooms and objects<br>• Reorder words or sentences describing home items<br>• Write short descriptive sentences about their favorite room or items in their house"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "table",
+                    "chair",
+                    "bed",
+                    "door",
+                    "window",
+                    "lamp",
+                    "cup",
+                    "plate"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "ما الأشياء الموجودة في غرفتك؟ جرّب أن تقول بالإنجليزية: «There is a bed in my room.»"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏠 Lesson 1: Inside My Home",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary — ص65",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u5/01-vocabulary-home.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Inside My Home</b><br>• <b>table</b> = طاولة<br>• <b>chair</b> = كرسي<br>• <b>bed</b> = سرير<br>• <b>door</b> = باب<br>• <b>window</b> = نافذة<br>• <b>lamp</b> = مصباح<br>• <b>cup</b> = كوب<br>• <b>plate</b> = طبق<br><br><b>Look around your classroom and talk with your friend</b><br>Where is the window?<br>The ball is under the table.<br>I see a pencil on the table."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "table",
+                    "chair",
+                    "bed",
+                    "door",
+                    "window",
+                    "lamp",
+                    "cup",
+                    "plate"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) Language in Use — Prepositions of Place — ص66",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Prepositions of Place</b><br>Where is it?<br>The lamp is <b>on</b> the table.<br>The ball is <b>under</b> the table.<br>The cup is <b>next to</b> the plate.<br>The bed is <b>in</b> the bedroom."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the lamp? (The lamp ... the table.)",
+                  "a": "The lamp is on the table. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the ball?",
+                  "a": "The ball is under the table. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the cup?",
+                  "a": "The cup is next to the plate. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the bed?",
+                  "a": "The bed is in the bedroom. ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص66-67",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Look and write a sentence — المثال (غرفة الطعام)",
+                  "a": "The table is in the dining room. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Look and write a sentence:</b> Describe the pictures using prepositions — غرفة النوم، الحمام، غرفة المعيشة. اكتب: <b>The … is in the …</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer (a, b, or c) — الكرسي الأسود بجانب الطاولة البيضاء",
+                  "a": "c) The chair is next to the table. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer (a, b, or c) — السرير",
+                  "a": "b) The bed is in the bedroom. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete (next to / on / under) — 1. There is a ball ____ the table. (الكرة تحت الطاولة)",
+                  "a": "under ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 2. I see a bird ____ the tree. (العصفور على الشجرة)",
+                  "a": "on ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 3. The cat is ____ the house. (القطة بجانب البيت)",
+                  "a": "next to ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص68",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u5/02-dialog-where-is-the-lamp.mp3",
+                  "label": "🎧 Where is the lamp?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and choose — طاولة وكرسيان",
+                  "a": "a) There is a table and two chairs. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and choose — غرفة الطعام",
+                  "a": "b) I eat in the dining room. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listening and Speaking:</b> Take turns describing objects in a room.<br><b>Student A:</b> Where is the lamp?<br><b>Student B:</b> It is on the table.<br><b>Switch roles and repeat.</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and answer — Where is the bed? (المثال)",
+                  "a": "It is in the bedroom. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and answer — Where is the table? (صورة المطبخ)",
+                  "a": "It is in the kitchen. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and answer — Where is the chair? (صورة غرفة المعيشة)",
+                  "a": "It is in the living room. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and answer — Where are the flowers? (صورة الحديقة)",
+                  "a": "They are in the garden. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Lesson 2: What's in My Home?",
+          "steps": [
+            {
+              "title": "1) Reading and Writing — ص69",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>What's in the room? Label it!</b><br>Word box: table – chair – bed – window – lamp – desk<br>سمِّ ست قطع في صورة الغرفة: النافذة (window)، المصباح (lamp)، السرير (bed)، المكتب (desk)، الكرسي (chair)، الطاولة المستديرة (table)."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "table",
+                    "chair",
+                    "bed",
+                    "window",
+                    "lamp",
+                    "desk"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: in / is / the / bed / bedroom. / The",
+                  "a": "The bed is in the bedroom. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: are / garden. / There / flowers / in / the",
+                  "a": "There are flowers in the garden. ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص70",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters to make a word (الحمام): o/b/h/a/t/m/r/o",
+                  "a": "bathroom ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters to make a word (المطبخ): h/e/k/c/n/i/t",
+                  "a": "kitchen ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> table – chair – bed – living room – window – lamp – cup – plate – kitchen – bathroom – bedroom – door."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "kitchen",
+                    "bathroom",
+                    "bedroom",
+                    "living room"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🛋️ Lesson 3: My Favorite Room",
+          "steps": [
+            {
+              "title": "1) Write about your home — ص71",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Write two sentences about your home</b><br>Words: lamp – desk – chair – bed – table – window – in – on – next to – bedroom<br>Example: <i>There is a table in my room. The lamp is on the table.</i>"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> table – chair – bed – door – window – lamp – cup – plate – desk."
+                }
+              ]
+            },
+            {
+              "title": "2) Write and draw — ص72",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Write 1 sentence about your favorite room. Then, draw it.</b><br>استخدم الكلمات: lamp, desk, chair, bed, table, window, in, on, next to, bedroom."
+                }
+              ]
+            },
+            {
+              "title": "3) Phonics Focus: \"th\" sound — ص72-73",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u5/03-phonics-th.mp3",
+                  "label": "🎧 Repeat after your teacher"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: \"th\" sound</b><br>• <b>mother</b> = أم<br>• <b>father</b> = أب<br>• <b>brother</b> = أخ<br>• <b>this</b> = هذا (قريب)<br>• <b>that</b> = ذاك (بعيد)"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "mother",
+                    "father",
+                    "brother",
+                    "this",
+                    "that"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Connect the word to the picture — الرجل مع ابنه",
+                  "a": "father ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Connect the word to the picture — الأم تحمل الطفل",
+                  "a": "mother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Connect the word to the picture — الولد الكبير مع أخيه الصغير",
+                  "a": "brother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Connect the word to the picture — الولد يشير إلى شيء قريب منه",
+                  "a": "this ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Connect the word to the picture — الولد يشير إلى شيء بعيد",
+                  "a": "that ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen then circle the correct word 1: cat / mother",
+                  "a": "mother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen then circle the correct word 2: father / fig",
+                  "a": "father ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen then circle the correct word 3: brother / board",
+                  "a": "brother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen then circle the correct word 4: chair / this",
+                  "a": "this ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen then circle the correct word 5: that / hat",
+                  "a": "that ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen then circle the correct word 6: the / man",
+                  "a": "the ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw and label 3 things you use every day at home</b> (e.g., window, cup, table)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🍳 Lesson 4: Actions At Home",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary — ص74",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u5/04-vocabulary-actions.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Actions At Home</b><br>• <b>cook</b> = أطبخ<br>• <b>clean</b> = أنظّف<br>• <b>eat</b> = آكل<br>• <b>sleep</b> = أنام<br>• <b>watch</b> = أشاهد<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>sit</b> = أجلس<br>• <b>help</b> = أساعد<br><br><b>Pair up and ask each other questions</b><br>What do you do at home?<br>I clean my room.<br>I help my mother cook."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cook",
+                    "clean",
+                    "eat",
+                    "sleep",
+                    "watch",
+                    "read",
+                    "wash",
+                    "sit",
+                    "help"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) Language in Use — Action Words — ص75",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Action Words in the Present Time</b><br>\"My family <b>cooks</b> dinner.\"<br>\"I <b>read</b> a book at night.\"<br>\"I help my family <b>wash</b> the dishes.\"<br><br><b>Who + Action verbs:</b><br>\"Who <b>washes</b> the dishes?\"<br>\"Who <b>helps</b> you at home?\"<br>\"Who <b>reads</b> in the living room?\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the correct sentence under the picture — طفل يغسل الأطباق",
+                  "a": "I help my family wash dishes. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the correct sentence under the picture — بنت تقرأ كتابًا",
+                  "a": "I read a book at night. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the correct sentence under the picture — العائلة تطبخ",
+                  "a": "My mother cooks dinner. ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Listening and Speaking — ص75-76",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u5/05-dialog-who-helps.mp3",
+                  "label": "🎧 Listen and describe / Practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and describe</b><br>My mother <b>cooks</b>.<br>I <b>help</b> my father <b>clean</b> the car.<br><br><b>Listen and complete</b><br>My name is Laila. I sit with my family in the living room. My mom and dad ____ TV and I ____ a book. At 9 o'clock, we ____.<br><br><b>Practice</b><br>Student A: Who helps at home?<br>Student B: My brother washes the dishes.<br><b>Switch roles and repeat.</b>"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص76",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Use the words to complete — 1. My ____ cooks dinner.",
+                  "a": "family ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Use the words to complete — 2. I ____ my father clean.",
+                  "a": "help ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Use the words to complete — 3. My sister ____ TV.",
+                  "a": "watches ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Use the words to complete — 4. I ____ my room.",
+                  "a": "clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the blanks — 1. I ____ my clothes.",
+                  "a": "wash ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the blanks — 2. I ____ my mom in the kitchen.",
+                  "a": "help ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the blanks — 3. I ____ a book.",
+                  "a": "read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the blanks — 4. I ____ my room.",
+                  "a": "clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the blanks — 5. I ____ TV with my family.",
+                  "a": "watch ✓"
+                }
+              ]
+            },
+            {
+              "title": "5) تدريبات الكتاب ص77-78",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Who helps your family cook?",
+                  "a": "b) I help my mom cook. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Who washes the dishes?",
+                  "a": "b) My brother washes the dishes. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Who eats snacks in the kitchen?",
+                  "a": "b) My family eats snacks in the kitchen. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: o_k_c_o",
+                  "a": "cook ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: h_p_l_e",
+                  "a": "help ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: h_t_a_w_c",
+                  "a": "watch ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write 1 sentence about what you and your family do at home</b><br>Words: clean – read – eat – wash – sleep – cook – sit – watch<br>Examples: I eat lunch at the table. / My sister reads books. / I help my mother clean the house."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> cook – clean – eat – sleep – watch – read – wash – sit – help."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write 1 sentence about your favorite room. Then, draw it.</b>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Phonics Focus: Digraph \"sh\" sound",
+          "steps": [
+            {
+              "title": "1) Listen and repeat — ص79",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u5/06-phonics-sh.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Digraph \"sh\" sound</b><br>• <b>sheep</b> = خروف<br>• <b>ship</b> = سفينة<br>• <b>shop</b> = متجر<br>• <b>fish</b> = سمكة<br>• <b>dish</b> = طبق<br>• <b>brush</b> = فرشاة"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "sheep",
+                    "ship",
+                    "shop",
+                    "fish",
+                    "dish",
+                    "brush"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — الخروف",
+                  "a": "sheep ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — السمكة",
+                  "a": "fish ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — السفينة",
+                  "a": "ship ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — الطبق الأزرق",
+                  "a": "dish ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — المتجر",
+                  "a": "shop ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — فرشاة الأسنان",
+                  "a": "brush ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص80",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letter: _hip",
+                  "a": "ship ✓ (s)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letter: _hop",
+                  "a": "shop ✓ (s)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letter: fi_h",
+                  "a": "fish ✓ (s)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letter: s_eep",
+                  "a": "sheep ✓ (h)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letter: bru_h",
+                  "a": "brush ✓ (s)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: p i h s",
+                  "a": "ship ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: o s p h",
+                  "a": "shop ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: h s f i",
+                  "a": "fish ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: h i d s",
+                  "a": "dish ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> ship – shop – fish."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw and write about one activity you and your family do at home.</b>"
+                }
+              ]
+            },
+            {
+              "title": "3) Self-Assessment — قيّم نفسك ص81",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can say the names of things in my house in English.<br>• I can draw a room and label things in it.<br>• I can say sentences like \"There is a lamp.\" and \"There are two chairs.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "أين الكرة؟ (تحت الطاولة)",
+                  "a": "The ball is under the table. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تقول إن السرير في غرفة النوم؟",
+                  "a": "The bed is in the bedroom. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "اذكر كلمتين فيهما صوت sh.",
+                  "a": "sheep, ship, shop, fish, dish, brush ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "اذكر كلمتين فيهما صوت th.",
+                  "a": "mother, father, brother, this, that ✓"
+                },
+                {
+                  "t": "think",
+                  "html": "صِف غرفتك بجملتين مثل: «There is a lamp on the table. The bed is in the bedroom.»"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

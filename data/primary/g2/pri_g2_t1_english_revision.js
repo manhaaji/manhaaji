@@ -22,7 +22,8 @@ window.revisionData = {
     "1": "Unit 1: Let's Get Started!",
     "2": "Unit 2: Colors, Shapes, and Numbers",
     "3": "Unit 3: Classroom Actions & Routines",
-    "4": "Unit 4: Everyday Life"
+    "4": "Unit 4: Everyday Life",
+    "5": "Unit 5: My Home"
   },
   "chapters": [
     null,
@@ -2223,6 +2224,593 @@ window.revisionData = {
             "هـ": "٢"
           },
           "exp": "thin=نحيف، thumb=إبهام، thunder=رعد، teeth=أسنان، math=رياضيات."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which word means «طاولة»?",
+          "options": [
+            "table",
+            "chair",
+            "bed"
+          ],
+          "a_ar": "table",
+          "exp": "table = طاولة."
+        },
+        {
+          "q_ar": "Which word means «نافذة»?",
+          "options": [
+            "window",
+            "door",
+            "lamp"
+          ],
+          "a_ar": "window",
+          "exp": "window = نافذة."
+        },
+        {
+          "q_ar": "Which word means «مصباح»?",
+          "options": [
+            "lamp",
+            "cup",
+            "plate"
+          ],
+          "a_ar": "lamp",
+          "exp": "lamp = مصباح."
+        },
+        {
+          "q_ar": "Which word means «كوب»?",
+          "options": [
+            "cup",
+            "plate",
+            "door"
+          ],
+          "a_ar": "cup",
+          "exp": "cup = كوب."
+        },
+        {
+          "q_ar": "The lamp is ____ the table.",
+          "options": [
+            "on",
+            "under",
+            "in"
+          ],
+          "a_ar": "on",
+          "exp": "on = على."
+        },
+        {
+          "q_ar": "The ball is ____ the table.",
+          "options": [
+            "under",
+            "on",
+            "in"
+          ],
+          "a_ar": "under",
+          "exp": "under = تحت."
+        },
+        {
+          "q_ar": "The cup is ____ the plate.",
+          "options": [
+            "next to",
+            "in",
+            "under"
+          ],
+          "a_ar": "next to",
+          "exp": "next to = بجانب."
+        },
+        {
+          "q_ar": "The bed is ____ the bedroom.",
+          "options": [
+            "in",
+            "on",
+            "under"
+          ],
+          "a_ar": "in",
+          "exp": "in = في."
+        },
+        {
+          "q_ar": "Where is the bed?",
+          "options": [
+            "It is in the bedroom.",
+            "It is in the kitchen.",
+            "It is on the lamp."
+          ],
+          "a_ar": "It is in the bedroom.",
+          "exp": "السرير في غرفة النوم."
+        },
+        {
+          "q_ar": "____ are flowers in the garden.",
+          "options": [
+            "There",
+            "This",
+            "That"
+          ],
+          "a_ar": "There",
+          "exp": "There are + جمع."
+        },
+        {
+          "q_ar": "There ____ a lamp on the table.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "a_ar": "is",
+          "exp": "مع المفرد نستخدم There is."
+        },
+        {
+          "q_ar": "Where do we eat? (غرفة الطعام)",
+          "options": [
+            "dining room",
+            "bathroom",
+            "bedroom"
+          ],
+          "a_ar": "dining room",
+          "exp": "dining room = غرفة الطعام."
+        },
+        {
+          "q_ar": "Which room is for cooking?",
+          "options": [
+            "kitchen",
+            "bedroom",
+            "bathroom"
+          ],
+          "a_ar": "kitchen",
+          "exp": "kitchen = مطبخ."
+        },
+        {
+          "q_ar": "Which word has the «th» sound?",
+          "options": [
+            "mother",
+            "ship",
+            "shop"
+          ],
+          "a_ar": "mother",
+          "exp": "mother فيها th."
+        },
+        {
+          "q_ar": "Which word has the «sh» sound?",
+          "options": [
+            "fish",
+            "this",
+            "that"
+          ],
+          "a_ar": "fish",
+          "exp": "fish فيها sh."
+        },
+        {
+          "q_ar": "Choose the right word: ____ is my father. (قريب)",
+          "options": [
+            "This",
+            "That's far",
+            "Shop"
+          ],
+          "a_ar": "This",
+          "exp": "This للقريب."
+        },
+        {
+          "q_ar": "My family ____ dinner.",
+          "options": [
+            "cooks",
+            "cook",
+            "cooking"
+          ],
+          "a_ar": "cooks",
+          "exp": "My family cooks dinner."
+        },
+        {
+          "q_ar": "My sister ____ TV.",
+          "options": [
+            "watches",
+            "watch",
+            "watching"
+          ],
+          "a_ar": "watches",
+          "exp": "My sister watches TV."
+        },
+        {
+          "q_ar": "I ____ my room.",
+          "options": [
+            "clean",
+            "cleans",
+            "cleaning"
+          ],
+          "a_ar": "clean",
+          "exp": "I clean my room."
+        },
+        {
+          "q_ar": "Who washes the dishes?",
+          "options": [
+            "My brother washes the dishes.",
+            "My brother sleeps early.",
+            "I clean the room."
+          ],
+          "a_ar": "My brother washes the dishes.",
+          "exp": "الإجابة تذكر الفاعل والفعل."
+        },
+        {
+          "q_ar": "Who helps your family cook?",
+          "options": [
+            "I help my mom cook.",
+            "I watch TV.",
+            "I clean the room."
+          ],
+          "a_ar": "I help my mom cook.",
+          "exp": "help = أساعد."
+        },
+        {
+          "q_ar": "Which word means «أنظّف»?",
+          "options": [
+            "clean",
+            "cook",
+            "sit"
+          ],
+          "a_ar": "clean",
+          "exp": "clean = أنظّف."
+        },
+        {
+          "q_ar": "Which word means «أقرأ»?",
+          "options": [
+            "read",
+            "eat",
+            "wash"
+          ],
+          "a_ar": "read",
+          "exp": "read = أقرأ."
+        },
+        {
+          "q_ar": "I ____ a book at night.",
+          "options": [
+            "read",
+            "bed",
+            "door"
+          ],
+          "a_ar": "read",
+          "exp": "I read a book at night."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "«chair» means «كرسي».",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "chair = كرسي."
+        },
+        {
+          "q_ar": "«The ball is under the table.» means الكرة فوق الطاولة.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "under = تحت."
+        },
+        {
+          "q_ar": "«next to» means «بجانب».",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "next to = بجانب."
+        },
+        {
+          "q_ar": "We say «There is a lamp.»",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "مع المفرد: There is."
+        },
+        {
+          "q_ar": "We say «There is two chairs.»",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "الصحيح: There are two chairs."
+        },
+        {
+          "q_ar": "«kitchen» is a room in the house.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "kitchen = مطبخ."
+        },
+        {
+          "q_ar": "«mother» has the «th» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "mother فيها th."
+        },
+        {
+          "q_ar": "«ship» has the «sh» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "ship تبدأ بـ sh."
+        },
+        {
+          "q_ar": "«fish» ends with the «sh» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "fish تنتهي بـ sh."
+        },
+        {
+          "q_ar": "We say «My sister watch TV.»",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "الصحيح: My sister watches TV."
+        },
+        {
+          "q_ar": "«I help my mother cook.» is a correct sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة صحيحة."
+        },
+        {
+          "q_ar": "«sit» means «أنام».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "sit = أجلس، sleep = أنام."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: There is a ball ____ the table. (تحت)",
+          "a_ar": "under",
+          "exp": "There is a ball under the table."
+        },
+        {
+          "q_ar": "أكمل: I see a bird ____ the tree. (على)",
+          "a_ar": "on",
+          "exp": "I see a bird on the tree."
+        },
+        {
+          "q_ar": "أكمل: The cat is ____ the house. (بجانب)",
+          "a_ar": "next to",
+          "exp": "The cat is next to the house."
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: o b h a t m r o",
+          "a_ar": "bathroom",
+          "exp": "bathroom"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: h e k c n i t",
+          "a_ar": "kitchen",
+          "exp": "kitchen"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: p i h s",
+          "a_ar": "ship",
+          "exp": "ship"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: h s f i",
+          "a_ar": "fish",
+          "exp": "fish"
+        },
+        {
+          "q_ar": "أكمل: bru_h",
+          "a_ar": "s",
+          "exp": "brush"
+        },
+        {
+          "q_ar": "أكمل: My ____ cooks dinner. (عائلتي)",
+          "a_ar": "family",
+          "exp": "My family cooks dinner."
+        },
+        {
+          "q_ar": "رتّب: bedroom. / The / in / is / bed / the",
+          "a_ar": "The bed is in the bedroom.",
+          "exp": "The bed is in the bedroom."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "table"
+            },
+            {
+              "id": "ب",
+              "text": "window"
+            },
+            {
+              "id": "ج",
+              "text": "lamp"
+            },
+            {
+              "id": "د",
+              "text": "door"
+            },
+            {
+              "id": "ه",
+              "text": "plate"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "باب"
+            },
+            {
+              "id": "٢",
+              "text": "طبق"
+            },
+            {
+              "id": "٣",
+              "text": "طاولة"
+            },
+            {
+              "id": "٤",
+              "text": "مصباح"
+            },
+            {
+              "id": "٥",
+              "text": "نافذة"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "٤",
+            "د": "١",
+            "هـ": "٢"
+          },
+          "exp": "table=طاولة، window=نافذة، lamp=مصباح، door=باب، plate=طبق."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الفعل بمعناه:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "cook"
+            },
+            {
+              "id": "ب",
+              "text": "clean"
+            },
+            {
+              "id": "ج",
+              "text": "sleep"
+            },
+            {
+              "id": "د",
+              "text": "watch"
+            },
+            {
+              "id": "ه",
+              "text": "help"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "أنام"
+            },
+            {
+              "id": "٢",
+              "text": "أساعد"
+            },
+            {
+              "id": "٣",
+              "text": "أطبخ"
+            },
+            {
+              "id": "٤",
+              "text": "أشاهد"
+            },
+            {
+              "id": "٥",
+              "text": "أنظّف"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "١",
+            "د": "٤",
+            "هـ": "٢"
+          },
+          "exp": "cook=أطبخ، clean=أنظّف، sleep=أنام، watch=أشاهد، help=أساعد."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل حرف الجر بمعناه:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "on"
+            },
+            {
+              "id": "ب",
+              "text": "under"
+            },
+            {
+              "id": "ج",
+              "text": "next to"
+            },
+            {
+              "id": "د",
+              "text": "in"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "تحت"
+            },
+            {
+              "id": "٢",
+              "text": "في"
+            },
+            {
+              "id": "٣",
+              "text": "بجانب"
+            },
+            {
+              "id": "٤",
+              "text": "على"
+            }
+          ],
+          "answer": {
+            "أ": "٤",
+            "ب": "١",
+            "ج": "٣",
+            "د": "٢"
+          },
+          "exp": "on=على، under=تحت، next to=بجانب، in=في."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "sheep"
+            },
+            {
+              "id": "ب",
+              "text": "ship"
+            },
+            {
+              "id": "ج",
+              "text": "shop"
+            },
+            {
+              "id": "د",
+              "text": "fish"
+            },
+            {
+              "id": "ه",
+              "text": "brush"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "سمكة"
+            },
+            {
+              "id": "٢",
+              "text": "فرشاة"
+            },
+            {
+              "id": "٣",
+              "text": "خروف"
+            },
+            {
+              "id": "٤",
+              "text": "متجر"
+            },
+            {
+              "id": "٥",
+              "text": "سفينة"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "٤",
+            "د": "١",
+            "هـ": "٢"
+          },
+          "exp": "sheep=خروف، ship=سفينة، shop=متجر، fish=سمكة، brush=فرشاة."
         }
       ]
     }
