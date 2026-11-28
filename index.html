@@ -593,7 +593,9 @@
             'primary/g1/pri_g1_t1_math': { unitsCount: 9 },
             'primary/g1/pri_g1_t1_ar': { unitsCount: 4 },
             'primary/g2/pri_g2_t1_ar': { unitsCount: 3 },
+            'primary/g3/pri_g3_t1_ar': { unitsCount: 1 },
             'primary/g2/pri_g2_t1_arabic': { unitsCount: 4 },
+            'primary/g3/pri_g3_t1_arabic': { unitsCount: 1 },
             'primary/g2/pri_g2_t2_arabic': { unitsCount: 4 },
             'primary/g2/pri_g2_t1_english': { unitsCount: 5 },
             'primary/g2/pri_g2_t2_english': { unitsCount: 5 }
@@ -738,13 +740,15 @@ const gradeNumbers = { 'الصف الأول': 1, 'الصف الثاني': 2, 'ا
             'arabic_g1_t1': true, 'arabic_g1_t2': true,
             'primary/g1/pri_g1_t1_math': true,
             'primary/g2/pri_g2_t1_arabic': true,
+            'primary/g3/pri_g3_t1_arabic': true,
             'primary/g2/pri_g2_t2_arabic': true, 'primary/g2/pri_g2_t2_english': true
         };
 
         /* المواد التي لها شرح تفاعلي غني (lesson-rich) */
         const richFiles = {
             'arabic_g1_t1': 'primary/g1/pri_g1_t1_ar',
-            'primary/g2/pri_g2_t1_arabic': 'primary/g2/pri_g2_t1_ar'
+            'primary/g2/pri_g2_t1_arabic': 'primary/g2/pri_g2_t1_ar',
+            'primary/g3/pri_g3_t1_arabic': 'primary/g3/pri_g3_t1_ar'
         };
         const richCodes = new Set(Object.values(richFiles));
 
