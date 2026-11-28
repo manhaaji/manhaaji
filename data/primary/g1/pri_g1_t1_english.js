@@ -930,6 +930,594 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "Unit 3: I Love My Family",
+      "description": "الوحدة الثالثة: أفراد الأسرة (father, mother, parents, grandfather, grandmother, brother, sister)، والأرقام من 1 إلى 5 والعدّ بها، وحروف Nn و Pp و Hh و Dd وكلماتها، ثم Review 1 لمراجعة الوحدات الثلاث.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/english/u3.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الثالثة: I Love My Family",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 3: I Love My Family</b><br>في نهاية الوحدة يستطيع التلميذ أن:<br>• Introduce family members using complete sentences.<br>• Identify the formation, sound, and words that begin with the letters Nn, Pp, Hh, and Dd.<br>• Recognize numbers 1 to 5 and match them with their correct values.<br>• Ask and answer number-related questions about people and objects.<br>• Trace letters Nn, Pp, Hh, and Dd in their uppercase and lowercase forms."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "father",
+                    "mother",
+                    "brother",
+                    "sister",
+                    "grandfather",
+                    "grandmother",
+                    "one",
+                    "two",
+                    "three",
+                    "four",
+                    "five"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "كم فردًا في أسرتك؟ عُدّهم بالإنجليزية: One, two, three …"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🗣️ Lesson 1: Who's in My Family?",
+          "steps": [
+            {
+              "title": "1) الحوار: Who's in My Family?",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u3/01-dialog-family.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "👨‍👩‍👧",
+                  "text": "Maya: Hi, Sara!\nSara: Hi, Maya!\nMaya: Who is this? (Maya points to a picture)\nSara: This is my father. And this is my mother. They are my parents.\nMaya: Oh, nice! Do you have any brothers?\nSara: Yes! I have 1 brother.\nMaya: Cool! I have 2 sisters.\nSara: Can you show me their pictures?\nMaya: Sure, I will show you pictures of my whole family.",
+                  "note": "اقرأ الحوار مع زميلك، ثم مثّلا الدورين (Listen, repeat, then act out)."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>عبارات التعريف بالأسرة</b><br>• <b>Who's this?</b> = مَن هذا؟<br>• <b>This is my father.</b> = هذا أبي.<br>• <b>They are my parents.</b> = هذان والداي.<br>• <b>I have 1 brother.</b> = عندي أخ واحد.<br>• <b>I have 2 sisters.</b> = عندي أختان."
+                }
+              ]
+            },
+            {
+              "title": "2) المفردات Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u3/02-vocabulary-family.mp3",
+                  "label": "🎧 Listen, point, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Family</b><br>• <b>father</b> = أب<br>• <b>mother</b> = أم<br>• <b>parents</b> = الوالدان<br>• <b>grandfather</b> = جَد<br>• <b>grandmother</b> = جَدّة<br>• <b>brother</b> = أخ<br>• <b>sister</b> = أخت<br><br><b>Who's this? — This is my father.</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "father",
+                    "mother",
+                    "parents",
+                    "grandfather",
+                    "grandmother",
+                    "brother",
+                    "sister"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and write ✔ — grandfather: أي صورة؟",
+                  "a": "صورة الجَد (الرجل المسنّ) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and write ✔ — parents: أي صورة؟",
+                  "a": "صورة الرجل والمرأة مع الطفل ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and write ✔ — mother: أي صورة؟",
+                  "a": "صورة الأم تحمل طفلها ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and write ✔ — brother: أي صورة؟",
+                  "a": "صورة الولد ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the correct word — صور البنتين:",
+                  "a": "sister ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the correct word — الرجل يحمل طفلًا:",
+                  "a": "father ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the correct word — السيدة المسنّة:",
+                  "a": "grandmother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — الولد:",
+                  "a": "brother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — الرجل يحمل طفلًا:",
+                  "a": "father ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — الأم تحمل طفلها:",
+                  "a": "mother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — البنتان:",
+                  "a": "sister ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — السيدة المسنّة:",
+                  "a": "grandmother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — الرجل المسنّ:",
+                  "a": "grandfather ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, listen, then choose — السيدة المسنّة:",
+                  "a": "This is my grandmother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, listen, then choose — الرجل يحمل طفلًا:",
+                  "a": "This is my father ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, listen, then choose — الولدان:",
+                  "a": "I have 2 brothers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, listen, then choose — البنتان:",
+                  "a": "I have 2 sisters ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 2: Phonics (Nn – Pp)",
+          "steps": [
+            {
+              "title": "1) صوت الحرف Nn وكلماته",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u3/03-phonics-nn-pp.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Nn</b> — صوت /n/<br>• <b>nurse</b> = ممرضة<br>• <b>nail</b> = مسمار<br>• <b>nose</b> = أنف<br>• <b>neck</b> = رقبة<br>• <b>net</b> = شبكة<br><br><b>Letter Pp</b> — صوت /p/<br>• <b>panda</b> = باندا<br>• <b>pencil</b> = قلم رصاص<br>• <b>parrot</b> = ببغاء<br>• <b>pizza</b> = بيتزا<br>• <b>potato</b> = بطاطس"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "nurse",
+                    "nail",
+                    "nose",
+                    "neck",
+                    "net",
+                    "panda",
+                    "pencil",
+                    "parrot",
+                    "pizza",
+                    "potato"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Nn):",
+                  "a": "nurse ✓ – nose ✓ – nail ✓ – net ✓ (ولا نحيط: المسمار اللولبي – النملة – الشجرة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Pp):",
+                  "a": "pencil ✓ – panda ✓ – potato ✓ (ولا نحيط: الشمس – الأنف – العنكبوت)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at each picture, name it, then trace — الشبكة، البيتزا، القلم، الأنف، المسمار، البطاطس:",
+                  "a": "net (n) – pizza (p) – pencil (p) – nose (n) – nail (n) – potato (p) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الشجرة:",
+                  "a": "Tt ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الأنف:",
+                  "a": "Nn ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الممرضة:",
+                  "a": "Nn ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الطاولة:",
+                  "a": "Tt ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الباندا:",
+                  "a": "Pp ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الشبكة:",
+                  "a": "Nn ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "تدريبات الكتاب: <b>Trace letter (Nn)</b> و<b>Trace letter (Pp)</b> — تتبّع الحرفين في كتابك."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔢 Lesson 3: Numbers from 1 to 5",
+          "steps": [
+            {
+              "title": "1) الحوار: Numbers and Values",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u3/04-dialog-numbers.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🔢",
+                  "text": "Omar: How many books do you have?\nAly: Let's see... 1, 2, 3. There are 3 books.\n(Omar points to a picture on the wall with some flowers)\nOmar: Can you count the flowers?\nAly: Okay! 1, 2, 3, 4. There are 4 flowers!\nOmar: What else can you see?\nAly: There is 1 sun.\nOmar: Aly, look! I have 5 apples. Do you want one?\nAly: Yes, please! I have 1 apple now. Thank you!",
+                  "note": "حوار بين عمر وعلي؛ مثّلاه مع زميلك ثم عُدّا الأشياء في الفصل."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Numbers 1-5</b><br>1 = one — 2 = two — 3 = three — 4 = four — 5 = five<br><br>• <b>How many books are there? — There are 4 books.</b><br>• <b>How many butterflies are there? — There is 1 butterfly.</b><br>• <b>I have 1 brother. I have 2 sisters. I see 5 birds.</b>"
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Count, circle the correct number — زهرة واحدة:",
+                  "a": "1 ✓ (ثم نوصلها بصورة الإصبع الواحد)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count, circle the correct number — ثلاث زهرات:",
+                  "a": "3 ✓ (ثم نوصلها بصورة الأصابع الثلاثة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count, circle the correct number — زهرتان:",
+                  "a": "2 ✓ (ثم نوصلها بصورة الإصبعين)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count, circle the correct number — أربع زهرات:",
+                  "a": "4 ✓ (ثم نوصلها بصورة الأصابع الأربعة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count, circle the correct number — خمس زهرات:",
+                  "a": "5 ✓ (ثم نوصلها بصورة الأصابع الخمسة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the objects and match them with the correct number — الأوراق:",
+                  "a": "4 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the objects and match them with the correct number — الشمس:",
+                  "a": "1 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the objects and match them with the correct number — الزهرتان:",
+                  "a": "2 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the objects and match them with the correct number — الأناناس:",
+                  "a": "3 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the objects and match them with the correct number — التفاح:",
+                  "a": "أكثر من 5 (6 تفاحات) فلا يطابق أي رقم من 1 إلى 5"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at each picture, count, then circle — pencils:",
+                  "a": "There are ( 2 ) pencils ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at each picture, count, then circle — bags:",
+                  "a": "There are ( 4 ) bags ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at each picture, count, then circle — stars:",
+                  "a": "There are ( 5 ) stars ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "تدريبات الكتاب: <b>Trace the numbers (1 – 5)</b> — تتبّع الأرقام من 1 إلى 5 في كتابك."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 4: Phonics (Hh – Dd)",
+          "steps": [
+            {
+              "title": "1) صوت الحرف Hh وكلماته",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u3/05-phonics-hh-dd.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Hh</b> — صوت /h/<br>• <b>hat</b> = قبعة<br>• <b>hair</b> = شَعر<br>• <b>hands</b> = يدان<br>• <b>horse</b> = حصان<br>• <b>house</b> = بيت<br><br><b>Letter Dd</b> — صوت /d/<br>• <b>door</b> = باب<br>• <b>doll</b> = دُمية<br>• <b>dog</b> = كلب<br>• <b>duck</b> = بطة<br>• <b>drum</b> = طَبل"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "hat",
+                    "hair",
+                    "hands",
+                    "horse",
+                    "house",
+                    "door",
+                    "doll",
+                    "dog",
+                    "duck",
+                    "drum"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — البيت:",
+                  "a": "Hh ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الحصان:",
+                  "a": "Hh ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, then circle the beginning letter — الشَعر:",
+                  "a": "Hh ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then circle the pictures that start with letter (Dd):",
+                  "a": "doll ✓ – dog ✓ – door ✓ – duck ✓ – drum ✓ (ولا نحيط: العشب – الكرة – الفراشة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "تدريبات الكتاب: <b>Trace letter (Hh)</b> و<b>Trace letter (Dd)</b> — تتبّع الحرفين في كتابك."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Review 1: مراجعة الوحدات 1-3",
+          "steps": [
+            {
+              "title": "تدريبات Review 1",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — صورة الكتاب:",
+                  "a": "book ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — الولدان يلعبان الكرة:",
+                  "a": "play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — الولد يرفع يده:",
+                  "a": "hello ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — البنتان تتصافحان:",
+                  "a": "shake hands ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — صورة المكتب:",
+                  "a": "desk ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the correct word — صورة القلم:",
+                  "a": "pencil ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put ✔ or ✘ — The grass is green. (صورة العشب):",
+                  "a": "✔ صح"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put ✔ or ✘ — The sky is yellow. (صورة الشمس):",
+                  "a": "✘ خطأ: السماء زرقاء والشمس صفراء"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put ✔ or ✘ — The sun is blue. (صورة السحاب):",
+                  "a": "✘ خطأ: الشمس صفراء"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put ✔ or ✘ — The flower is red. (صورة الزهرة الحمراء):",
+                  "a": "✔ صح"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and match — البطيخة:",
+                  "a": "1 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and match — الأناناس:",
+                  "a": "3 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and match — الكرز:",
+                  "a": "2 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the shape — الباب:",
+                  "a": "rectangle (مستطيل) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the shape — قطعة البيتزا:",
+                  "a": "triangle (مثلث) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the shape — الساعة:",
+                  "a": "circle (دائرة) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture with the shape — البسكويتة:",
+                  "a": "square (مربع) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, name it, then circle the beginning letter — النجمة:",
+                  "a": "s ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, name it, then circle the beginning letter — البطة:",
+                  "a": "d ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, name it, then circle the beginning letter — الممرضة:",
+                  "a": "n ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, name it, then circle the beginning letter — الحشرة (ladybug):",
+                  "a": "i ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that start with the given letter — Tt:",
+                  "a": "tiger ✓ – tomato ✓ (ولا نحيط: البطة – الأنف)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that start with the given letter — Pp:",
+                  "a": "pizza ✓ – panda ✓ (ولا نحيط: العنكبوت – الحِبر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that start with the given letter — Hh:",
+                  "a": "house ✓ – hat ✓ (ولا نحيط: الدبدوب – المسمار)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that start with the given letter — Aa:",
+                  "a": "arrow ✓ – axe ✓ (ولا نحيط: الصندوق – الملعقة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Find the odd one out — الصف الأول (رجل – ولدان – طائر – سيدة):",
+                  "a": "الطائر ✓ لأنه ليس من الأشخاص"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Find the odd one out — الصف الثاني (فراشة – شجرة – زهرة – جدة):",
+                  "a": "الجدة ✓ لأنها ليست من عناصر الطبيعة"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the items that you can see in a garden:",
+                  "a": "الشجرة ✓ – الطائر ✓ – الفراشة ✓ – الزهرة ✓ – العشب ✓ (ولا نلوّن: الأب والطفل – الجد – الرجل والمرأة)"
+                },
+                {
+                  "t": "think",
+                  "html": "ارسم أسرتك كما في تدريب Review 1، واكتب تحت كل فرد: «This is my …»، وعُدّ أفرادها بالإنجليزية."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

@@ -20,7 +20,8 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Welcome to My School",
-    "2": "Unit 2: The Garden of Colors and Shapes"
+    "2": "Unit 2: The Garden of Colors and Shapes",
+    "3": "Unit 3: I Love My Family"
   },
   "chapters": [
     null,
@@ -1121,6 +1122,556 @@ window.revisionData = {
             "هـ": "٣"
           },
           "exp": "green=العشب، blue=السماء، yellow=الشمس، red=الزهرة، square=مربع."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "\"Who's this?\" — \"This is my ___.\" (صورة الأب)",
+          "options": [
+            "father",
+            "mother",
+            "sister"
+          ],
+          "a_ar": "father",
+          "exp": "This is my father."
+        },
+        {
+          "q_ar": "My father and my mother are my:",
+          "options": [
+            "parents",
+            "brothers",
+            "sisters"
+          ],
+          "a_ar": "parents",
+          "exp": "They are my parents."
+        },
+        {
+          "q_ar": "My father's father is my:",
+          "options": [
+            "grandfather",
+            "brother",
+            "uncle"
+          ],
+          "a_ar": "grandfather",
+          "exp": "والد الأب هو الجَد grandfather."
+        },
+        {
+          "q_ar": "My mother's mother is my:",
+          "options": [
+            "grandmother",
+            "sister",
+            "aunt"
+          ],
+          "a_ar": "grandmother",
+          "exp": "والدة الأم هي الجدة grandmother."
+        },
+        {
+          "q_ar": "Which word begins with Nn?",
+          "options": [
+            "nose",
+            "pizza",
+            "hat"
+          ],
+          "a_ar": "nose",
+          "exp": "nose تبدأ بحرف Nn."
+        },
+        {
+          "q_ar": "Which word begins with Pp?",
+          "options": [
+            "panda",
+            "net",
+            "duck"
+          ],
+          "a_ar": "panda",
+          "exp": "panda تبدأ بحرف Pp."
+        },
+        {
+          "q_ar": "Which word begins with Hh?",
+          "options": [
+            "house",
+            "door",
+            "nail"
+          ],
+          "a_ar": "house",
+          "exp": "house تبدأ بحرف Hh."
+        },
+        {
+          "q_ar": "Which word begins with Dd?",
+          "options": [
+            "dog",
+            "net",
+            "potato"
+          ],
+          "a_ar": "dog",
+          "exp": "dog تبدأ بحرف Dd."
+        },
+        {
+          "q_ar": "\"How many books are there?\" — \"There ___ 4 books.\"",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "a_ar": "are",
+          "exp": "There are 4 books."
+        },
+        {
+          "q_ar": "\"How many butterflies are there?\" — \"There ___ 1 butterfly.\"",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "a_ar": "is",
+          "exp": "There is 1 butterfly."
+        },
+        {
+          "q_ar": "Count the numbers: one, two, ___, four, five",
+          "options": [
+            "three",
+            "six",
+            "ten"
+          ],
+          "a_ar": "three",
+          "exp": "الرقم الناقص هو three = 3."
+        },
+        {
+          "q_ar": "Which number comes after 3?",
+          "options": [
+            "4",
+            "2",
+            "5"
+          ],
+          "a_ar": "4",
+          "exp": "بعد 3 يأتي 4."
+        },
+        {
+          "q_ar": "\"I have 2 ___.\" (صورة بنتين)",
+          "options": [
+            "sisters",
+            "brothers",
+            "parents"
+          ],
+          "a_ar": "sisters",
+          "exp": "I have 2 sisters."
+        },
+        {
+          "q_ar": "\"I have 1 ___.\" (صورة ولد)",
+          "options": [
+            "brother",
+            "sister",
+            "mother"
+          ],
+          "a_ar": "brother",
+          "exp": "I have 1 brother."
+        },
+        {
+          "q_ar": "Which word means ممرضة؟",
+          "options": [
+            "nurse",
+            "nail",
+            "neck"
+          ],
+          "a_ar": "nurse",
+          "exp": "nurse = ممرضة."
+        },
+        {
+          "q_ar": "Which word means قبعة؟",
+          "options": [
+            "hat",
+            "hair",
+            "hands"
+          ],
+          "a_ar": "hat",
+          "exp": "hat = قبعة."
+        },
+        {
+          "q_ar": "Which word means باب؟",
+          "options": [
+            "door",
+            "doll",
+            "drum"
+          ],
+          "a_ar": "door",
+          "exp": "door = باب."
+        },
+        {
+          "q_ar": "Which word means شبكة؟",
+          "options": [
+            "net",
+            "nose",
+            "nail"
+          ],
+          "a_ar": "net",
+          "exp": "net = شبكة."
+        },
+        {
+          "q_ar": "Which word does NOT begin with Nn?",
+          "options": [
+            "panda",
+            "nose",
+            "net"
+          ],
+          "a_ar": "panda",
+          "exp": "panda تبدأ بحرف Pp."
+        },
+        {
+          "q_ar": "Which two words begin with Dd?",
+          "options": [
+            "dog and duck",
+            "dog and net",
+            "duck and hat"
+          ],
+          "a_ar": "dog and duck",
+          "exp": "dog و duck تبدأان بحرف Dd."
+        },
+        {
+          "q_ar": "How many stars? (صورة خمس نجوم)",
+          "options": [
+            "5",
+            "3",
+            "2"
+          ],
+          "a_ar": "5",
+          "exp": "خمس نجوم = five."
+        },
+        {
+          "q_ar": "How many pencils? (صورة قلمين)",
+          "options": [
+            "2",
+            "4",
+            "1"
+          ],
+          "a_ar": "2",
+          "exp": "قلمان = two."
+        },
+        {
+          "q_ar": "Which word means جَدّ؟",
+          "options": [
+            "grandfather",
+            "grandmother",
+            "father"
+          ],
+          "a_ar": "grandfather",
+          "exp": "grandfather = جَدّ."
+        },
+        {
+          "q_ar": "In the dialog, Sara says: \"I have 1 ___.\"",
+          "options": [
+            "brother",
+            "sister",
+            "book"
+          ],
+          "a_ar": "brother",
+          "exp": "Sara: Yes! I have 1 brother."
+        },
+        {
+          "q_ar": "In the dialog, Maya says: \"I have 2 ___.\"",
+          "options": [
+            "sisters",
+            "brothers",
+            "flowers"
+          ],
+          "a_ar": "sisters",
+          "exp": "Maya: Cool! I have 2 sisters."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "\"grandmother\" means الجدة.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "grandmother = الجدة."
+        },
+        {
+          "q_ar": "\"nose\" begins with the letter Pp.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "nose تبدأ بحرف Nn."
+        },
+        {
+          "q_ar": "\"pizza\" begins with the letter Pp.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "pizza تبدأ بحرف Pp."
+        },
+        {
+          "q_ar": "A dog begins with the letter D.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "dog تبدأ بحرف Dd."
+        },
+        {
+          "q_ar": "\"hat\" begins with the letter H.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "hat تبدأ بحرف Hh."
+        },
+        {
+          "q_ar": "There are 5 books in the dialog's first answer.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "There are 3 books."
+        },
+        {
+          "q_ar": "There are 4 flowers in the dialog.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Aly: 1, 2, 3, 4. There are 4 flowers!"
+        },
+        {
+          "q_ar": "The number after two is three.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "one, two, three."
+        },
+        {
+          "q_ar": "\"duck\" begins with the letter Nn.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "duck تبدأ بحرف Dd."
+        },
+        {
+          "q_ar": "A brother is a boy in the family.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "brother = أخ."
+        },
+        {
+          "q_ar": "\"pencil\" begins with the letter Pp.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "pencil تبدأ بحرف Pp."
+        },
+        {
+          "q_ar": "\"house\" begins with the letter Hh.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "house تبدأ بحرف Hh."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: This is my ___. (صورة الأم)",
+          "a_ar": "mother",
+          "exp": "This is my mother."
+        },
+        {
+          "q_ar": "أكمل: They are my ___. (الأب والأم)",
+          "a_ar": "parents",
+          "exp": "They are my parents."
+        },
+        {
+          "q_ar": "أكمل: I have 2 ___. (صورة بنتين)",
+          "a_ar": "sisters",
+          "exp": "I have 2 sisters."
+        },
+        {
+          "q_ar": "اكتب الرقم بالحروف: 3 = ___",
+          "a_ar": "three",
+          "exp": "3 = three."
+        },
+        {
+          "q_ar": "اكتب الرقم بالحروف: 5 = ___",
+          "a_ar": "five",
+          "exp": "5 = five."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___ose",
+          "a_ar": "N",
+          "exp": "nose تبدأ بحرف Nn."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___anda",
+          "a_ar": "P",
+          "exp": "panda تبدأ بحرف Pp."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___at",
+          "a_ar": "H",
+          "exp": "hat تبدأ بحرف Hh."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___uck",
+          "a_ar": "D",
+          "exp": "duck تبدأ بحرف Dd."
+        },
+        {
+          "q_ar": "أكمل: How many books are there? — There ___ 4 books.",
+          "a_ar": "are",
+          "exp": "There are 4 books."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "father"
+            },
+            {
+              "id": "ب",
+              "text": "mother"
+            },
+            {
+              "id": "ج",
+              "text": "brother"
+            },
+            {
+              "id": "د",
+              "text": "sister"
+            },
+            {
+              "id": "هـ",
+              "text": "grandmother"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "أخت"
+            },
+            {
+              "id": "٢",
+              "text": "أب"
+            },
+            {
+              "id": "٣",
+              "text": "جدة"
+            },
+            {
+              "id": "٤",
+              "text": "أم"
+            },
+            {
+              "id": "٥",
+              "text": "أخ"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "١",
+            "هـ": "٣"
+          },
+          "exp": "father=أب، mother=أم، brother=أخ، sister=أخت، grandmother=جدة."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بالحرف الذي تبدأ به:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "nose"
+            },
+            {
+              "id": "ب",
+              "text": "pizza"
+            },
+            {
+              "id": "ج",
+              "text": "hat"
+            },
+            {
+              "id": "د",
+              "text": "dog"
+            },
+            {
+              "id": "هـ",
+              "text": "net"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "Hh"
+            },
+            {
+              "id": "٢",
+              "text": "Nn"
+            },
+            {
+              "id": "٣",
+              "text": "Dd"
+            },
+            {
+              "id": "٤",
+              "text": "Pp"
+            },
+            {
+              "id": "٥",
+              "text": "Nn"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "١",
+            "د": "٣",
+            "هـ": "٥"
+          },
+          "exp": "nose/net تبدأ بـ Nn، pizza بـ Pp، hat بـ Hh، dog بـ Dd."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الرقم بالعدد الصحيح:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "one"
+            },
+            {
+              "id": "ب",
+              "text": "two"
+            },
+            {
+              "id": "ج",
+              "text": "three"
+            },
+            {
+              "id": "د",
+              "text": "four"
+            },
+            {
+              "id": "هـ",
+              "text": "five"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "4"
+            },
+            {
+              "id": "٢",
+              "text": "1"
+            },
+            {
+              "id": "٣",
+              "text": "5"
+            },
+            {
+              "id": "٤",
+              "text": "2"
+            },
+            {
+              "id": "٥",
+              "text": "3"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "١",
+            "هـ": "٣"
+          },
+          "exp": "one=1، two=2، three=3، four=4، five=5."
         }
       ]
     }
