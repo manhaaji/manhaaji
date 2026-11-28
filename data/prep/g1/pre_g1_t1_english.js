@@ -2436,5 +2436,1419 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+{
+      "id": 4,
+      "title": "الوحدة الرابعة: Smart Choices",
+      "description": "Unit 4 (Smart Choices): the text about Youssef's party, the listening about decisions and consequences and Akmal's blog post, the first conditional and should / shouldn't, the interview «A Wise Decision»، synonyms and antonyms, the story «The Dream Team» (Chapter One: Never Give Up)، writing a blog post with advice, the exclamation point, the team project, and the Assessment Corner.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/english/u4.pdf",
+      "sections": [
+        {
+          "title": "🤔 Lesson 1: Think Before You Choose",
+          "steps": [
+            {
+              "title": "Learning outcomes + Before you start",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learning outcomes (Unit 4: Smart Choices)</b><br><b>Reading:</b> identify the main idea and at least two specific details in a text about your choices; use context clues to understand vocabulary related to making smart choices.<br><b>Listening:</b> identify the main idea in conversations about making difficult choices; find specific details about options and advice in situations.<br><b>Speaking:</b> talk about personal daily choices; give and ask for advice using \"should\".<br><b>Language:</b> identify and create first conditional sentences to talk about future possibilities; use \"should and shouldn't\" for advice.<br><b>Writing:</b> write a blog post about a personal problem."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What was the last important decision you made?<br>2. What were your options?<br>3. What was the result?"
+                }
+              ]
+            },
+            {
+              "title": "Reading: Youssef's party",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u4/01-reading-youssef.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎂",
+                  "text": "Youssef was excited about his birthday and planned a small party after school. He invited eight close friends who had been responsible in class and finished their homework. A day before the party, two classmates asked to join. They weren't very close to Youssef, and one had been careless in class. Youssef faced a difficult decision. He thought, and said \"If I let them come, the party may become too big and make others uncomfortable. And if I say no, the two may feel left out.\" He carefully thought about the positive and negative sides of each choice. In the end, Youssef made a responsible and polite decision. He explained that the party was only for close friends who had behaved well, and he encouraged the boys to be more responsible in the future. To his surprise, they understood and respected his decision. One even promised to improve. The party was a success, and Youssef felt proud and said, \"If everyone thinks well before taking a decision, they won't make mistakes.\"",
+                  "note": "Bold words in the book: responsible, careless, decision, positive, negative."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. How many people did Youssef invite to his party?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How many people did Youssef invite to his party?",
+                  "a": "Eight close friends. ✓",
+                  "exp": "The two classmates who asked a day before were not invited."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "3. Answer the following questions.<br>1. What is the main idea of the text?<br>2. What problem did Youssef face?<br>3. What decision did Youssef have to make?<br>4. What do you think of Youssef's decision?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1 What is the main idea of the text? (إجابة مقترحة)",
+                  "a": "Thinking carefully about the positive and negative sides of a choice helps us make a responsible decision. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2 What problem did Youssef face?",
+                  "a": "Two classmates who were not close to him asked to join his party a day before it, and one had been careless in class. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3 What decision did Youssef have to make?",
+                  "a": "Whether to let the two classmates come to the party or say no. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4 What do you think of Youssef's decision? (إجابة مقترحة)",
+                  "a": "It was a good, polite and responsible decision because he explained his reasons and the party stayed small. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "4. Read the text again and guess the meaning of the words in bold (responsible, careless, decision, positive, negative).<br>5. Match the words from column A with the suitable meanings from column B.<br>A: 1. decision 2. evaluate 3. positive 4. negative 5. responsible 6. careless<br>B: bad or harmful / a good or hopeful / a choice you can make / to think carefully before deciding / not caring about your actions / to act with care and think of others"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Match A with B.",
+                  "a": "1 decision = a choice you can make<br>2 evaluate = to think carefully before deciding<br>3 positive = a good or hopeful<br>4 negative = bad or harmful<br>5 responsible = to act with care and think of others<br>6 careless = not caring about your actions ✓",
+                  "exp": "Derived from the definitions (no key in the book)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "6. Ask and answer about the following topic.<br><b>Topic:</b> A problem you faced<br>1. <b>Think:</b> What was the problem that you faced?<br>2. <b>Pair:</b> Ask your partner: Have you ever had a difficult problem? Who helped you solve it? What lesson did you learn from it?<br>3. <b>Share:</b> Your opinions with the class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: Decisions and Consequences",
+          "steps": [
+            {
+              "title": "Before you start + Listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What does it mean to make a smart choice?<br>2. Why do people sometimes make bad choices?<br>3. Who do you ask for advice when making a decision?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u4/02-listening-smart-choices.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Every day, we make many decisions. Some are small, like choosing clothes. Others are big, and can affect our future. Making smart choices is important because all choices have consequences.\n\nA smart choice can lead to good results, while a poor choice might cause problems. To make smart choices, consider all your options. Then, you should think about the possible consequences of each option. Also, try to focus on what is most important for your future. For example, if you choose to finish your homework before playing, it will benefit your grades. Remember, smart choices help us reach our goals and live happier lives.",
+                  "note": "Audioscript, Lesson 2 page 62 Exercise 2 (book appendix, p. 106)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "2. Listen to the text and match the words to their meanings.<br>(A) 1. goal 2. consequence 3. benefit<br>(B) to be useful to someone / the result or effect of an action / something you want to achieve"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Match the words to their meanings.",
+                  "a": "1 goal = something you want to achieve<br>2 consequence = the result or effect of an action<br>3 benefit = to be useful to someone ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "3. Now, listen to the text about making smart choices and decide if the following sentences are True or False.<br>1. If you think carefully before you decide, you will avoid problems.<br>2. All choices have consequences.<br>3. Finishing homework before playing isn't a good decision.<br>4. Our decisions affect our future."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "True ✓",
+                  "exp": "(إجابة مقترحة) The text says a smart choice can lead to good results while a poor choice might cause problems."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "True ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "False ✗",
+                  "exp": "The text says finishing homework before playing will benefit your grades."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4",
+                  "a": "True ✓"
+                }
+              ]
+            },
+            {
+              "title": "Listening: Akmal's blog post",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u4/03-listening-akmal-blog.mp3",
+                  "label": "🎧 Listen to Akmal's blog post"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Yesterday, I had to make a smart choice. My friends wanted to go to the park, but I had a test today. I really wanted to go, but I remembered my teacher's advice \"Think about tomorrow, not just today\". I stayed home and studied. Today, I passed my test with a high score! I felt proud because I made the right decision. Smart choices are not always easy, but they help us reach our goals. Now, my friends are proud of me too.",
+                  "note": "Audioscript, Lesson 2 page 62 Exercise 4 (book appendix, p. 106)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "4. Listen to Akmal's blog post about his decision, and choose the correct answer.<br>1. What did Akmal's friends want to do? a. To go to school. b. To study at the library. c. To go to the park. d. To study at home.<br>2. Why did Akmal stay home? a. He was sick. b. He wanted to study for a test. c. His parents told him to stay. d. He didn't like the park.<br>3. What happened after Akmal had made a smart choice? a. He failed the test. b. He didn't talk to his friends. c. He forgot about the test. d. He passed the test and felt proud."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1",
+                  "a": "c. To go to the park. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "b. He wanted to study for a test. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "d. He passed the test and felt proud. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Speaking + Language in use: first conditional, should / shouldn't",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Speaking",
+                  "html": "5. Ask and answer about \"Daily Choices\".<br><b>Topic:</b> Daily Choices<br>1. <b>Think:</b> Do you think you often make smart choices?<br>2. <b>Pair:</b> What do you usually have to choose daily? Do you usually choose your study time?<br>3. <b>Share:</b> Your opinions with the class.<br><i>Speech bubbles: \"What daily choices do you have to make?\" / \"I often make decisions like what to eat, when to sleep, and how to study.\"</i>"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip 1: The first conditional</b><br>We use the first conditional to talk about the probable result of an action. We use \"if\" or \"when\" with the present simple tense, followed by \"will + inf.\"<br>- <b>If</b> you <b>study</b> hard, you<b>'ll pass</b> the test. = You <b>will pass</b> the test <b>if</b> you <b>study</b> hard.<br>- <b>If</b> you <b>don't study</b> hard, you <b>won't pass</b> the test.<br><b>Tip 2: Should / Shouldn't</b><br>→ We use <b>should / shouldn't</b> for advice.<br>- You <b>should</b> study hard.<br>- You <b>shouldn't</b> waste your time."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "6. Complete the sentences with the correct form of the words in brackets.<br>1. If I have a school trip, I ........ (would) get up very early.<br>2. You'll ........ (won) the competition if you train well.<br>3. You ........ (shouldn't) listen to your teacher carefully.<br>4. If he ........ (didn't) do his homework, his teacher will be angry.<br>5. What should I ........ (did) to stay healthy?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 (إجابة مقترحة، ثقة منخفضة)",
+                  "a": "will get ✓",
+                  "exp": "The book prints the cue \"(would)\" but the pattern is first conditional (if + present, will). LOW confidence: please check."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2",
+                  "a": "win ✓",
+                  "exp": "You'll + base verb."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.3 (ثقة منخفضة)",
+                  "a": "should listen ✓",
+                  "exp": "The book's cue is \"(shouldn't)\" but \"shouldn't listen to your teacher carefully\" is not sensible advice. LOW confidence: the literal answer is \"shouldn't listen\"."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.4 (ثقة منخفضة)",
+                  "a": "doesn't do ✓",
+                  "exp": "First conditional needs the present simple. The book's cue \"(didn't)\" does not fit \"his teacher will be angry\"; if the cue is followed literally: \"didn't do\". LOW confidence."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.5",
+                  "a": "do ✓",
+                  "exp": "What should I do to stay healthy?"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "7. Rewrite the following sentences using should / shouldn't.<br>1. Listen to the coach to avoid injury.<br>2. Eat healthy food to feel strong.<br>3. Don't waste time on computer games."
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1",
+                  "a": "You should listen to the coach to avoid injury. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2",
+                  "a": "You should eat healthy food to feel strong. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.3",
+                  "a": "You shouldn't waste time on computer games. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "8. Read and correct the mistakes.<br>1. If Nawal <u>didn't</u> get to school early, she'll skip the first lesson.<br>2. We <u>should</u> be careless when we cross the road.<br>3. If you eat less sugar, you will <u>being</u> healthy and strong."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.1",
+                  "a": "If Nawal doesn't get to school early, she'll skip the first lesson. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.2",
+                  "a": "We shouldn't be careless when we cross the road. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.3",
+                  "a": "If you eat less sugar, you will be healthy and strong. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏅 Lesson 3: An Interview with an Athlete",
+          "steps": [
+            {
+              "title": "Reading: A Wise Decision",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you start",
+                  "html": "1. Answer the following questions.<br>1. Have you ever had a difficult problem?<br>2. How do you feel when you have a problem?<br>3. Who do you always ask for help?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u4/04-reading-wise-decision.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏅",
+                  "text": "Interviewer: Today we are talking to Adam, a young athlete, about a wise decision he had to make. Adam, could you please tell us about it?\n\nAdam: Last year, I faced a problem before a big race. I injured my foot during training. I had to choose between taking a risk and taking part in the race, or resting and missing it.\n\nInterviewer: That's tough. What helped you make up your mind?\n\nAdam: I used problem-solving skills. I talked to my coach, who had a big influence on me. We discussed the possible consequences. I thought, and said \"If I run, it will make the injury worse\". \"And if I rest, I will recover fully for the next race\".\n\nInterviewer: What did you decide?\n\nAdam: I decided I shouldn't run. It was a wise choice. The impact was positive because I recovered, and I won a gold medal in the next race.\n\nInterviewer: What advice can you give to young athletes?\n\nAdam: You should think carefully and ask for advice before taking a risk. If you make a wise decision, you will have a better future in sports.",
+                  "note": "\"A Wise Decision\". Bold words in the book: decision, a problem, a risk, problem-solving, influence, consequences, injury, recover, impact."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following dialog. What is the name of the athlete?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What is the name of the athlete?",
+                  "a": "Adam. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "Read the text again and answer the following questions.<br>1. What is the main idea of the text?<br>2. Why did the athlete choose not to run the race?<br>3. This text is ........ a. a personal letter b. a newspaper article c. an interview d. a social media post"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What is the main idea of the text? (إجابة مقترحة)",
+                  "a": "Adam made a wise decision: he rested and recovered instead of taking a risk with his injured foot, and later won a gold medal. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why did the athlete choose not to run the race?",
+                  "a": "He injured his foot and thought that running would make the injury worse; if he rested, he would recover fully for the next race. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. This text is ........",
+                  "a": "c. an interview ✓"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Word-building skills",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "3. Fill in the blanks with the correct word from the list: decision – injury – recover – influence – impact – risk<br>Last summer, I had to make a big (1) ........ . I wanted to take part in a competition. I asked my father's advice which had a great (2) ........ on my decision. Before I started training, I had a bad (3) ........ . I couldn't take a (4) ........ and play but I got a rest, which helped me to (5) ........ . This accident had a great (6) ........ on my way of taking decisions."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Fill in the blanks",
+                  "a": "(1) decision (2) influence (3) injury (4) risk (5) recover (6) impact ✓",
+                  "exp": "Derived from meaning; each word fits one blank."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip:</b> Synonym = a word with the same meaning. Example: big → large. Antonym = a word with the opposite meaning. Example: hot → cold."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Word-building skills",
+                  "html": "4. Choose the correct answer from a, b, c or d.<br>1. What is a synonym of consequence? a. Cause b. Result c. Rule d. Source<br>2. What is a synonym of decision? a. Choice b. Question c. Risk d. Cause<br>3. Mr. Nader is a wise man. What is an antonym of wise? a. Foolish b. Sensible c. Lazy d. Clever<br>4. His project has a positive impact on us. What is an antonym of positive? a. Helpful b. Negative c. Fair d. Careful<br>5. You should be responsible for your decisions. What is an antonym of responsible? a. Careful b. Smart c. Careless d. Important"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1",
+                  "a": "b. Result ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "a. Choice ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "a. Foolish ✓",
+                  "exp": "The book prints \"a. Foolish\" (the opposite of wise)."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4",
+                  "a": "b. Negative ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.5",
+                  "a": "c. Careless ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Lesson 4: Story Time - The Dream Team, Chapter One",
+          "steps": [
+            {
+              "title": "Never Give Up",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you read, discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Why do you think teamwork is important?<br>2. What should you do when a member of your team feels left out?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u4/05-story-dream-team-ch1.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💧",
+                  "text": "In the cheerful village, there is an annual invention fair. The children were excited to create something useful. Sara, Omar, Zain, and two new friends, Lily and Karim, decided to build a Water-Saving Machine.\n\nIn their first meeting, Omar wanted to finish quickly and take the lead. Lily felt left out because her ideas were ignored. Sara stopped and said gently, \"We need to be fair. Everyone's ideas matter. We are a team.\"\n\nKarim added wisely, \"We must have honesty. Let's make honest choices and think carefully.\"\n\nThey all agreed to respect each other and give everyone a chance to speak. Even when their ideas failed at first, they kept trying. \"determination!\" Sara reminded them. \"We can't give up.\"\n\nTogether, they used their curiosity and good judgment to improve the machine step by step. Each member of the team had a role. Zain designed the model. Omar fixed the pipes. Lily suggested eco-friendly materials. Karim tested the water flow, and Sara kept everyone organized.\n\nThe more they worked together, the stronger their friendship became.",
+                  "note": "Bold words in the book: create, lead, ignored, fair, honesty, give up. No appendix audioscript, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. What role did Omar have in the team?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What role did Omar have in the team? (إجابة مقترحة)",
+                  "a": "At the start he wanted to take the lead and finish quickly; later he fixed the pipes. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "3. Match the words from column A with the suitable meanings from column B.<br>A: 1. create 2. ignore 3. honesty 4. give up<br>B: not to listen or give attention to someone or something / being honest and having strong moral principles / to stop / to make or invent something new"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Match A with B.",
+                  "a": "1 create = to make or invent something new<br>2 ignore = not to listen or give attention to someone or something<br>3 honesty = being honest and having strong moral principles<br>4 give up = to stop ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "4. Read and write True or False.<br>1. There was a science exam in the cheerful village.<br>2. The children decided to build a water-saving machine.<br>3. Omar wanted to take the lead and finish quickly.<br>4. Karim reminded the group about giving up after the first idea failed."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1",
+                  "a": "False ✗",
+                  "exp": "There was an annual invention fair."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "True ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "True ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4",
+                  "a": "False ✗",
+                  "exp": "Sara reminded them: \"We can't give up.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1 Who said: \"We need to be fair. Everyone's ideas matter.\"?",
+                  "a": "Sara. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2 Who said: \"We must have honesty. Let's make honest choices and think carefully.\"?",
+                  "a": "Karim. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 How did the children feel about creating something useful?",
+                  "a": "They were excited. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2 What did Omar want in the first meeting?",
+                  "a": "To finish quickly and take the lead. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.3 What did all children agree to do at the end? (إجابة مقترحة)",
+                  "a": "To respect each other and give everyone a chance to speak (and to keep trying and not give up). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1 Critical thinking: Why do you think we should have honesty? (إجابة مقترحة)",
+                  "a": "Because honest choices build trust and help the team make good decisions. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2 What might happen if other children didn't refuse what Omar did? (إجابة مقترحة)",
+                  "a": "Lily and others would feel left out, the team would not work well and the machine might fail. ✓",
+                  "exp": "Open question. LOW confidence: the book's wording is unclear."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 5: Asking for and Giving Advice",
+          "steps": [
+            {
+              "title": "Before you write + Writing",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target language</b><br>• You <b>should ask</b> your teacher for help.<br>• You <b>shouldn't waste</b> your time on video games.<br><b>Target vocabulary</b> (include at least 6 words in your blog post): decision - consequence - option - evaluate - positive - negative - responsible - careless - impact - problem."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Writing",
+                  "html": "Read each situation below and write a piece of advice to help your friend.<br>1. Rodina is nervous about a big test coming up and doesn't know how to study effectively. She asks for advice.<br>2. Roqia spends a lot of time playing video games and is worried it might be affecting her schoolwork.<br>3. Your friend received some money for their birthday. They want advice on whether to spend it now or save it for something bigger later.<br>4. Your friend always leaves their school projects until the last minute and ends up stressed.<br>5. Your friend isn't sure what to do in his/her free time and wants to explore new hobbies but doesn't know where to start."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Advice 1 (إجابة مقترحة)",
+                  "a": "You should make a study schedule and review your notes every day. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Advice 2 (إجابة مقترحة)",
+                  "a": "You shouldn't play for too long. You should finish your homework first. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Advice 3 (إجابة مقترحة)",
+                  "a": "You should save some of it. If you save it, you will be able to buy something bigger later. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Advice 4 (إجابة مقترحة)",
+                  "a": "You should start early and make a plan, so you won't feel stressed. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Advice 5 (إجابة مقترحة)",
+                  "a": "You should try different activities, like sports, drawing or reading, and ask a friend to join you. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Your task",
+                  "html": "<b>Your task:</b> Write a blog post of (80-100) words about a problem you faced including some advice.<br><b>Tip - To write a blog post:</b> Start with a title that gets people interested. Give details about the topic. Use images related to the topic. End with a call to action."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your task: sample blog post (إجابة مقترحة)",
+                  "a": "Title: Don't Leave It Until the Last Minute!<br>Last month I had a big problem. I left my science project until the last night and I felt very stressed. I made a careless decision, and the consequence was a low mark. You should make a plan and start early. If you plan your time, you will feel calmer. You shouldn't waste time on video games. What is your advice? Share it below! ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Marks: Exclamation point (!)",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>We use the exclamation point (!)</b> at the end of a sentence to express strong emotion or emphasis, such as surprise, excitement, anger, or joy.<br>Examples: That movie was fantastic! Be careful. The floor is wet!"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Practice",
+                  "html": "<b>Practice:</b> Add the correct punctuation (:) comma(,), period(.), question mark(?) or exclamation point(!) to the following sentences.<br>1. I like pizza ice cream and cake<br>2. Where is my pencil<br>3. Wow that's a big dog<br>4. My brother has two cats<br>5. Do you like to play football"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 1",
+                  "a": "I like pizza, ice cream, and cake. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 2",
+                  "a": "Where is my pencil? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 3",
+                  "a": "Wow! That's a big dog! ✓",
+                  "exp": "Also accepted: \"Wow, that's a big dog!\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 4",
+                  "a": "My brother has two cats. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 5",
+                  "a": "Do you like to play football? ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 6: Team-Project Roundtable",
+          "steps": [
+            {
+              "title": "Class performance",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Helpful Sentence Starters</b><br>Advice: I/ You should/ shouldn't ....<br>First Conditional: If you/ I ...., you / I will"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 1",
+                  "html": "<b>Activity 1 Circle Sharing.</b> Sit in groups, and let's look back at everything we learned in this unit!"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 2",
+                  "html": "<b>Activity 2 Group Discussion.</b> Discuss these questions in your groups.<br>1. What does it mean to make a \"smart choice\"? Can you give an example from your life?<br>2. Have you ever made a choice that was difficult? What helped you decide?<br>3. Who do you usually ask for advice when you have a problem? Why?<br>4. What can happen if we don't think carefully before making a choice?"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 3",
+                  "html": "<b>Activity 3 Create a poster about classroom rules.</b> Write down what students should / shouldn't do during the lesson.<br>Instructions: Include at least 6 rules: 3 should and 3 shouldn't. Use decision-making vocabulary. Add drawings or pictures. Make it colorful and easy to read.<br>Presentation: Present your poster to the class or display it on your classroom wall."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 3: sample rules (إجابة مقترحة)",
+                  "a": "Students should listen carefully / should respect others / should do their homework. Students shouldn't talk while the teacher speaks / shouldn't use phones in class / shouldn't be careless with school things. ✓",
+                  "exp": "Open project."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "Assessment Corner",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>A. Vocabulary</b> 1. Match the words from column A with the suitable meanings from column B.<br>A: 1. decision 2. consequence 3. risk 4. responsible<br>B: the result of an action / a choice you make / doing the right thing / the chance of something bad happening"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1 Match A with B.",
+                  "a": "1 decision = a choice you make<br>2 consequence = the result of an action<br>3 risk = the chance of something bad happening<br>4 responsible = doing the right thing ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "2. Complete the following sentences with the words in the box: decision – consequence – risk – responsible<br>1. Omar is very ........ . He always finishes his homework on time.<br>2. Climbing the mountain without a guide is a big ........ .<br>3. Every action has a ........ , so think before you act.<br>4. He made a good ........ to study before the test."
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2.1",
+                  "a": "responsible ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2.2",
+                  "a": "risk ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2.3",
+                  "a": "consequence ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2.4",
+                  "a": "decision ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>B. Language</b> 3. Read and complete the sentences with the correct form of the word(s) in brackets.<br>1. If I study hard, I ........ (get) good grades.<br>2. You should ........ (goes) to bed early before the test.<br>3. If she eats too much candy, she ........ (feel) sick.<br>4. You should ........ (asking) your parents for advice.<br>5. If she ........ (will be) late, the teacher will be angry.<br>6. If he ........ (not come), we'll leave without him."
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3.1",
+                  "a": "will get ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3.2",
+                  "a": "go ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3.3",
+                  "a": "will feel ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3.4",
+                  "a": "ask ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3.5",
+                  "a": "is ✓",
+                  "exp": "If + present simple: If she is late..."
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3.6",
+                  "a": "doesn't come ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>C. Writing</b> 4. Write a paragraph of (80-100) words about a smart choice you made."
+                }
+              ]
+            },
+            {
+              "title": "My Self-Reflection",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listening:</b> I can understand the main idea in conversations about choices. I can understand how the speaker feels or thinks.<br><b>Speaking:</b> I can talk about choices in my daily life. I can give and ask for advice.<br><b>Reading:</b> I can read and understand a story or interview about making choices. I can find key details and main ideas in a text.<br><b>Writing:</b> I can write advice using \"should / shouldn't\" and first conditional sentences. I can use new vocabulary when I write.<br><b>Vocabulary:</b> I can understand and use new words about making choices. I can say these words clearly and use them in sentences.<br><b>Language:</b> I can make first conditional sentences (If + present, will). I can use \"should / shouldn't\" to give advice.<br><b>Life Skills & Values:</b> I can share my experiences with my classmates. I can think about different options and what might happen. I can show responsibility, honesty, and good judgment."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+{
+      "id": 5,
+      "title": "الوحدة الخامسة: Future Dreams",
+      "description": "Unit 5 (Future Dreams): the advertisement «Discover Your Future»، Malek's post and the interview with Dr. Farouq El-Baz, be + going to, Omar's career plan, collocations, the story «The Dream Team» (Chapter Two)، writing a review of a dream job, the apostrophe, the dream-job mind map, and the Assessment Corner.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/english/u5.pdf",
+      "sections": [
+        {
+          "title": "🚀 Lesson 1: Discover Your Future!",
+          "steps": [
+            {
+              "title": "Learning outcomes + Before you start",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learning outcomes (Unit 5: Future Dreams)</b><br><b>Reading:</b> identify the main idea and at least two supporting details in different text types; use context clues to understand new words related to jobs and future planning.<br><b>Listening:</b> identify the main idea and at least two supporting details in a text about future plans and careers.<br><b>Speaking:</b> talk about personal future goals and describe steps to achieve them using \"going to\"; share personal dreams and give reasons in a short presentation or discussion.<br><b>Language:</b> recognize and explain future-tense structures with \"going to\" in context.<br><b>Writing:</b> write a structured review about a dream job and steps to achieve it."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Is planning for the future important? Why?<br>2. What should people do to achieve their goals in the future?"
+                }
+              ]
+            },
+            {
+              "title": "Reading: advertisement",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u5/01-reading-future-career-ad.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🚀",
+                  "text": "Discover Your Future: Choose Your Dream Profession Today\n\nAre you dreaming of a bright future? Do you hope to find a job that makes you excited every day? At Future Career Path, we help you find your ambition and develop every skill you need to succeed. You are going to discover a whole new world of opportunities with us!\n\nSome want to become doctors, while others want to be designers or teachers. Whatever your plan is, we are here to support you. You will find your path if you work hard and believe in yourself.\n\nMaybe you are still unsure, but you will decide today to explore your options.\n\nIf you join our workshop, you will discover your passion. We believe you can create the future you want!\n\nDon't wait!!! Take this opportunity now. Your dream profession will become your reality if you start planning today.\n\nContact us now. Your future starts right now, right here!",
+                  "note": "Bold words in the book: future, ambition, develop, opportunities, designers, plan, path, explore, passion, profession. No appendix audioscript, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the advertisement below. What is it about?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What is it about? (إجابة مقترحة)",
+                  "a": "It is about a career workshop that helps people find and plan their dream profession. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "3. Find two professions mentioned in the advertisement."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Two professions",
+                  "a": "Doctors and designers (also teachers). ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "4. Read the advertisement again and answer the following questions.<br>1. According to the text, how does Future Career Path help you?<br>2. What is the purpose of this advertisement? a. To give information about job history b. To tell a story about a famous worker c. To encourage readers to join a career workshop<br>3. What does the word path mean in this text? a. A road or street b. A way to your dream or future c. A rule to follow<br>4. Find a word in the text that is the opposite of fail."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 How does Future Career Path help you?",
+                  "a": "It helps you find your ambition and develop every skill you need to succeed. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "c. To encourage readers to join a career workshop ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "b. A way to your dream or future ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4 Opposite of fail",
+                  "a": "succeed ✓"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "5. Complete the sentences using the correct word: job - opportunity - dream - plan - passion - designer<br>1. I want to find a good ........ after I graduate.<br>2. My ........ is to become a doctor and help people.<br>3. We need to ........ our next steps carefully.<br>4. He has the ........ to travel abroad one day.<br>5. We need a skillful ........ for our project.<br>6. This workshop is a great ........ to learn about different careers."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Complete the sentences",
+                  "a": "1 job 2 dream 3 plan 4 passion 5 designer 6 opportunity ✓",
+                  "exp": "Derived from meaning. Item 4 could also fit \"opportunity\" but each word is used once. LOW confidence on 4 and 6 (passion / opportunity)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "6. Ask your partner about his / her dream goal.<br><b>Topic:</b> Your Dream Goal<br>1. <b>Think:</b> What is your dream goal?<br>2. <b>Pair:</b> Ask your partner: Is your dream goal hard to achieve? How can you achieve it?<br>3. <b>Share:</b> Your opinions with the class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔬 Lesson 2: An Interview with a Scientist",
+          "steps": [
+            {
+              "title": "Before you start + Listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What do you want to be in the future?<br>2. What can help you reach your goals?<br>3. What do you think is more important: talent or hard work?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u5/02-listening-malek-post.mp3",
+                  "label": "🎧 Listen to Malek's post"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "My dream is to become a graphic designer. I enjoy drawing and using technology. Last summer, I joined a free art program in my city. It was hard work, but I learned a lot. My teacher said I have a real talent, and that gave me more confidence.\n\nI set a new goal: to design my own website. I know I'll need time, effort, and support from others. But I'm excited because every step I take brings me closer to my future.",
+                  "note": "Audioscript, Lesson 2 page 76 Exercise 2 (book appendix, p. 106)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "2. Listen to Malek's social media post and choose the correct meaning.<br>1. goal a. a dream you forget b. something you want to achieve c. a school subject d. a type of work<br>2. talent a. something you do when you're bored b. natural skill or ability c. something you copy from others d. a place you visit<br>3. effort a. a gift from a teacher b. help from a friend c. trying hard to do something d. writing a list of things"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.1 goal",
+                  "a": "b. something you want to achieve ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.2 talent",
+                  "a": "b. natural skill or ability ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.3 effort",
+                  "a": "c. trying hard to do something ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "3. Listen again to Malek's social media post and answer the following questions.<br>1. What's Malek's dream job?<br>2. What's Malek's new goal?<br>3. What program did Malek join last summer?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "A graphic designer. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "To design his own website. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "A free art program in his city. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Listening: interview with Dr. El-Baz",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u5/03-interview-dr-el-baz.mp3",
+                  "label": "🎧 Listen to the interview"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🔬",
+                  "text": "Student: Hello, Dr. Farouq El-Baz! I'm very happy to meet you.\nDr. El-Baz: Hello! I'm happy to meet you, too. Do you like science?\nStudent: Yes, I do! I want to learn more about your work. What did you study?\nDr. El-Baz: I studied geology and chemistry at Ain-Shams University in Egypt. Then I got my PhD in Geology in the United States.\nStudent: Wow! That's amazing. How did you help the NASA scientists?\nDr. El-Baz: I worked with NASA during the Apollo missions. I helped the astronauts select safe landing sites on the Moon. I also trained them to read maps and collect rocks.\nStudent: That's great! If you want to advise students who wish to be successful scientists, what will you say?\nDr. El-Baz: You should study science, work hard, never give up, and always try to help your country and the world.\nStudent: Thank you, Dr. El-Baz! You are a true hero in science.\nDr. El-Baz: Thank you! And remember, you can be a hero too!",
+                  "note": "Audioscript, Lesson 2 page 76 Exercise 4 (book appendix, pp. 106-107)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "4. Listen to the interview with a famous scientist. Then, answer the following questions.<br>1. What did Dr. Farouq El-Baz study?<br>2. How did Dr. Farouq El-Baz help astronauts?<br>3. What can we learn from Dr. Farouq El-Baz?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 What did he study?",
+                  "a": "Geology and chemistry at Ain-Shams University in Egypt, then a PhD in Geology in the United States. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2 How did he help astronauts?",
+                  "a": "He helped them select safe landing sites on the Moon and trained them to read maps and collect rocks. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3 What can we learn from him? (إجابة مقترحة)",
+                  "a": "We should study science, work hard, never give up and always try to help our country and the world. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Speaking + Language in use: be going to",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "5. <b>Topic:</b> Dream Jobs for the Future<br>1. <b>Think:</b> What is your dream job for the future? Why do you want it?<br>2. <b>Pair:</b> Ask your partner: What job do you want in the future? What skills do you need for that job? How can you prepare for it?<br>3. <b>Share:</b> Your opinions with the class."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: The future with (be) + going to</b><br>We use (be) + going to + infinitive form to express:<br><b>Future plans:</b> We are going to buy a car next month. He is going to have a party next week.<br><b>Future intentions:</b> I am going to watch a movie tonight. We are going to go to the club in the evening.<br><b>Prediction with evidence:</b> Look at the clouds! It's going to rain."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "6. Read and correct the mistakes.<br>1. He going to watch a movie.<br>2. I am going visit my friend.<br>3. Are you going to plays football?<br>4. We is going to visit the zoo.<br>5. They not going to do their homework."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1",
+                  "a": "He is going to watch a movie. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2",
+                  "a": "I am going to visit my friend. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.3",
+                  "a": "Are you going to play football? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.4",
+                  "a": "We are going to visit the zoo. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.5",
+                  "a": "They are not going to do their homework. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "7. Read and complete with the correct form of (be) + going to.<br>1. I ........ (visit) my uncle this weekend.<br>2. Mom ........ (bake) delicious cookies for us.<br>3. They ........ (join) the basketball team.<br>4. Hana ........ (travel) to Paris next month.<br>5. The twins ........ (participate) in the art competition."
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1",
+                  "a": "am going to visit ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2",
+                  "a": "is going to bake ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.3",
+                  "a": "are going to join ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.4",
+                  "a": "is going to travel ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.5",
+                  "a": "are going to participate ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "8. Rewrite the following sentences in the future tense with \"going to\".<br>1. I'm visiting my grandmother.<br>2. They study medicine.<br>3. We'll travel to Luxor.<br>4. He eats pizza for dinner."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.1",
+                  "a": "I'm going to visit my grandmother. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.2",
+                  "a": "They are going to study medicine. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.3",
+                  "a": "We are going to travel to Luxor. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.4",
+                  "a": "He is going to eat pizza for dinner. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "👨‍⚕️ Lesson 3: My Plan for a Future Career",
+          "steps": [
+            {
+              "title": "Reading: Omar's plan",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you start",
+                  "html": "1. Answer the following question: What's your dream job? Why?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u5/04-reading-omar-future-plans.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "👨‍⚕️",
+                  "text": "Hello, my name is Omar, and I am 11 years old. I always think about my future career. I wish to find a profession that matches my talent and makes me happy. I love helping people, so I want to become a doctor one day.\n\nI know that I need a good education to reach my dream. After school, I will go to university to study medicine. I will also need training in hospitals so I can learn how to look after patients. This training will help me have the skills I need for success in my profession.\n\nMy biggest dream is to help people feel better and to make them smile. I will work hard to achieve my goals. Sometimes, I get tired of studying, but I remember that I am working for my future.\n\nI believe that if I study well and practice a lot, I will become a good doctor. I will also have a job that I love. This is a very long way, but I will work very hard to make my dreams come true.",
+                  "note": "\"My Future Dreams and Career Plans\". Bold words in the book: wish, talent, education, university, training, skills, success, achieve. No appendix audioscript, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. What is Omar's biggest dream?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What is Omar's biggest dream?",
+                  "a": "To help people feel better and to make them smile (by becoming a good doctor). ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "a) Read again and choose the correct answer.<br>1. Omar wishes to find a ........ that matches his talent. a. profession b. prize c. road d. game<br>2. Omar wants to study ........ at university. a. medicine b. art c. engineering d. language<br>3. Working hard helps Omar ........ his goals. a. forget b. read c. learn d. achieve"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1",
+                  "a": "a. profession ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2",
+                  "a": "a. medicine ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.3",
+                  "a": "d. achieve ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "b) Read again and answer the following questions.<br>4. What profession does Omar hope for?<br>5. How can Omar reach his dream?<br>6. Do you think Omar is a kind person? Why?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.4",
+                  "a": "A doctor. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.5",
+                  "a": "By getting a good education, going to university to study medicine, getting training in hospitals, working hard and practicing a lot. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.6 (إجابة مقترحة)",
+                  "a": "Yes, because he loves helping people and wants to make them smile. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Word-building skills",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "3. Write the words that show the meaning of the phrases from the bold words in the text.<br>1. To reach something you worked for.<br>2. A strong hope for something.<br>3. A natural ability you have.<br>4. A place for higher study.<br>5. Learning at school or university."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Words from the text",
+                  "a": "1 achieve 2 wish 3 talent 4 university 5 education ✓",
+                  "exp": "Item 2 (wish) is LOW confidence: the book's bold words also include \"dream\"."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Word-building skills",
+                  "html": "4. Read the following collocations. Then, with your partner make meaningful sentences.<br><b>Word Tip:</b> \"Collocations\" are words that often go together naturally. They can be: Verb + noun, Adj. + noun.<br>Verb + Noun: score goals / have a job / match talent / build a machine. Adjective + Noun: digital life / critical thinking."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Word-building skills",
+                  "html": "5. Complete the sentences with the correct collocation from the box: skills - makes - have - matches<br>1. I want to study hard so that I can ........ a good job.<br>2. You need to train regularly to have the ........ of teamwork and communication.<br>3. I hope I can get a job that ........ me happy.<br>4. He chose painting because it ........ his talent."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Collocations",
+                  "a": "1 have 2 skills 3 makes 4 matches ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Lesson 4: Story Time - The Dream Team, Chapter Two",
+          "steps": [
+            {
+              "title": "Does Lily feel shy now?",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you read, discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Do you think good friendships help with teamwork?<br>2. How can we support each other in teamwork?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u5/05-story-dream-team-ch2.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💧",
+                  "text": "Days passed, and the Water-Saving Machine started to take shape. But the team faced another problem. The machine worked, but not perfectly. Some members felt discouraged.\n\nSara gathered them and said, \"Our purpose isn't just to win the competition, it's to help people. Let's not lose hope.\"\n\nOmar nodded, \"We have an aspiration, to save water for our village. We can do this!\"\n\nLily, who felt shy before, found her voice, \"We can make it better if we test it again and again.\"\n\nThe team worked late, supporting each other. They respected every idea, and organized the work when dividing tasks, and sharing steps along the way. When Karim made a mistake, no one blamed him. Instead, they helped him fix it.\n\nFinally, the machine was ready. It used rainwater to water plants and clean small pathways. It wasn't perfect, but it was unique and full of heart.\n\nThe team were proud of what they built, not just the machine, but the friendship they shared.",
+                  "note": "Bold words in the book: purpose, aspiration, shy, blamed, unique. No appendix audioscript, so the manifest uses the printed text (one narrator voice)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. What was the team proud of?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What was the team proud of?",
+                  "a": "Not just the machine they built, but the friendship they shared. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "3. Choose the correct answer.<br>1. The machine used ........ to water plants and clean small pathways. a. wastewater b. rainwater c. salty water d. water vapor<br>2. Some members of the team felt ........ when they faced another problem. a. excited b. happy c. proud d. discouraged<br>3. When Karim made a mistake, no one ........ him. a. helped b. noticed c. blamed d. praised"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "b. rainwater ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "d. discouraged ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "c. blamed ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "4. Match column A with column B.<br>A: 1. Sara reminded her friends 2. The team's aspiration was 3. The team offered help<br>B: to save water. / when Karim made a mistake. / of their purpose. / to lose the competition. / not to lose."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Match A with B",
+                  "a": "1 Sara reminded her friends → of their purpose.<br>2 The team's aspiration was → to save water.<br>3 The team offered help → when Karim made a mistake. ✓",
+                  "exp": "Derived from the text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "5. Answer the following questions.<br>1. What was the problem that faced the team?<br>2. What happened when Karim made a mistake?<br>3. How was the machine useful?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1",
+                  "a": "The machine worked, but not perfectly, and some members felt discouraged. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2",
+                  "a": "No one blamed him. Instead, they helped him fix it. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3",
+                  "a": "It used rainwater to water plants and clean small pathways. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Critical Thinking",
+                  "html": "6. Critical Thinking: Answer the following questions.<br>1. Why do you think we shouldn't blame people who make mistakes?<br>2. What was the main purpose of the team?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 (إجابة مقترحة)",
+                  "a": "Because everyone makes mistakes; helping them fix the mistake is kinder and helps the team succeed. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2",
+                  "a": "To help people (not just to win the competition). ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "7. Who said the following?<br>1. \"Our purpose isn't just to win the competition, it's to help people.\"<br>2. \"We can make it better if we test it again and again.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1",
+                  "a": "Sara. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2",
+                  "a": "Lily. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 5: My Dream Job!",
+          "steps": [
+            {
+              "title": "Before you write + Writing",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target language</b><br>• I am going to study engineering.<br>• I'm going to learn how to design buildings.<br><b>Target vocabulary</b> (include at least 6 words in your review): dream – plan – career – succeed – interview – path – ambition – skill – talent – opportunity – success.<br><b>Tip - To write a review:</b> describe what you are writing about. Write the good and bad sides. Write what you think of it."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Writing",
+                  "html": "<b>Read and complete from the box:</b> Helping - caring - difference - study - treats<br>My dream job is to become a doctor who (1) ........ animals. I love animals, so I think this job is good for me. The good side is (2) ........ sick animals and making them feel better. Vets also work with many different animals, which is fun and exciting. However, there are some hard sides. Animals don't speak. It's hard to help them. Also, vets need to (3) ........ hard for many years.<br>In my opinion, this job is very important. (4) ........ animals makes a (5) ........ to them and their owners. This is my dream job. One day, I hope I can become a great vet."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill the blanks",
+                  "a": "(1) treats (2) Helping (3) study (4) Caring (5) difference ✓",
+                  "exp": "Derived from context. Item 2 \"helping\" and item 4 \"Caring\" are LOW confidence; the capital C in the book suggests item 4 starts a sentence."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Your task",
+                  "html": "<b>Your task:</b> Write a review of (80-100) words about your dream job, and what you are going to do to achieve it.<br>Guiding questions: 1. What is your dream job? 2. Why do you want this job? 3. What skills or talents do you have (or need)? 4. What are you going to do to reach this job? (study, practice, learn) 5. What are you going to enjoy about this job?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your task: sample review (إجابة مقترحة)",
+                  "a": "My dream job is to become an engineer. I want this job because I love building things and solving problems. I have a talent for math, and I am going to improve my skills. I am going to study hard at school and go to university. I'm going to practice every day and learn how to design buildings. The good side is that I can help people. The hard side is that I will need to study for many years. In my opinion, it is a great path to success. ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Marks: the apostrophe",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>An apostrophe is a punctuation mark we use to:</b><br>1. Show possession (something belongs to someone). Examples: This is Noha's book. (The book belongs to Noha.) If the noun is plural and ends in \"s\", just add the apostrophe after the \"s\": The teachers' room. (Room of many teachers)<br>2. Make contractions (short forms by joining words). Examples: I am = I'm, He is = He's, do not = don't."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Practice",
+                  "html": "<b>Practice:</b> Punctuate the following sentences.<br>1. She ll come soon.<br>2. The girls bags are over there.<br>3. This is Amir s mobile phone."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 1",
+                  "a": "She'll come soon. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 2",
+                  "a": "The girls' bags are over there. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 3",
+                  "a": "This is Amir's mobile phone. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 6: Team-Project Roundtable",
+          "steps": [
+            {
+              "title": "Class performance",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Activity 1",
+                  "html": "<b>Activity 1 Circle Sharing:</b> Sit in groups, and let's look back at everything we learned in this unit!"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 2",
+                  "html": "<b>Activity 2 Group Discussion.</b> Discuss these questions in your group:<br>1. What is your dream job? Why do you want it?<br>2. What skills or talents do you need for this job?<br>3. What are you going to do to reach this goal?<br>4. Who inspires you to follow this dream?"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 3",
+                  "html": "<b>Activity 3 My Dream Job Mind Map:</b> Make a creative mind map to show your future dreams!<br>Instructions: Write your dream job in the center of the page. Draw branches for these ideas: Plans, Predictions/Wants, Skills and Talents, and Ambitions. Use your vocabulary words. Write at least three sentences using \"going to\". Add drawings and colors to make it fun and creative!<br>Presentation: Share your mind map with your group first, then share it with the whole class.<br><i>Example in the book: My Dream Job. Plans: I am going to study animal science. Predictions/Wants: I will work with many different animals. Skills and Talents: I am good at biology. Ambitions: I want to help animals.</i>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 3: sample (إجابة مقترحة)",
+                  "a": "Center: My Dream Job: Engineer. Plans: I am going to study engineering. Skills: I am good at math. Predictions: I will design big buildings. Ambitions: I want to build a better city. ✓",
+                  "exp": "Open project."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "Assessment Corner",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>A. Vocabulary</b> 1. Read and complete the sentences with words from the box: plan, career, succeed, talent, ambition<br>1. I have a strong ........ to become a doctor.<br>2. She has a special ........ for music.<br>3. It's important to make a good ........ for your future.<br>4. You will ........ if you work hard and stay focused."
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1",
+                  "a": "1 ambition 2 talent 3 plan 4 succeed ✓",
+                  "exp": "Item 3 could also fit \"career\"; \"plan\" chosen. LOW confidence."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>B. Speaking</b> 2. Complete the following dialog. Ali and Sara are talking about their future goals.<br>Ali: Hi Sara! What are you going to be in the future?<br>Sara: Hi Ali! I'm going to be a doctor. It's my dream (1) ........ .<br>Ali: Wow! That's great. (2) ........ are you going to achieve your future goal?<br>Sara: I'm going to study hard, read more about science, and keep practicing every day. What (3) ........ your dream job?<br>Ali: I'm going to be an engineer. I'm going to improve my math skills and learn new things.<br>Sara: That's amazing! We're going to work hard and stay positive to reach our (4) ........ .<br>Ali: Yes, and we're going to help and encourage each other."
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2 Dialog",
+                  "a": "(1) job (2) How (3) about (4) goals ✓",
+                  "exp": "Derived from context. LOW confidence on (1) and (4) (job / dream; goals / dreams)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>C. Writing</b> 3. Write a review of (80-100) words about your dream job."
+                }
+              ]
+            },
+            {
+              "title": "My Self-Reflection",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listening:</b> I can identify the main idea and details about future plans. I can recognize job-related vocabulary.<br><b>Speaking:</b> I can ask and answer questions about future careers. I can use new vocabulary in conversation.<br><b>Reading:</b> I can identify the main idea and details. I can use context clues to discuss future plans. I can relate reading content to personal goals.<br><b>Writing:</b> I can write a structured review about dream jobs. I can write about future plans using \"going to\".<br><b>Vocabulary:</b> I can understand vocabulary related to jobs and future plans. I can pronounce words clearly and use them in new context.<br><b>Language:</b> I can use future \"Going to\" for plans and predictions. I can use future tense structures in context.<br><b>Life Skills & Values:</b> I can set goals and describe steps to achieve them. I can demonstrate my goals and plans with peers."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }]
 };

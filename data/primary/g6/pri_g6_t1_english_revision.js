@@ -22,7 +22,9 @@ window.revisionData = {
     "1": "Unit 1: Amazing Places in Egypt",
     "2": "Unit 2: Our Nature",
     "3": "Unit 3: Community Builders",
-    "4": "Unit 4: Resources Around Us"
+    "4": "Unit 4: Resources Around Us",
+    "5": "Unit 5: Made in Egypt",
+    "6": "Unit 6: The Water Savers"
   },
   "chapters": [
     null,
@@ -3974,6 +3976,1928 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "pp.57, 104-105."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which word means a small thing you buy to remember a trip?",
+          "options": [
+            "souvenir",
+            "brochure",
+            "passport",
+            "luggage"
+          ],
+          "a_ar": "souvenir",
+          "exp": "p.72."
+        },
+        {
+          "q_ar": "A place where old and special items are shown is an ____ .",
+          "options": [
+            "bedroom",
+            "exhibition",
+            "information desk",
+            "passport"
+          ],
+          "a_ar": "exhibition",
+          "exp": "p.72."
+        },
+        {
+          "q_ar": "You go to the ____ when you don't know where to go.",
+          "options": [
+            "swimming pool",
+            "bedroom",
+            "information desk",
+            "toy shop"
+          ],
+          "a_ar": "information desk",
+          "exp": "p.72."
+        },
+        {
+          "q_ar": "A ____ is a paper that tells you about a place.",
+          "options": [
+            "souvenir",
+            "luggage",
+            "exhibition",
+            "brochure"
+          ],
+          "a_ar": "brochure",
+          "exp": "pp.70-71."
+        },
+        {
+          "q_ar": "The Grand Egyptian Museum took almost ____ to finish.",
+          "options": [
+            "20 years",
+            "10 years",
+            "5 years",
+            "50 years"
+          ],
+          "a_ar": "20 years",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "The Grand Egyptian Museum stands near ____ .",
+          "options": [
+            "Benban",
+            "the Pyramids in Giza",
+            "the High Dam",
+            "Ain Sokhna"
+          ],
+          "a_ar": "the Pyramids in Giza",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Which boat belonged to King Khufu?",
+          "options": [
+            "the Lotus boat",
+            "the Galala boat",
+            "the Solar Boat",
+            "the Nile ferry"
+          ],
+          "a_ar": "the Solar Boat",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "At the entrance of the museum there is ____ .",
+          "options": [
+            "a water park",
+            "a cable car",
+            "a hotel",
+            "an information desk"
+          ],
+          "a_ar": "an information desk",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "The museum uses smart screens and amazing shows to help people ____ .",
+          "options": [
+            "learn in a fun way",
+            "sleep",
+            "cook",
+            "fly"
+          ],
+          "a_ar": "learn in a fun way",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Al Galala City is built on ____ .",
+          "options": [
+            "Sinai Mountain only",
+            "the Al Galala Plateau",
+            "the Nile Delta",
+            "Lake Nasser"
+          ],
+          "a_ar": "the Al Galala Plateau",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "The national plan for Al Galala was devised in ____ .",
+          "options": [
+            "2019",
+            "2025",
+            "2015",
+            "2018"
+          ],
+          "a_ar": "2015",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "The plan was made to ____ in older cities.",
+          "options": [
+            "build farms",
+            "stop tourism",
+            "close schools",
+            "reduce crowding"
+          ],
+          "a_ar": "reduce crowding",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "A famous attraction in Al Galala City is the ____ .",
+          "options": [
+            "cable car",
+            "pyramid",
+            "railway",
+            "metro"
+          ],
+          "a_ar": "cable car",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "Galala University welcomes students from ____ .",
+          "options": [
+            "Cairo only",
+            "Egypt and abroad",
+            "Egypt only",
+            "Aswan only"
+          ],
+          "a_ar": "Egypt and abroad",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "In the past, the Al Galala area was ____ .",
+          "options": [
+            "a big port",
+            "a farm",
+            "empty",
+            "crowded"
+          ],
+          "a_ar": "empty",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "The government plans to build more homes, parks, and ____ .",
+          "options": [
+            "factories only",
+            "mountains",
+            "lakes",
+            "transportation links"
+          ],
+          "a_ar": "transportation links",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "We use the past simple for actions that ____ .",
+          "options": [
+            "started and finished in the past",
+            "are happening now",
+            "will happen",
+            "never happen"
+          ],
+          "a_ar": "started and finished in the past",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "The negative of the past simple is ____ + infinitive.",
+          "options": [
+            "was not",
+            "did not (didn't)",
+            "do not",
+            "does not"
+          ],
+          "a_ar": "did not (didn't)",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "Noha not clean the house last night.",
+            "Noha didn't cleans the house last night.",
+            "Noha didn't clean the house last night.",
+            "Noha didn't cleaned the house last night."
+          ],
+          "a_ar": "Noha didn't clean the house last night.",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "The past form of go is ____ .",
+          "options": [
+            "goed",
+            "gone to",
+            "goes",
+            "went"
+          ],
+          "a_ar": "went",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "The past form of buy is ____ .",
+          "options": [
+            "bought",
+            "buyed",
+            "buys",
+            "buying"
+          ],
+          "a_ar": "bought",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "The past form of eat is ____ .",
+          "options": [
+            "eaten up",
+            "ate",
+            "eated",
+            "eats"
+          ],
+          "a_ar": "ate",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "The past form of cry is ____ .",
+          "options": [
+            "crying",
+            "cries",
+            "cried",
+            "cryed"
+          ],
+          "a_ar": "cried",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "Which sentence is correct?",
+          "options": [
+            "Did Maher was at home yesterday?",
+            "Did Maher be at home yesterday?",
+            "Maher was at home yesterday?!",
+            "Was Maher at home yesterday?"
+          ],
+          "a_ar": "Was Maher at home yesterday?",
+          "exp": "p.75: we don't use did with verb to be."
+        },
+        {
+          "q_ar": "In the old days, the old man worked as a ____ .",
+          "options": [
+            "farmer",
+            "fisherman",
+            "fighter",
+            "teacher"
+          ],
+          "a_ar": "farmer",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "What did the sons argue about?",
+          "options": [
+            "a bundle of sticks",
+            "who would water the crops, feed the animals, and work the hardest",
+            "money",
+            "a football match"
+          ],
+          "a_ar": "who would water the crops, feed the animals, and work the hardest",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "The sons could not ____ the bundle of sticks.",
+          "options": [
+            "tie",
+            "carry",
+            "break",
+            "see"
+          ],
+          "a_ar": "break",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "“Unity gives strength” is the ____ of the story.",
+          "options": [
+            "setting",
+            "beginning",
+            "characters",
+            "moral"
+          ],
+          "a_ar": "moral",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "The word “unite” means ____ .",
+          "options": [
+            "to come together",
+            "to argue",
+            "being strong",
+            "a group of things tied together"
+          ],
+          "a_ar": "to come together",
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "“Wisdom” means ____ .",
+          "options": [
+            "a group of things",
+            "using your knowledge to make good decisions",
+            "being strong",
+            "to come together"
+          ],
+          "a_ar": "using your knowledge to make good decisions",
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "The place and time of a story is the ____ .",
+          "options": [
+            "middle",
+            "characters",
+            "setting",
+            "moral"
+          ],
+          "a_ar": "setting",
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "In the verb liked, the -ed is pronounced ____ .",
+          "options": [
+            "/d/",
+            "/ɪd/",
+            "silent",
+            "/t/"
+          ],
+          "a_ar": "/t/",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "In the verb played, the -ed is pronounced ____ .",
+          "options": [
+            "/d/",
+            "/t/",
+            "/ɪd/",
+            "silent"
+          ],
+          "a_ar": "/d/",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "In the verb wanted, the -ed is pronounced ____ .",
+          "options": [
+            "silent",
+            "/ɪd/",
+            "/t/",
+            "/d/"
+          ],
+          "a_ar": "/ɪd/",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "The /ɪd/ sound comes after words ending with ____ .",
+          "options": [
+            "m or n",
+            "s or sh",
+            "t or d",
+            "p or k"
+          ],
+          "a_ar": "t or d",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Benban Solar Park is located near ____ .",
+          "options": [
+            "Luxor",
+            "Cairo",
+            "Giza",
+            "Aswan"
+          ],
+          "a_ar": "Aswan",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Benban Solar Park has over ____ million panels.",
+          "options": [
+            "6",
+            "3",
+            "9",
+            "60"
+          ],
+          "a_ar": "6",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Benban was built between ____ .",
+          "options": [
+            "1960 and 1970",
+            "2018 and 2019",
+            "2015 and 2016",
+            "2020 and 2025"
+          ],
+          "a_ar": "2018 and 2019",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "The Lotus Chalice is made of ____ .",
+          "options": [
+            "clay",
+            "wood",
+            "alabaster",
+            "gold"
+          ],
+          "a_ar": "alabaster",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "The Lotus Chalice was found in ____ tomb.",
+          "options": [
+            "King Khufu's",
+            "Queen Nefertiti's",
+            "King Menes's",
+            "King Tutankhamun's"
+          ],
+          "a_ar": "King Tutankhamun's",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "We start a display board by writing the ____ at the top.",
+          "options": [
+            "title (name of the object)",
+            "moral",
+            "setting",
+            "ending"
+          ],
+          "a_ar": "title (name of the object)",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Mariam feels ____ about the project.",
+          "options": [
+            "angry",
+            "proud",
+            "bored",
+            "tired"
+          ],
+          "a_ar": "proud",
+          "exp": "p.80."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "The Grand Egyptian Museum took almost 20 years to finish.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "The Grand Egyptian Museum is far from the Pyramids.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It stands near the Pyramids in Giza (p.105)."
+        },
+        {
+          "q_ar": "Visitors can see real mummies in the Grand Egyptian Museum.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "There is an information desk at the entrance of the museum.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "A brochure is something you eat on a trip.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "An exhibition shows old and special items.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Al Galala City is on the Al Galala Plateau near Ain Sokhna.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "The national plan for Al Galala was devised in 2015.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "In the past, the Al Galala area was full of life.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "In the past the area was empty (p.73)."
+        },
+        {
+          "q_ar": "Only Egyptians can study at Galala University.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It welcomes students from Egypt and abroad (p.73)."
+        },
+        {
+          "q_ar": "We use did not (didn't) + the infinitive for the negative past simple.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "We use did with the verb to be in questions.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We use was/were, not did (p.75)."
+        },
+        {
+          "q_ar": "The past form of go is went.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "The old man in the story had three sons.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "The sons broke the bundle of sticks easily.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They failed; they broke single sticks easily (p.106)."
+        },
+        {
+          "q_ar": "The moral of the story is to work together.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.77."
+        },
+        {
+          "q_ar": "The -ed in played is pronounced /t/.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is /d/ (p.78)."
+        },
+        {
+          "q_ar": "The -ed in wanted is pronounced /ɪd/.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Benban Solar Park is near Aswan.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "The Lotus Chalice is in the Grand Egyptian Museum now.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.81."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: I'd like to ____ a hotel room, please. (fly / pack / book / board)",
+          "a_ar": "book",
+          "exp": "p.70 (derived)."
+        },
+        {
+          "q_ar": "أكمل: They will ____ to Aswan next year. (fly / pack / book / board)",
+          "a_ar": "fly",
+          "exp": "p.70 (derived)."
+        },
+        {
+          "q_ar": "أكمل: Let's ____ our clothes in these suitcases. (fly / pack / book / board)",
+          "a_ar": "pack",
+          "exp": "p.70 (derived)."
+        },
+        {
+          "q_ar": "أكمل: Do you have the ticket to ____ the plane? (fly / pack / book / board)",
+          "a_ar": "board",
+          "exp": "p.70 (derived)."
+        },
+        {
+          "q_ar": "أكمل: I bought a small pyramid as a ____ from the gift shop.",
+          "a_ar": "souvenir",
+          "exp": "p.72."
+        },
+        {
+          "q_ar": "أكمل: We saw a mummy in the new ____ at the museum.",
+          "a_ar": "exhibition",
+          "exp": "p.72."
+        },
+        {
+          "q_ar": "كم استغرق إنهاء المتحف المصري الكبير؟ (How long did it take to finish the museum?)",
+          "a_ar": "Almost 20 years",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "أين يطلب الزوار المساعدة في المتحف؟ (Where can visitors ask for help?)",
+          "a_ar": "At the information desk at the entrance",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "أكمل: Al Galala is a new city near the Red Sea. It helps people move away from big and ____ cities. (sustainable / moving / overcrowded / center)",
+          "a_ar": "overcrowded",
+          "exp": "p.74 (derived)."
+        },
+        {
+          "q_ar": "أكمل: Many families are ____ to Al Galala to enjoy a better life. (sustainable / moving / overcrowded / center)",
+          "a_ar": "moving",
+          "exp": "p.74 (derived)."
+        },
+        {
+          "q_ar": "أكمل: Egypt's plan is to build ____ cities for the future. (sustainable / moving / overcrowded / center)",
+          "a_ar": "sustainable",
+          "exp": "p.74 (derived)."
+        },
+        {
+          "q_ar": "أكمل: He ____ (clean) his new shoes last morning.",
+          "a_ar": "cleaned",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "أكمل: The teacher ____ (not be) at the library yesterday.",
+          "a_ar": "wasn't",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "أكمل: They ____ (have) dinner an hour ago.",
+          "a_ar": "had",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "أكمل: ____ you enjoy the trip last week?",
+          "a_ar": "Did",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "أكمل: Did you ____ the report yesterday? (finish)",
+          "a_ar": "finish",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "What did the old man ask his sons to do? (stop ... and work together)",
+          "a_ar": "stop fighting",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "اكتب الصوت الصحيح (t / d / ɪd): helped",
+          "a_ar": "t",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "اكتب الصوت الصحيح (t / d / ɪd): started",
+          "a_ar": "ɪd",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "أكمل: Omar and his friend ____ (are) at the new science museum last weekend.",
+          "a_ar": "were",
+          "exp": "p.82."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "argue"
+            },
+            {
+              "id": "ب",
+              "text": "bundle"
+            },
+            {
+              "id": "ج",
+              "text": "strength"
+            },
+            {
+              "id": "د",
+              "text": "wisdom"
+            },
+            {
+              "id": "ه",
+              "text": "unite"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "being strong"
+            },
+            {
+              "id": "٢",
+              "text": "to come together"
+            },
+            {
+              "id": "٣",
+              "text": "a group of things tied together"
+            },
+            {
+              "id": "٤",
+              "text": "using your knowledge to make good decisions"
+            },
+            {
+              "id": "٥",
+              "text": "gave reasons for or against something"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.76."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the story element with its definition:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "setting"
+            },
+            {
+              "id": "ب",
+              "text": "middle"
+            },
+            {
+              "id": "ج",
+              "text": "characters"
+            },
+            {
+              "id": "د",
+              "text": "end"
+            },
+            {
+              "id": "ه",
+              "text": "moral"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the people or animals in a story"
+            },
+            {
+              "id": "٢",
+              "text": "the lesson we learn from a story"
+            },
+            {
+              "id": "٣",
+              "text": "where the problem or main event happens"
+            },
+            {
+              "id": "٤",
+              "text": "where a story ends"
+            },
+            {
+              "id": "٥",
+              "text": "the place and time of a story"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.76."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the verb with its past form:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "go"
+            },
+            {
+              "id": "ب",
+              "text": "eat"
+            },
+            {
+              "id": "ج",
+              "text": "buy"
+            },
+            {
+              "id": "د",
+              "text": "play"
+            },
+            {
+              "id": "ه",
+              "text": "cry"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "bought"
+            },
+            {
+              "id": "٢",
+              "text": "cried"
+            },
+            {
+              "id": "٣",
+              "text": "ate"
+            },
+            {
+              "id": "٤",
+              "text": "played"
+            },
+            {
+              "id": "٥",
+              "text": "went"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.75."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the opinion beginning with its ending:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "I think Al Galala City is amazing"
+            },
+            {
+              "id": "ب",
+              "text": "In my opinion, museums are"
+            },
+            {
+              "id": "ج",
+              "text": "I believe we should visit"
+            },
+            {
+              "id": "د",
+              "text": "Benban Solar Park is a proud step"
+            },
+            {
+              "id": "ه",
+              "text": "Galala University welcomes students"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a new city like Al Galala."
+            },
+            {
+              "id": "٢",
+              "text": "from Egypt and abroad."
+            },
+            {
+              "id": "٣",
+              "text": "great places to learn about history."
+            },
+            {
+              "id": "٤",
+              "text": "toward a cleaner, better future."
+            },
+            {
+              "id": "٥",
+              "text": "because it has clean beaches and smart services."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.73, 79, 82."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the verb with the sound of its -ed ending:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "liked"
+            },
+            {
+              "id": "ب",
+              "text": "played"
+            },
+            {
+              "id": "ج",
+              "text": "wanted"
+            },
+            {
+              "id": "د",
+              "text": "cleaned"
+            },
+            {
+              "id": "ه",
+              "text": "kissed"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "/ɪd/"
+            },
+            {
+              "id": "٢",
+              "text": "/t/ (voiceless s)"
+            },
+            {
+              "id": "٣",
+              "text": "/d/"
+            },
+            {
+              "id": "٤",
+              "text": "/d/ (voiced n)"
+            },
+            {
+              "id": "٥",
+              "text": "/t/"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.78."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "The three friends in the story are ____ .",
+          "options": [
+            "Noor, Ahmed, and Farida",
+            "Noor, Omar, and Nour",
+            "Mona, Ahmed, and Sara",
+            "Farida, Maher, and Noha"
+          ],
+          "a_ar": "Noor, Ahmed, and Farida",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "What kept dripping in the school bathroom?",
+          "options": [
+            "a sink drain only",
+            "a tap",
+            "a pipe",
+            "a hose"
+          ],
+          "a_ar": "a tap",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "In the garden, water overflowed from a broken ____ .",
+          "options": [
+            "hose",
+            "bottle",
+            "pipe",
+            "tap"
+          ],
+          "a_ar": "pipe",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Who said “Let's do something about it!”?",
+          "options": [
+            "Noor",
+            "Ahmed",
+            "Mr. Youssef",
+            "Farida"
+          ],
+          "a_ar": "Farida",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Farida snapped her fingers. This is a sign of ____ .",
+          "options": [
+            "having an idea",
+            "being angry",
+            "being tired",
+            "being sad"
+          ],
+          "a_ar": "having an idea",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "The friends went to their ____ and explained their plan.",
+          "options": [
+            "hallway",
+            "teacher's office",
+            "bathroom",
+            "garden"
+          ],
+          "a_ar": "teacher's office",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Noor wrote down everything she noticed in a ____ .",
+          "options": [
+            "poster",
+            "camera",
+            "notebook",
+            "tablet"
+          ],
+          "a_ar": "notebook",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Ahmed used his ____ to take photos.",
+          "options": [
+            "notebook",
+            "marker",
+            "hose",
+            "tablet"
+          ],
+          "a_ar": "tablet",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Farida, the artist, made posters with ____ .",
+          "options": [
+            "colored markers",
+            "a camera",
+            "a tablet",
+            "a hose"
+          ],
+          "a_ar": "colored markers",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "One poster read: “Turn off the ____ while brushing!”",
+          "options": [
+            "door",
+            "tap",
+            "light",
+            "TV"
+          ],
+          "a_ar": "tap",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Another poster said: “Every ____ counts. Fix leaks fast!”",
+          "options": [
+            "hose",
+            "day",
+            "drop",
+            "pipe"
+          ],
+          "a_ar": "drop",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Who is Mr. Youssef?",
+          "options": [
+            "the head teacher",
+            "a student",
+            "the garden owner",
+            "the school cleaner"
+          ],
+          "a_ar": "the school cleaner",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Mr. Youssef explained how a small drip could waste ____ each day.",
+          "options": [
+            "liters of water",
+            "many pencils",
+            "hours",
+            "food"
+          ],
+          "a_ar": "liters of water",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Noor said, “Because water is ____ .”",
+          "options": [
+            "blue",
+            "life",
+            "cheap",
+            "fun"
+          ],
+          "a_ar": "life",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Noor's friends stood beside her, proud and ____ .",
+          "options": [
+            "noisy",
+            "tired",
+            "quiet",
+            "angry"
+          ],
+          "a_ar": "quiet",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "The school hung the posters in bathrooms, classrooms, and near ____ .",
+          "options": [
+            "the gate",
+            "the library",
+            "the canteen",
+            "garden taps"
+          ],
+          "a_ar": "garden taps",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "Who gave the children certificates of achievement?",
+          "options": [
+            "the head teacher",
+            "Mr. Youssef",
+            "the classmate",
+            "their parents"
+          ],
+          "a_ar": "the head teacher",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "Some classes had ____ to see who could save the most.",
+          "options": [
+            "parties",
+            "mini-challenges",
+            "exams",
+            "trips"
+          ],
+          "a_ar": "mini-challenges",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "“Dripping” means ____ .",
+          "options": [
+            "happy and friendly",
+            "to repair something",
+            "falling in small drops",
+            "very valuable"
+          ],
+          "a_ar": "falling in small drops",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Precious” means ____ .",
+          "options": [
+            "small pools of water",
+            "wanting to learn more",
+            "to go over the edge",
+            "very valuable; something we must protect"
+          ],
+          "a_ar": "very valuable; something we must protect",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Resources” are ____ .",
+          "options": [
+            "natural things that we use, like water, air, or energy",
+            "small pools of water",
+            "happy and bright",
+            "a kind of poster"
+          ],
+          "a_ar": "natural things that we use, like water, air, or energy",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Curious” means ____ .",
+          "options": [
+            "letting water escape",
+            "wanting to know or learn more",
+            "happy and bright",
+            "very valuable"
+          ],
+          "a_ar": "wanting to know or learn more",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Leaky” means ____ .",
+          "options": [
+            "very valuable",
+            "friendly",
+            "letting water (or air) escape through a hole or crack",
+            "falling in small drops"
+          ],
+          "a_ar": "letting water (or air) escape through a hole or crack",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "To “overflow” means ____ .",
+          "options": [
+            "to repair",
+            "to move to more people",
+            "to wonder",
+            "to go over the edge"
+          ],
+          "a_ar": "to go over the edge",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Puddles” are ____ .",
+          "options": [
+            "small pools of water on the ground",
+            "very valuable things",
+            "happy people",
+            "pipes"
+          ],
+          "a_ar": "small pools of water on the ground",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Cheerful” means ____ .",
+          "options": [
+            "angry",
+            "happy, positive, bright and friendly",
+            "wanting to learn",
+            "very old"
+          ],
+          "a_ar": "happy, positive, bright and friendly",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "To “fix” something is ____ .",
+          "options": [
+            "to waste it",
+            "to move it",
+            "to repair something broken",
+            "to break it"
+          ],
+          "a_ar": "to repair something broken",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "To “spread” means ____ .",
+          "options": [
+            "to repair",
+            "to go over the edge",
+            "to count",
+            "to move to more people or places"
+          ],
+          "a_ar": "to move to more people or places",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "“Mini-challenges” are ____ .",
+          "options": [
+            "small, fun competitions to see who can do something best",
+            "big exams",
+            "long trips",
+            "school buses"
+          ],
+          "a_ar": "small, fun competitions to see who can do something best",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "Which one is a picture word from the vocabulary page?",
+          "options": [
+            "museum",
+            "hallway",
+            "airport",
+            "ticket"
+          ],
+          "a_ar": "hallway",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "The Water Savers project was to help the school ____ .",
+          "options": [
+            "grow flowers",
+            "buy tablets",
+            "use water wisely",
+            "build a pool"
+          ],
+          "a_ar": "use water wisely",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Ahmed said, “We need to take better care of our ____ .”",
+          "options": [
+            "posters",
+            "teachers",
+            "markers",
+            "resources"
+          ],
+          "a_ar": "resources",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "In the review, “You ____ touch statues in the museum.”",
+          "options": [
+            "mustn't",
+            "should",
+            "must",
+            "does"
+          ],
+          "a_ar": "mustn't",
+          "exp": "p.95 (derived)."
+        },
+        {
+          "q_ar": "In the review, “The ____ Egyptians built pyramids.”",
+          "options": [
+            "mountains",
+            "Ancient",
+            "wrapped",
+            "decorate"
+          ],
+          "a_ar": "Ancient",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "In the review, “My little sister ____ her gift in shiny paper.”",
+          "options": [
+            "decorate",
+            "mountains",
+            "wrapped",
+            "Ancient"
+          ],
+          "a_ar": "wrapped",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "In the review, “Let's ____ the classroom with balloons.”",
+          "options": [
+            "wrapped",
+            "Ancient",
+            "mountains",
+            "decorate"
+          ],
+          "a_ar": "decorate",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "Glossary: “pollution” is ____ .",
+          "options": [
+            "dirty or harmful things in the air, water, or land",
+            "to use less of something",
+            "to save something carefully",
+            "the usual weather"
+          ],
+          "a_ar": "dirty or harmful things in the air, water, or land",
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "Glossary: “reduce” means ____ .",
+          "options": [
+            "to save carefully",
+            "to use less of something",
+            "to use something more than once",
+            "to keep safe"
+          ],
+          "a_ar": "to use less of something",
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "Glossary: “conserve” means ____ .",
+          "options": [
+            "to throw away",
+            "to repair",
+            "to save or use something carefully",
+            "to use less"
+          ],
+          "a_ar": "to save or use something carefully",
+          "exp": "p.107."
+        },
+        {
+          "q_ar": "Glossary: “global warming” is ____ .",
+          "options": [
+            "the usual weather",
+            "things found in nature",
+            "to use things again",
+            "the Earth getting hotter because of pollution"
+          ],
+          "a_ar": "the Earth getting hotter because of pollution",
+          "exp": "p.107."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Noor, Ahmed, and Farida noticed a dripping tap in the school bathroom.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "The water that overflowed in the garden came from a broken pipe.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Noor said, “We waste too much water.”",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "Farida was the one who said, “We need to take better care of our resources.”",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It was Ahmed (p.88)."
+        },
+        {
+          "q_ar": "The teacher did not support the students' plan.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She said it was a wonderful idea (p.88)."
+        },
+        {
+          "q_ar": "Ahmed used his tablet to take photos of the problems.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Farida used a camera to make posters.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She used colored markers (p.89)."
+        },
+        {
+          "q_ar": "Mr. Youssef was surprised but pleased to see the students taking action.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Mr. Youssef is the head teacher.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He is the school cleaner (p.89)."
+        },
+        {
+          "q_ar": "A classmate said unkindly, “It's just a few drops.”",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "Noor said, “Because water is life.”",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "The friends stopped their project because of the bullying.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They didn't let the bullying stop them (p.89)."
+        },
+        {
+          "q_ar": "The school hung the posters in bathrooms, classrooms, and near garden taps.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "Teachers talked about how to save water every day for a few minutes.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "The head teacher gave the children certificates of achievement.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "“Leaky” means having holes or cracks.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "“Dripping” means very valuable.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It means falling in small drops (p.87)."
+        },
+        {
+          "q_ar": "In the review, “You mustn't touch statues in the museum” is the correct sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.95 (derived)."
+        },
+        {
+          "q_ar": "In the review, the past simple of see is seed.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is saw (p.95)."
+        },
+        {
+          "q_ar": "Glossary: to recycle means to use things again instead of throwing them away.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.107."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "من قال: “We waste too much water.” ؟",
+          "a_ar": "Noor",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "من قال: “We need to take better care of our resources.” ؟",
+          "a_ar": "Ahmed",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "من قال: “Let's do something about it! We can be Water Savers!” ؟",
+          "a_ar": "Farida",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "من قال: “I'd love your help.” ؟",
+          "a_ar": "Mr. Youssef",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "من قال: “That's a wonderful idea. Go for it”؟",
+          "a_ar": "Their teacher",
+          "exp": "p.90."
+        },
+        {
+          "q_ar": "طابق: dripping = (a. things we use to live / b. having holes or cracks / c. flowing in small drops)",
+          "a_ar": "c",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "طابق: resources = (a. things we use to live / b. having holes or cracks / c. flowing in small drops)",
+          "a_ar": "a",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "طابق: leaky = (a. things we use to live / b. having holes or cracks / c. flowing in small drops)",
+          "a_ar": "b",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "أكمل: Farida used ____ to make posters.",
+          "a_ar": "colored markers",
+          "exp": "p.91."
+        },
+        {
+          "q_ar": "أكمل: “Every ____ counts. Fix leaks fast!”",
+          "a_ar": "drop",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "أكمل: “Turn off the ____ while brushing!”",
+          "a_ar": "tap",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "أكمل: Noor said, “Because water is ____ .”",
+          "a_ar": "life",
+          "exp": "p.89."
+        },
+        {
+          "q_ar": "أكمل ملخص القصة: Noor, Ahmed, and Farida notice water being ____ from leaky taps and broken pipes. (teamwork / precious / spread / wasted)",
+          "a_ar": "wasted",
+          "exp": "p.92 (derived)."
+        },
+        {
+          "q_ar": "أكمل ملخص القصة: Concerned about saving this ____ resource. (teamwork / precious / spread / wasted)",
+          "a_ar": "precious",
+          "exp": "p.92 (derived)."
+        },
+        {
+          "q_ar": "أكمل ملخص القصة: Their efforts ____ . (teamwork / precious / spread / wasted)",
+          "a_ar": "spread",
+          "exp": "p.92 (derived)."
+        },
+        {
+          "q_ar": "أكمل: We ____ (visit) Al Galala City last year.",
+          "a_ar": "visited",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "أكمل: She ____ (see) the beautiful gardens.",
+          "a_ar": "saw",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "أكمل: My friend ____ (not go) to the museum.",
+          "a_ar": "didn't go",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "أكمل: I ____ (enjoy) the trip a lot.",
+          "a_ar": "enjoyed",
+          "exp": "p.95."
+        },
+        {
+          "q_ar": "What does the Glossary say “conserve” means?",
+          "a_ar": "To save or use something carefully",
+          "exp": "p.107."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "dripping"
+            },
+            {
+              "id": "ب",
+              "text": "precious"
+            },
+            {
+              "id": "ج",
+              "text": "curious"
+            },
+            {
+              "id": "د",
+              "text": "leaky"
+            },
+            {
+              "id": "ه",
+              "text": "puddles"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "wanting to know or learn more"
+            },
+            {
+              "id": "٢",
+              "text": "small pools of water on the ground"
+            },
+            {
+              "id": "٣",
+              "text": "very valuable; something we must protect"
+            },
+            {
+              "id": "٤",
+              "text": "letting water (or air) escape through a hole or crack"
+            },
+            {
+              "id": "٥",
+              "text": "falling in small drops"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.87."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "overflow"
+            },
+            {
+              "id": "ب",
+              "text": "cheerful"
+            },
+            {
+              "id": "ج",
+              "text": "fix"
+            },
+            {
+              "id": "د",
+              "text": "spread"
+            },
+            {
+              "id": "ه",
+              "text": "mini-challenges"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to repair something broken"
+            },
+            {
+              "id": "٢",
+              "text": "small, fun competitions to see who can do something best"
+            },
+            {
+              "id": "٣",
+              "text": "happy, positive, bright and friendly"
+            },
+            {
+              "id": "٤",
+              "text": "to move to more people or places"
+            },
+            {
+              "id": "٥",
+              "text": "to go over the edge"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.87."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the character with what he or she did:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Noor"
+            },
+            {
+              "id": "ب",
+              "text": "Ahmed"
+            },
+            {
+              "id": "ج",
+              "text": "Farida"
+            },
+            {
+              "id": "د",
+              "text": "Mr. Youssef"
+            },
+            {
+              "id": "ه",
+              "text": "The head teacher"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "made bright, cheerful posters"
+            },
+            {
+              "id": "٢",
+              "text": "gave the children certificates of achievement"
+            },
+            {
+              "id": "٣",
+              "text": "used his tablet to take photos"
+            },
+            {
+              "id": "٤",
+              "text": "fixed a leaking sink"
+            },
+            {
+              "id": "٥",
+              "text": "wrote down everything she noticed"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.89-90."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the Glossary word with its definition:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "pollution"
+            },
+            {
+              "id": "ب",
+              "text": "recycle"
+            },
+            {
+              "id": "ج",
+              "text": "reduce"
+            },
+            {
+              "id": "د",
+              "text": "protect"
+            },
+            {
+              "id": "ه",
+              "text": "natural resources"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to use less of something"
+            },
+            {
+              "id": "٢",
+              "text": "things found in nature like water, trees, and sunlight"
+            },
+            {
+              "id": "٣",
+              "text": "to use things again instead of throwing them away"
+            },
+            {
+              "id": "٤",
+              "text": "to keep something safe from harm"
+            },
+            {
+              "id": "٥",
+              "text": "dirty or harmful things in the air, water, or land"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.107."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning (Review 2):",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Ancient"
+            },
+            {
+              "id": "ب",
+              "text": "wrapped"
+            },
+            {
+              "id": "ج",
+              "text": "decorate"
+            },
+            {
+              "id": "د",
+              "text": "mountains"
+            },
+            {
+              "id": "ه",
+              "text": "statue"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to make something look nice or beautiful"
+            },
+            {
+              "id": "٢",
+              "text": "an object in the museum we mustn't touch"
+            },
+            {
+              "id": "٣",
+              "text": "covered something by putting material or paper around it"
+            },
+            {
+              "id": "٤",
+              "text": "where we went hiking during our trip"
+            },
+            {
+              "id": "٥",
+              "text": "very old; from a long time ago"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.95 and Unit 4 vocabulary."
         }
       ]
     }

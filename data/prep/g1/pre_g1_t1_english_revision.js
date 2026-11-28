@@ -21,7 +21,7 @@ window.revisionData = {
   "chaptersTitles": {
     "1": "الوحدة الأولى: Life in a Digital World",
     "2": "الوحدة الثانية: Learning to Learn",
-      "3": "الوحدة الثالثة: Role Models"
+      "3": "الوحدة الثالثة: Role Models",    "4": "الوحدة الرابعة: Smart Choices",    "5": "الوحدة الخامسة: Future Dreams"
   },
   "chapters": [
     null,
@@ -2864,6 +2864,1884 @@ window.revisionData = {
             "د": "٥"
           },
           "exp": "Suffixes and prefixes."
+        }
+      ]
+    },
+{
+      "mcq": [
+        {
+          "q_ar": "What is the title of Unit 4?",
+          "options": [
+            "Smart Choices",
+            "Role Models",
+            "Global Citizens"
+          ],
+          "a_ar": "Smart Choices",
+          "exp": ""
+        },
+        {
+          "q_ar": "How many close friends did Youssef invite?",
+          "options": [
+            "eight",
+            "two",
+            "ten"
+          ],
+          "a_ar": "eight",
+          "exp": ""
+        },
+        {
+          "q_ar": "Why did Youssef not invite the two classmates?",
+          "options": [
+            "The party was only for close friends who had behaved well",
+            "He did not have enough cake",
+            "He did not like parties"
+          ],
+          "a_ar": "The party was only for close friends who had behaved well",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'decision' mean?",
+          "options": [
+            "a choice you can make",
+            "bad or harmful",
+            "not caring about your actions"
+          ],
+          "a_ar": "a choice you can make",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'careless' mean?",
+          "options": [
+            "not caring about your actions",
+            "acting with care",
+            "a good or hopeful"
+          ],
+          "a_ar": "not caring about your actions",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'responsible' mean?",
+          "options": [
+            "to act with care and think of others",
+            "not caring",
+            "bad or harmful"
+          ],
+          "a_ar": "to act with care and think of others",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'evaluate' mean?",
+          "options": [
+            "to think carefully before deciding",
+            "to forget",
+            "to run fast"
+          ],
+          "a_ar": "to think carefully before deciding",
+          "exp": ""
+        },
+        {
+          "q_ar": "What is a 'consequence'?",
+          "options": [
+            "the result or effect of an action",
+            "something you want to achieve",
+            "to be useful to someone"
+          ],
+          "a_ar": "the result or effect of an action",
+          "exp": ""
+        },
+        {
+          "q_ar": "What is a 'goal'?",
+          "options": [
+            "something you want to achieve",
+            "a result",
+            "a risk"
+          ],
+          "a_ar": "something you want to achieve",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'benefit' mean?",
+          "options": [
+            "to be useful to someone",
+            "to make a mistake",
+            "to give up"
+          ],
+          "a_ar": "to be useful to someone",
+          "exp": ""
+        },
+        {
+          "q_ar": "What did Akmal's friends want to do?",
+          "options": [
+            "go to the park",
+            "study at the library",
+            "go to school"
+          ],
+          "a_ar": "go to the park",
+          "exp": ""
+        },
+        {
+          "q_ar": "Why did Akmal stay home?",
+          "options": [
+            "He had a test",
+            "He was sick",
+            "His parents told him"
+          ],
+          "a_ar": "He had a test",
+          "exp": ""
+        },
+        {
+          "q_ar": "What happened after Akmal made a smart choice?",
+          "options": [
+            "He passed the test and felt proud",
+            "He failed the test",
+            "He lost his friends"
+          ],
+          "a_ar": "He passed the test and felt proud",
+          "exp": ""
+        },
+        {
+          "q_ar": "Which sentence is a correct first conditional?",
+          "options": [
+            "If you study hard, you'll pass the test.",
+            "If you will study hard, you pass the test.",
+            "If you studied hard, you pass the test."
+          ],
+          "a_ar": "If you study hard, you'll pass the test.",
+          "exp": ""
+        },
+        {
+          "q_ar": "We use should / shouldn't for:",
+          "options": [
+            "advice",
+            "past events",
+            "future plans"
+          ],
+          "a_ar": "advice",
+          "exp": ""
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "You shouldn't waste your time.",
+            "You shouldn't wasting your time.",
+            "You shouldn't to waste your time."
+          ],
+          "a_ar": "You shouldn't waste your time.",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: If she ........ late, the teacher will be angry.",
+          "options": [
+            "is",
+            "will be",
+            "was"
+          ],
+          "a_ar": "is",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: If he doesn't come, we ........ without him.",
+          "options": [
+            "will leave",
+            "left",
+            "leaving"
+          ],
+          "a_ar": "will leave",
+          "exp": ""
+        },
+        {
+          "q_ar": "Why did Adam not run the race?",
+          "options": [
+            "He injured his foot",
+            "He was late",
+            "He was afraid of his coach"
+          ],
+          "a_ar": "He injured his foot",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who had a big influence on Adam?",
+          "options": [
+            "his coach",
+            "his mother",
+            "his friend"
+          ],
+          "a_ar": "his coach",
+          "exp": ""
+        },
+        {
+          "q_ar": "What did Adam win in the next race?",
+          "options": [
+            "a gold medal",
+            "a silver medal",
+            "nothing"
+          ],
+          "a_ar": "a gold medal",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'recover' mean (in the interview)?",
+          "options": [
+            "to get better after an injury",
+            "to lose a race",
+            "to hurt your foot"
+          ],
+          "a_ar": "to get better after an injury",
+          "exp": ""
+        },
+        {
+          "q_ar": "A synonym of 'consequence' is:",
+          "options": [
+            "result",
+            "cause",
+            "rule"
+          ],
+          "a_ar": "result",
+          "exp": ""
+        },
+        {
+          "q_ar": "A synonym of 'decision' is:",
+          "options": [
+            "choice",
+            "question",
+            "risk"
+          ],
+          "a_ar": "choice",
+          "exp": ""
+        },
+        {
+          "q_ar": "An antonym of 'positive' is:",
+          "options": [
+            "negative",
+            "helpful",
+            "fair"
+          ],
+          "a_ar": "negative",
+          "exp": ""
+        },
+        {
+          "q_ar": "An antonym of 'responsible' is:",
+          "options": [
+            "careless",
+            "careful",
+            "smart"
+          ],
+          "a_ar": "careless",
+          "exp": ""
+        },
+        {
+          "q_ar": "An antonym of 'wise' is:",
+          "options": [
+            "foolish",
+            "sensible",
+            "clever"
+          ],
+          "a_ar": "foolish",
+          "exp": ""
+        },
+        {
+          "q_ar": "What are the children building in 'The Dream Team'?",
+          "options": [
+            "a Water-Saving Machine",
+            "a robot",
+            "a boat"
+          ],
+          "a_ar": "a Water-Saving Machine",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who felt left out because her ideas were ignored?",
+          "options": [
+            "Lily",
+            "Sara",
+            "Zain"
+          ],
+          "a_ar": "Lily",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who said 'We must have honesty'?",
+          "options": [
+            "Karim",
+            "Omar",
+            "Sara"
+          ],
+          "a_ar": "Karim",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who designed the model?",
+          "options": [
+            "Zain",
+            "Omar",
+            "Lily"
+          ],
+          "a_ar": "Zain",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who fixed the pipes?",
+          "options": [
+            "Omar",
+            "Karim",
+            "Sara"
+          ],
+          "a_ar": "Omar",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who suggested eco-friendly materials?",
+          "options": [
+            "Lily",
+            "Karim",
+            "Zain"
+          ],
+          "a_ar": "Lily",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'ignore' mean?",
+          "options": [
+            "not to listen or give attention",
+            "to make something new",
+            "to stop"
+          ],
+          "a_ar": "not to listen or give attention",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does 'create' mean?",
+          "options": [
+            "to make or invent something new",
+            "to stop",
+            "to ignore"
+          ],
+          "a_ar": "to make or invent something new",
+          "exp": ""
+        },
+        {
+          "q_ar": "We use an exclamation point to show:",
+          "options": [
+            "strong emotion",
+            "a question",
+            "a list"
+          ],
+          "a_ar": "strong emotion",
+          "exp": ""
+        },
+        {
+          "q_ar": "Which sentence is punctuated correctly?",
+          "options": [
+            "Wow! That's a big dog!",
+            "Wow that's a big dog.",
+            "Wow, that's a big dog?"
+          ],
+          "a_ar": "Wow! That's a big dog!",
+          "exp": ""
+        },
+        {
+          "q_ar": "Which sentence is punctuated correctly?",
+          "options": [
+            "Where is my pencil?",
+            "Where is my pencil.",
+            "Where is my pencil!"
+          ],
+          "a_ar": "Where is my pencil?",
+          "exp": ""
+        },
+        {
+          "q_ar": "A 'risk' is:",
+          "options": [
+            "the chance of something bad happening",
+            "a good result",
+            "a choice you make"
+          ],
+          "a_ar": "the chance of something bad happening",
+          "exp": ""
+        },
+        {
+          "q_ar": "In the blog post tip, you should end with:",
+          "options": [
+            "a call to action",
+            "a joke",
+            "a long list"
+          ],
+          "a_ar": "a call to action",
+          "exp": ""
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Youssef invited all the students in his class.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Youssef made a responsible and polite decision.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "The two classmates did not understand Youssef's decision.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They understood and respected it."
+        },
+        {
+          "q_ar": "All choices have consequences.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Finishing homework before playing isn't a good decision.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Akmal stayed home and studied for a test.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Akmal failed his test.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "We use the first conditional to talk about the probable result of an action.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "In the first conditional we use will after if.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Use the present simple after if; will goes in the result clause."
+        },
+        {
+          "q_ar": "'You shouldn't waste your time' is advice.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Adam raced with his injured foot.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Adam's coach had a big influence on him.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Adam's decision had a negative impact.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The impact was positive."
+        },
+        {
+          "q_ar": "'Foolish' is an antonym of 'wise'.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'Result' is a synonym of 'consequence'.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "In 'The Dream Team', the children built a Water-Saving Machine.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Lily felt left out because her ideas were ignored.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Sara said \"We can give up.\"",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She said \"We can't give up.\""
+        },
+        {
+          "q_ar": "Zain fixed the pipes.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Omar fixed the pipes; Zain designed the model."
+        },
+        {
+          "q_ar": "We use an exclamation point to express surprise, excitement, anger or joy.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "We use a question mark at the end of a statement.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "'Evaluate' means to think carefully before deciding.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'Careless' means acting with care.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "A blog post should start with a title that gets people interested.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: A ______ is a choice you make.",
+          "a_ar": "decision",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The result of an action is called a ______.",
+          "a_ar": "consequence",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The chance of something bad happening is a ______.",
+          "a_ar": "risk",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Someone who finishes homework on time is very ______.",
+          "a_ar": "responsible",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: If you study hard, you ______ pass the test.",
+          "a_ar": "will",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: You ______ waste your time on video games. (advice, negative)",
+          "a_ar": "shouldn't",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: If he doesn't come, we ______ leave without him.",
+          "a_ar": "will",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: What should I ______ to stay healthy?",
+          "a_ar": "do",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Adam injured his ______ during training.",
+          "a_ar": "foot",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Adam talked to his ______ about the problem.",
+          "a_ar": "coach",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The ______ of Adam's decision was positive.",
+          "a_ar": "impact",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: A ______ is a word with the same meaning.",
+          "a_ar": "synonym",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: An ______ is a word with the opposite meaning.",
+          "a_ar": "antonym",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The children decided to build a ______-Saving Machine.",
+          "a_ar": "Water",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Lily felt left out because her ideas were ______.",
+          "a_ar": "ignored",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Karim said: We must have ______.",
+          "a_ar": "honesty",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Sara reminded them: We can't ______ up.",
+          "a_ar": "give",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: We use an ______ point to show strong emotion.",
+          "a_ar": "exclamation",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: We use a ______ mark at the end of a question.",
+          "a_ar": "question",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: To write a blog post, end with a call to ______.",
+          "a_ar": "action",
+          "exp": ""
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "decision"
+            },
+            {
+              "id": "ب",
+              "text": "evaluate"
+            },
+            {
+              "id": "ج",
+              "text": "positive"
+            },
+            {
+              "id": "د",
+              "text": "negative"
+            },
+            {
+              "id": "هـ",
+              "text": "careless"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "good or hopeful"
+            },
+            {
+              "id": "٢",
+              "text": "not caring about your actions"
+            },
+            {
+              "id": "٣",
+              "text": "to think carefully before deciding"
+            },
+            {
+              "id": "٤",
+              "text": "a choice you can make"
+            },
+            {
+              "id": "٥",
+              "text": "bad or harmful"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 1 exercise 5."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "goal"
+            },
+            {
+              "id": "ب",
+              "text": "consequence"
+            },
+            {
+              "id": "ج",
+              "text": "benefit"
+            },
+            {
+              "id": "د",
+              "text": "risk"
+            },
+            {
+              "id": "هـ",
+              "text": "responsible"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to be useful to someone"
+            },
+            {
+              "id": "٢",
+              "text": "doing the right thing"
+            },
+            {
+              "id": "٣",
+              "text": "the result or effect of an action"
+            },
+            {
+              "id": "٤",
+              "text": "something you want to achieve"
+            },
+            {
+              "id": "٥",
+              "text": "the chance of something bad happening"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 2 and Assessment Corner."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its antonym:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "positive"
+            },
+            {
+              "id": "ب",
+              "text": "wise"
+            },
+            {
+              "id": "ج",
+              "text": "responsible"
+            },
+            {
+              "id": "د",
+              "text": "honest"
+            },
+            {
+              "id": "هـ",
+              "text": "fair"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "careless"
+            },
+            {
+              "id": "٢",
+              "text": "unfair"
+            },
+            {
+              "id": "٣",
+              "text": "foolish"
+            },
+            {
+              "id": "٤",
+              "text": "negative"
+            },
+            {
+              "id": "٥",
+              "text": "dishonest"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Antonyms."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its synonym:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "consequence"
+            },
+            {
+              "id": "ب",
+              "text": "decision"
+            },
+            {
+              "id": "ج",
+              "text": "large"
+            },
+            {
+              "id": "د",
+              "text": "injury"
+            },
+            {
+              "id": "هـ",
+              "text": "recover"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "big"
+            },
+            {
+              "id": "٢",
+              "text": "get better"
+            },
+            {
+              "id": "٣",
+              "text": "choice"
+            },
+            {
+              "id": "٤",
+              "text": "result"
+            },
+            {
+              "id": "٥",
+              "text": "harm"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Synonyms (Lesson 3). 'injury'/'harm' and 'recover'/'get better' are derived."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "create"
+            },
+            {
+              "id": "ب",
+              "text": "ignore"
+            },
+            {
+              "id": "ج",
+              "text": "honesty"
+            },
+            {
+              "id": "د",
+              "text": "give up"
+            },
+            {
+              "id": "هـ",
+              "text": "lead"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "being honest, with strong moral principles"
+            },
+            {
+              "id": "٢",
+              "text": "to be in front and guide others"
+            },
+            {
+              "id": "٣",
+              "text": "not to listen or give attention"
+            },
+            {
+              "id": "٤",
+              "text": "to make or invent something new"
+            },
+            {
+              "id": "٥",
+              "text": "to stop"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 4. 'lead' is derived."
+        }
+      ]
+    },
+{
+      "mcq": [
+        {
+          "q_ar": "What is the title of Unit 5?",
+          "options": [
+            "Future Dreams",
+            "Smart Choices",
+            "Role Models"
+          ],
+          "a_ar": "Future Dreams",
+          "exp": ""
+        },
+        {
+          "q_ar": "What is the purpose of the advertisement?",
+          "options": [
+            "to encourage readers to join a career workshop",
+            "to give information about job history",
+            "to tell a story about a famous worker"
+          ],
+          "a_ar": "to encourage readers to join a career workshop",
+          "exp": ""
+        },
+        {
+          "q_ar": "In the advertisement, 'path' means:",
+          "options": [
+            "a way to your dream or future",
+            "a road or street",
+            "a rule to follow"
+          ],
+          "a_ar": "a way to your dream or future",
+          "exp": ""
+        },
+        {
+          "q_ar": "The opposite of 'fail' is:",
+          "options": [
+            "succeed",
+            "explore",
+            "develop"
+          ],
+          "a_ar": "succeed",
+          "exp": ""
+        },
+        {
+          "q_ar": "I want to find a good ____ after I graduate.",
+          "options": [
+            "job",
+            "dream",
+            "designer"
+          ],
+          "a_ar": "job",
+          "exp": ""
+        },
+        {
+          "q_ar": "We need to ____ our next steps carefully.",
+          "options": [
+            "plan",
+            "passion",
+            "opportunity"
+          ],
+          "a_ar": "plan",
+          "exp": ""
+        },
+        {
+          "q_ar": "We need a skillful ____ for our project.",
+          "options": [
+            "designer",
+            "plan",
+            "job"
+          ],
+          "a_ar": "designer",
+          "exp": ""
+        },
+        {
+          "q_ar": "What is Malek's dream job?",
+          "options": [
+            "graphic designer",
+            "doctor",
+            "scientist"
+          ],
+          "a_ar": "graphic designer",
+          "exp": ""
+        },
+        {
+          "q_ar": "What is Malek's new goal?",
+          "options": [
+            "to design his own website",
+            "to become a doctor",
+            "to travel"
+          ],
+          "a_ar": "to design his own website",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Goal' means:",
+          "options": [
+            "something you want to achieve",
+            "a dream you forget",
+            "a school subject"
+          ],
+          "a_ar": "something you want to achieve",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Talent' means:",
+          "options": [
+            "natural skill or ability",
+            "something you copy",
+            "a place you visit"
+          ],
+          "a_ar": "natural skill or ability",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Effort' means:",
+          "options": [
+            "trying hard to do something",
+            "a gift from a teacher",
+            "help from a friend"
+          ],
+          "a_ar": "trying hard to do something",
+          "exp": ""
+        },
+        {
+          "q_ar": "Where did Dr. El-Baz study in Egypt?",
+          "options": [
+            "Ain-Shams University",
+            "Cairo Museum",
+            "Alexandria Port"
+          ],
+          "a_ar": "Ain-Shams University",
+          "exp": ""
+        },
+        {
+          "q_ar": "Dr. El-Baz helped astronauts select safe landing sites on:",
+          "options": [
+            "the Moon",
+            "Mars",
+            "the Sun"
+          ],
+          "a_ar": "the Moon",
+          "exp": ""
+        },
+        {
+          "q_ar": "Dr. El-Baz got his PhD in:",
+          "options": [
+            "Geology",
+            "Medicine",
+            "Art"
+          ],
+          "a_ar": "Geology",
+          "exp": ""
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "He is going to watch a movie.",
+            "He going to watch a movie.",
+            "He is going watch a movie."
+          ],
+          "a_ar": "He is going to watch a movie.",
+          "exp": ""
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "We are going to visit the zoo.",
+            "We is going to visit the zoo.",
+            "We going visit the zoo."
+          ],
+          "a_ar": "We are going to visit the zoo.",
+          "exp": ""
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "Are you going to play football?",
+            "Are you going to plays football?",
+            "Do you going to play football?"
+          ],
+          "a_ar": "Are you going to play football?",
+          "exp": ""
+        },
+        {
+          "q_ar": "Look at the clouds! It's ____ to rain.",
+          "options": [
+            "going",
+            "go",
+            "goes"
+          ],
+          "a_ar": "going",
+          "exp": ""
+        },
+        {
+          "q_ar": "Mom ____ going to bake cookies.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "a_ar": "is",
+          "exp": ""
+        },
+        {
+          "q_ar": "How old is Omar in the text?",
+          "options": [
+            "11",
+            "12",
+            "10"
+          ],
+          "a_ar": "11",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does Omar want to become?",
+          "options": [
+            "a doctor",
+            "an engineer",
+            "a teacher"
+          ],
+          "a_ar": "a doctor",
+          "exp": ""
+        },
+        {
+          "q_ar": "Where will Omar study medicine?",
+          "options": [
+            "at university",
+            "at a museum",
+            "at a market"
+          ],
+          "a_ar": "at university",
+          "exp": ""
+        },
+        {
+          "q_ar": "Omar will need training in:",
+          "options": [
+            "hospitals",
+            "shops",
+            "parks"
+          ],
+          "a_ar": "hospitals",
+          "exp": ""
+        },
+        {
+          "q_ar": "A place for higher study is a:",
+          "options": [
+            "university",
+            "road",
+            "game"
+          ],
+          "a_ar": "university",
+          "exp": ""
+        },
+        {
+          "q_ar": "A natural ability you have is a:",
+          "options": [
+            "talent",
+            "path",
+            "plan"
+          ],
+          "a_ar": "talent",
+          "exp": ""
+        },
+        {
+          "q_ar": "I want to study hard so that I can ____ a good job.",
+          "options": [
+            "have",
+            "match",
+            "skills"
+          ],
+          "a_ar": "have",
+          "exp": ""
+        },
+        {
+          "q_ar": "He chose painting because it ____ his talent.",
+          "options": [
+            "matches",
+            "makes",
+            "skills"
+          ],
+          "a_ar": "matches",
+          "exp": ""
+        },
+        {
+          "q_ar": "In 'The Dream Team' Chapter Two, the machine used:",
+          "options": [
+            "rainwater",
+            "wastewater",
+            "salty water"
+          ],
+          "a_ar": "rainwater",
+          "exp": ""
+        },
+        {
+          "q_ar": "Some team members felt:",
+          "options": [
+            "discouraged",
+            "excited",
+            "proud"
+          ],
+          "a_ar": "discouraged",
+          "exp": ""
+        },
+        {
+          "q_ar": "When Karim made a mistake, no one:",
+          "options": [
+            "blamed him",
+            "helped him",
+            "saw him"
+          ],
+          "a_ar": "blamed him",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who found her voice in this chapter?",
+          "options": [
+            "Lily",
+            "Sara",
+            "Zain"
+          ],
+          "a_ar": "Lily",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who said 'We have an aspiration, to save water for our village'?",
+          "options": [
+            "Omar",
+            "Karim",
+            "Lily"
+          ],
+          "a_ar": "Omar",
+          "exp": ""
+        },
+        {
+          "q_ar": "The team's main purpose was:",
+          "options": [
+            "to help people",
+            "to win the competition",
+            "to finish quickly"
+          ],
+          "a_ar": "to help people",
+          "exp": ""
+        },
+        {
+          "q_ar": "We use an apostrophe to show:",
+          "options": [
+            "possession",
+            "a question",
+            "strong emotion"
+          ],
+          "a_ar": "possession",
+          "exp": ""
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "This is Amir's mobile phone.",
+            "This is Amirs mobile phone.",
+            "This is Amir s mobile phone."
+          ],
+          "a_ar": "This is Amir's mobile phone.",
+          "exp": ""
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "The girls' bags are over there.",
+            "The girls bags are over there.",
+            "The girl's's bags are over there."
+          ],
+          "a_ar": "The girls' bags are over there.",
+          "exp": ""
+        },
+        {
+          "q_ar": "'She'll' is short for:",
+          "options": [
+            "she will",
+            "she is",
+            "she has"
+          ],
+          "a_ar": "she will",
+          "exp": ""
+        },
+        {
+          "q_ar": "In the vet review, the vet 'treats' animals. 'Treats' means:",
+          "options": [
+            "gives medical care to",
+            "feeds sweets to",
+            "draws"
+          ],
+          "a_ar": "gives medical care to",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Caring ____ animals makes a difference.'",
+          "options": [
+            "for",
+            "of",
+            "at"
+          ],
+          "a_ar": "for",
+          "exp": ""
+        },
+        {
+          "q_ar": "You will ____ if you work hard and stay focused.",
+          "options": [
+            "succeed",
+            "plan",
+            "talent"
+          ],
+          "a_ar": "succeed",
+          "exp": ""
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Future Career Path is a career workshop.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "The advertisement tells a story about a famous worker.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Malek joined a free art program last summer.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Malek's teacher said he has no talent.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Malek wants to design his own website.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Dr. El-Baz studied geology and chemistry.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Dr. El-Baz worked with NASA during the Apollo missions.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Dr. El-Baz advised students to give up easily.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He said never give up."
+        },
+        {
+          "q_ar": "We use (be) + going to for future plans.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "We can say 'They not going to do their homework.'",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They are not going to do their homework."
+        },
+        {
+          "q_ar": "Omar is 11 years old.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Omar wants to become an engineer.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He wants to become a doctor."
+        },
+        {
+          "q_ar": "Omar will need training in hospitals.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Omar never gets tired of studying.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Sometimes he gets tired of studying."
+        },
+        {
+          "q_ar": "'Collocations' are words that often go together naturally.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'Score' goes with 'goals' as a collocation.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "In Chapter Two, the machine worked perfectly at first.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Lily felt shy before but found her voice.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Everyone blamed Karim for his mistake.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "No one blamed him."
+        },
+        {
+          "q_ar": "The team was proud of the friendship they shared.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "An apostrophe can show possession.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'The teachers' room' means the room of one teacher.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Many teachers."
+        },
+        {
+          "q_ar": "'I am' can be shortened to 'I'm'.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "A review should include the good and bad sides.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: Dr. El-Baz studied geology and chemistry at ______ University in Egypt.",
+          "a_ar": "Ain-Shams",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Malek wants to design his own ______.",
+          "a_ar": "website",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Malek joined a free ______ program last summer.",
+          "a_ar": "art",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: I am going ______ study engineering.",
+          "a_ar": "to",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: They ______ going to do their homework. (negative)",
+          "a_ar": "are not",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Look at the clouds! It's going to ______.",
+          "a_ar": "rain",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Omar wants to become a ______.",
+          "a_ar": "doctor",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Omar will study ______ at university.",
+          "a_ar": "medicine",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Training in hospitals will help him have the ______ he needs.",
+          "a_ar": "skills",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: A natural ability you have is a ______.",
+          "a_ar": "talent",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: To reach something you worked for is to ______ it.",
+          "a_ar": "achieve",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: I want to study hard so that I can ______ a good job.",
+          "a_ar": "have",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: He chose painting because it ______ his talent.",
+          "a_ar": "matches",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The machine used ______ to water plants.",
+          "a_ar": "rainwater",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Some members felt ______ when the machine did not work perfectly.",
+          "a_ar": "discouraged",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: When Karim made a mistake, no one ______ him.",
+          "a_ar": "blamed",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The team's ______ was to help people.",
+          "a_ar": "purpose",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: This is Noha______ book. (add the missing mark and letter)",
+          "a_ar": "'s",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: She ______ come soon. (She will, short form)",
+          "a_ar": "'ll",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: In a review, write the good and the ______ sides.",
+          "a_ar": "bad",
+          "exp": ""
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "goal"
+            },
+            {
+              "id": "ب",
+              "text": "talent"
+            },
+            {
+              "id": "ج",
+              "text": "effort"
+            },
+            {
+              "id": "د",
+              "text": "achieve"
+            },
+            {
+              "id": "هـ",
+              "text": "university"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "trying hard to do something"
+            },
+            {
+              "id": "٢",
+              "text": "a place for higher study"
+            },
+            {
+              "id": "٣",
+              "text": "natural skill or ability"
+            },
+            {
+              "id": "٤",
+              "text": "something you want to achieve"
+            },
+            {
+              "id": "٥",
+              "text": "to reach something you worked for"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lessons 2 and 3."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "ambition"
+            },
+            {
+              "id": "ب",
+              "text": "path"
+            },
+            {
+              "id": "ج",
+              "text": "passion"
+            },
+            {
+              "id": "د",
+              "text": "opportunity"
+            },
+            {
+              "id": "هـ",
+              "text": "designer"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a strong feeling of love for something"
+            },
+            {
+              "id": "٢",
+              "text": "a person who plans how things look"
+            },
+            {
+              "id": "٣",
+              "text": "a way to your dream or future"
+            },
+            {
+              "id": "٤",
+              "text": "a strong desire to achieve something"
+            },
+            {
+              "id": "٥",
+              "text": "a chance to do something good"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 1. 'passion', 'opportunity', 'designer' are derived (no key in the book)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the sentence with its use of be + going to:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "I am going to watch a movie tonight."
+            },
+            {
+              "id": "ب",
+              "text": "We are going to buy a car next month."
+            },
+            {
+              "id": "ج",
+              "text": "Look at the clouds! It's going to rain."
+            },
+            {
+              "id": "د",
+              "text": "He is going to have a party next week."
+            },
+            {
+              "id": "هـ",
+              "text": "We are going to go to the club in the evening."
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "prediction with evidence"
+            },
+            {
+              "id": "٢",
+              "text": "future intention"
+            },
+            {
+              "id": "٣",
+              "text": "future plan"
+            },
+            {
+              "id": "٤",
+              "text": "future intention"
+            },
+            {
+              "id": "٥",
+              "text": "future plan"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Tip in Lesson 2."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match column A with column B:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Sara reminded her friends"
+            },
+            {
+              "id": "ب",
+              "text": "The team's aspiration was"
+            },
+            {
+              "id": "ج",
+              "text": "The team offered help"
+            },
+            {
+              "id": "د",
+              "text": "The machine used"
+            },
+            {
+              "id": "هـ",
+              "text": "Some members felt"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "when Karim made a mistake."
+            },
+            {
+              "id": "٢",
+              "text": "discouraged."
+            },
+            {
+              "id": "٣",
+              "text": "to save water."
+            },
+            {
+              "id": "٤",
+              "text": "of their purpose."
+            },
+            {
+              "id": "٥",
+              "text": "rainwater."
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 4."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the full form with the short form:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "I am"
+            },
+            {
+              "id": "ب",
+              "text": "He is"
+            },
+            {
+              "id": "ج",
+              "text": "do not"
+            },
+            {
+              "id": "د",
+              "text": "She will"
+            },
+            {
+              "id": "هـ",
+              "text": "We are"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "don't"
+            },
+            {
+              "id": "٢",
+              "text": "We're"
+            },
+            {
+              "id": "٣",
+              "text": "He's"
+            },
+            {
+              "id": "٤",
+              "text": "I'm"
+            },
+            {
+              "id": "٥",
+              "text": "She'll"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Apostrophe (contractions)."
         }
       ]
     }]

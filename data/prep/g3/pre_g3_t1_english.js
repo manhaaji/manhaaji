@@ -1575,5 +1575,1678 @@ window.richLessonData = {
      ]
     }
    ]
+  },
+{
+   "id": 3,
+   "title": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",
+   "description": "في هذه الوحدة: نص «Robots and AI»، واستماع آدم ولينا و«The future of technology»، ونص «A Robot Teacher»، وقصة «The School Garden Project» (الفصل الثالث)، وحوار «Talking About AI»، والمستقبل البسيط للمبني للمجهول، وكتابة بريد إلكتروني «Smart Robots»، وركن التقييم، وReview 1 (الوحدات 1-3).",
+   "vid": "",
+   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u3.pdf",
+   "sections": [
+    {
+     "title": "🎯 Unit 3 Learning Outcomes",
+     "steps": [
+      {
+       "title": "What you will learn",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> identify the main idea and specific details of a text about Artificial Intelligence; recognize meaning of words from the context.<br><b>Writing:</b> write about the benefits of AI in the future; write an email about the future use of AI; use vocabulary related to AI in meaningful contexts.<br><b>Listening:</b> identify the main idea and specific details in audio texts related to AI.<br><b>Speaking:</b> express expectations for the future use of AI; share opinions on AI's impact on jobs, education, and daily life.<br><b>Language:</b> use the future simple active / passive voice to describe future actions."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📖 Lesson 1: Artificial Intelligence",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What is Artificial Intelligence?<br>2. Would you like a robot to help you with homework? Why / why not?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Robots and AI",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/01-reading-robots-and-ai.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "🤖",
+         "text": "Many people think robots and Artificial Intelligence (AI) are the same, but they are different. A robot is a machine that can move and do tasks. Some robots are very simple, like a machine in a factory that puts bottles in a box. Other robots are more advanced, like robot dogs that can walk, run, and even play with people.\n\nAI is the \"brain\" that can go inside a robot. AI allows the robot to make decisions, learn from actions, and change its behavior. For example, a robot vacuum cleaner with AI can learn the shape of your room and clean it better each time. Without AI, the robot can only follow basic orders.\n\nSome robots with AI are used in hospitals. They can bring medicine to patients or help during surgery. In schools, robots can help students learn new languages or solve math problems.\n\nStill, robots and AI have limits. They can't truly understand emotions, and they often need humans to help or program them. Also, making smart robots can be very expensive.\n\nAs technology improves, we will see more robots in our daily lives. But it's important to know: not all AI is in robots, and not all robots are smart."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "emotions",
+          "behavior",
+          "advanced",
+          "limits",
+          "tasks",
+          "humans"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "1. What is the difference between a robot and AI?",
+         "a": "✓ (إجابة مقترحة) A robot is a machine that can move and do tasks; AI is the \"brain\" that can go inside a robot and lets it make decisions and learn."
+        },
+        {
+         "t": "reveal",
+         "q": "2. Give two examples of robots that use AI.",
+         "a": "✓ (إجابة مقترحة) A robot vacuum cleaner that learns the shape of a room; robots in hospitals (bringing medicine or helping in surgery); robot dogs."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What are two limits of robots and AI?",
+         "a": "✓ (إجابة مقترحة) They can't truly understand emotions, and they often need humans to help or program them (also: making smart robots is expensive)."
+        }
+       ]
+      },
+      {
+       "title": "Vocabulary",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Write the words in bold from the text in front of their definitions."
+        },
+        {
+         "t": "reveal",
+         "q": "1. Feelings like happiness, sadness, anger, or fear",
+         "a": "✓ (إجابة مقترحة) emotions"
+        },
+        {
+         "t": "reveal",
+         "q": "2. The way someone or something acts or responds",
+         "a": "✓ (إجابة مقترحة) behavior"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Very modern, developed, or complex; not basic",
+         "a": "✓ (إجابة مقترحة) advanced"
+        },
+        {
+         "t": "reveal",
+         "q": "4. The point where something stops or cannot go further",
+         "a": "✓ (إجابة مقترحة) limits"
+        },
+        {
+         "t": "reveal",
+         "q": "5. Jobs or actions that need to be done",
+         "a": "✓ (إجابة مقترحة) tasks"
+        },
+        {
+         "t": "reveal",
+         "q": "6. People; men, women, and children",
+         "a": "✓ (إجابة مقترحة) humans"
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Topic: New Technology</b><br>1. <b>Think:</b> Do you think robots can help doctors in surgery?<br>2. <b>Pair:</b> Ask your partner: Do you think robots can do all human work? Do you think AI and robots can make our life better? Why or why not? Do you expect AI will control everything in the future?<br>3. <b>Share:</b> Discuss your ideas with your classmates."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🎧 Lesson 2: AI Technology",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What are some good things and bad things about using AI?<br>2. Will you ever use AI to help you write a story? Why?"
+        }
+       ]
+      },
+      {
+       "title": "Listening: Adham and Lina",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/02-listen-ai-technology.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🎙️",
+         "text": "Lina: Hey Adham, I read something interesting today. It said that AI can make art and music. Isn't that something only humans can do?\nAdham: Yeah, a lot of people think that. But with all the new innovation in technology, AI can actually create pictures, songs, and even stories!\nLina: Really? How does that work?\nAdham: Well, there are AI programs. For example, you type something like \"a cat flying in space,\" and it makes a picture! It uses a special algorithm to turn words into images.\nLina: Wow! That sounds fun. Can it make music too?\nAdham: Yes! Some AI can compose music or even write poems. Some writers use AI to get ideas or write the first draft of a story.\nLina: But can AI really be creative? Doesn't it just copy things?\nAdham: Good question. AI learns by studying thousands of human-made songs, books, and art. Then it finds patterns and makes something new. It's like a virtual artist.\nLina: Can AI feel emotions like a human artist?\nAdham: No. AI is just a tool, not a replacement. But it's an exciting way to help humans be even more creative.",
+         "note": "Audio script, Lesson 2 page 44 Exercise 2 (book appendix)."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "innovation",
+          "compose",
+          "creative"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "Match: 1. innovation 2. compose 3. creative",
+         "a": "✓ (إجابة مقترحة) innovation → invention and improvement; compose → create or produce; creative → producing or using unusual ideas."
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 1. Lina read about how to make an advertisement.",
+         "a": "✓ (إجابة مقترحة) F (she read that AI can make art and music)"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 2. AI can actually create pictures, songs, and even stories.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 3. AI is just a tool, not a replacement.",
+         "a": "✓ (إجابة مقترحة) T"
+        }
+       ]
+      },
+      {
+       "title": "Listening: The future of technology",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/03-listen-future-of-technology.mp3",
+         "label": "🎧 Listen to the audio"
+        },
+        {
+         "t": "story",
+         "emoji": "🔊",
+         "text": "Artificial Intelligence is transforming our world, offering incredible benefits across many fields. Today, AI powers healthcare, such as diagnosing diseases; education, such as personalized learning; and business, such as automating tasks. It enhances transportation with self-driving cars and improves customer service. It also reduces human errors.\n\nIn the future, AI could solve global challenges like climate change and energy efficiency. AI will continue making life smarter and more efficient.",
+         "note": "Audio script, Exercise 4 (book appendix)."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What is one benefit of AI mentioned in the article?",
+         "a": "✓ (إجابة مقترحة) c. It reduces human errors."
+        },
+        {
+         "t": "reveal",
+         "q": "2. Where is AI used today?",
+         "a": "✓ (إجابة مقترحة) c. In many fields like medicine, transportation and education."
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Topic: AI Technology</b><br>1. <b>Think:</b> What fields can you use AI in?<br>2. <b>Pair:</b> Ask your partner: What do you know about Artificial Intelligence (AI)? How do you think AI helps in education? Do you think AI will become smarter than humans one day?<br>3. <b>Share:</b> Tell the class one thing your partner has told you."
+        }
+       ]
+      },
+      {
+       "title": "Language in use: Future Simple Passive",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Tip — The Future Simple Passive</b> is used to describe actions that will be done in the future.<br><b>Active:</b> We will finish this project next Friday.<br><b>Passive:</b> This project will be finished next Friday.<br>Form: will + be + past participle."
+        },
+        {
+         "t": "reveal",
+         "q": "1. The exam papers will ___ (check) by the teacher.",
+         "a": "✓ (إجابة مقترحة) be checked"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Our essays will ___ (return) next week.",
+         "a": "✓ (إجابة مقترحة) be returned"
+        },
+        {
+         "t": "reveal",
+         "q": "3. We will ___ (used) driverless cars.",
+         "a": "✓ (إجابة مقترحة) use (active: We will use driverless cars.)"
+        },
+        {
+         "t": "reveal",
+         "q": "4. The homework ___ (will correct).",
+         "a": "✓ (إجابة مقترحة) will be corrected"
+        },
+        {
+         "t": "reveal",
+         "q": "5. Father ___ (fix) his car tomorrow.",
+         "a": "✓ (إجابة مقترحة) will fix"
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 1: problem / will / solved / the engineer",
+         "a": "✓ (إجابة مقترحة) The problem will be solved by the engineer."
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 2: all students / invite / to / the event",
+         "a": "✓ (إجابة مقترحة) All students will be invited to the event."
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 3: room / be cleaned / my sister",
+         "a": "✓ (إجابة مقترحة) The room will be cleaned by my sister."
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 4: lunch / serve / at 1 p.m",
+         "a": "✓ (إجابة مقترحة) Lunch will be served at 1 p.m."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 1. The test will corrected by the teacher.",
+         "a": "✓ (إجابة مقترحة) The test will be corrected by the teacher."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 2. The letter will be send next week.",
+         "a": "✓ (إجابة مقترحة) The letter will be sent next week."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 3. The report will be preparing by the manager.",
+         "a": "✓ (إجابة مقترحة) The report will be prepared by the manager."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📕 Lesson 3: A Robot Teacher",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. How do you use technology at school?<br>2. Have you ever used an AI app, or a learning website to help you study?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: A Robot Teacher",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/04-reading-robot-teacher.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "🤖",
+         "text": "One rainy morning, Sara walked into her classroom and saw something surprising. Her teacher wasn't there. Instead, a shiny robot stood at the front of the room.\n\n\"Good morning, students,\" it said. \"I am a robot teacher. I will be your AI teacher this week.\"\n\nThe students were confused. The robot teacher explained, \"I will help each of you learn in a special way. At the end of the week, your lessons will be customized just for you.\"\n\nThe robot teacher knew what each student needed. It gave Sara extra grammar practice. Nader was given fun math games. All homework was checked instantly, and no one had to wait long for feedback.\n\n\"You will be taught so much by Friday,\" the robot teacher said.\n\nBut after a few days, Sara missed her real teacher. The robot teacher was helpful, but it didn't smile or notice when students felt tired or sad.\n\nBy the time their human teacher returned, everyone had improved. But they had also learned something important: technology can help, but it cannot replace the care and connection of a real teacher. In the future, AI will be used in many classrooms—but it will not replace real teachers completely.",
+         "note": "Read the text and guess the meanings of the words in bold."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "customize",
+          "connection",
+          "instantly",
+          "confused",
+          "notice"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Read again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. Sara saw ___ something in the classroom.",
+         "a": "✓ (إجابة مقترحة) b. surprising"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Sara and her classmates ___ their real teacher.",
+         "a": "✓ (إجابة مقترحة) a. missed"
+        },
+        {
+         "t": "reveal",
+         "q": "3. We understand from the story that AI can't ___ humans.",
+         "a": "✓ (إجابة مقترحة) c. replace"
+        },
+        {
+         "t": "reveal",
+         "q": "4. Why were the students confused?",
+         "a": "✓ (إجابة مقترحة) Because their teacher wasn't there and a robot teacher was standing at the front."
+        },
+        {
+         "t": "reveal",
+         "q": "5. What is the difference between technology and humans?",
+         "a": "✓ (إجابة مقترحة) Technology can help, but it cannot replace the care and connection of a real teacher; the robot didn't smile or notice when students felt tired or sad."
+        },
+        {
+         "t": "reveal",
+         "q": "6. Why do you think robots can't replace humans?",
+         "a": "✓ (إجابة مقترحة) They don't have real feelings or care (open answer)."
+        },
+        {
+         "t": "reveal",
+         "q": "7. In your opinion, who is smarter: humans or AI? Why?",
+         "a": "✓ (إجابة مقترحة) Open answer, e.g. humans, because humans create AI and have emotions and creativity."
+        },
+        {
+         "t": "reveal",
+         "q": "Match: 1. customize 2. connection 3. instantly 4. confused 5. notice",
+         "a": "✓ (إجابة مقترحة) customize → to change something to make it the way you want; connection → a link between people, things or ideas; instantly → without any delay; confused → feeling unsure or puzzled; notice → to see or become aware of something."
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Do you think AI will change jobs in the future? Why or why not? Discuss in pairs, then share each other's opinions."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Three: Solving Problems with Determination",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What problems do you think a school garden project might face?<br>2. How do you feel when your plans don't work out?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Chapter Three",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/05-story-school-garden-ch3.mp3",
+         "label": "🎧 Listen to the story"
+        },
+        {
+         "t": "story",
+         "emoji": "🌱",
+         "text": "The project started, but it wasn't easy. First, they needed money to buy seeds, tools, and soil. Zeina showed initiative by asking local community for donations. She was always honest about how the money would be used. Then, it rained for two weeks, and some of their first plants died. Amal was upset.\n\n\"This is too hard. Maybe we should just quit.\"\n\nZeina felt disappointed, too. But instead of giving up, she showed determination.\n\n\"I understand you're frustrated. But we're doing something good for the school. We can't stop now.\"\n\nThe team worked together to solve the problems. They decided to change their plan. They researched which plants grow best in their climate and how to protect them from too much rain. They also built a better watering system and learned how to care for different kinds of plants. Slowly, the garden started to look better again. The team felt proud because they had solved the problems together.",
+         "note": "Could the team solve the problem they faced?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "initiative",
+          "donations",
+          "quit",
+          "climate",
+          "disappointed"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "Could the team solve the problem they faced?",
+         "a": "✓ (إجابة مقترحة) Yes. They changed their plan, researched suitable plants, built a better watering system, and the garden started to look better."
+        }
+       ]
+      },
+      {
+       "title": "Read together again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "Match: 1. initiative 2. donations 3. quit 4. climate 5. disappointed",
+         "a": "✓ (إجابة مقترحة) initiative → taking action without waiting for others; donations → money or gifts given to help a project; quit → to stop doing something because it's too hard; climate → the usual weather in a place; disappointed → feeling sad when something doesn't work out."
+        },
+        {
+         "t": "reveal",
+         "q": "1. When the project ran into trouble, Zeina showed ___",
+         "a": "✓ (إجابة مقترحة) c. initiative (derived; the text says she showed initiative by asking for donations; also determination)"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Some members wanted to ___, but Zeina encouraged them to go on.",
+         "a": "✓ (إجابة مقترحة) a. quit"
+        },
+        {
+         "t": "reveal",
+         "q": "3. The students considered which plants suit their ___ best.",
+         "a": "✓ (إجابة مقترحة) d. climate"
+        },
+        {
+         "t": "reveal",
+         "q": "1. What problem did the team face first?",
+         "a": "✓ (إجابة مقترحة) They needed money to buy seeds, tools, and soil."
+        },
+        {
+         "t": "reveal",
+         "q": "2. How did Zeina try to get money for the project?",
+         "a": "✓ (إجابة مقترحة) She asked the local community for donations and was honest about how the money would be used."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What happened after it rained for two weeks?",
+         "a": "✓ (إجابة مقترحة) Some of their first plants died."
+        },
+        {
+         "t": "reveal",
+         "q": "4. What was Amal's reaction? What was Zeina's?",
+         "a": "✓ (إجابة مقترحة) Amal was upset and wanted to quit; Zeina felt disappointed but showed determination and encouraged her."
+        },
+        {
+         "t": "reveal",
+         "q": "5. How did the team solve the plant problem?",
+         "a": "✓ (إجابة مقترحة) They changed their plan, researched plants that grow best in their climate, protected them from rain and built a better watering system."
+        }
+       ]
+      },
+      {
+       "title": "Critical thinking",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. How can failure help you learn something new?<br>2. If you were in Zeina's place, would you do the same thing? Why?<br>3. What do you think helped Zeina stay motivated when things were hard? (open)"
+        },
+        {
+         "t": "reveal",
+         "q": "Model answer 3",
+         "a": "✓ (إجابة مقترحة) Her belief that the garden was good for the school and her determination."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "💬 Lesson 5: Let's Talk - Talking About AI",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "How do you imagine AI will help people in the future?"
+        }
+       ]
+      },
+      {
+       "title": "Conversation: Talking About AI",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/06-dialogue-talking-about-ai.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🗣️",
+         "text": "Eman: Hi Ali, have you heard about how AI is becoming really advanced these days?\nAli: Yes! I think robots with AI will be able to do many new things in the future. They will be customized to help people in different ways.\nEman: That's so exciting! But do you think AI will ever understand emotions like humans do?\nAli: Hmm, I'm not sure. I heard that AI has limits, and understanding feelings is one of them. But maybe in the future, AI will be improved to recognize emotions better.\nEman: Wow, the future sounds amazing. With all this innovation, I believe many jobs will be changed by AI.\nAli: True. AI will be used in schools, hospitals, and even at home to make life easier.\nEman: I hope people will always remember to use AI carefully and not to forget its limits.\nAli: Definitely! Even though AI is powerful, it will be controlled by humans to keep everyone safe.\nEman: I can't wait to see what kind of robots will be created next!\nAli: Me too! The future with AI will be interesting for sure.",
+         "note": "What do Eman and Ali agree about?"
+        },
+        {
+         "t": "teach",
+         "html": "<b>Conversation Tip:</b> Ask open-ended questions to keep the conversation going. Instead of just \"yes\" or \"no\" answers, try questions that begin with how, why, or what. For example: \"How do you think AI will help us in the future?\" \"Why is it important to understand emotions?\" These questions help people share more ideas and make conversations more interesting."
+        },
+        {
+         "t": "reveal",
+         "q": "What do Eman and Ali agree about?",
+         "a": "✓ (إجابة مقترحة) That AI will be very useful in the future but has limits and must be controlled by humans."
+        },
+        {
+         "t": "reveal",
+         "q": "1. How will AI be used in the future, according to Ali and Eman?",
+         "a": "✓ (إجابة مقترحة) In schools, hospitals, and at home; robots will be customized to help people."
+        },
+        {
+         "t": "reveal",
+         "q": "2. How do they feel about AI being able to understand emotions?",
+         "a": "✓ (إجابة مقترحة) They are not sure; it is a limit now, but AI may be improved to recognize emotions better."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What does \"AI will be customized\" mean?",
+         "a": "✓ (إجابة مقترحة) AI will be changed to suit different people's needs."
+        },
+        {
+         "t": "think",
+         "html": "4. Can you think of other places or jobs where AI will be used? Name them. (open)"
+        }
+       ]
+      },
+      {
+       "title": "Role-Play: AI and the Future",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Fill in the blanks with the correct future simple form: Student A: Have you thought about how AI ___ (change) our lives in the future? Student B: Yes! I think smart robots ___ (customize) to help in homes and schools. ..."
+        },
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/07-roleplay-ai-future.mp3",
+         "label": "🎧 Listen to the completed dialogue"
+        },
+        {
+         "t": "story",
+         "emoji": "🎭",
+         "text": "Student A: Have you thought about how AI will change our lives in the future?\nStudent B: Yes! I think smart robots will be customized to help in homes and schools.\nStudent A: That's cool! AI will be more advanced soon and do many jobs.\nStudent B: Do you think AI will learn to understand feelings like people?\nStudent A: I don't know. AI still has some limits, but because of new ideas, it will improve a lot.\nStudent B: Yes. Also, AI will be controlled by people to keep us safe and helpful.\nStudent A: I think people and technology will grow closer with AI.\nStudent B: Me too! AI will create many new chances for everyone.",
+         "note": "Completed dialogue (answers derived)."
+        },
+        {
+         "t": "reveal",
+         "q": "Blanks in order",
+         "a": "✓ (إجابة مقترحة) will change; will be customized; will be; will learn; will improve; will be controlled; will grow; will create"
+        },
+        {
+         "t": "teach",
+         "html": "<b>Real-Talk Tip:</b> <b>Fluency</b> = focus on flow and ease of communication. <b>Accuracy</b> = focus on using correct grammar, vocabulary and sentence structure."
+        },
+        {
+         "t": "think",
+         "html": "Speech bubbles: \"What do you think the risks are with AI making decisions instead of humans?\" — \"AI doesn't have real feelings, this can be a problem. But I believe humans will still control it to make sure we are safe.\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✏️ Lesson 6: Smart Robots - Writing an Email",
+     "steps": [
+      {
+       "title": "Before you write: Let's get ready",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Target language:</b> In the future robots will be used in many fields of life. Schoolwork will be checked by teacher robots."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "Artificial Intelligence",
+          "robots",
+          "care",
+          "check",
+          "programs",
+          "instant",
+          "surgeries",
+          "assist",
+          "creativity",
+          "humans",
+          "technology"
+         ]
+        },
+        {
+         "t": "teach",
+         "html": "<b>Helpful Hints:</b> Start your email with Hi / Dear ... Say why you are writing. Use short and simple sentences. Finish your email with a closing sentence/phrase like: Write back soon! or Talk to you later!"
+        }
+       ]
+      },
+      {
+       "title": "Writing: Complete the email",
+       "blocks": [
+        {
+         "t": "story",
+         "emoji": "✉️",
+         "text": "To: Sandy\nFrom: Nader\nSubject: The Future use of AI\n\nHi Sandy,\nHow are you?\nI'm pleased to write this email to you. I've discovered some interesting facts about the use of Artificial Intelligence (AI) in the future. In the future, many things will be done by AI: Cars will (drive) by computers. Deliveries will be made by drones. New medicines will (discover) by AI, and information will (protect) by special programs. Some people are worried. As they think mistakes will be made if humans are not involved. Rules will (create) so AI is used safely.\nI think AI will be used to help us, but it must be controlled by humans' creativity.\nWhat do you think?\nBest wishes,\nYours,\nNader",
+         "note": "Read and complete using the passive future form."
+        },
+        {
+         "t": "reveal",
+         "q": "Blanks",
+         "a": "✓ (إجابة مقترحة) will be driven; will be discovered; will be protected; will be created"
+        },
+        {
+         "t": "think",
+         "html": "<b>Your task:</b> Write an email to your friend of about (110) words about the benefits of AI in the future."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✅ Assessment Corner + Self-Reflection",
+     "steps": [
+      {
+       "title": "A. Vocabulary",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. The word ___ means the point where something stops or cannot go further.",
+         "a": "✓ (إجابة مقترحة) b. limits"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Robots can't truly understand ___.",
+         "a": "✓ (إجابة مقترحة) a. emotions"
+        },
+        {
+         "t": "reveal",
+         "q": "3. AI can ___ music and write poetry.",
+         "a": "✓ (إجابة مقترحة) d. compose"
+        }
+       ]
+      },
+      {
+       "title": "B. Language",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. Driverless cars will ___ (use) everywhere.",
+         "a": "✓ (إجابة مقترحة) be used"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Nader will ___ (traveled) to London next week.",
+         "a": "✓ (إجابة مقترحة) travel"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Robots will ___ (being) developed to do important tasks.",
+         "a": "✓ (إجابة مقترحة) be"
+        },
+        {
+         "t": "reveal",
+         "q": "4. How do you think new technology will be ___ (improve)?",
+         "a": "✓ (إجابة مقترحة) improved"
+        }
+       ]
+      },
+      {
+       "title": "C. Writing",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "Write a paragraph of about (110) words about AI benefits. (open)"
+        }
+       ]
+      },
+      {
+       "title": "Self-Reflection",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Listening:</b> I can find the main idea of a conversation and an audio text about AI. I can find specific details about AI in a conversation and audio texts.<br><b>Speaking:</b> I can express expectations of what AI can do in the future. I can share my opinion about AI's impact on future jobs, education, and daily life.<br><b>Reading:</b> I can find the main idea of a reading text about AI. I can find specific details. I can understand the meaning of new words from the context.<br><b>Writing:</b> I can write a descriptive paragraph about the benefits of AI in the future. I can use the future simple tense to describe future actions.<br><b>Vocabulary:</b> I can use vocabulary accurately when speaking and writing.<br><b>Language:</b> I can use the future simple passive voice to talk and write about AI.<br><b>Life Skills &amp; Values:</b> I can show determination to face problems. I can identify problems and suggest solutions. I can work with friends to solve problems."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🔁 Review 1 (Units 1-3)",
+     "steps": [
+      {
+       "title": "Complete the dialog (Sarah and Ahmed)",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Sarah: Hi Ahmed, how's your science project going?<br>Ahmed: (1) ______<br>Sarah: That's great! What exactly are you working on?<br>Ahmed: (2) ______<br>Sarah: (3) ______<br>Ahmed: I've been researching how AI can help students learn better.<br>Sarah: That sounds really good. Do you think people will understand AI easily?<br>Ahmed: (4) ______<br>Sarah: (5) ______?<br>Ahmed: I hope to present it at the national science fair next month."
+        },
+        {
+         "t": "reveal",
+         "q": "(1)",
+         "a": "✓ (إجابة مقترحة) It's going well, thanks! I've almost finished it."
+        },
+        {
+         "t": "reveal",
+         "q": "(2)",
+         "a": "✓ (إجابة مقترحة) It's about artificial intelligence and personal development."
+        },
+        {
+         "t": "reveal",
+         "q": "(3)",
+         "a": "✓ (إجابة مقترحة) Which part of it have you been researching?"
+        },
+        {
+         "t": "reveal",
+         "q": "(4)",
+         "a": "✓ (إجابة مقترحة) I think they will once it is explained simply, but some people may find it confusing at first."
+        },
+        {
+         "t": "reveal",
+         "q": "(5)",
+         "a": "✓ (إجابة مقترحة) What do you hope to do with your project when you finish it?"
+        }
+       ]
+      },
+      {
+       "title": "Words and grammar",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "Match: 1. determination 2. misunderstood 3. customized",
+         "a": "✓ (إجابة مقترحة) determination → strong decision to achieve something; misunderstood → not correctly interpreted; customized → made to suit a particular person's needs."
+        },
+        {
+         "t": "reveal",
+         "q": "1. The teacher has already ___ (notice) the improvement in your work.",
+         "a": "✓ (إجابة مقترحة) noticed"
+        },
+        {
+         "t": "reveal",
+         "q": "2. If students ___ (be) more respectful, classroom management would have been easier.",
+         "a": "✓ (إجابة مقترحة) had been"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Many teenagers feel ___ (stress) during exam periods.",
+         "a": "✓ (إجابة مقترحة) stressed"
+        },
+        {
+         "t": "reveal",
+         "q": "4. The school has ___ (initiative) several programs to support struggling students.",
+         "a": "✓ (إجابة مقترحة) initiated"
+        },
+        {
+         "t": "reveal",
+         "q": "5. Students who show ___ (honest) are usually trusted more by their teachers.",
+         "a": "✓ (إجابة مقترحة) honesty"
+        },
+        {
+         "t": "teach",
+         "html": "Complete with: different – confidence – determination – confused – customize. Modern education requires students to develop strong personal (1) ___. Many successful learners show great (2) ___ when facing challenges. When teachers (3) ___ students' learning experience, they achieve better results. However, some students still feel (4) ___ about new technologies. Each student has (5) ___ talents that should be developed."
+        },
+        {
+         "t": "reveal",
+         "q": "Blanks",
+         "a": "✓ (إجابة مقترحة) (1) confidence (2) determination (3) customize (4) confused (5) different"
+        }
+       ]
+      },
+      {
+       "title": "Listening: Egypt — Where the Past Meets the Future",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u3/08-review-listen-egypt.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "🇪🇬",
+         "text": "Egypt is a country where the past meets the future. While it is famous for the pyramids, it is now making new wonders. It's changing quickly with the help of modern technology.\n\nImpressive new projects are creating a bright future for its people. One example is the New Administrative Capital, a modern city that uses smart technology.\n\nEgypt is also investing in solar power to produce clean energy. However, challenges such as overpopulation and pollution remain.\n\nThe country is developing rapidly with projects like high-speed electric trains and large solar farms.\n\nTourism plays an important role, as millions visit temples and Red Sea resorts, supporting the economy.\n\nYoung Egyptians are shaping the future through technology and social media businesses, making Egypt a land of both history and innovation.",
+         "note": "Audio script (book appendix, Review 1)."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What's special about Egypt's new capital?",
+         "a": "✓ (إجابة مقترحة) b. Smart technology"
+        },
+        {
+         "t": "reveal",
+         "q": "2. What energy is Egypt developing?",
+         "a": "✓ (إجابة مقترحة) b. Solar power"
+        },
+        {
+         "t": "reveal",
+         "q": "3. One of the challenges in the text is ......",
+         "a": "✓ (إجابة مقترحة) b. overpopulation"
+        },
+        {
+         "t": "reveal",
+         "q": "4. Why is Egypt investing in solar power?",
+         "a": "✓ (إجابة مقترحة) To produce clean energy."
+        },
+        {
+         "t": "reveal",
+         "q": "5. How are young Egyptians shaping the future?",
+         "a": "✓ (إجابة مقترحة) Through technology and social media businesses."
+        }
+       ]
+      },
+      {
+       "title": "Reading: Innovation in education",
+       "blocks": [
+        {
+         "t": "story",
+         "emoji": "📄",
+         "text": "In today's rapidly changing world, innovation plays an important role in education. Schools around the world are using advanced technologies to improve learning experiences. Artificial intelligence has gained popularity in classrooms, helping teachers customize lessons for individual students. This technology can identify students' strengths and weaknesses, providing personalized support.\n\nMany teachers believe that AI tools can support students' confidence and reduce stress. When students receive immediate feedback, they feel more motivated to continue learning. However, some parents worry that technology might replace human connection in education."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What is the main idea of the passage?",
+         "a": "✓ (إجابة مقترحة) b. Technology in education has both benefits and downsides."
+        },
+        {
+         "t": "reveal",
+         "q": "2. According to the passage, what can AI help teachers do?",
+         "a": "✓ (إجابة مقترحة) b. Customize lessons for individual students."
+        },
+        {
+         "t": "reveal",
+         "q": "3. How might parents feel about technology in education? Why?",
+         "a": "✓ (إجابة مقترحة) Worried, because technology might replace human connection in education."
+        },
+        {
+         "t": "reveal",
+         "q": "4. Summarize how schools are helping students develop strength.",
+         "a": "✓ (إجابة مقترحة) They use AI and advanced technologies to give personalized support and immediate feedback, which builds confidence and reduces stress (open answer)."
+        },
+        {
+         "t": "think",
+         "html": "5. What do you think will happen to traditional classrooms in the next ten years? (open)"
+        },
+        {
+         "t": "reveal",
+         "q": "Rewrite 1. If she had studied harder, she ___ (pass) the exam.",
+         "a": "✓ (إجابة مقترحة) would have passed"
+        },
+        {
+         "t": "reveal",
+         "q": "Rewrite 2. The new library ___ (build) next year.",
+         "a": "✓ (إجابة مقترحة) will be built"
+        },
+        {
+         "t": "reveal",
+         "q": "Rewrite 3. Many books about AI have ___ (write).",
+         "a": "✓ (إجابة مقترحة) been written"
+        }
+       ]
+      },
+      {
+       "title": "Choose the correct answer",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. She has always been ___ about new technology.",
+         "a": "✓ (إجابة مقترحة) b. curious"
+        },
+        {
+         "t": "reveal",
+         "q": "2. If he ___ his limits, he wouldn't have got injured.",
+         "a": "✓ (إجابة مقترحة) b. had known"
+        },
+        {
+         "t": "reveal",
+         "q": "3. The message ___ to everyone next week.",
+         "a": "✓ (إجابة مقترحة) b. will be sent"
+        },
+        {
+         "t": "reveal",
+         "q": "4. His ___ helped him overcome many difficulties.",
+         "a": "✓ (إجابة مقترحة) b. strength"
+        },
+        {
+         "t": "reveal",
+         "q": "5. The ___ of this new app is that it can adapt to each user's needs.",
+         "a": "✓ (إجابة مقترحة) c. strength (derived; the best fit among the options)"
+        },
+        {
+         "t": "reveal",
+         "q": "6. If ___ more time, I would have finished the project earlier.",
+         "a": "✓ (إجابة مقترحة) b. had had"
+        },
+        {
+         "t": "reveal",
+         "q": "7. She felt ___ when she couldn't understand the advanced mathematics.",
+         "a": "✓ (إجابة مقترحة) b. confused"
+        },
+        {
+         "t": "reveal",
+         "q": "8. The prefix \"dis-\" in \"disappointed\" means ___.",
+         "a": "✓ (إجابة مقترحة) b. not"
+        },
+        {
+         "t": "reveal",
+         "q": "9. The students showed great ___ when they continued working despite difficulties.",
+         "a": "✓ (إجابة مقترحة) b. determination"
+        }
+       ]
+      },
+      {
+       "title": "The Story (School Garden Project)",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "A1. Why is it important to respect all opinions in a team? (open)"
+        },
+        {
+         "t": "reveal",
+         "q": "A2. How did Zeina try to get money for the project?",
+         "a": "✓ (إجابة مقترحة) She asked the local community for donations."
+        },
+        {
+         "t": "reveal",
+         "q": "B1. Zeina felt ___ when students laughed at her.",
+         "a": "✓ (إجابة مقترحة) c. hurt"
+        },
+        {
+         "t": "reveal",
+         "q": "B2. The team could build a better watering ___.",
+         "a": "✓ (إجابة مقترحة) a. system"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+{
+   "id": 4,
+   "title": "الوحدة الرابعة: Screen Time",
+   "description": "في هذه الوحدة: نص «Screen Time»، واستماع «Smart Habits for Egypt's Smart Future»، ونص «Balancing Screen Time»، وقصة «The School Garden Project» (الفصل الرابع)، وحوار «Talking About Screen Time»، والأفعال الناقصة (must / can / mustn't / should) وأدوات الربط، وكتابة تدوينة «Small Change»، وركن التقييم.",
+   "vid": "",
+   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u4.pdf",
+   "sections": [
+    {
+     "title": "🎯 Unit 4 Learning Outcomes",
+     "steps": [
+      {
+       "title": "What you will learn",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> identify main ideas and details in texts about screen time; recognize the benefits and drawbacks of screen time.<br><b>Listening:</b> understand main ideas in conversations about managing screen time; identify examples of healthy screen habits in spoken texts.<br><b>Speaking:</b> express opinions about screen time and its impact on daily life; share personal strategies for managing screen time effectively.<br><b>Writing:</b> write a blog post about your screen time habits and goals; use target vocabulary related to screen time in context.<br><b>Language:</b> identify and use modal verbs for obligation, permission, and prohibition; apply connectors accurately in speaking and writing; use present simple and future forms accurately when discussing screen time habits and goals."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📖 Lesson 1: Screen Time",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. How many hours do you spend on screens every day?<br>2. Do you think it is good to spend much time on screens? Why / Why not?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Screen Time",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u4/01-reading-screen-time.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "📱",
+         "text": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\n\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\n\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
+         "note": "Is all screen time the same? Why?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "physical",
+          "entertainment",
+          "expert",
+          "balance",
+          "useful",
+          "screen time"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "Is all screen time the same? Why?",
+         "a": "✓ (إجابة مقترحة) No. Some is useful (schoolwork, learning a skill) and some, like hours of videos or games, may not be helpful."
+        }
+       ]
+      },
+      {
+       "title": "Think about this",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. What is the main idea of the text?",
+         "a": "✓ (إجابة مقترحة) Screen time can be useful or harmful, so we need to balance it with other activities."
+        },
+        {
+         "t": "reveal",
+         "q": "2. Why is it important to limit screen time?",
+         "a": "✓ (إجابة مقترحة) Too much screen time can cause tired eyes, headaches, trouble sleeping, stress and make it harder to focus."
+        },
+        {
+         "t": "think",
+         "html": "3. Can you imagine a day without screens? What would you do instead? (open)"
+        }
+       ]
+      },
+      {
+       "title": "Vocabulary",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Write the correct word in bold in front of its definition."
+        },
+        {
+         "t": "reveal",
+         "q": "1. Related to the body.",
+         "a": "✓ (إجابة مقترحة) physical"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Fun activities like games or watching TV.",
+         "a": "✓ (إجابة مقترحة) entertainment"
+        },
+        {
+         "t": "reveal",
+         "q": "3. A person who knows a lot about something.",
+         "a": "✓ (إجابة مقترحة) expert"
+        },
+        {
+         "t": "reveal",
+         "q": "4. To keep things equal or in the right amount.",
+         "a": "✓ (إجابة مقترحة) balance"
+        },
+        {
+         "t": "reveal",
+         "q": "5. Helpful for learning or work.",
+         "a": "✓ (إجابة مقترحة) useful"
+        },
+        {
+         "t": "reveal",
+         "q": "6. The time spent looking at a screen.",
+         "a": "✓ (إجابة مقترحة) screen time"
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Topic: Managing screen time</b><br>Model: How much time should I spend using computers a day? — You shouldn't spend more than two hours.<br>1. <b>Think:</b> What is screen time?<br>2. <b>Pair:</b> How much entertainment screen time do experts recommend for teens? What are some healthy activities to balance screen use?<br>3. <b>Share:</b> Your answers with your class."
+        },
+        {
+         "t": "reveal",
+         "q": "Model answers",
+         "a": "✓ (إجابة مقترحة) Experts recommend no more than two hours a day. Healthy activities: physical activity, face-to-face time with friends, rest."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🎧 Lesson 2: Smart Habits for Egypt's Smart Future",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Are there smart cities in Egypt?<br>2. Is using technology for learning important?"
+        }
+       ]
+      },
+      {
+       "title": "Listening: Smart Habits for Egypt's Smart Future",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u4/02-listen-smart-habits.mp3",
+         "label": "🎧 Listen to the audio"
+        },
+        {
+         "t": "story",
+         "emoji": "🎙️",
+         "text": "Hey friends, welcome back! Today we're talking about smart cities and smart habits. Egypt is moving forward with amazing projects—like the New Administrative Capital, the Monorail, and the Green River. These are built with cutting-edge technology and big ideas.\n\nBut big projects need smart citizens—people who are focused, healthy, and use technology wisely. If we spend too much time scrolling or gaming, we lose energy and focus. That's why managing screen time is so important. Young people like us are the future engineers, designers, and leaders of Egypt. By building strong habits now—like turning off distractions and using technology for learning—we get ready to build a better country.",
+         "note": "Audio script, Lesson 2 page 62 Exercise 2 (book appendix p107)."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "smart",
+          "focused",
+          "modern",
+          "distraction"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "Match: 1. smart 2. focused 3. modern 4. distraction",
+         "a": "✓ (إجابة مقترحة) smart → uses technology; focused → not easily distracted; modern → something new and advanced; distraction → something that takes attention away."
+        },
+        {
+         "t": "reveal",
+         "q": "1. Egypt is working on smart ___ like the Monorail.",
+         "a": "✓ (إجابة مقترحة) projects"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Too much time ___ makes you lose energy and focus.",
+         "a": "✓ (إجابة مقترحة) scrolling (or gaming)"
+        },
+        {
+         "t": "reveal",
+         "q": "3. By building strong ___, we get ready to build a better country.",
+         "a": "✓ (إجابة مقترحة) habits"
+        },
+        {
+         "t": "reveal",
+         "q": "4. Young people are the ___ of Egypt.",
+         "a": "✓ (إجابة مقترحة) future (engineers, designers, and leaders)"
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Topic: Egypt's smart future</b><br>1. <b>Think:</b> What great projects are achieved in Egypt now?<br>2. <b>Pair:</b> Is Egypt building new modern roads? Why do you think building new modern roads is important?<br>3. <b>Share:</b> Your answer with your class."
+        }
+       ]
+      },
+      {
+       "title": "Language in use: Modals and connectors",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Tip 1 — Using Modals:</b> \"must\" for obligation (You must follow safety rules). \"can\" / \"can't\" for permission (You can change your settings). \"mustn't\" for prohibition (You mustn't lie about your identity online). \"should\" / \"shouldn't\" for advice (You should limit your screen time).<br><b>Tip 2 — Connectors:</b> \"While / Although / Even though\" for contrast (Although he is rich, he isn't happy). \"On one hand / On the other hand\" for balance (On one hand, social media helps students know a lot of things. On the other hand, social media can waste time)."
+        },
+        {
+         "t": "reveal",
+         "q": "1. You ___ make noise in the library.",
+         "a": "✓ (إجابة مقترحة) mustn't"
+        },
+        {
+         "t": "reveal",
+         "q": "2. You ___ cross the road when the light is red.",
+         "a": "✓ (إجابة مقترحة) mustn't"
+        },
+        {
+         "t": "reveal",
+         "q": "3. You ___ use a strong password.",
+         "a": "✓ (إجابة مقترحة) should / must"
+        },
+        {
+         "t": "reveal",
+         "q": "4. She ___ use her laptop at school.",
+         "a": "✓ (إجابة مقترحة) can (the book gives no more context; \"can't\" is also possible if the school forbids it)"
+        },
+        {
+         "t": "reveal",
+         "q": "5. We ___ help elderly people.",
+         "a": "✓ (إجابة مقترحة) should"
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 1: users / read / the privacy / policy",
+         "a": "✓ (إجابة مقترحة) Users must (should) read the privacy policy."
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 2: you / post photos / without / asking",
+         "a": "✓ (إجابة مقترحة) You mustn't post photos without asking."
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 3: students / quiet / in the class",
+         "a": "✓ (إجابة مقترحة) Students must be quiet in the class."
+        },
+        {
+         "t": "reveal",
+         "q": "Sentence 4: you / go / before / 5:00 p.m.",
+         "a": "✓ (إجابة مقترحة) You must go before 5:00 p.m. (or: You should go before 5:00 p.m.)"
+        },
+        {
+         "t": "reveal",
+         "q": "Connector 1. ___ it was raining, we went outside.",
+         "a": "✓ (إجابة مقترحة) Although / Even though"
+        },
+        {
+         "t": "reveal",
+         "q": "Connector 2. ___ it is useful, it sometimes has lots of disadvantages.",
+         "a": "✓ (إجابة مقترحة) While / Although"
+        },
+        {
+         "t": "reveal",
+         "q": "Connector 3. ___, technology helps us. On the other hand, it causes distractions.",
+         "a": "✓ (إجابة مقترحة) On one hand"
+        },
+        {
+         "t": "reveal",
+         "q": "Write: he / tired / Even though / finished / his homework",
+         "a": "✓ (إجابة مقترحة) He was tired even though he had finished his homework."
+        },
+        {
+         "t": "reveal",
+         "q": "Write: I / like / pizza / while / My brother / pasta",
+         "a": "✓ (إجابة مقترحة) I like pizza while my brother likes pasta."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📕 Lesson 3: Balancing Screen Time",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. How many hours do you spend online every day?<br>2. What activities do you usually do on screen?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Balancing Screen Time",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u4/03-reading-balancing-screen-time.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "⏱️",
+         "text": "Last weekend, I checked my screen time report. I was shocked—I used my phone for almost six hours each day! I didn't realize how often I picked it up. I want to make a change.\n\nThis week, I made a new plan. I will only use my phone for one hour after school. I will turn off social media notifications and keep my phone away when I study. Before bedtime, I will read a book or write in my journal. I also plan to spend more time outside and meet my friends in person.\n\nI hope this plan helps me sleep better, feel less stressed, and have more time for fun activities. I know it won't be easy, but I want to feel more in control of my time. Little by little, I believe I can improve.",
+         "note": "Read the text and guess the meanings of the words in bold."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "screen time",
+          "notifications",
+          "journal",
+          "in control",
+          "stressed",
+          "realize"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Read again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. Last weekend, the writer was surprised because he/she ......",
+         "a": "✓ (إجابة مقترحة) c. used their phone for six hours a day"
+        },
+        {
+         "t": "reveal",
+         "q": "2. To focus better while studying, the writer decided to ......",
+         "a": "✓ (إجابة مقترحة) c. turn off social media notifications"
+        },
+        {
+         "t": "reveal",
+         "q": "3. In the evening, the writer plans to ......",
+         "a": "✓ (إجابة مقترحة) b. read a book"
+        },
+        {
+         "t": "reveal",
+         "q": "4. The underlined word \"stressed\" is the opposite of ......",
+         "a": "✓ (إجابة مقترحة) b. relaxed"
+        },
+        {
+         "t": "reveal",
+         "q": "5. Why does the writer want to change their phone habits?",
+         "a": "✓ (إجابة مقترحة) Because he/she used the phone almost six hours a day and wants to sleep better, feel less stressed and be more in control of time."
+        },
+        {
+         "t": "think",
+         "html": "6. If you were the writer, what habits would you hope to improve? (open)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Four: Growing Success",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What does success mean to you?<br>2. How can we learn from our mistakes?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Chapter Four",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u4/04-story-school-garden-ch4.mp3",
+         "label": "🎧 Listen to the story"
+        },
+        {
+         "t": "story",
+         "emoji": "🌱",
+         "text": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\n\nZeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.\n\nThe students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.\n\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\n\nThe garden had changed the school—and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
+         "note": "How would you behave, if you were a leader?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "leader",
+          "eco-friendly",
+          "global responsibility",
+          "blame",
+          "natural fertilizers"
+         ]
+        },
+        {
+         "t": "think",
+         "html": "How would you behave, if you were a leader? (open)"
+        }
+       ]
+      },
+      {
+       "title": "Read together again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "Match: 1. leader 2. eco-friendly 3. global responsibility 4. blame 5. natural fertilizers",
+         "a": "✓ (إجابة مقترحة) leader → a person who guides or is in charge of a group; eco-friendly → not harmful to nature; global responsibility → caring for the Earth and future generations; blame → to say that someone is responsible for a mistake; natural fertilizers → materials used to help plants grow."
+        },
+        {
+         "t": "reveal",
+         "q": "1. The students used ___ methods, only natural fertilizers.",
+         "a": "✓ (إجابة مقترحة) b. eco-friendly"
+        },
+        {
+         "t": "reveal",
+         "q": "2. The students were no longer just classmates, they were ___",
+         "a": "✓ (إجابة مقترحة) b. a team"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Zeina learned something new about being a ___",
+         "a": "✓ (إجابة مقترحة) c. leader"
+        },
+        {
+         "t": "reveal",
+         "q": "4. Leadership means being ___ for both successes and mistakes.",
+         "a": "✓ (إجابة مقترحة) b. responsible"
+        },
+        {
+         "t": "reveal",
+         "q": "1. What positive changes happened in the garden after three months?",
+         "a": "✓ (إجابة مقترحة) The garden looked amazing, students ate lunch outside among vegetables and flowers, and the cafeteria used some vegetables."
+        },
+        {
+         "t": "reveal",
+         "q": "2. What did Zeina learn about being a leader?",
+         "a": "✓ (إجابة مقترحة) A leader doesn't always have the answers; she is responsible for both successes and mistakes."
+        },
+        {
+         "t": "reveal",
+         "q": "3. How did the students help the environment?",
+         "a": "✓ (إجابة مقترحة) They used eco-friendly methods, no harmful chemicals, only natural fertilizers; this helped the soil and reduced trash."
+        },
+        {
+         "t": "reveal",
+         "q": "4. How did the garden affect students who weren't on the team?",
+         "a": "✓ (إجابة مقترحة) They visited the garden, some asked how to help and others enjoyed it."
+        },
+        {
+         "t": "reveal",
+         "q": "5. Why did they use eco-friendly methods?",
+         "a": "✓ (إجابة مقترحة) To care for nature and the soil and to show global responsibility."
+        },
+        {
+         "t": "reveal",
+         "q": "1. The Egyptians are ___ of their glorious past.",
+         "a": "✓ (إجابة مقترحة) b. proud"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Using solar energy is ___",
+         "a": "✓ (إجابة مقترحة) c. eco-friendly"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Sama faces problems and ___ solutions.",
+         "a": "✓ (إجابة مقترحة) a. finds (derived)"
+        }
+       ]
+      },
+      {
+       "title": "Critical thinking",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Can a small project like a garden really help the world? How?<br>2. Why is it important to accept mistakes when you're leading a group?<br>3. Why do you think Zeina didn't blame anyone when the plants didn't grow well? (open)"
+        },
+        {
+         "t": "reveal",
+         "q": "Model answer 3",
+         "a": "✓ (إجابة مقترحة) Because a good leader takes responsibility and looks for solutions instead of blaming."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "💬 Lesson 5: Let's Talk - Talking About Screen Time",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "Ask a classmate: Do you think screen time affects your daily activities?"
+        }
+       ]
+      },
+      {
+       "title": "Conversation: Talking About Screen Time",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u4/05-dialogue-screen-time.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🗣️",
+         "text": "Mother: I think you should try to find a good balance between screen time for entertainment and other activities.\nSon: But mom, screens help me stay focused when I study.\nMother: I see, but experts say screens can also be a big distraction if you're not careful.\nSon: So, how can I make my screen time more useful?\nMother: You could set specific times for studying and breaks. Also, you must avoid using screens during meals or before bedtime.\nSon: I understand. I should also turn off notifications because they might distract me.\nMother: Exactly! And remember, you need to balance your screen time with outdoor activities and reading.\nSon: I see. If I follow this, I will feel better and get more done.\nMother: Yes, and you will also enjoy your entertainment time more without feeling tired or distracted.",
+         "note": "How can we achieve balance between screen time and other activities?"
+        },
+        {
+         "t": "teach",
+         "html": "<b>Conversation Tip:</b> Use connectors to make your ideas clear. Words like \"but,\" \"so,\" \"also,\" and \"because\" help you explain your thoughts better and make conversations easier to follow. For example: \"I like screens because they help me learn.\" \"Screens can be fun, but they can also be distracting.\""
+        },
+        {
+         "t": "reveal",
+         "q": "How can we achieve balance between screen time and other activities?",
+         "a": "✓ (إجابة مقترحة) Set specific times for studying and breaks, avoid screens at meals and before bedtime, turn off notifications, and do outdoor activities and reading."
+        },
+        {
+         "t": "reveal",
+         "q": "1. How does the son feel about using screens for studying?",
+         "a": "✓ (إجابة مقترحة) He thinks screens help him stay focused when he studies."
+        },
+        {
+         "t": "reveal",
+         "q": "2. What problems can screens cause, according to the mother?",
+         "a": "✓ (إجابة مقترحة) They can be a big distraction, and make you tired."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What are some ways to make screen time more useful?",
+         "a": "✓ (إجابة مقترحة) Set specific times for studying and breaks; turn off notifications; avoid screens during meals or before bedtime."
+        }
+       ]
+      },
+      {
+       "title": "Role-Play",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u4/06-roleplay-nader-gamal.mp3",
+         "label": "🎧 Listen to the model"
+        },
+        {
+         "t": "story",
+         "emoji": "🎭",
+         "text": "Nader: Hey Gamal, you should try to find a good balance with your screen time. Do you know that too much screen can be a big distraction?\nGamal: But Nader, my games help me stay focused when I'm learning!\nNader: That's true, but sometimes screens might not be very useful if you don't manage them well.\nGamal: So, what could I do to use my screen time better?\nNader: You could set a timer for game time and study time. Also, you must avoid screens before bedtime to get good sleep.\nGamal: Okay! I guess I should turn off those annoying notifications because they may distract me.\nNader: Exactly! If you find the right balance, you'll have more fun and still get your work done.",
+         "note": "Take turns being Nader and Gamal. Include modal verbs and connectors to make the conversation smooth and polite."
+        },
+        {
+         "t": "teach",
+         "html": "<b>Real-Talk Tip:</b> Make your advice sound friendly by using modal verbs. Using words like \"should, could, must\" helps you suggest ideas politely and kindly. For example: \"You should take breaks from the screen.\""
+        },
+        {
+         "t": "teach",
+         "html": "Fill in the gaps with: on – away – off – up. 1. Turn the lights ___ when you don't need them. 2. I bought a good jacket. I picked it ___ from a famous website. 3. Joury keeps her phone ___ when she is studying."
+        },
+        {
+         "t": "reveal",
+         "q": "Prepositions",
+         "a": "✓ (إجابة مقترحة) 1. off; 2. up; 3. away"
+        },
+        {
+         "t": "teach",
+         "html": "Use a suitable connector: and – so – because – but. 1. My mobile distracts me, ___ I can't control my time on it. 2. My eyes started to hurt, ___ I have to spend less time on screens. 3. You are always tired ___ you don't get enough sleep."
+        },
+        {
+         "t": "reveal",
+         "q": "Connectors",
+         "a": "✓ (إجابة مقترحة) 1. so; 2. so; 3. because"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✏️ Lesson 6: Small Change - Writing a Blog Post",
+     "steps": [
+      {
+       "title": "Before you write: Let's get ready",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Target language:</b> You should try harder to achieve your goals. You must focus on your dream to be successful. You can use technological tools wisely."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "screen time",
+          "develop",
+          "smart",
+          "waste",
+          "scrolling",
+          "reduce",
+          "plan",
+          "change",
+          "control",
+          "useful"
+         ]
+        },
+        {
+         "t": "teach",
+         "html": "<b>Hints — To write a blog post:</b> start with a title that gets people interested; give details about the topic; use images related to the topic; end with a call to action."
+        }
+       ]
+      },
+      {
+       "title": "Writing: Complete the blog post",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Words: goal – online – citizen – connected – Egyptian"
+        },
+        {
+         "t": "story",
+         "emoji": "💻",
+         "text": "I recently learned about the Grand (1) Museum, and it made me think about how important our history is. I spend a lot of time (2), but I rarely use it to learn about Egypt's culture. I want to change that. My new (3) is to reduce my screen time and use some of it to explore Egyptian history and museums like this one. Learning about our past can help me feel more (4) to my country. If young people know their history, they can help protect it. This habit can prepare me to be a better (5) of Egypt. Make history part of your life — read, visit, and share it.",
+         "note": "Blog post (blanks as printed)."
+        },
+        {
+         "t": "reveal",
+         "q": "Blanks",
+         "a": "✓ (إجابة مقترحة) (1) Egyptian (2) online (3) goal (4) connected (5) citizen"
+        },
+        {
+         "t": "think",
+         "html": "<b>Your task:</b> Write a blog post of about 110 words on: \"How can you improve your screen time habits?\""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✅ Assessment Corner + Self-Reflection",
+     "steps": [
+      {
+       "title": "A. Vocabulary",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Match: 1. balance 2. modern 3. distraction 4. smart 5. useful. Meanings: something that takes attention away; advanced; helpful; using or doing wisely; to keep things in the right amount."
+        },
+        {
+         "t": "reveal",
+         "q": "Match",
+         "a": "✓ (إجابة مقترحة) 1 balance → to keep things in the right amount; 2 modern → advanced; 3 distraction → something that takes attention away; 4 smart → using or doing wisely; 5 useful → helpful."
+        },
+        {
+         "t": "reveal",
+         "q": "Fill 1. Too much ___ time can affect sleep and mood.",
+         "a": "✓ (إجابة مقترحة) screen (the word box is not clear in the print; derived)"
+        },
+        {
+         "t": "reveal",
+         "q": "Fill 2. Staying ___ during class helps us learn more.",
+         "a": "✓ (إجابة مقترحة) focused (derived)"
+        },
+        {
+         "t": "reveal",
+         "q": "Fill 3. Good habits make our minds and bodies ___",
+         "a": "✓ (إجابة مقترحة) healthy (derived)"
+        },
+        {
+         "t": "reveal",
+         "q": "Fill 4. Young people are the ___ of Egypt.",
+         "a": "✓ (إجابة مقترحة) future"
+        }
+       ]
+      },
+      {
+       "title": "B. Language",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. B: Of course, you (can – can't) use it.",
+         "a": "✓ (إجابة مقترحة) can"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Students (must – mustn't) come to school on time.",
+         "a": "✓ (إجابة مقترحة) must"
+        },
+        {
+         "t": "reveal",
+         "q": "3. You shouldn't (make – making) noise.",
+         "a": "✓ (إجابة مقترحة) make"
+        }
+       ]
+      },
+      {
+       "title": "C. Writing",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "Write a paragraph of about (110) words about \"Screen Time Habits\". (open)"
+        }
+       ]
+      },
+      {
+       "title": "Self-Reflection",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> I can find the main ideas and details in texts about screen time. I can explain why screen time can be helpful or harmful.<br><b>Listening:</b> I can understand conversations about managing screen time. I can find examples of good screen habits when I listen.<br><b>Speaking:</b> I can share my opinions about screen time and how it affects me. I can talk about ways to manage screen time in my daily life.<br><b>Writing:</b> I can write a blog post about my screen time habits and goals. I can use new words from this unit when writing about screen time.<br><b>Language:</b> I can use modals like must, can, and must not correctly when I speak and write. I can use connectors like although and while in speaking and writing."
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }]
 };

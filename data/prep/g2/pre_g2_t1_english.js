@@ -2255,5 +2255,1419 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+{
+      "id": 4,
+      "title": "Unit 4: Art and Expression",
+      "description": "In this unit we learn: the text «A World of Imagination!», the interview with the artist Youssef, the article «Mahmoud Mokhtar», the story «The Adventure of the Hidden Island» (Chapter One: Different, but connected), the museum dialog, the connectors because, so, but and although, writing an email about art, and the Assessment Corner.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u4.pdf",
+      "sections": [
+        {
+          "title": "📖 Lesson 1: A Journey Through Art!",
+          "steps": [
+            {
+              "title": "Reading: A World of Imagination!",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u4/01-reading1.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. Do you think everyone can be an artist? Why or why not? 2. Why is art considered a world language?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎨",
+                  "text": "A World of Imagination!\nThere is a wonderful world of art all around us! An artwork is anything an artist makes to express their ideas and emotions. Sometimes, there are bright, colorful paintings, but other times, there are amazing sculptures made from different materials like smooth stone or shiny metal. Each piece shows the artist's special touch.\nArtists use their imagination and creativity to make beautiful works of art. Creativity is not only important for art—it is also a valuable life skill. It helps us solve problems, think in new and original ways, and express ourselves. Creativity can also be a source of joy and personal growth.\nYou can see many different artworks in a gallery. Although some galleries are filled with amazing paintings, there are also lively places with exciting performances. Every artwork has a special message from the artist, like a hidden story or a strong feeling. It's fun to look closely and think about what the artist wants to tell us, so there are always new and interesting things to discover in the world of art!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Reading Tip - Scanning: Find Fast!</b> Purpose: find one specific thing quickly (like a name, date, or fact). How to: 1. Know what you're looking for. 2. Move your eyes fast down the page. 3. STOP when you see your keyword and read just around it."
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "artwork",
+                    "sculpture",
+                    "special",
+                    "valuable",
+                    "original",
+                    "imagination",
+                    "gallery",
+                    "materials"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where can you see different artworks?",
+                  "a": "In a gallery. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Which of the following best describes the main goal of an artwork?",
+                  "a": "b. To express personal thoughts and feelings ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What message does the passage suggest every artwork carries?",
+                  "a": "c. A hidden story or emotional meaning ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Why is creativity considered an important life skill?",
+                  "a": "It helps us solve problems, think in new and original ways, and express ourselves. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What can you discover when you look closely at a piece of art?",
+                  "a": "New and interesting things, like the artist's hidden story or strong feeling. ✓  (إجابة مقترحة)"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Match: artwork → ?",
+                  "a": "a piece of creative work ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: sculpture → ?",
+                  "a": "objects made by shaping materials like stone, wood, etc. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: special → ?",
+                  "a": "more important than usual ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: valuable → ?",
+                  "a": "worth a lot of money ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: original → ?",
+                  "a": "the first copy of its kind ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The painting is so ____ and colorful.",
+                  "a": "amazing ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Artists can use different ____ in their artwork.",
+                  "a": "materials ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. We went to the art ____ to see the new paintings.",
+                  "a": "gallery ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. With a little ____, you can change simple ideas into amazing works of art.",
+                  "a": "imagination ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Speaking:</b> \"Why is art considered a world language?\" - Model from the book: <b>Because it expresses feelings and ideas that everyone can understand without words.</b><br>Think-Pair-Share, Topic: Art in our life. Think: What kind of art do you like? Ask your partner: Is art important in our life? What can we learn from it? How can art bring people together? Share your ideas with the class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: Exploring Art - Listen up!",
+          "steps": [
+            {
+              "title": "Listening: interview with Youssef the artist (Audioscripts, Lesson 2 page 61 Exercise 1)",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u4/02-listen-youssef.mp3",
+                  "label": "🎧 Listen to the interview"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: Imagine a painting of a busy city. What colors, people, or buildings might be in it?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Speaking Tip:</b> Express your ideas clearly and with excitement. Be brave! Describe everything with descriptive adjectives. Explain your \"why\": say why you like or dislike something."
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎙️",
+                  "text": "Interviewer: Good morning, Youssef! Wow, your studio is incredible! There is such amazing energy here. Thank you for having us.\nYoussef: My pleasure! There is always so much creativity all around. I absolutely love sharing this lively space.\nInterviewer: Your artwork is very interesting. I'm truly curious, what sparks your most amazing ideas? How does your imagination even begin these incredible pieces?\nYoussef: My imagination is definitely the key. I just feel a strong need to express deep feelings and visions. For me, every single artwork absolutely must carry a powerful, clear message. That's essential.\nInterviewer: Your sculptures in the last gallery show were amazing! They felt so alive. What kind of material do you actually love working with the most to create such varied works?\nYoussef: I actually experiment with various materials! Clay and metal are often quite challenging, but they allow for such strong, defined forms. I also like working with colorful paints — they bring out different kinds of emotions.\nInterviewer: So, there are plans for more interactive artwork in the future? What can we look forward to next?\nYoussef: Absolutely! I truly believe art should actively connect and really engage with people. My next big exhibit will feature some truly innovative and attractive pieces. I'm just incredibly excited about bringing them to life.\nInterviewer: We absolutely cannot wait to see it! Thank you so much for your time, Youssef. This was wonderful!\nYoussef: Thank you! My pleasure."
+                },
+                {
+                  "t": "reveal",
+                  "q": "What challenging materials does the artist use?",
+                  "a": "Clay and metal. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: colorful → ?",
+                  "a": "made up of many bright or different colors ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: clay → ?",
+                  "a": "a material used for making pottery and sculptures ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: engage with → ?",
+                  "a": "to take part in something or become involved ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: incredible → ?",
+                  "a": "very hard to believe; amazing ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: interactive → ?",
+                  "a": "allowing people to take part or respond directly ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: message → ?",
+                  "a": "information that you send to or receive from someone ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 1. Youssef enjoys sharing his studio with others.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 2. Youssef believes every artwork should have a clear and strong message.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 3. Youssef only works with clay for his sculptures.",
+                  "a": "False ✗ (clay, metal and paints)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 4. Youssef uses colorful paints to show different emotions.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 5. Youssef's next exhibit will not include interactive pieces.",
+                  "a": "False ✗  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Describing a painting. Think: What is your favorite painting? Ask your partner: What is the painting about? How does it make you feel? What colors are there? What story might it be telling? Share your ideas with the whole class."
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: connectors",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Connectors</b> show cause, result or contrast.<br>Cause - <b>because</b>: I didn't give up because I believed in myself.<br>Result - <b>so</b>: I worked hard, so I improved my skills.<br>Contrast - <b>although / but</b>: I was tired, but I kept trying. / Although I was tired, I kept trying. / I kept trying although I was tired."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 1. I failed my first test, ____ I didn't give up.",
+                  "a": "but ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 2. ____ he was afraid of speaking, he still gave the presentation.",
+                  "a": "Although ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 3. He showed great effort, ____ the teacher was proud of him.",
+                  "a": "so ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 4. I was nervous ____ it was my first time on stage.",
+                  "a": "because ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 5. She got high marks ____ the exam was difficult.",
+                  "a": "although ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose 1. I felt tired ____ I went to bed early.",
+                  "a": "d. so ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Rahma was smiling ____ she wasn't feeling well.",
+                  "a": "a. although ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Omar didn't study, ____ he failed the test.",
+                  "a": "b. so ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Malik wanted to go out ____ it was raining.",
+                  "a": "c. although ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Join 1. I was hungry. I made a sandwich.",
+                  "a": "I was hungry, so I made a sandwich. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Join 2. Basem felt sick. He went to school.",
+                  "a": "Basem felt sick, but he went to school. ✓ (or: Although Basem felt sick, he went to school.)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Join 3. Rodayna stayed home. She was unwell.",
+                  "a": "Rodayna stayed home because she was unwell. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Join 4. They were nervous. They behaved quietly.",
+                  "a": "Although they were nervous, they behaved quietly. ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📕 Lesson 3: An article about an Artist",
+          "steps": [
+            {
+              "title": "Reading: Mahmoud Mokhtar",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u4/03-reading2.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. Have you ever heard of the word sculptor? What does a sculptor do? 2. If you could create a symbol for Egypt, what would it be? Why?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🗿",
+                  "text": "Mahmoud Mokhtar\nMahmoud Mokhtar (born in 1891) was a very important national artist. He was one of the famous Egyptian sculptors. He mixed old Egyptian art with new European styles. Mokhtar learned to sculpt as a child. He later went to art schools in Egypt and Paris.\nHis most famous work is Nahdat Misr Statue. This sculpture shows a woman and a Sphinx, symbolizing Egypt's history and agriculture. It became a big symbol for Egypt and was put in a public square in Cairo in 1928.\nMokhtar actively participated in the art movement, using his art to promote Egyptian identity. He also wrote articles to encourage art appreciation. He gained international recognition, exhibiting his work in Paris. His piece, al-Khamaseen, shows a peasant woman battling sandstorms.\nHe died in 1934. Later, a museum was opened in Cairo to show his art. Mokhtar is still known as Egypt's most famous sculptor, and his art played a big part in modern Egyptian art history."
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "promote",
+                    "national",
+                    "recognition",
+                    "participate",
+                    "sculptor"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "When did Mahmoud Mokhtar die?",
+                  "a": "In 1934. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where did Mahmoud Mokhtar go to art schools?",
+                  "a": "In Egypt and Paris. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What were Mokhtar's most famous sculptures?",
+                  "a": "Nahdat Misr Statue and al-Khamaseen. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why was Mokhtar's art important to Egypt?",
+                  "a": "He mixed old Egyptian art with new European styles, promoted Egyptian identity, and his work became a big symbol of Egypt. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. When was Mahmoud Mokhtar born?",
+                  "a": "a. 1891 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What does al-Khamaseen sculpture show?",
+                  "a": "c. A woman and a storm ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What kind of art did Mokhtar mix together?",
+                  "a": "b. Ancient Egyptian and modern European art ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The museum held a ____ art competition to celebrate young artists.",
+                  "a": "national ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. The ____ used clay to create a statue that showed the life of ordinary people.",
+                  "a": "sculptor ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Many students ____ in the school's art fair.",
+                  "a": "participate ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The artist received ____ for his work after it was displayed in a famous gallery.",
+                  "a": "recognition ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. The school organized an exhibition to ____ creativity and teamwork.",
+                  "a": "promote ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter One: Different, but connected)",
+          "steps": [
+            {
+              "title": "Reading: Different, but connected",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u4/04-story.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you read: Can you tell the class about an adventure you have read or watched on TV? Guess what the words mean: appreciate, explore, freedom, compass, sky."
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏝️",
+                  "text": "In a quiet coastal town, a group of friends—Hany, Faris, Malik, and Sami—loved to explore. One sunny morning, they found an old map that showed a \"Hidden Island\" across the sea.\n\nHany, the bravest, said, \"Let's go on an adventure!\"\n\nFaris added, \"We have the freedom to explore, but we must respect nature and each other.\"\n\nThey packed their things: food, water, a compass, and notebooks to draw what they discovered. They also agreed on one rule: \"No one is the boss. We work together and listen to everyone's ideas.\"\n\nAs they sailed, they sang songs and appreciated the beauty of the sea, the birds, and the fresh air. Malik, who loved drawing, sketched the scenery. Sami, who was shy, felt free to share his ideas for the first time.\n\nThey were all different, but they respected each other's thoughts."
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "appreciate",
+                    "explore",
+                    "freedom",
+                    "compass"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "What did the friends find one sunny morning?",
+                  "a": "An old map that showed a \"Hidden Island\" across the sea. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The friends found an old map that showed a \"Hidden Island\" across the ____.",
+                  "a": "d. sea ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. They agreed that no one was the boss, and they would ____ together.",
+                  "a": "b. work ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Malik enjoyed ____ the scenery as they sailed.",
+                  "a": "c. drawing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Although they were all different, the friends ____ each other's thoughts.",
+                  "a": "c. respected ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What did the group of friends find one sunny morning?",
+                  "a": "An old map of the Hidden Island. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Who was the bravest friend who suggested going on an adventure?",
+                  "a": "Hany. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How did Sami feel when he shared his ideas for the first time?",
+                  "a": "He felt free. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 1. Why did they agree that \"no one is the boss\"?",
+                  "a": "So everyone's ideas would be heard and they would work together. ✓ (إجابة مقترحة: open answer)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 2. How did having respect help the group?",
+                  "a": "They worked together and everyone felt free to share ideas. ✓ (إجابة مقترحة: open answer)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 3. Why did Sami feel free to share his ideas for the first time?",
+                  "a": "Because the group respected everyone's thoughts. ✓ (إجابة مقترحة: open answer)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 4. What would happen if someone refused to listen to others' ideas?",
+                  "a": "The group could argue and the adventure might fail. ✓ (إجابة مقترحة: open answer)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "💬 Lesson 5: Let's Talk",
+          "steps": [
+            {
+              "title": "Dialog at the museum",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u4/05-dialog.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you read: 1. Why do people enjoy art? 2. How do they use art to show their feelings or ideas? Why do you think art is connected with creativity?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🖼️",
+                  "text": "Student: Wow! I just walked through that modern art section in this museum. Some of the pieces are really amazing!\nArt teacher: I'm glad you enjoyed it! Many artists here use different materials to create something original.\nStudent: I saw one sculpture made from paper and metal. It looked so special—I've never seen anything like it. Do you like this style of art?\nArt teacher: Yes, of course. I think it's a great example of creativity. Do you know that artists use their imagination to express ideas and emotions in new ways?\nStudent: Yes, of course. Some of this work might not be famous yet, but it's still beautiful and meaningful.\nArt teacher: Absolutely. Sometimes recognition comes much later, because it can take time for people to connect with an artist's style.\nStudent: That makes sense. I think even simple art can have a powerful message.\nArt teacher: You're right. Every piece is original in its own way, even if it isn't perfect. That's what makes art so special.",
+                  "note": "The book prints the title \"When Things Get Hard\" above this dialog (same as Unit 3). Likely a printing mistake, proofread needed. Speakers are \"Student\" and \"Art teacher\"."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Conversation Tip:</b> Share your opinion and ask for your speaker's to make the conversation more interesting! For example: \"This piece is so special. Do you like this style of art?\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What kind of materials did the artist use to make the special sculpture?",
+                  "a": "Paper and metal. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why doesn't all art receive recognition immediately?",
+                  "a": "Because it can take time for people to connect with an artist's style. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What does the tourist believe about simple art?",
+                  "a": "Even simple art can have a powerful message. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. If you were an artist, what would you like to make? Why?",
+                  "a": "Open answer. Model: A painting, because I love colors. ✓ (إجابة مقترحة)"
+                }
+              ]
+            },
+            {
+              "title": "Role-Play + Target Vocabulary",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Role-Play:</b> Take turns being the Art teacher and the student. Switch roles and create your own using the bold words."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Dialog (1) This painting is so ____. I love its bright colors.",
+                  "a": "amazing ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2) The artist used different ____ like (3) ____ and metal.",
+                  "a": "(2) materials (3) fabric ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4) His work is ____.",
+                  "a": "original ✓ (low confidence: could also be \"amazing\")  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5) he used a lot of imagination and ____.",
+                  "a": "creativity ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6) I think he ____ more (7) ____.",
+                  "a": "(6) deserves (7) recognition ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 6: My Performance Review (Writing an email)",
+          "steps": [
+            {
+              "title": "Writing: an email",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target Language:</b> 1. The exam was so easy, so all students succeeded. 2. I didn't go out because I was studying my lessons. 3. Although Omar is rich, he's wearing old clothes. 4. It's too hot, but I'll spend the day out.<br><b>Helpful hints:</b> Start your email with: Hi my friend / How are you? Say why you are writing. Use short and simple sentences. Finish with a closing phrase like: Write back soon! or Talk to you later!<br><b>Target Vocabulary:</b> artist, symbol, amazing, creativity, imagination, star, actress, original (use at least 6)."
+                },
+                {
+                  "t": "story",
+                  "emoji": "📧",
+                  "text": "To: Eyad  From: Ayman  Subject: Does Art Only Mean Painting?\n\nHi Eyad,\nHow are you?\nI'm pleased to write this email to you. I've read an amazing article about art. Art is much more than just painting. It is a way to express (1) ____ and (2) ____. An (3) ____ can be a painter, a musician, a writer, or even an actor. In Egypt, one famous movie star is Omar Sharif. He was known all over the world and acted in many (4) ____ movies. His talent and passion for acting made him a (5) ____ of Egyptian cinema. Another great star is Amina Rizk, a famous Egyptian (6) ____ known for her strong roles in theater and movies. Her (7) ____ roles as a kind mother touched the hearts of many people all over the Arab world.\nWhat do you think?\nWrite back soon,\nYours,\nAyman"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Email gap (1) and (2)",
+                  "a": "creativity and imagination ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3) An ____ can be a painter, a musician...",
+                  "a": "artist ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4) acted in many ____ movies",
+                  "a": "original ✓ (low confidence: \"amazing\" also fits)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5) made him a ____ of Egyptian cinema",
+                  "a": "star ✓ (low confidence: \"symbol\" also fits)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6) a famous Egyptian ____",
+                  "a": "actress ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(7) Her ____ roles as a kind mother",
+                  "a": "amazing ✓ (low confidence)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "Your task: Write an email to a friend of (90 - 100) words describing a kind of art you like most."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "A. Vocabulary  B. Language  C. Writing",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "A.1 The clever students ____ a plan for the school project.",
+                  "a": "a. make ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 Rodyna can ____ her thoughts through writing stories.",
+                  "a": "d. express ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3 Children have strong ____ to create stories.",
+                  "a": "a. imagination ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.4 Their ____ allows them to invent new things.",
+                  "a": "b. creativity ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B. a. The painting was so (amazing - boring) that everyone loved it.",
+                  "a": "amazing ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B. b. The gallery was full of (heavy - creative) artwork.",
+                  "a": "creative ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B. c. ...to make her painting (colorful - quiet).",
+                  "a": "colorful ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B2 a. The painting was colorful, ____ it didn't win the competition.",
+                  "a": "but (or although) ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B2 b. She loves drawing, ____ she takes an art class every week.",
+                  "a": "so ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B2 c. He didn't finish the sculpture ____ he ran out of time.",
+                  "a": "because ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B2 d. ____ the painting is creative, some people don't like it.",
+                  "a": "Although ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "C. Think about something interesting you learned in this unit. Write an email of (90 - 100) words about it."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Self-Reflection (I can...):</b> identify what an artwork is; find the main idea of a reading about art; name kinds of artwork; understand descriptive adjectives; use new words (artwork, creativity, express, imagination, performance, gallery, sculpture, emotion, message); understand an interview with an artist; talk about why art is important and describe a favorite artwork; use cause, result and contrast connectors; write an email about art. <b>Life Skills & Values:</b> appreciate art and creativity; understand how art helps me know myself better."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+{
+      "id": 5,
+      "title": "Unit 5: Around the World",
+      "description": "In this unit we learn: the blog «A Blogger's Journey (Japan and Morocco)», the audio «A Tour around Cairo», the text «Around the World in Four Amazing Places», the story «The Adventure of the Hidden Island» (Chapter Two: Freedom and Friendship), the dialog «Around the World», comparatives and superlatives, writing a social media post, and the Assessment Corner.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u5.pdf",
+      "sections": [
+        {
+          "title": "📖 Lesson 1: Have You Ever Explored the World?",
+          "steps": [
+            {
+              "title": "Reading: A Blogger's Journey (Japan and Morocco)",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u5/01-reading1.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. Which continent is Japan in? 2. Which continent is Morocco in? 3. Have you ever visited or wanted to travel to another country? Where? Why?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🌏",
+                  "text": "A Blogger's Journey (Japan and Morocco)\nBy Rokaya: Travel Blogger\nLast year, I traveled across two amazing countries in two different continents, Asia and Africa. I visited Japan and Morocco, and both were full of rich culture and unforgettable experiences.\nIn Japan, I explored Tokyo, the capital city. It's one of the most organized places I've ever seen. The population is large, and the people are polite and respectful. I joined a tea ceremony, a beautiful tradition that shows calmness and kindness.\nThen I went to Morocco. I stayed in Marrakech, a colorful city full of life. The population is smaller than Tokyo's, but the energy in the streets was stronger. People speak Arabic and French. I visited old markets and ate traditional food like tagine.\nEach country has a special landmark. In Japan, I saw Mount Fuji: quiet, powerful, and more impressive than any mountain I've visited before. In Morocco, I visited the Koutoubia Mosque, a tall and beautiful building in the city center.\nHave you ever explored two countries with such different cultures? This travel experience taught me how big and interesting our world is, and how much we can learn when we're curious and open to new traditions."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Inference:</b> This is when you figure out something new by combining clues from the text with what you already know. Example: Rokaya describes Tokyo as \"organized\" and the people as \"polite\". Infer: she appreciates order and good manners.<br><b>Reading Tips - Be a Reading Detective!</b> Facts are clues directly stated in the text. Opinions are what someone thinks or feels (often words that show judgment or preference). Example opinion: \"Tokyo is one of the most organized places.\""
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "continent",
+                    "capital",
+                    "landmark",
+                    "population",
+                    "tradition",
+                    "ceremony",
+                    "culture",
+                    "unforgettable"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Was Rokaya happy with her two visits?",
+                  "a": "Yes, she was. She called both countries full of rich culture and unforgettable experiences. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What two countries did Rokaya visit last year?",
+                  "a": "Japan and Morocco. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. From the text, which city do you think was quieter, Tokyo or Marrakech?",
+                  "a": "Tokyo (Marrakech had stronger energy in the streets). ✓ (إجابة مقترحة: inference)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Which city has more population, Tokyo or Marrakech?",
+                  "a": "Tokyo. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What does Rokaya think of Mount Fuji?",
+                  "a": "She thinks it is quiet, powerful, and more impressive than any mountain she has visited before. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Rokaya visited ____.",
+                  "a": "a. Asia ✓ (she also visited Africa; Asia is the only correct option given)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Rokaya said the people of Tokyo are ____.",
+                  "a": "d. respectful ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What traditional food did Rokaya have in Morocco?",
+                  "a": "b. Tagine ✓"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Match: continent → ?",
+                  "a": "a group of countries on one large land area ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: capital → ?",
+                  "a": "the main city of a country ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: landmark → ?",
+                  "a": "a famous place or building people visit ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: population → ?",
+                  "a": "the number of people living in a place ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: tradition → ?",
+                  "a": "a custom that people do regularly ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. We ____ the old city and took many photos.",
+                  "a": "explored ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Cairo has a large ____ of over 20 million people.",
+                  "a": "population ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Egyptian ____ includes ancient history, music, and food.",
+                  "a": "culture ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The trip to Cairo was ____ because I saw the pyramids.",
+                  "a": "unforgettable ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. We watched a traditional wedding ____ during the festival.",
+                  "a": "ceremony ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: A visit to (a place). Think: What country did you visit before? Ask your partner: 1. When did you visit (...)? 2. Where is (...) located? 3. What about the (weather, food, people...) there? Share: tell your class about your visit to (...)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: A Tour around Cairo",
+          "steps": [
+            {
+              "title": "Listening: A Tour around Cairo (Audioscripts, Lesson 2 page 75 Exercise 2)",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u5/02-listen-tour.mp3",
+                  "label": "🎧 Listen to the tour"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. What does a tour guide usually say or do? 2. Have you ever been on a guided tour?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listening Tip:</b> Listen for the facts the guide says directly. Focus on numbers, names, and what he tells the group to do."
+                },
+                {
+                  "t": "story",
+                  "emoji": "🧭",
+                  "text": "Hello everyone, and welcome to Cairo! My name is Karim, and I'm your tour guide today. We are going to visit some amazing places in Egypt's Capital City.\nOur first stop today is the Pyramids of Giza. These pyramids are very old - they are over 4500 years old! They were built as tombs for pharaohs. The biggest one is the Pyramid of Khufu. It is one of the Seven Wonders of the ancient world.\nNext, we will see the Great Sphinx. The Sphinx has the body of a lion and the head of a human. Many people think it looks mysterious. You can take photos here!\nAfter lunch, we will go to the new \"Grand Egyptian Museum\" which is near the pyramids. It is one of the largest museums in the world. It has many ancient treasures like the golden mask of Tutankhamun. You will see mummies, statues, and old jewelry.\nLater, we will drive to a very modern place called the \"New Administrative Capital.\" This city is being built to help make life easier for people in Cairo. In this new city, you can see buildings, wide roads, and nice parks. One day, it will be the new center of government in Egypt.\nAt the end of the day, we will stop at \"Khan El-Khalili Bazaar.\" This is a famous market where you can buy souvenirs."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the words you hear: the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask.",
+                  "a": "All of them except \"hospital\". ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: treasure → ?",
+                  "a": "a collection of valuable things like gold, silver, or jewels ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: souvenirs → ?",
+                  "a": "small things people buy or keep to remember a place or trip ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: mysterious → ?",
+                  "a": "something strange or unknown that makes you curious ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: mummies → ?",
+                  "a": "dead bodies that have been preserved for a long time, especially in ancient Egypt ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: mask → ?",
+                  "a": "a cover for the face, often used in celebrations, shows, or for protection ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where is the Grand Egyptian Museum located?",
+                  "a": "b. Near the Pyramids of Giza ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What can visitors do at Khan El-Khalili Bazaar?",
+                  "a": "c. Buy souvenirs ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What is the New Administrative Capital?",
+                  "a": "b. A modern city built to help with life in Cairo ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What is the name of the tour guide?",
+                  "a": "Karim. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How old are the Pyramids of Giza?",
+                  "a": "Over 4500 years old. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What does the Sphinx look like?",
+                  "a": "It has the body of a lion and the head of a human. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: A visit to Luxor. Think: Have you ever visited Luxor? Ask your partner: How is the weather in Luxor in winter? What can you see in Luxor? What can you do there? Share: tell your class about Luxor.<br>Model from the book: <b>Yes, I have. It is famous for its amazing landmarks.</b>"
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: comparatives and superlatives",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Comparatives:</b> adj + er + than, or more + adj + than (compare two things).<br><b>Superlatives:</b> the + adj + est, or the most + adj (the best or least among three or more)."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The population in Marrakech is (smaller / the smallest) than Tokyo's.",
+                  "a": "smaller ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Tokyo is one of the (most / more) organized places I've ever seen.",
+                  "a": "most ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Cairo is the (bigger / biggest) city in Egypt.",
+                  "a": "biggest ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Mount Fuji is the (most / more) impressive than any mountain I've visited before.",
+                  "a": "more ✓ (\"more impressive than\")  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Salma is (more / the most) intelligent girl in the class.",
+                  "a": "the most ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill 1. This museum is much ____ (interesting) than the one we visited last week.",
+                  "a": "more interesting ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. July is usually the ____ (hot) month of the year in Egypt.",
+                  "a": "hottest ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. My hometown is ____ (quiet) than Cairo.",
+                  "a": "quieter ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. That was the ____ (expensive) meal I've ever had on a trip!",
+                  "a": "most expensive ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. I think traveling by train is ____ (comfortable) than flying.",
+                  "a": "more comfortable ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📕 Lesson 3: Around the World in Four Amazing Places",
+          "steps": [
+            {
+              "title": "Reading: WonderWander Tours",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u5/03-reading2.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. Do you think it is exciting to travel abroad? Why? 2. What country would you want to visit? Why?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🗺️",
+                  "text": "Around the World in Four Amazing Places\nWelcome to WonderWander Tours — Your Gateway to the World's Most Amazing Destinations! Are you ready to explore some of the most awesome and unforgettable places on Earth? In this guide, we'll take you on a tour to four very special destinations that will fill your heart with wonder and your camera with unforgettable memories. Let's begin your great adventure!\n1. Petra, Jordan: Petra is an ancient city carved into red rocks. It is over 2,000 years old and was once a rich trading city. The most famous building is the Treasury, which you may know from movies. Petra is very special and is one of the New Seven Wonders of the World.\n2. Machu Picchu, Peru: Machu Picchu is an old Inca city in the mountains. It is over 500 years old and sits high in the Andes. You can get there by train or by hiking the famous Inca Trail. The views are amazing, and it feels like a lost city in the clouds.\n3. Reykjavik, Iceland: Reykjavik is the capital of Iceland and the home of amazing nature. It is the northernmost capital in the world. From here, you can visit the Blue Lagoon, a warm and blue geothermal pool. You can also see volcanoes, glaciers, and maybe even the Northern Lights in winter.\n4. Chefchaouen, Morocco: Chefchaouen is a small city in the north of Morocco, high in the mountains. It is famous for its blue streets and houses. Walking there feels like being inside a painting. The color blue was believed to bring peace and happiness. It is a special place full of charm and culture."
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "destinations",
+                    "memories",
+                    "lagoon",
+                    "carved",
+                    "trading",
+                    "trail",
+                    "charm",
+                    "glacier"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What is the main idea of the passage?",
+                  "a": "It tells about four amazing places to visit around the world: Petra, Machu Picchu, Reykjavik and Chefchaouen. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How can visitors reach Machu Picchu?",
+                  "a": "By train or by hiking the famous Inca Trail. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why is the city of Chefchaouen special?",
+                  "a": "It is famous for its blue streets and houses; walking there feels like being inside a painting. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Which of these places would you most like to visit and why?",
+                  "a": "Open answer. Model: Petra, because it is an ancient city carved into red rocks. ✓ (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Paris and Tokyo are popular travel ____ for tourists around the world.",
+                  "a": "destinations ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. My trip to the mountains gave me great ____ that I will never forget.",
+                  "a": "memories ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Tourists enjoy the Blue ____ in Iceland.",
+                  "a": "Lagoon ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The ancient statue was ____ from a single piece of stone.",
+                  "a": "carved ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Long ago, this city became rich by ____ spices and silk.",
+                  "a": "trading ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: trail → ?",
+                  "a": "a path or way for walking ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: lagoon → ?",
+                  "a": "a small lake near the sea ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: charm → ?",
+                  "a": "a special beauty or attraction ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: glacier → ?",
+                  "a": "a large mass of ice that moves slowly ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Speaking:</b> In pairs, choose one country you've learned about or would like to visit. Research or recall facts and fill in a chart: Food, Traditions, Famous Landmarks, Interesting Facts. Then talk: a. What's something special about the food in this country? b. What tradition would you like to try? c. Have you ever visited this country before?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter Two: Freedom and Friendship)",
+          "steps": [
+            {
+              "title": "Reading: Freedom and Friendship",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u5/04-story.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you read: What do you think you can find on a hidden island?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏝️",
+                  "text": "When they reached the Hidden Island, they found strange plants, colorful birds, and mysterious caves. Hany suggested, \"Let's split into pairs and explore, but stay close and safe.\"\n\nThey discovered beautiful shells, shiny stones, and even a waterfall. Faris led his group carefully, making sure no one got hurt. Malik used his creativity to draw maps of the island, while Sami shared his discovery of a hidden cave.\n\nWhen they felt tired, they sat by the water and shared stories. \"I appreciate this day,\" said Sami. \"I feel free to be myself.\"\n\nThe friends smiled, knowing that freedom wasn't about doing anything they wanted, but about respecting one another, listening, and working together."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. They found strange plants, colorful birds, and mysterious ____.",
+                  "a": "c. caves ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Hany suggested they split into pairs to explore, but told them to stay close and ____.",
+                  "a": "b. safe ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Malik used his creativity to ____ maps of the island.",
+                  "a": "c. draw ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Sami said he felt free to ____ when they sat by the water.",
+                  "a": "b. be himself ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where did the friends find strange plants and mysterious caves?",
+                  "a": "On the Hidden Island. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What did Hany discover on the island?",
+                  "a": "The text does not say what Hany discovered: they found shells, shiny stones and a waterfall, and Sami found a hidden cave. ✓ (low confidence: book question wording)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why did the friends smile when Sami said he felt free to be himself?",
+                  "a": "Because they knew freedom isn't about doing anything you want, but about respecting one another, listening and working together. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What did Hany suggest doing?",
+                  "a": "To split into pairs and explore, but stay close and safe. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 1. Why do you think Hany asked the group to stay close and safe?",
+                  "a": "So nobody gets lost or hurt. ✓ (إجابة مقترحة: open answer)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 2. What lesson did the friends learn at the end?",
+                  "a": "Freedom means respecting one another, listening and working together. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "💬 Lesson 5: Let's Talk",
+          "steps": [
+            {
+              "title": "Dialog: Around the World",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u5/05-dialog.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you read, ask a classmate: Have you ever visited a place with special traditions or seen a famous landmark? What was it like?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "✈️",
+                  "text": "Nada: Hi Noura. I haven't seen you since we were in Prep 1.\nNoura: Yes, it's been a while. I'm really happy to see you.\nNada: What have you done? Have you traveled to another continent?\nNoura: Yes, I have. I've been to Europe! I visited Italy last summer.\nNada: That's amazing! What was the most impressive place you saw?\nNoura: I've visited the Colosseum. It's one of the oldest landmarks I've ever seen.\nNada: Wow! I've always wanted to see it. I heard their historical ceremonies were incredible.\nNoura: Yes! The history there is so rich. And I learned about many local traditions, too.\nNada: Well, I've visited London, and I think that Big Ben is even more impressive than the Colosseum!\nNoura: Wow! I haven't been there yet. Did you buy any souvenirs?\nNada: Yes, I bought a necklace. It's the most beautiful souvenir I've ever had.\nNoura: That sounds lovely. I think traveling is one of the best ways to learn about the world."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Conversation Tip:</b> Use comparatives and superlatives to compare places or experiences. Examples: This is the most impressive place I've visited. This is the best souvenir I've ever bought!"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What continent has Noura visited?",
+                  "a": "Europe. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What is the most impressive landmark Noura has seen?",
+                  "a": "The Colosseum. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why do people bring souvenirs from their travels?",
+                  "a": "To remember the place and the trip. ✓ (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. How is travel helpful for learning about different cultures?",
+                  "a": "You learn about the history and local traditions of other places. ✓  (إجابة مقترحة)"
+                }
+              ]
+            },
+            {
+              "title": "Role-Play + Target Vocabulary",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Real Talk Tip:</b> In real conversations, we often mix tenses. Use the present perfect for experiences (I've seen the Citadel in Cairo.) and the past simple for specific details or history (It was built in 1176.)<br><b>Role-Play:</b> Student A: Have you ever seen a famous landmark? Student B: Yes! I've seen the Citadel in Cairo. It is one of the most impressive buildings I've ever seen. Student A: Is that the one built by Salah El Din? Student B: Yes, it was built in 1176 to protect Cairo from attacks. Student A: That's so cool. Did they have any special ceremonies? Student B: Not when I was there, but I learned a lot about its history. Student A: How about going there together one day? Student B: Sure, it will be so fun!"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1) It was one of the most ____ trips we've ever had!",
+                  "a": "impressive ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2) beautifully ____ statues of ancient Egyptian kings",
+                  "a": "carved ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3) We stayed for ____.",
+                  "a": "a while ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4) I bought a small statue of Horus as a ____.",
+                  "a": "souvenir ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5) It's made by a ____ artist from Edfu.",
+                  "a": "local ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6) They were so ____, with pictures of the temple at sunset.",
+                  "a": "colorful ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(7) I had a sense of ____.",
+                  "a": "peace ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(8) this trip gave us the best ____ we'll keep forever.",
+                  "a": "memory ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 6: Come Explore with Us! (Writing a social media post)",
+          "steps": [
+            {
+              "title": "Writing: a social media post",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target Language:</b> Cairo is more crowded than Tanta. / Mona is the most intelligent girl in her classroom.<br><b>Target Vocabulary:</b> culture, landmark, souvenirs, traditional, impressive, treasures, organized, curious, trading city, ceremony, population (use at least 6).<br><b>A Social Media Post</b> is a short message people share online. It tells others about your ideas, feelings, or activities. To write one: 1. Start with a catchy intro. 2. Use clear and short sentences. 3. Use emojis and symbols (not too many). 4. Be positive and kind. 5. Check your spelling and grammar."
+                },
+                {
+                  "t": "story",
+                  "emoji": "📱",
+                  "text": "My Egyptian adventure has been incredible! My trip was well (1) ____ by a local travel agency. The first landmark I visited was the Giza Pyramids. They were so impressive! The history of this ancient site is amazing. I also learned so much about the rich history and lively (2) ____ of the country. I even watched a beautiful marriage (3) ____ during my stay. The local guide told me a lot about the population of Cairo and how a big city it is. The best part of my trip was exploring the Khan El-Khalili market and buying some (4) ____ and traditional handicrafts to take home. I'm leaving with so many amazing memories of Egypt's hidden (5) ____ and a deeper appreciation for its people."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Post gap (1)",
+                  "a": "organized ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Post gap (2)",
+                  "a": "culture ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Post gap (3)",
+                  "a": "ceremony ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Post gap (4)",
+                  "a": "souvenirs ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Post gap (5)",
+                  "a": "treasures ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "Your task: Write a social media post of (90 - 100) words about a country you would like to visit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing",
+              "blocks": [
+                {
+                  "t": "story",
+                  "emoji": "📄",
+                  "text": "Many people dream of exploring new countries and learning about different cultures. Traveling lets you see famous landmarks, try traditional foods, and hear new languages. Some people travel to countries they've never visited before. Others return to places they love. Traveling helps you understand how people live around the world."
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1 Traveling helps you learn about other cultures.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 Most people travel only to places they know.",
+                  "a": "False ✗  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3 You can hear new languages when you travel.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.4 Traveling can help you understand people better.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.1 Cairo is the ____ city of Egypt.",
+                  "a": "capital ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2 Asia is the largest ____ in the world.",
+                  "a": "continent ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3 We want to ____ different countries and cultures.",
+                  "a": "explore ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.4 Giving gifts at Eid is an important ____ in many countries.",
+                  "a": "tradition ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.5 The ____ of China is more than one billion people.",
+                  "a": "population ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.1 Alexandria is bigger than Tanta.",
+                  "a": "C (comparative) ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.2 Cairo is Africa's largest city.",
+                  "a": "S (superlative) ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.3 This is the biggest museum in the city.",
+                  "a": "S (superlative) ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.4 Sama is tall, but Ahmed is taller.",
+                  "a": "C (comparative) ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.5 Canada is colder than Mexico.",
+                  "a": "C (comparative) ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "D. Write a paragraph of (90 - 100) words about a country you like."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Self-Reflection (I can...):</b> find the main idea and key details in travel and culture texts; use new words like continent, capital, culture and population; match words to definitions about travel and geography; understand a guided tour; compare two countries or cultures; use comparatives and superlatives; use the present perfect; write a social media post about a place or country. <b>Life Skills & Values:</b> show curiosity and respect when learning about other cultures."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }]
 };

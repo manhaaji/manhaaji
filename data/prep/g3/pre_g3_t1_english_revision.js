@@ -20,7 +20,7 @@ window.revisionData = {
  ],
  "chaptersTitles": {
   "1": "الوحدة الأولى: Personal Identity",
-     "2": "الوحدة الثانية: Communication with Family and Friends"
+     "2": "الوحدة الثانية: Communication with Family and Friends",    "3": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",    "4": "الوحدة الرابعة: Screen Time"
  },
  "chapters": [
   null,
@@ -1721,6 +1721,1706 @@ window.revisionData = {
       "ج": "٥"
      },
      "exp": "Texts"
+    }
+   ]
+  },
+{
+   "mcq": [
+    {
+     "q_ar": "A robot is a ......",
+     "options": [
+      "machine that can move and do tasks",
+      "type of Internet",
+      "kind of story"
+     ],
+     "a_ar": "machine that can move and do tasks",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "AI is the ...... that can go inside a robot.",
+     "options": [
+      "brain",
+      "battery",
+      "engine"
+     ],
+     "a_ar": "brain",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Without AI, a robot can only ......",
+     "options": [
+      "follow basic orders",
+      "learn quickly",
+      "make decisions"
+     ],
+     "a_ar": "follow basic orders",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "A robot vacuum cleaner with AI can ......",
+     "options": [
+      "learn the shape of your room",
+      "cook food",
+      "write poems"
+     ],
+     "a_ar": "learn the shape of your room",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Robots and AI can't truly understand ......",
+     "options": [
+      "emotions",
+      "math",
+      "orders"
+     ],
+     "a_ar": "emotions",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "'Limits' means ......",
+     "options": [
+      "the point where something stops",
+      "very modern",
+      "feelings"
+     ],
+     "a_ar": "the point where something stops",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Tasks' are ......",
+     "options": [
+      "jobs or actions that need to be done",
+      "people",
+      "feelings"
+     ],
+     "a_ar": "jobs or actions that need to be done",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Advanced' means ......",
+     "options": [
+      "very modern or complex",
+      "basic",
+      "unhappy"
+     ],
+     "a_ar": "very modern or complex",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Innovation' means ......",
+     "options": [
+      "invention and improvement",
+      "producing unusual ideas",
+      "create or produce"
+     ],
+     "a_ar": "invention and improvement",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "'Creative' means ......",
+     "options": [
+      "producing or using unusual ideas",
+      "invention and improvement",
+      "create or produce"
+     ],
+     "a_ar": "producing or using unusual ideas",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "AI is just a ......, not a replacement.",
+     "options": [
+      "tool",
+      "teacher",
+      "artist"
+     ],
+     "a_ar": "tool",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "One benefit of AI in the article is that it ......",
+     "options": [
+      "reduces human errors",
+      "gets tired quickly",
+      "works only at night"
+     ],
+     "a_ar": "reduces human errors",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Where is AI used today?",
+     "options": [
+      "in schools only",
+      "in many fields like medicine, transportation and education",
+      "in games only"
+     ],
+     "a_ar": "in many fields like medicine, transportation and education",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Future simple passive form: will + ......",
+     "options": [
+      "be + past participle",
+      "been + past participle",
+      "being + verb"
+     ],
+     "a_ar": "be + past participle",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: The exam papers will ...... by the teacher.",
+     "options": [
+      "be checked",
+      "check",
+      "been checked"
+     ],
+     "a_ar": "be checked",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: The homework ...... .",
+     "options": [
+      "will correct",
+      "will be corrected",
+      "is correct"
+     ],
+     "a_ar": "will be corrected",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: The letter will be ...... next week.",
+     "options": [
+      "sent",
+      "send",
+      "sending"
+     ],
+     "a_ar": "sent",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: The report will be ...... by the manager.",
+     "options": [
+      "prepared",
+      "preparing",
+      "prepare"
+     ],
+     "a_ar": "prepared",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: Robots will be ...... to do important tasks.",
+     "options": [
+      "developed",
+      "developing",
+      "develop"
+     ],
+     "a_ar": "developed",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: Nader will ...... to London next week.",
+     "options": [
+      "travel",
+      "traveled",
+      "traveling"
+     ],
+     "a_ar": "travel",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "What did Sara see in the classroom?",
+     "options": [
+      "a robot teacher",
+      "a new student",
+      "a pet"
+     ],
+     "a_ar": "a robot teacher",
+     "exp": "Robot Teacher"
+    },
+    {
+     "q_ar": "The robot teacher said it would be the AI teacher for ......",
+     "options": [
+      "a day",
+      "this week",
+      "a year"
+     ],
+     "a_ar": "this week",
+     "exp": "Robot Teacher"
+    },
+    {
+     "q_ar": "Nader was given ......",
+     "options": [
+      "fun math games",
+      "extra grammar practice",
+      "no homework"
+     ],
+     "a_ar": "fun math games",
+     "exp": "Robot Teacher"
+    },
+    {
+     "q_ar": "Sara missed her ...... teacher.",
+     "options": [
+      "real",
+      "robot",
+      "music"
+     ],
+     "a_ar": "real",
+     "exp": "Robot Teacher"
+    },
+    {
+     "q_ar": "'Instantly' means ......",
+     "options": [
+      "without any delay",
+      "feeling unsure",
+      "a link between people"
+     ],
+     "a_ar": "without any delay",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Customize' means to change something to ......",
+     "options": [
+      "make it the way you want",
+      "see it",
+      "stop it"
+     ],
+     "a_ar": "make it the way you want",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "The team first needed money to buy ......",
+     "options": [
+      "seeds, tools, and soil",
+      "a computer",
+      "a car"
+     ],
+     "a_ar": "seeds, tools, and soil",
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "Zeina asked the local community for ......",
+     "options": [
+      "donations",
+      "homework",
+      "tools only"
+     ],
+     "a_ar": "donations",
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "It rained for ...... and some plants died.",
+     "options": [
+      "two days",
+      "two weeks",
+      "two months"
+     ],
+     "a_ar": "two weeks",
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "'Climate' means ......",
+     "options": [
+      "the usual weather in a place",
+      "money given to help",
+      "stopping"
+     ],
+     "a_ar": "the usual weather in a place",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Quit' means to ......",
+     "options": [
+      "stop doing something because it's too hard",
+      "take action first",
+      "feel sad"
+     ],
+     "a_ar": "stop doing something because it's too hard",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Eman and Ali think AI will be controlled by ......",
+     "options": [
+      "humans",
+      "robots",
+      "teachers only"
+     ],
+     "a_ar": "humans",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "Conversation Tip: ask ...... questions.",
+     "options": [
+      "open-ended",
+      "only yes/no",
+      "no"
+     ],
+     "a_ar": "open-ended",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "Egypt's New Administrative Capital uses ......",
+     "options": [
+      "smart technology",
+      "oil",
+      "old castles"
+     ],
+     "a_ar": "smart technology",
+     "exp": "Review"
+    },
+    {
+     "q_ar": "Egypt is investing in ...... to produce clean energy.",
+     "options": [
+      "solar power",
+      "oil",
+      "coal"
+     ],
+     "a_ar": "solar power",
+     "exp": "Review"
+    },
+    {
+     "q_ar": "The prefix \"dis-\" in \"disappointed\" means ......",
+     "options": [
+      "not",
+      "again",
+      "very"
+     ],
+     "a_ar": "not",
+     "exp": "Review"
+    }
+   ],
+   "tf": [
+    {
+     "q_ar": "A robot and AI are exactly the same thing.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "They are different."
+    },
+    {
+     "q_ar": "AI allows a robot to make decisions and learn from actions.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Some robots with AI are used in hospitals.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Making smart robots is cheap.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It can be very expensive."
+    },
+    {
+     "q_ar": "All robots are smart.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Not all robots are smart."
+    },
+    {
+     "q_ar": "Lina read about how to make an advertisement.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "She read that AI can make art and music."
+    },
+    {
+     "q_ar": "AI can create pictures, songs and even stories.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "AI learns by studying human-made songs, books and art.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "'The test will corrected' is correct.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "will be corrected"
+    },
+    {
+     "q_ar": "'The letter will be sent next week' is correct.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "The robot teacher noticed when students felt tired or sad.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It didn't."
+    },
+    {
+     "q_ar": "All homework was checked instantly by the robot teacher.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Robot Teacher"
+    },
+    {
+     "q_ar": "The story says AI will completely replace real teachers.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It will not replace them completely."
+    },
+    {
+     "q_ar": "Zeina asked for donations for the garden.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "Amal wanted to quit when the plants died.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "Zeina gave up when it rained.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "She showed determination."
+    },
+    {
+     "q_ar": "The team built a better watering system.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "Ali thinks AI will be controlled by humans.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "Egypt is investing in solar power.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Review"
+    },
+    {
+     "q_ar": "Parents are happy with all educational changes (Review passage).",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Some worry technology might replace human connection."
+    }
+   ],
+   "text": [
+    {
+     "q_ar": "Complete: ...... are feelings like happiness, sadness, anger, or fear.",
+     "a_ar": "Emotions",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: The way someone or something acts is its ......",
+     "a_ar": "behavior",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: The exam papers will ...... (check) by the teacher.",
+     "a_ar": "be checked",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Complete: Our essays will ...... (return) next week.",
+     "a_ar": "be returned",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Complete: Father ...... (fix) his car tomorrow.",
+     "a_ar": "will fix",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Complete: Cars will ...... (drive) by computers.",
+     "a_ar": "be driven",
+     "exp": "Email"
+    },
+    {
+     "q_ar": "Complete: New medicines will ...... (discover) by AI.",
+     "a_ar": "be discovered",
+     "exp": "Email"
+    },
+    {
+     "q_ar": "Complete: Information will ...... (protect) by special programs.",
+     "a_ar": "be protected",
+     "exp": "Email"
+    },
+    {
+     "q_ar": "Complete: Rules will ...... (create) so AI is used safely.",
+     "a_ar": "be created",
+     "exp": "Email"
+    },
+    {
+     "q_ar": "Complete: AI can ...... music and write poetry.",
+     "a_ar": "compose",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: Zeina showed ...... by asking the community for donations.",
+     "a_ar": "initiative",
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "Complete: Amal felt ...... when the first plants died.",
+     "a_ar": "upset",
+     "exp": "Garden ch3"
+    },
+    {
+     "q_ar": "Complete: Driverless cars will ...... (use) everywhere.",
+     "a_ar": "be used",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: If she had studied harder, she ...... (pass) the exam.",
+     "a_ar": "would have passed",
+     "exp": "Review"
+    },
+    {
+     "q_ar": "Complete: The new library ...... (build) next year.",
+     "a_ar": "will be built",
+     "exp": "Review"
+    },
+    {
+     "q_ar": "Complete: Students who show ...... (honest) are trusted more.",
+     "a_ar": "honesty",
+     "exp": "Review"
+    },
+    {
+     "q_ar": "Complete: Many teenagers feel ...... (stress) during exams.",
+     "a_ar": "stressed",
+     "exp": "Review"
+    }
+   ],
+   "matching": [
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "emotions"
+      },
+      {
+       "id": "ب",
+       "text": "behavior"
+      },
+      {
+       "id": "ج",
+       "text": "advanced"
+      },
+      {
+       "id": "د",
+       "text": "limits"
+      },
+      {
+       "id": "هـ",
+       "text": "humans"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "the way someone or something acts or responds"
+      },
+      {
+       "id": "٢",
+       "text": "the point where something stops or cannot go further"
+      },
+      {
+       "id": "٣",
+       "text": "feelings like happiness, sadness, anger, or fear"
+      },
+      {
+       "id": "٤",
+       "text": "people; men, women, and children"
+      },
+      {
+       "id": "٥",
+       "text": "very modern, developed, or complex"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 1"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "customize"
+      },
+      {
+       "id": "ب",
+       "text": "connection"
+      },
+      {
+       "id": "ج",
+       "text": "instantly"
+      },
+      {
+       "id": "د",
+       "text": "confused"
+      },
+      {
+       "id": "هـ",
+       "text": "notice"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "without any delay"
+      },
+      {
+       "id": "٢",
+       "text": "to see or become aware of something"
+      },
+      {
+       "id": "٣",
+       "text": "a link between people, things or ideas"
+      },
+      {
+       "id": "٤",
+       "text": "to change something to make it the way you want"
+      },
+      {
+       "id": "٥",
+       "text": "feeling unsure or puzzled"
+      }
+     ],
+     "answer": {
+      "ج": "١",
+      "هـ": "٢",
+      "ب": "٣",
+      "أ": "٤",
+      "د": "٥"
+     },
+     "exp": "Vocab Lesson 3"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "initiative"
+      },
+      {
+       "id": "ب",
+       "text": "donations"
+      },
+      {
+       "id": "ج",
+       "text": "quit"
+      },
+      {
+       "id": "د",
+       "text": "climate"
+      },
+      {
+       "id": "هـ",
+       "text": "disappointed"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "money or gifts given to help a project"
+      },
+      {
+       "id": "٢",
+       "text": "the usual weather in a place"
+      },
+      {
+       "id": "٣",
+       "text": "taking action without waiting for others"
+      },
+      {
+       "id": "٤",
+       "text": "feeling sad when something doesn't work out"
+      },
+      {
+       "id": "٥",
+       "text": "to stop doing something because it's too hard"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 4"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "innovation"
+      },
+      {
+       "id": "ب",
+       "text": "compose"
+      },
+      {
+       "id": "ج",
+       "text": "creative"
+      },
+      {
+       "id": "د",
+       "text": "determination"
+      },
+      {
+       "id": "هـ",
+       "text": "customized"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "made to suit a particular person's needs"
+      },
+      {
+       "id": "٢",
+       "text": "create or produce"
+      },
+      {
+       "id": "٣",
+       "text": "strong decision to achieve something"
+      },
+      {
+       "id": "٤",
+       "text": "invention and improvement"
+      },
+      {
+       "id": "٥",
+       "text": "producing or using unusual ideas"
+      }
+     ],
+     "answer": {
+      "هـ": "١",
+      "ب": "٢",
+      "د": "٣",
+      "أ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Listening and Review vocab"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each active sentence with its passive form:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "We will finish the project."
+      },
+      {
+       "id": "ب",
+       "text": "They will clean the room."
+      },
+      {
+       "id": "ج",
+       "text": "She will send the letter."
+      },
+      {
+       "id": "د",
+       "text": "He will fix the car."
+      },
+      {
+       "id": "هـ",
+       "text": "I will write the report."
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "The room will be cleaned."
+      },
+      {
+       "id": "٢",
+       "text": "The car will be fixed."
+      },
+      {
+       "id": "٣",
+       "text": "The project will be finished."
+      },
+      {
+       "id": "٤",
+       "text": "The report will be written."
+      },
+      {
+       "id": "٥",
+       "text": "The letter will be sent."
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Future passive (derived)"
+    }
+   ]
+  },
+{
+   "mcq": [
+    {
+     "q_ar": "Screen time means the total time a person spends ......",
+     "options": [
+      "looking at screens",
+      "sleeping",
+      "reading books"
+     ],
+     "a_ar": "looking at screens",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Experts say young people should not spend more than ...... a day on entertainment screen time.",
+     "options": [
+      "two hours",
+      "six hours",
+      "ten minutes"
+     ],
+     "a_ar": "two hours",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Useful screen time includes ......",
+     "options": [
+      "doing schoolwork",
+      "playing games for hours",
+      "watching videos all night"
+     ],
+     "a_ar": "doing schoolwork",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Too much screen time can cause ......",
+     "options": [
+      "tired eyes, headaches, and trouble sleeping",
+      "better focus",
+      "more energy"
+     ],
+     "a_ar": "tired eyes, headaches, and trouble sleeping",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "It is important to balance screen use with ......",
+     "options": [
+      "physical activity and rest",
+      "more videos",
+      "more games"
+     ],
+     "a_ar": "physical activity and rest",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "'Expert' means a person who ......",
+     "options": [
+      "knows a lot about something",
+      "is tired",
+      "plays games"
+     ],
+     "a_ar": "knows a lot about something",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Physical' means related to the ......",
+     "options": [
+      "body",
+      "screen",
+      "school"
+     ],
+     "a_ar": "body",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Entertainment' means ......",
+     "options": [
+      "fun activities like games or TV",
+      "helpful for work",
+      "keeping things equal"
+     ],
+     "a_ar": "fun activities like games or TV",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Focused' means ......",
+     "options": [
+      "not easily distracted",
+      "uses technology",
+      "very modern"
+     ],
+     "a_ar": "not easily distracted",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "'Modern' means something ......",
+     "options": [
+      "new and advanced",
+      "that takes attention",
+      "not easily distracted"
+     ],
+     "a_ar": "new and advanced",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Egypt is working on smart projects like the ......",
+     "options": [
+      "Monorail",
+      "Eiffel Tower",
+      "Big Ben"
+     ],
+     "a_ar": "Monorail",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Young people are the future ...... of Egypt.",
+     "options": [
+      "engineers, designers, and leaders",
+      "tourists",
+      "visitors"
+     ],
+     "a_ar": "engineers, designers, and leaders",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "We use ...... for obligation.",
+     "options": [
+      "must",
+      "mustn't",
+      "can"
+     ],
+     "a_ar": "must",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "We use ...... for prohibition.",
+     "options": [
+      "should",
+      "mustn't",
+      "can"
+     ],
+     "a_ar": "mustn't",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "We use ...... for advice.",
+     "options": [
+      "should",
+      "must",
+      "mustn't"
+     ],
+     "a_ar": "should",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "We use ...... for permission.",
+     "options": [
+      "can",
+      "mustn't",
+      "although"
+     ],
+     "a_ar": "can",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "Choose: You ...... make noise in the library.",
+     "options": [
+      "mustn't",
+      "must",
+      "can"
+     ],
+     "a_ar": "mustn't",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "Choose: ...... he is rich, he isn't happy.",
+     "options": [
+      "Although",
+      "Because",
+      "So"
+     ],
+     "a_ar": "Although",
+     "exp": "Connectors"
+    },
+    {
+     "q_ar": "Choose: Students ...... come to school on time.",
+     "options": [
+      "must",
+      "mustn't",
+      "can't"
+     ],
+     "a_ar": "must",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Choose: You shouldn't ...... noise.",
+     "options": [
+      "make",
+      "making",
+      "made"
+     ],
+     "a_ar": "make",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "The writer used the phone for almost ...... each day.",
+     "options": [
+      "six hours",
+      "one hour",
+      "ten minutes"
+     ],
+     "a_ar": "six hours",
+     "exp": "Balancing"
+    },
+    {
+     "q_ar": "The writer will turn off ...... notifications.",
+     "options": [
+      "social media",
+      "phone call",
+      "alarm"
+     ],
+     "a_ar": "social media",
+     "exp": "Balancing"
+    },
+    {
+     "q_ar": "Before bedtime the writer will ......",
+     "options": [
+      "read a book or write in a journal",
+      "play games",
+      "watch TV"
+     ],
+     "a_ar": "read a book or write in a journal",
+     "exp": "Balancing"
+    },
+    {
+     "q_ar": "'Stressed' is the opposite of ......",
+     "options": [
+      "relaxed",
+      "angry",
+      "worried"
+     ],
+     "a_ar": "relaxed",
+     "exp": "Balancing"
+    },
+    {
+     "q_ar": "After three months the garden looked ......",
+     "options": [
+      "amazing",
+      "empty",
+      "gray"
+     ],
+     "a_ar": "amazing",
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "Zeina learned that a leader is ...... for successes and mistakes.",
+     "options": [
+      "responsible",
+      "absent",
+      "angry"
+     ],
+     "a_ar": "responsible",
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "The students used ...... fertilizers.",
+     "options": [
+      "natural",
+      "chemical",
+      "expensive"
+     ],
+     "a_ar": "natural",
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "'Eco-friendly' means ......",
+     "options": [
+      "not harmful to nature",
+      "very expensive",
+      "hard to find"
+     ],
+     "a_ar": "not harmful to nature",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Blame' means to say that someone is ...... for a mistake.",
+     "options": [
+      "responsible",
+      "proud",
+      "tired"
+     ],
+     "a_ar": "responsible",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Students and the garden team became ......",
+     "options": [
+      "a team with a shared purpose",
+      "enemies",
+      "teachers"
+     ],
+     "a_ar": "a team with a shared purpose",
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "The mother says the son should balance screen time with ......",
+     "options": [
+      "outdoor activities and reading",
+      "more games",
+      "more videos"
+     ],
+     "a_ar": "outdoor activities and reading",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "The mother says you must avoid screens ......",
+     "options": [
+      "during meals or before bedtime",
+      "at school",
+      "on weekends"
+     ],
+     "a_ar": "during meals or before bedtime",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "Real-Talk Tip: use modal verbs to give advice ......",
+     "options": [
+      "politely and kindly",
+      "angrily",
+      "loudly"
+     ],
+     "a_ar": "politely and kindly",
+     "exp": "Role-play"
+    },
+    {
+     "q_ar": "Blog post tip: end with a ......",
+     "options": [
+      "call to action",
+      "question mark",
+      "list"
+     ],
+     "a_ar": "call to action",
+     "exp": "Writing"
+    },
+    {
+     "q_ar": "In the blog post the new goal is to ...... screen time.",
+     "options": [
+      "reduce",
+      "increase",
+      "hide"
+     ],
+     "a_ar": "reduce",
+     "exp": "Writing"
+    }
+   ],
+   "tf": [
+    {
+     "q_ar": "All screen time is the same.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Some is useful, some is not."
+    },
+    {
+     "q_ar": "Watching videos for hours may not be helpful.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Screen time can affect your health physically and mentally.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Experts say teens should spend six hours on entertainment screens.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Not more than two hours."
+    },
+    {
+     "q_ar": "Egypt is working on smart projects like the Monorail.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Too much scrolling or gaming makes you lose energy and focus.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "\"You mustn't lie about your identity online\" shows prohibition.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Tip"
+    },
+    {
+     "q_ar": "\"Must\" is used for permission.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Obligation."
+    },
+    {
+     "q_ar": "\"Although\" is used to show contrast.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Tip"
+    },
+    {
+     "q_ar": "The writer checked the screen time report last weekend.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Balancing"
+    },
+    {
+     "q_ar": "The writer plans to keep the phone nearby while studying.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Keep it away."
+    },
+    {
+     "q_ar": "The writer will use the phone for one hour after school.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Balancing"
+    },
+    {
+     "q_ar": "The garden had no effect on the school.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It changed the school and the students."
+    },
+    {
+     "q_ar": "Zeina blamed the team when the plants didn't grow.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "She didn't blame anyone."
+    },
+    {
+     "q_ar": "The students used harmful chemicals.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Only natural fertilizers."
+    },
+    {
+     "q_ar": "The students became a team with a shared purpose.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "The son says screens help him stay focused when he studies.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "The mother says screens can never be a distraction.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "They can."
+    },
+    {
+     "q_ar": "Gamal says his games help him stay focused when learning.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Role-play"
+    },
+    {
+     "q_ar": "A blog post should end with a call to action.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Hints"
+    }
+   ],
+   "text": [
+    {
+     "q_ar": "Complete: Related to the body means ......",
+     "a_ar": "physical",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: To keep things in the right amount is to ......",
+     "a_ar": "balance",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: A person who knows a lot about something is an ......",
+     "a_ar": "expert",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: Helpful for learning or work means ......",
+     "a_ar": "useful",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: Egypt is working on smart ...... like the Monorail.",
+     "a_ar": "projects",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Complete: By building strong ......, we get ready to build a better country.",
+     "a_ar": "habits",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Complete: You ...... make noise in the library.",
+     "a_ar": "mustn't",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "Complete: You ...... limit your screen time. (advice)",
+     "a_ar": "should",
+     "exp": "Modals"
+    },
+    {
+     "q_ar": "Complete: ...... it was raining, we went outside.",
+     "a_ar": "Although",
+     "exp": "Connectors"
+    },
+    {
+     "q_ar": "Complete: ......, technology helps us. On the other hand, it causes distractions.",
+     "a_ar": "On one hand",
+     "exp": "Connectors"
+    },
+    {
+     "q_ar": "Complete: Turn the lights ...... when you don't need them.",
+     "a_ar": "off",
+     "exp": "Prepositions"
+    },
+    {
+     "q_ar": "Complete: Joury keeps her phone ...... when she is studying.",
+     "a_ar": "away",
+     "exp": "Prepositions"
+    },
+    {
+     "q_ar": "Complete: My mobile distracts me, ...... I can't control my time on it.",
+     "a_ar": "so",
+     "exp": "Connectors"
+    },
+    {
+     "q_ar": "Complete: You are always tired ...... you don't get enough sleep.",
+     "a_ar": "because",
+     "exp": "Connectors"
+    },
+    {
+     "q_ar": "Complete: Zeina didn't ...... anyone when the plants didn't grow.",
+     "a_ar": "blame",
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "Complete: Using solar energy is ......",
+     "a_ar": "eco-friendly",
+     "exp": "Garden ch4"
+    },
+    {
+     "q_ar": "Complete: I recently learned about the Grand ...... Museum.",
+     "a_ar": "Egyptian",
+     "exp": "Blog post"
+    }
+   ],
+   "matching": [
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "physical"
+      },
+      {
+       "id": "ب",
+       "text": "entertainment"
+      },
+      {
+       "id": "ج",
+       "text": "expert"
+      },
+      {
+       "id": "د",
+       "text": "balance"
+      },
+      {
+       "id": "هـ",
+       "text": "useful"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "fun activities like games or watching TV"
+      },
+      {
+       "id": "٢",
+       "text": "to keep things equal or in the right amount"
+      },
+      {
+       "id": "٣",
+       "text": "related to the body"
+      },
+      {
+       "id": "٤",
+       "text": "helpful for learning or work"
+      },
+      {
+       "id": "٥",
+       "text": "a person who knows a lot about something"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 1"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "smart"
+      },
+      {
+       "id": "ب",
+       "text": "focused"
+      },
+      {
+       "id": "ج",
+       "text": "modern"
+      },
+      {
+       "id": "د",
+       "text": "distraction"
+      },
+      {
+       "id": "هـ",
+       "text": "screen time"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "something new and advanced"
+      },
+      {
+       "id": "٢",
+       "text": "the time spent looking at a screen"
+      },
+      {
+       "id": "٣",
+       "text": "not easily distracted"
+      },
+      {
+       "id": "٤",
+       "text": "uses technology"
+      },
+      {
+       "id": "٥",
+       "text": "something that takes attention away"
+      }
+     ],
+     "answer": {
+      "ج": "١",
+      "هـ": "٢",
+      "ب": "٣",
+      "أ": "٤",
+      "د": "٥"
+     },
+     "exp": "Vocab Lesson 2"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "leader"
+      },
+      {
+       "id": "ب",
+       "text": "eco-friendly"
+      },
+      {
+       "id": "ج",
+       "text": "global responsibility"
+      },
+      {
+       "id": "د",
+       "text": "blame"
+      },
+      {
+       "id": "هـ",
+       "text": "natural fertilizers"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "not harmful to nature"
+      },
+      {
+       "id": "٢",
+       "text": "to say that someone is responsible for a mistake"
+      },
+      {
+       "id": "٣",
+       "text": "a person who guides or is in charge of a group"
+      },
+      {
+       "id": "٤",
+       "text": "materials used to help plants grow"
+      },
+      {
+       "id": "٥",
+       "text": "caring for the Earth and future generations"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 4"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each modal verb with its use:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "must"
+      },
+      {
+       "id": "ب",
+       "text": "can"
+      },
+      {
+       "id": "ج",
+       "text": "mustn't"
+      },
+      {
+       "id": "د",
+       "text": "should"
+      },
+      {
+       "id": "هـ",
+       "text": "Although"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "contrast"
+      },
+      {
+       "id": "٢",
+       "text": "prohibition"
+      },
+      {
+       "id": "٣",
+       "text": "obligation"
+      },
+      {
+       "id": "٤",
+       "text": "advice"
+      },
+      {
+       "id": "٥",
+       "text": "permission"
+      }
+     ],
+     "answer": {
+      "هـ": "١",
+      "ج": "٢",
+      "أ": "٣",
+      "د": "٤",
+      "ب": "٥"
+     },
+     "exp": "Modals and connectors"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each connector with the right sentence ending:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "Although it was raining,"
+      },
+      {
+       "id": "ب",
+       "text": "My eyes hurt,"
+      },
+      {
+       "id": "ج",
+       "text": "You are tired"
+      },
+      {
+       "id": "د",
+       "text": "Screens are fun,"
+      },
+      {
+       "id": "هـ",
+       "text": "I like pizza"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "but they can be distracting."
+      },
+      {
+       "id": "٢",
+       "text": "we went outside."
+      },
+      {
+       "id": "٣",
+       "text": "while my brother likes pasta."
+      },
+      {
+       "id": "٤",
+       "text": "because you don't sleep enough."
+      },
+      {
+       "id": "٥",
+       "text": "so I have to use screens less."
+      }
+     ],
+     "answer": {
+      "د": "١",
+      "أ": "٢",
+      "هـ": "٣",
+      "ج": "٤",
+      "ب": "٥"
+     },
+     "exp": "Connectors (derived)"
     }
    ]
   }]

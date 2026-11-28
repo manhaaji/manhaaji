@@ -20,7 +20,7 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Gen Alpha",
-    "2": "Unit 2: My Digital Footprint",    "3": "Unit 3: Facing Challenges (with Review 1)"
+    "2": "Unit 2: My Digital Footprint",    "3": "Unit 3: Facing Challenges (with Review 1)",    "4": "Unit 4: Art and Expression",    "5": "Unit 5: Around the World"
   },
   "chapters": [
     null,
@@ -2705,6 +2705,1802 @@ window.revisionData = {
             "ب": "٥"
           },
           "exp": "Unit 3 texts."
+        }
+      ]
+    },
+{
+      "mcq": [
+        {
+          "q_ar": "An artwork is anything an artist makes to express ____.",
+          "options": [
+            "ideas and emotions",
+            "money",
+            "rules"
+          ],
+          "a_ar": "ideas and emotions",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Creativity is a valuable ____.",
+          "options": [
+            "life skill",
+            "toy",
+            "machine"
+          ],
+          "a_ar": "life skill",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "You can see many different artworks in a ____.",
+          "options": [
+            "gallery",
+            "garage",
+            "bank"
+          ],
+          "a_ar": "gallery",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Every artwork has a special ____ from the artist.",
+          "options": [
+            "message",
+            "bill",
+            "map"
+          ],
+          "a_ar": "message",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "A sculpture is made by shaping materials like ____.",
+          "options": [
+            "stone or wood",
+            "water",
+            "air"
+          ],
+          "a_ar": "stone or wood",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "\"Valuable\" means ____.",
+          "options": [
+            "worth a lot of money",
+            "very small",
+            "very old only"
+          ],
+          "a_ar": "worth a lot of money",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "\"Original\" means the ____ copy of its kind.",
+          "options": [
+            "first",
+            "last",
+            "second"
+          ],
+          "a_ar": "first",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "Youssef says clay and metal are often ____.",
+          "options": [
+            "challenging",
+            "cheap",
+            "soft"
+          ],
+          "a_ar": "challenging",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Youssef uses colorful paints to bring out different ____.",
+          "options": [
+            "emotions",
+            "prices",
+            "sizes"
+          ],
+          "a_ar": "emotions",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "\"Interactive\" means allowing people to ____.",
+          "options": [
+            "take part or respond directly",
+            "stay quiet",
+            "go away"
+          ],
+          "a_ar": "take part or respond directly",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "\"Incredible\" means very hard to ____.",
+          "options": [
+            "believe",
+            "write",
+            "carry"
+          ],
+          "a_ar": "believe",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Clay is a material used for making ____.",
+          "options": [
+            "pottery and sculptures",
+            "cars",
+            "books"
+          ],
+          "a_ar": "pottery and sculptures",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "\"Because\" shows ____.",
+          "options": [
+            "cause",
+            "result",
+            "contrast"
+          ],
+          "a_ar": "cause",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "\"So\" shows ____.",
+          "options": [
+            "result",
+            "cause",
+            "time"
+          ],
+          "a_ar": "result",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "\"Although\" shows ____.",
+          "options": [
+            "contrast",
+            "cause",
+            "result"
+          ],
+          "a_ar": "contrast",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "I felt tired, ____ I went to bed early.",
+          "options": [
+            "so",
+            "but",
+            "although"
+          ],
+          "a_ar": "so",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Rahma was smiling ____ she wasn't feeling well.",
+          "options": [
+            "although",
+            "so",
+            "because"
+          ],
+          "a_ar": "although",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Omar didn't study, ____ he failed the test.",
+          "options": [
+            "so",
+            "but",
+            "because"
+          ],
+          "a_ar": "so",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Mahmoud Mokhtar was born in ____.",
+          "options": [
+            "1891",
+            "1991",
+            "1881"
+          ],
+          "a_ar": "1891",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Mokhtar's most famous work is ____.",
+          "options": [
+            "Nahdat Misr Statue",
+            "the Pyramids",
+            "the Sphinx"
+          ],
+          "a_ar": "Nahdat Misr Statue",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Mokhtar mixed old Egyptian art with new ____ styles.",
+          "options": [
+            "European",
+            "African",
+            "Asian"
+          ],
+          "a_ar": "European",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Al-Khamaseen shows a peasant woman battling ____.",
+          "options": [
+            "sandstorms",
+            "the sea",
+            "a lion"
+          ],
+          "a_ar": "sandstorms",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Mokhtar died in ____.",
+          "options": [
+            "1934",
+            "1928",
+            "1891"
+          ],
+          "a_ar": "1934",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Nahdat Misr was put in a public square in Cairo in ____.",
+          "options": [
+            "1928",
+            "1891",
+            "1934"
+          ],
+          "a_ar": "1928",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "\"Recognition\" means ____.",
+          "options": [
+            "being noticed and appreciated",
+            "being lost",
+            "being late"
+          ],
+          "a_ar": "being noticed and appreciated",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "To \"promote\" creativity means to ____ it.",
+          "options": [
+            "encourage",
+            "stop",
+            "hide"
+          ],
+          "a_ar": "encourage",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "The friends found an old map of the ____.",
+          "options": [
+            "Hidden Island",
+            "Red Sea",
+            "pyramids"
+          ],
+          "a_ar": "Hidden Island",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "The friends agreed that no one is the ____.",
+          "options": [
+            "boss",
+            "captain only",
+            "teacher"
+          ],
+          "a_ar": "boss",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Malik loved ____.",
+          "options": [
+            "drawing",
+            "fishing",
+            "cooking"
+          ],
+          "a_ar": "drawing",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Sami felt ____ to share his ideas for the first time.",
+          "options": [
+            "free",
+            "afraid",
+            "angry"
+          ],
+          "a_ar": "free",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "The bravest friend who suggested the adventure was ____.",
+          "options": [
+            "Hany",
+            "Sami",
+            "Malik"
+          ],
+          "a_ar": "Hany",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "The tourist believes that even simple art can have a ____ message.",
+          "options": [
+            "powerful",
+            "funny",
+            "small"
+          ],
+          "a_ar": "powerful",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "According to the art teacher, recognition sometimes comes ____.",
+          "options": [
+            "much later",
+            "never",
+            "at once"
+          ],
+          "a_ar": "much later",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "The student saw a sculpture made from paper and ____.",
+          "options": [
+            "metal",
+            "clay",
+            "glass"
+          ],
+          "a_ar": "metal",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "An artist can be a painter, a musician, a writer or an ____.",
+          "options": [
+            "actor",
+            "engine",
+            "apple"
+          ],
+          "a_ar": "actor",
+          "exp": "Writing."
+        },
+        {
+          "q_ar": "Rodyna can ____ her thoughts through writing stories.",
+          "options": [
+            "express",
+            "finish",
+            "damage"
+          ],
+          "a_ar": "express",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Children have strong ____ to create stories.",
+          "options": [
+            "imagination",
+            "bags",
+            "pencils"
+          ],
+          "a_ar": "imagination",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Their ____ allows them to invent new things.",
+          "options": [
+            "creativity",
+            "routine",
+            "laziness"
+          ],
+          "a_ar": "creativity",
+          "exp": "Assessment."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "An artwork is anything an artist makes to express ideas and emotions.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Creativity is only important for art.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is also a valuable life skill."
+        },
+        {
+          "q_ar": "You can see many different artworks in a gallery.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Every artwork has a special message from the artist.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Youssef enjoys sharing his studio with others.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Youssef only works with clay.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Clay, metal and paints."
+        },
+        {
+          "q_ar": "Youssef's next exhibit will not include interactive pieces.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "\"Because\" is used to show cause.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "\"Although\" is used to show contrast.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "\"I was hungry, so I made a sandwich\" is correct.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Mahmoud Mokhtar was an Egyptian sculptor.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Mokhtar only used European styles.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He mixed old Egyptian art with European styles."
+        },
+        {
+          "q_ar": "Nahdat Misr shows a woman and a Sphinx.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Mokhtar went to art schools in Egypt and Paris.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Mokhtar died in 1891.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He was born in 1891 and died in 1934."
+        },
+        {
+          "q_ar": "The friends found an old map showing a Hidden Island.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Story."
+        },
+        {
+          "q_ar": "The friends agreed that Hany is the boss.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "No one is the boss."
+        },
+        {
+          "q_ar": "Sami was shy.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Malik sketched the scenery.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Story."
+        },
+        {
+          "q_ar": "The student in the museum saw a sculpture made from paper and metal.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Recognition always comes immediately.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Sometimes it comes much later."
+        },
+        {
+          "q_ar": "Omar Sharif was known all over the world.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Writing."
+        },
+        {
+          "q_ar": "Amina Rizk is a famous Egyptian actress.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Writing."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: An ____ is a piece of creative work.",
+          "a_ar": "artwork",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "Complete: Artists use their ____ and creativity to make beautiful works of art.",
+          "a_ar": "imagination",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: We went to the art ____ to see the new paintings.",
+          "a_ar": "gallery",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: I failed my first test, ____ I didn't give up.",
+          "a_ar": "but",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Complete: ____ he was afraid of speaking, he still gave the presentation.",
+          "a_ar": "Although",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Complete: He showed great effort, ____ the teacher was proud of him.",
+          "a_ar": "so",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Complete: I was nervous ____ it was my first time on stage.",
+          "a_ar": "because",
+          "exp": "Connectors."
+        },
+        {
+          "q_ar": "Complete: Mahmoud Mokhtar was a famous Egyptian ____.",
+          "a_ar": "sculptor",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: Mokhtar went to art schools in Egypt and ____.",
+          "a_ar": "Paris",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: The museum held a ____ art competition.",
+          "a_ar": "national",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: The artist received ____ for his work.",
+          "a_ar": "recognition",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: The school organized an exhibition to ____ creativity.",
+          "a_ar": "promote",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: Faris said, \"We have the ____ to explore.\"",
+          "a_ar": "freedom",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Complete: They packed food, water, a ____ and notebooks.",
+          "a_ar": "compass",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Complete: He ____ more recognition (the tourist).",
+          "a_ar": "deserves",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Complete: Art is much more than just ____.",
+          "a_ar": "painting",
+          "exp": "Writing."
+        },
+        {
+          "q_ar": "Complete: The sculptor used ____ to create a statue.",
+          "a_ar": "clay",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "Complete: Rodyna can ____ her thoughts through writing stories.",
+          "a_ar": "express",
+          "exp": "Assessment."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "artwork"
+            },
+            {
+              "id": "ب",
+              "text": "sculpture"
+            },
+            {
+              "id": "ج",
+              "text": "special"
+            },
+            {
+              "id": "د",
+              "text": "valuable"
+            },
+            {
+              "id": "هـ",
+              "text": "original"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "worth a lot of money"
+            },
+            {
+              "id": "٢",
+              "text": "a piece of creative work"
+            },
+            {
+              "id": "٣",
+              "text": "the first copy of its kind"
+            },
+            {
+              "id": "٤",
+              "text": "more important than usual"
+            },
+            {
+              "id": "٥",
+              "text": "objects made by shaping stone, wood, etc."
+            }
+          ],
+          "answer": {
+            "د": "١",
+            "أ": "٢",
+            "هـ": "٣",
+            "ج": "٤",
+            "ب": "٥"
+          },
+          "exp": "Lesson 1."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "colorful"
+            },
+            {
+              "id": "ب",
+              "text": "clay"
+            },
+            {
+              "id": "ج",
+              "text": "engage with"
+            },
+            {
+              "id": "د",
+              "text": "incredible"
+            },
+            {
+              "id": "هـ",
+              "text": "interactive"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to take part in something"
+            },
+            {
+              "id": "٢",
+              "text": "a material used for pottery and sculptures"
+            },
+            {
+              "id": "٣",
+              "text": "allowing people to take part directly"
+            },
+            {
+              "id": "٤",
+              "text": "made up of many bright colors"
+            },
+            {
+              "id": "٥",
+              "text": "very hard to believe; amazing"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "ب": "٢",
+            "هـ": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 2."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the connector with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "because"
+            },
+            {
+              "id": "ب",
+              "text": "so"
+            },
+            {
+              "id": "ج",
+              "text": "but"
+            },
+            {
+              "id": "د",
+              "text": "although"
+            },
+            {
+              "id": "هـ",
+              "text": "and"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "shows contrast"
+            },
+            {
+              "id": "٢",
+              "text": "shows result"
+            },
+            {
+              "id": "٣",
+              "text": "adds information"
+            },
+            {
+              "id": "٤",
+              "text": "shows cause"
+            },
+            {
+              "id": "٥",
+              "text": "shows contrast at the start of a clause"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "ب": "٢",
+            "هـ": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Connectors (last pair derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "promote"
+            },
+            {
+              "id": "ب",
+              "text": "national"
+            },
+            {
+              "id": "ج",
+              "text": "recognition"
+            },
+            {
+              "id": "د",
+              "text": "participate"
+            },
+            {
+              "id": "هـ",
+              "text": "sculptor"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to take part in something"
+            },
+            {
+              "id": "٢",
+              "text": "to encourage or support"
+            },
+            {
+              "id": "٣",
+              "text": "an artist who makes sculptures"
+            },
+            {
+              "id": "٤",
+              "text": "being noticed and appreciated"
+            },
+            {
+              "id": "٥",
+              "text": "of or belonging to a whole country"
+            }
+          ],
+          "answer": {
+            "د": "١",
+            "أ": "٢",
+            "هـ": "٣",
+            "ج": "٤",
+            "ب": "٥"
+          },
+          "exp": "Lesson 3 (definitions derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the person with the text:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Mahmoud Mokhtar"
+            },
+            {
+              "id": "ب",
+              "text": "Youssef"
+            },
+            {
+              "id": "ج",
+              "text": "Hany"
+            },
+            {
+              "id": "د",
+              "text": "Malik"
+            },
+            {
+              "id": "هـ",
+              "text": "Sami"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "artist in an interview"
+            },
+            {
+              "id": "٢",
+              "text": "bravest friend on the adventure"
+            },
+            {
+              "id": "٣",
+              "text": "shy friend who felt free to share ideas"
+            },
+            {
+              "id": "٤",
+              "text": "sketched the scenery"
+            },
+            {
+              "id": "٥",
+              "text": "Egyptian sculptor"
+            }
+          ],
+          "answer": {
+            "ب": "١",
+            "ج": "٢",
+            "هـ": "٣",
+            "د": "٤",
+            "أ": "٥"
+          },
+          "exp": "Unit 4 texts."
+        }
+      ]
+    },
+{
+      "mcq": [
+        {
+          "q_ar": "Rokaya is a travel ____.",
+          "options": [
+            "blogger",
+            "teacher",
+            "pilot"
+          ],
+          "a_ar": "blogger",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Rokaya visited Japan and Morocco, in Asia and ____.",
+          "options": [
+            "Africa",
+            "Europe",
+            "America"
+          ],
+          "a_ar": "Africa",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Rokaya joined a tea ceremony in ____.",
+          "options": [
+            "Tokyo",
+            "Marrakech",
+            "Cairo"
+          ],
+          "a_ar": "Tokyo",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Rokaya ate traditional food like ____ in Morocco.",
+          "options": [
+            "tagine",
+            "sushi",
+            "pizza"
+          ],
+          "a_ar": "tagine",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Mount Fuji is in ____.",
+          "options": [
+            "Japan",
+            "Morocco",
+            "Peru"
+          ],
+          "a_ar": "Japan",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "The Koutoubia Mosque is in ____.",
+          "options": [
+            "Marrakech",
+            "Tokyo",
+            "Petra"
+          ],
+          "a_ar": "Marrakech",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "A \"continent\" is a group of countries on one large ____ area.",
+          "options": [
+            "land",
+            "sea",
+            "city"
+          ],
+          "a_ar": "land",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "A \"landmark\" is a famous place or building people ____.",
+          "options": [
+            "visit",
+            "forget",
+            "sell"
+          ],
+          "a_ar": "visit",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "\"Population\" is the number of ____ living in a place.",
+          "options": [
+            "people",
+            "cars",
+            "trees"
+          ],
+          "a_ar": "people",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "A \"tradition\" is a ____ that people do regularly.",
+          "options": [
+            "custom",
+            "mistake",
+            "tool"
+          ],
+          "a_ar": "custom",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "The tour guide's name is ____.",
+          "options": [
+            "Karim",
+            "Ahmed",
+            "Youssef"
+          ],
+          "a_ar": "Karim",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The Pyramids of Giza are over ____ years old.",
+          "options": [
+            "4500",
+            "450",
+            "45"
+          ],
+          "a_ar": "4500",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The Sphinx has the body of a lion and the head of a ____.",
+          "options": [
+            "human",
+            "bird",
+            "dog"
+          ],
+          "a_ar": "human",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The Grand Egyptian Museum is ____.",
+          "options": [
+            "near the pyramids",
+            "in Luxor",
+            "in Tahrir Square"
+          ],
+          "a_ar": "near the pyramids",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "At Khan El-Khalili Bazaar you can buy ____.",
+          "options": [
+            "souvenirs",
+            "pyramids",
+            "planes"
+          ],
+          "a_ar": "souvenirs",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The New Administrative Capital is ____.",
+          "options": [
+            "a modern city",
+            "an old market",
+            "a museum"
+          ],
+          "a_ar": "a modern city",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Mysterious means strange or ____ and makes you curious.",
+          "options": [
+            "unknown",
+            "small",
+            "cold"
+          ],
+          "a_ar": "unknown",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The population in Marrakech is ____ Tokyo's.",
+          "options": [
+            "smaller than",
+            "the smallest",
+            "more small"
+          ],
+          "a_ar": "smaller than",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Cairo is the ____ city in Egypt.",
+          "options": [
+            "biggest",
+            "bigger",
+            "more big"
+          ],
+          "a_ar": "biggest",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Salma is the ____ intelligent girl in the class.",
+          "options": [
+            "most",
+            "more",
+            "much"
+          ],
+          "a_ar": "most",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "July is the ____ month of the year in Egypt.",
+          "options": [
+            "hottest",
+            "hotter",
+            "most hot"
+          ],
+          "a_ar": "hottest",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Traveling by train is ____ than flying.",
+          "options": [
+            "more comfortable",
+            "most comfortable",
+            "comfortabler"
+          ],
+          "a_ar": "more comfortable",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Petra is in ____.",
+          "options": [
+            "Jordan",
+            "Peru",
+            "Iceland"
+          ],
+          "a_ar": "Jordan",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Machu Picchu is in ____.",
+          "options": [
+            "Peru",
+            "Morocco",
+            "Jordan"
+          ],
+          "a_ar": "Peru",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Reykjavik is the capital of ____.",
+          "options": [
+            "Iceland",
+            "Peru",
+            "Jordan"
+          ],
+          "a_ar": "Iceland",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Chefchaouen is famous for its ____ streets and houses.",
+          "options": [
+            "blue",
+            "red",
+            "green"
+          ],
+          "a_ar": "blue",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "A \"glacier\" is a large mass of ____ that moves slowly.",
+          "options": [
+            "ice",
+            "sand",
+            "rock"
+          ],
+          "a_ar": "ice",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "A \"lagoon\" is a small ____ near the sea.",
+          "options": [
+            "lake",
+            "road",
+            "hill"
+          ],
+          "a_ar": "lake",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "On the Hidden Island the friends found strange plants, colorful birds and mysterious ____.",
+          "options": [
+            "caves",
+            "houses",
+            "cars"
+          ],
+          "a_ar": "caves",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Malik used his creativity to draw ____ of the island.",
+          "options": [
+            "maps",
+            "houses",
+            "boats"
+          ],
+          "a_ar": "maps",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Freedom is about respecting one another, listening and ____ together.",
+          "options": [
+            "working",
+            "racing",
+            "eating"
+          ],
+          "a_ar": "working",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Noura visited ____ last summer.",
+          "options": [
+            "Italy",
+            "London",
+            "Japan"
+          ],
+          "a_ar": "Italy",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Nada thinks ____ is even more impressive than the Colosseum.",
+          "options": [
+            "Big Ben",
+            "the Pyramids",
+            "Mount Fuji"
+          ],
+          "a_ar": "Big Ben",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Nada bought a ____ as a souvenir.",
+          "options": [
+            "necklace",
+            "statue",
+            "postcard"
+          ],
+          "a_ar": "necklace",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "We use the present perfect to talk about ____.",
+          "options": [
+            "experiences",
+            "specific historical facts",
+            "the future"
+          ],
+          "a_ar": "experiences",
+          "exp": "Real Talk Tip."
+        },
+        {
+          "q_ar": "The Citadel in Cairo was built in ____.",
+          "options": [
+            "1176",
+            "1928",
+            "1891"
+          ],
+          "a_ar": "1176",
+          "exp": "Role-play."
+        },
+        {
+          "q_ar": "The Temple of Horus is in ____.",
+          "options": [
+            "Edfu",
+            "Luxor",
+            "Cairo"
+          ],
+          "a_ar": "Edfu",
+          "exp": "Practice."
+        },
+        {
+          "q_ar": "My Egyptian adventure: \"a beautiful marriage ____\".",
+          "options": [
+            "ceremony",
+            "population",
+            "continent"
+          ],
+          "a_ar": "ceremony",
+          "exp": "Writing."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Rokaya visited two countries in two different continents.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "The people of Tokyo are impolite.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They are polite and respectful."
+        },
+        {
+          "q_ar": "The population of Marrakech is larger than Tokyo's.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is smaller."
+        },
+        {
+          "q_ar": "People in Morocco speak Arabic and French.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Mount Fuji is in Morocco.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is in Japan."
+        },
+        {
+          "q_ar": "The tour guide's name is Karim.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The Pyramids of Giza are over 4500 years old.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "The Sphinx has the body of a human and the head of a lion.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Body of a lion, head of a human."
+        },
+        {
+          "q_ar": "The Grand Egyptian Museum is near the pyramids.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Khan El-Khalili Bazaar is a famous market.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Petra is over 2,000 years old.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Machu Picchu is an old Inca city in the mountains.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "You can only get to Machu Picchu by plane.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "By train or by hiking the Inca Trail."
+        },
+        {
+          "q_ar": "Reykjavik is the northernmost capital in the world.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Chefchaouen is a big city in the south of Morocco.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "A small city in the north."
+        },
+        {
+          "q_ar": "The friends found strange plants and mysterious caves on the island.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Freedom is about doing anything you want.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It's about respecting one another, listening and working together."
+        },
+        {
+          "q_ar": "Noura has visited Italy.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Nada has never visited London.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She has visited London."
+        },
+        {
+          "q_ar": "\"Alexandria is bigger than Tanta\" is a comparative sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "\"Cairo is Africa's largest city\" is a superlative sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Most people travel only to places they know.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Traveling can help you understand people better.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Assessment."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: Cairo is the ____ city of Egypt.",
+          "a_ar": "capital",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Complete: Asia is the largest ____ in the world.",
+          "a_ar": "continent",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Complete: Giving gifts at Eid is an important ____.",
+          "a_ar": "tradition",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Complete: The ____ of China is more than one billion people.",
+          "a_ar": "population",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Complete: We ____ the old city and took many photos.",
+          "a_ar": "explored",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: Egyptian ____ includes ancient history, music, and food.",
+          "a_ar": "culture",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: Paris and Tokyo are popular travel ____.",
+          "a_ar": "destinations",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: The ancient statue was ____ from a single piece of stone.",
+          "a_ar": "carved",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: Long ago, this city became rich by ____ spices and silk.",
+          "a_ar": "trading",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: Tourists enjoy the Blue ____ in Iceland.",
+          "a_ar": "Lagoon",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: This museum is much ____ (interesting) than the one we visited last week.",
+          "a_ar": "more interesting",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Complete: That was the ____ (expensive) meal I've ever had on a trip!",
+          "a_ar": "most expensive",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Complete: My hometown is ____ (quiet) than Cairo.",
+          "a_ar": "quieter",
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "Complete: I bought a small statue of Horus as a ____.",
+          "a_ar": "souvenir",
+          "exp": "Practice."
+        },
+        {
+          "q_ar": "Complete: I had a sense of ____ in the temple.",
+          "a_ar": "peace",
+          "exp": "Practice."
+        },
+        {
+          "q_ar": "Complete: The first part of the trip was well ____ by a local travel agency.",
+          "a_ar": "organized",
+          "exp": "Writing."
+        },
+        {
+          "q_ar": "Complete: Sami said, \"I feel free to be ____.\"",
+          "a_ar": "myself",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Complete: The tour guide said the Sphinx looks ____.",
+          "a_ar": "mysterious",
+          "exp": "Listening."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "continent"
+            },
+            {
+              "id": "ب",
+              "text": "capital"
+            },
+            {
+              "id": "ج",
+              "text": "landmark"
+            },
+            {
+              "id": "د",
+              "text": "population"
+            },
+            {
+              "id": "هـ",
+              "text": "tradition"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the main city of a country"
+            },
+            {
+              "id": "٢",
+              "text": "a custom that people do regularly"
+            },
+            {
+              "id": "٣",
+              "text": "a group of countries on one large land area"
+            },
+            {
+              "id": "٤",
+              "text": "a famous place or building people visit"
+            },
+            {
+              "id": "٥",
+              "text": "the number of people living in a place"
+            }
+          ],
+          "answer": {
+            "ب": "١",
+            "هـ": "٢",
+            "أ": "٣",
+            "ج": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 1."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "treasure"
+            },
+            {
+              "id": "ب",
+              "text": "souvenirs"
+            },
+            {
+              "id": "ج",
+              "text": "mysterious"
+            },
+            {
+              "id": "د",
+              "text": "mummies"
+            },
+            {
+              "id": "هـ",
+              "text": "mask"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "strange or unknown and makes you curious"
+            },
+            {
+              "id": "٢",
+              "text": "small things people buy to remember a trip"
+            },
+            {
+              "id": "٣",
+              "text": "a cover for the face"
+            },
+            {
+              "id": "٤",
+              "text": "a collection of valuable things like gold or jewels"
+            },
+            {
+              "id": "٥",
+              "text": "dead bodies preserved for a long time"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "ب": "٢",
+            "هـ": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 2."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "trail"
+            },
+            {
+              "id": "ب",
+              "text": "lagoon"
+            },
+            {
+              "id": "ج",
+              "text": "charm"
+            },
+            {
+              "id": "د",
+              "text": "glacier"
+            },
+            {
+              "id": "هـ",
+              "text": "carved"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a small lake near the sea"
+            },
+            {
+              "id": "٢",
+              "text": "a large mass of ice that moves slowly"
+            },
+            {
+              "id": "٣",
+              "text": "a special beauty or attraction"
+            },
+            {
+              "id": "٤",
+              "text": "a path or way for walking"
+            },
+            {
+              "id": "٥",
+              "text": "cut into a shape from stone or wood"
+            }
+          ],
+          "answer": {
+            "ب": "١",
+            "د": "٢",
+            "ج": "٣",
+            "أ": "٤",
+            "هـ": "٥"
+          },
+          "exp": "Lesson 3 (carved derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the adjective with its superlative:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "big"
+            },
+            {
+              "id": "ب",
+              "text": "hot"
+            },
+            {
+              "id": "ج",
+              "text": "expensive"
+            },
+            {
+              "id": "د",
+              "text": "quiet"
+            },
+            {
+              "id": "هـ",
+              "text": "comfortable"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the most expensive"
+            },
+            {
+              "id": "٢",
+              "text": "the hottest"
+            },
+            {
+              "id": "٣",
+              "text": "the most comfortable"
+            },
+            {
+              "id": "٤",
+              "text": "the biggest"
+            },
+            {
+              "id": "٥",
+              "text": "the quietest"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "ب": "٢",
+            "هـ": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Grammar."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the place with its country:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Petra"
+            },
+            {
+              "id": "ب",
+              "text": "Machu Picchu"
+            },
+            {
+              "id": "ج",
+              "text": "Reykjavik"
+            },
+            {
+              "id": "د",
+              "text": "Chefchaouen"
+            },
+            {
+              "id": "هـ",
+              "text": "Mount Fuji"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "Peru"
+            },
+            {
+              "id": "٢",
+              "text": "Jordan"
+            },
+            {
+              "id": "٣",
+              "text": "Iceland"
+            },
+            {
+              "id": "٤",
+              "text": "Japan"
+            },
+            {
+              "id": "٥",
+              "text": "Morocco"
+            }
+          ],
+          "answer": {
+            "ب": "١",
+            "أ": "٢",
+            "ج": "٣",
+            "هـ": "٤",
+            "د": "٥"
+          },
+          "exp": "Unit 5 texts."
         }
       ]
     }]

@@ -3177,6 +3177,1495 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 5,
+      "title": "Unit 5: Made in Egypt",
+      "description": "الوحدة الخامسة: صُنع في مصر. رحلة عبر الزمن (المتحف المصري الكبير)، ومدينة الجلالة، والماضي البسيط Past Simple، وقصة حزمة العصي، ونطق نهايات -ed، والطاقة النظيفة وكتابة الرأي (بنبان)، ولوحة عرض عن قطعة من المتحف، ومراجعة سريعة. كل النصوص منقولة من كتاب الوزارة 2026/27 ص69-82، مع نصوص الاستماع من Audio Script ص105-106.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u5.pdf",
+      "sections": [
+        {
+          "title": "🇪🇬 الوحدة الخامسة: Made in Egypt",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes — ص69",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 5: Made in Egypt</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Talk about important places and projects in Egypt.<br>• Express opinions about modern cities and clean energy.<br>• Describe visits to museums or tourist places in Egypt.<br><br><b>Listening</b><br>• Recognize specific information about Egyptian places and projects.<br>• Identify main ideas in short descriptions of cities.<br>• Differentiate between the final sounds /d/, /t/, and /ɪd/ in regular past simple verbs.<br><br><b>Reading</b><br>• Recognize Egypt's modern and historical projects.<br>• Distinguish between facts and opinions in a factual and opinion-based texts.<br>• Identify specific information related to a reading text.<br><br><b>Writing</b><br>• Use past simple in affirmative & negative forms in meaningful sentences.<br>• Write a paragraph to express an opinion with reasons and examples.<br>• Create a display board about an object in the Grand Egyptian Museum."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏛️ Lesson 1: A Trip Through Time",
+          "steps": [
+            {
+              "title": "1) Look, listen and repeat — ص70",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the picture. Think and answer.</b><br>Where do you think Tutankhamun's mask is located?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/01-vocabulary.mp3",
+                  "label": "🎧 Listen, look, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and repeat.</b><br>• <b>passport</b><br>• <b>luggage</b><br>• <b>souvenir</b><br>• <b>brochure</b><br>• <b>exhibition</b><br>• <b>travel plan</b><br>• <b>information desk</b><br>• <b>guided tour</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "passport",
+                    "luggage",
+                    "souvenir",
+                    "brochure",
+                    "exhibition",
+                    "travel plan",
+                    "information desk",
+                    "guided tour"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Look and complete the sentences with these travel verbs:</b> fly - pack - book - board<br>1. Hello! I'd like to ____ a hotel room, please.<br>2. They will ____ to Aswan next year.<br>3. Do you have the ticket to ____ the plane?<br>4. Let's ____ our clothes in these suitcases."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Hello! I'd like to ____ a hotel room, please.",
+                  "a": "book (derived from the meaning) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. They will ____ to Aswan next year.",
+                  "a": "fly (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Do you have the ticket to ____ the plane?",
+                  "a": "board (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Let's ____ our clothes in these suitcases.",
+                  "a": "pack (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) The Grand Egyptian Museum — ص71",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and answer the following question.</b><br>Why is the location of the Grand Egyptian Museum special?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/02-text-grand-egyptian-museum.mp3",
+                  "label": "🎧 Listen: The Grand Egyptian Museum"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>The Grand Egyptian Museum</b> (Audio Script, p.105)<br><br>Egypt is one of the oldest countries in the world. It has pyramids, ancient temples, strong pharaohs, and amazing stories from history. Each year, tourists from many countries come to explore the wonders of this <b>unusual</b> land. In Egypt, history lives in every corner.<br><br>One of the newest and most exciting places to visit is the Grand Egyptian Museum (GEM). Work on the museum took almost 20 years to finish. It stands near the Pyramids in Giza, the museum was built in this <b>spot</b> so visitors can enjoy both ancient and modern Egypt in one trip.<br><br>Visitors can see statues, golden jewelry, tools, real <b>mummies</b>, and even the Solar Boat that belonged to King Khufu. The objects are shown in a special way that tells the story of Egypt from the beginning to the end of the time of the pharaohs.<br><br>At the <b>entrance</b>, there is an information desk where visitors can ask questions or get help. The museum also uses modern technology, like smart screens and <b>amazing shows</b>, to help people learn in a fun way.<br><br>The Grand Egyptian Museum is not just a building; It is a place where Egypt's story"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Why is the location of the Grand Egyptian Museum special?",
+                  "a": "It stands near the Pyramids in Giza, so visitors can enjoy both ancient and modern Egypt in one trip. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen again and answer the questions.</b><br>1. Why do tourists visit Egypt?<br>2. How long did it take to finish the museum?<br>3. What can visitors see inside the museum?<br>4. Where can visitors ask for help?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Why do tourists visit Egypt?",
+                  "a": "To explore the wonders of this unusual land (derived from the script). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How long did it take to finish the museum?",
+                  "a": "Almost 20 years. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What can visitors see inside the museum?",
+                  "a": "Statues, golden jewelry, tools, real mummies, and the Solar Boat that belonged to King Khufu. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Where can visitors ask for help?",
+                  "a": "At the information desk at the entrance. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and check (✓) the correct sentence.</b><br>1. a) You must have a passport to enter a museum. b) You must have a passport to enter a different country.<br>2. a) A brochure tells you about the museum. b) A brochure is something you eat on a trip.<br>3. a) An exhibition shows old and special items. b) An exhibition is a place where people sleep."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b) You must have a passport to enter a different country. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "a) A brochure tells you about the museum. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "a) An exhibition shows old and special items. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Vocabulary practice — ص72",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and complete the words.</b><br>1. p........ (picture of passports)<br>2. b........ (picture of a brochure)<br>3. g...... t........ (picture of a group of visitors)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. p........",
+                  "a": "passport (derived from the vocabulary list) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. b........",
+                  "a": "brochure (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. g...... t........",
+                  "a": "guided tour (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. I bought a small pyramid as a ____ from the gift shop. a) painting b) color c) souvenir d) sport<br>2. We saw a mummy in the new ____ at the museum. a) class b) exhibition c) playground d) hospital<br>3. Our teacher gave us a ____ with times and places for the trip. a) travel plan b) test paper c) storybook d) math sheet<br>4. I went to the ____ when I didn't know where to go. a) toy shop b) information desk c) swimming pool d) bedroom"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "c) souvenir (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "b) exhibition (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "a) travel plan (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b) information desk (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work with your partner. Read the example, then role-play.</b><br>“I really want to visit the Grand Egyptian Museum to see the Solar Boat.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏔️ Lesson 2: A Dream Comes True",
+          "steps": [
+            {
+              "title": "1) Al Galala City — ص73",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the picture, then label</b><br>1. sea<br>2. beach<br>3. cable car<br>4. mountain"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/03-text-al-galala.mp3",
+                  "label": "🎧 Listen: Al Galala City"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text and answer the following question.</b><br>How does Al Galala City prove to be a wonder?<br><br><b>Al Galala: Egypt's City Above The Clouds</b><br><br>Al Galala City is a modern city in Egypt, built on the Al Galala <b>Plateau</b> near Ain Sokhna. It was part of a national plan devised in 2015 to reduce crowding in older cities. Today, it is one of Egypt's leading <b>smart cities</b> with clean air and sea views.<br><br>The city has <b>luxury</b> hotels, beaches, a water park, and a famous cable car that offers great views from the mountain to the sea. Al Galala is also a center for education and science. Galala University welcomes students from Egypt and abroad to study medicine, engineering, and more.<br><br>In the past, the area was empty, but now it is full of life. People work in hotels, teach, or run businesses. More families are moving in to enjoy its <b>peaceful</b> environment.<br><br>The government plans to build more homes, parks, and transportation links. Al Galala is a great example of Egypt's <b>vision</b> for smart, <b>sustainable</b> cities."
+                }
+              ]
+            },
+            {
+              "title": "2) Questions — ص74",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text again. In which paragraph can you find this information?</b><br>1. What students study at Galala University<br>2. When the city was built<br>3. How the place looked in the past<br>4. Government's plan"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What students study at Galala University",
+                  "a": "Paragraph 2 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. When the city was built",
+                  "a": "Paragraph 1 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How the place looked in the past",
+                  "a": "Paragraph 3 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Government's plan",
+                  "a": "Paragraph 4 (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write T (True) or F (False)</b><br>1. Al Galala City is located on the Mediterranean Sea.<br>2. The cable car is one of the main attractions in Al Galala City.<br>3. Al Galala Plateau was an empty place in the past.<br>4. Only Egyptians are allowed to study in Galala University."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "F (it is near the Red Sea, as the next exercise says) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "F (Galala University welcomes students from Egypt and abroad) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete the text with the words in the box:</b> sustainable - moving - overcrowded - center<br><br>Al Galala is a new city near the Red Sea. It helps people move away from big and (1) ____ cities. There are comfortable hotels and clean beaches for visitors. From the (2) ____ , people can see a great view of the sea and mountains. The city is also a center for education and learning. Many families are (3) ____ to Al Galala to enjoy a better life. It is part of Egypt's plan to build (4) ____ cities for the future."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "overcrowded (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "center (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "moving (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4)",
+                  "a": "sustainable (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. When did the Egyptian government start building Al Galala City?<br>2. Name two fun things visitors can do in Al Galala City.<br>3. How was Al Galala Plateau different in the past compared to now?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. When did the Egyptian government start building Al Galala City?",
+                  "a": "It was part of a national plan devised in 2015 (derived: the book does not give the start of building). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Name two fun things visitors can do in Al Galala City.",
+                  "a": "Any two: enjoy the beaches, visit the water park, ride the cable car. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How was Al Galala Plateau different in the past compared to now?",
+                  "a": "In the past the area was empty, but now it is full of life. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete about yourself. Then, share with a partner.</b><br>I want to visit Al Galala because it is a special place in Egypt. Here are three reasons why I want to go:<br>1. ......<br>2. ......<br>3. ......"
+                }
+              ]
+            },
+            {
+              "title": "3) Language in Use: Past Simple — ص75",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Past Simple</b><br>- We use the past simple for:<br><b>a.</b> actions that started and finished in the past.<br><b>Example:</b> She baked a delicious cake yesterday.<br><b>b.</b> actions that happened one after another in the past.<br><b>Example:</b> We entered the museum, took photos, and bought souvenirs.<br><b>c.</b> habits in the past.<br><b>Example:</b> They played outside after school every day.<br><br><b>Affirmative</b><br>• Use (subject) + (past form of the verb).<br><b>Examples:</b> He visited his uncle last Friday.<br><br><b>Negative</b><br>• Use (subject) + did not (didn't) + infinitive form of the verb.<br><b>Example:</b> Noha didn't clean the house last night.<br><br>♦ For regular verbs, add -ed, -d, or -ied to the main verb.<br><b>Examples:</b> play → played &nbsp; smile → smiled &nbsp; cry → cried<br>♦ Irregular verbs have special past forms. They change in different ways.<br><b>Examples:</b> go → went &nbsp; eat → ate &nbsp; buy → bought<br>♦ The past forms of <b>verb to be</b> are <b>was/were</b> in the affirmative form or <b>wasn't/weren't</b> in the negative form.<br><b>Examples:</b> In the past, Al Galala Plateau was empty. There were no homes or roads.<br>♦ We use <b>was/were</b> in the question. We don't use “<b>did</b>” with verb to be.<br><b>Example:</b> Was Maher at home yesterday? - No, he wasn't. He was outside.<br><br><b>Question</b><br>• Did+ subj+ main verb?<br><b>Example:</b> Did you travel last summer? - Yes, I did.<br>Where did he go yesterday? - He went to the club."
+                },
+                {
+                  "t": "reveal",
+                  "q": "What are the three uses of the past simple?",
+                  "a": "a. actions that started and finished in the past; b. actions that happened one after another in the past; c. habits in the past. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "How do we make the negative of the past simple?",
+                  "a": "subject + did not (didn't) + infinitive form of the verb. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "What are the past forms of the verb to be?",
+                  "a": "was/were (affirmative) and wasn't/weren't (negative). ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) Practice — ص75",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write the correct form of the word(s) in brackets</b><br>1. He ____ (clean) his new shoes last morning.<br>2. The teacher ____ (not be) at the library yesterday.<br>3. They ____ (have) dinner an hour ago.<br>4. ____ (Do) you enjoy the trip last week?<br>5. Did you ____ (finished) the report yesterday?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "cleaned (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "wasn't (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "had (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "Did (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "finish (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🪵 Lesson 3: The Bundle of Sticks",
+          "steps": [
+            {
+              "title": "1) Words and story elements — ص76",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the bundle of sticks. Answer with your partner.</b><br>Is it easy to break a bundle of sticks alone or with someone else? Why?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the words in bold. Match them to their meanings.</b><br>1. argue<br>2. bundle<br>3. strength<br>4. wisdom<br>5. unite<br><br>a. being strong<br>b. to come together<br>c. gave reasons for or against something<br>d. a group of things tied together<br>e. using your knowledge to make good decisions"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. argue",
+                  "a": "c. gave reasons for or against something ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. bundle",
+                  "a": "d. a group of things tied together ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. strength",
+                  "a": "a. being strong ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. wisdom",
+                  "a": "e. using your knowledge to make good decisions ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. unite",
+                  "a": "b. to come together ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read these definitions. Then choose and write the correct story element:</b> beginning - middle - end - moral - characters - setting<br>1. The place and time of a story.<br>2. This is where the problem or main event happens.<br>3. The people or animals in a story.<br>4. This is where a story ends.<br>5. The lesson we learn from a story.<br>6. This is where a story starts."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The place and time of a story.",
+                  "a": "setting ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. This is where the problem or main event happens.",
+                  "a": "middle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. The people or animals in a story.",
+                  "a": "characters ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. This is where a story ends.",
+                  "a": "end ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. The lesson we learn from a story.",
+                  "a": "moral ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. This is where a story starts.",
+                  "a": "beginning ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip!</b> When you read a story, try to feel what the character feels. Think: Do I feel the same in this part?"
+                }
+              ]
+            },
+            {
+              "title": "2) The story — ص77",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/04-story-bundle-of-sticks.mp3",
+                  "label": "🎧 Listen: The Bundle of Sticks"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>The Bundle of Sticks</b> (Audio Script, p.106)<br><br>A long time ago, in a small village along the Nile River, there lived an old man with his three sons. The old man was a farmer who worked hard growing crops on his land. The farm was big and gave them plenty of food, but the three sons were always fighting. They argued about who would water the crops, feed the animals, and who worked the hardest.<br><br>This made their father very worried.<br><br>As the old man grew weaker, he became more worried about his sons. “My sons,” he said, “you should stop fighting and work together. If you all unite, you will be strong”. The three sons did not listen to their father.<br><br>One day, the father called his sons and showed them a bundle of sticks tied together. He asked each son to break the bundle. Each one tried hard, but they failed.<br><br>Then, the father untied the bundle and gave them single sticks. The sons broke them easily.<br><br>“You see,” said the father, “these sticks are just like you. Together, you are strong. But alone, you can be broken easily.” The father went on saying, “Unity gives strength.” From that day on, the sons understood their father's wisdom. They stopped fighting and worked together."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and answer the following question.</b><br>Why does the old man use the bundle?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Why does the old man use the bundle?",
+                  "a": "To teach his sons unity: together they are strong, but alone they can be broken easily. ✓ (derived from the story)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Circle the correct word</b><br>1. The father was a farmer / fisherman / fighter.<br>2. The old man was very happy / worried / excited about his sons.<br>3. The bundle of sticks was easy / hard / soft to break.<br>4. The moral of the story is to work together / fight / work alone."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "farmer ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "worried ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "hard (the sons could not break it) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "work together ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Put the story events in the correct order. Write numbers (1-5)</b><br>• The sons could not break the bundle of sticks.<br>• The old man showed his sons a bundle of sticks.<br>• The father gave them single sticks, and they broke them easily.<br>• The sons understood the lesson and started working together.<br>• The father asked his sons to stop fighting and work together."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Order of the events",
+                  "a": "1 The father asked his sons to stop fighting and work together. 2 The old man showed his sons a bundle of sticks. 3 The sons could not break the bundle of sticks. 4 The father gave them single sticks, and they broke them easily. 5 The sons understood the lesson and started working together. (derived from the story) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b><br>1. Where did the old man live?<br>2. What kind of things did the three sons argue about?<br>3. Do you think the father was wise? Why?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where did the old man live?",
+                  "a": "In a small village along the Nile River. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What kind of things did the three sons argue about?",
+                  "a": "Who would water the crops, feed the animals, and who worked the hardest. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Do you think the father was wise? Why?",
+                  "a": "Open answer (opinion). Teach-only. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Sort and write</b><br>- The old man (father) and his three sons.<br>- The sons learned the lesson and worked together.<br>- The father gave his three sons a bundle of sticks to teach them unity.<br>- A small village near the Nile, a long time ago.<br>- The sons always argued and didn't work together.<br><br>Beginning | Middle | End | Characters | Setting"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Beginning",
+                  "a": "The sons always argued and didn't work together. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Middle",
+                  "a": "The father gave his three sons a bundle of sticks to teach them unity. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "End",
+                  "a": "The sons learned the lesson and worked together. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Characters",
+                  "a": "The old man (father) and his three sons. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Setting",
+                  "a": "A small village near the Nile, a long time ago. (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔊 Pronunciation: /t/, /d/, /ɪd/ — ص78",
+          "steps": [
+            {
+              "title": "Past tense -ed sounds",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/05-pronunciation-ed-sounds.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>TIP!</b> When we say past tense verbs ending in -ed, we can hear three different sounds:<br>/t/ sound: after words that end with p, k, f, s, ch, sh (voiceless sounds). <b>Example:</b> liked, watched, kissed.<br>/d/ sound: after words that end with vowels or voiced sounds (like b, g, v, l, m, n, r, z). <b>Example:</b> played, cleaned, called.<br>/ɪd/ sound: after words ending with t or d. <b>Example:</b> wanted, needed."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write each word in the correct column.</b><br>1. cooked, 2. visited, 3. loved, 4. washed, 5. painted, 6. played, 7. jumped, 8. needed, 9. watched<br>/t/ | /d/ | /ɪd/"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/t/",
+                  "a": "cooked, washed, jumped, watched (derived from the Tip) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/d/",
+                  "a": "loved, played (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/ɪd/",
+                  "a": "visited, painted, needed (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct sound for each verb. Write t, d, or ɪd</b><br>1. cleaned 2. started 3. helped 4. called 5. wanted 6. kissed"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. cleaned",
+                  "a": "d ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. started",
+                  "a": "ɪd ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. helped",
+                  "a": "t ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. called",
+                  "a": "d ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. wanted",
+                  "a": "ɪd ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. kissed",
+                  "a": "t ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the short paragraph. Find all the past tense verbs ending in -ed. Write them in the correct column.</b><br>Yesterday, I visited my friend and we played games. We watched a funny movie and laughed a lot. After that, we cooked dinner and cleaned the kitchen. We wanted to make a cake but we were too tired."
+                },
+                {
+                  "t": "reveal",
+                  "q": "/t/",
+                  "a": "watched, laughed, cooked (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/d/",
+                  "a": "played, cleaned (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/ɪd/",
+                  "a": "visited, wanted (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Match each verb to the correct sound. Then say each word aloud.</b><br>1. called 2. watched 3. played 4. needed 5. painted 6. washed<br>/d/ &nbsp; /t/ &nbsp; /ɪd/"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. called",
+                  "a": "/d/ ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. watched",
+                  "a": "/t/ ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. played",
+                  "a": "/d/ ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. needed",
+                  "a": "/ɪd/ ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. painted",
+                  "a": "/ɪd/ ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. washed",
+                  "a": "/t/ ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "☀️ Lesson 4: Egypt Goes Green",
+          "steps": [
+            {
+              "title": "1) Mariam's article — ص79",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Do you agree or disagree?</b><br>1. We can get energy from the sun.<br>2. Clean energy destroys the planet.<br>3. People in villages can't work with modern technology."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/06-text-benban-solar-park.mp3",
+                  "label": "🎧 Listen: Why I Think Benban Is Important"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read Mariam's article. What's her opinion about Benban?</b><br><br><b>EcoNews Egypt</b> • Posted on: April 12 • Category: Energy & Environment<br><b>Why I Think Benban Is Important</b><br>By: Mariam Mahmoud<br><br>Egypt is a sunny country, making it <b>ideal</b> for solar energy. One important project is Benban Solar Park near Aswan, one of the world's largest solar stations. Built between 2018 and 2019, it has over 6 million panels and provides electricity to homes, schools, hospitals, and factories.<br><br>Benban uses clean, sustainable energy, reducing pollution and keeping the air safe. It also creates thousands of jobs for engineers, builders, and people from nearby villages, helping them support their families.<br><br>The project is important because it saves money by using sunlight instead of expensive fuel, protects the environment, and brings jobs to Upper Egypt. Although some workers need training, it helps them learn new skills and improves local communities.<br><br>Benban Solar Park is a smart and valuable project for Egypt. It benefits people, protects nature, and supports development. It's a proud step toward a cleaner, better future."
+                }
+              ]
+            },
+            {
+              "title": "2) Questions and opinion writing — ص80",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and circle the correct answer between brackets</b><br>1. Solar energy comes from the (wind - water - sun).<br>2. Benban Solar Park is located near (Aswan - Luxor - Cairo).<br>3. The park has over (3 - 6 - 9) million solar panels.<br>4. The project created thousands of (machines - robots - jobs).<br>5. The writer feels (bored - proud - tired) of the project."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "sun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Aswan ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "6 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "jobs ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "proud ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip!</b> When you write about what you think or how you feel about something–this is called opinion writing. It's a way to share your ideas and say what you believe."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the sentences. Write F (Fact) or O (Opinion)</b><br>1. The park opened in November 2019.<br>2. I think Benban Solar Park is a very important and smart project for Egypt.<br>3. Benban Solar Park helps reduce pollution.<br>4. I believe Benban Solar Park is a great idea for Egypt and the world."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "F (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "O ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "F (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "O ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read Mariam's article again. Choose and number the features of opinion writing</b><br>1. I think Benban Solar Park is a very important and smart project for Egypt.<br>2. It helps us save money by using sunlight..., It protects the environment...<br>3. It generates electricity for places, such as homes, schools, hospitals, and factories.<br>4. smart, important, great, cleaner, proud<br>5. First..., Second..., Third..., As a result..., In conclusion...<br>6. I feel proud of this project. I hope other countries follow Egypt's example.<br><br>• sequence words • strong adjectives • opinion starter • supporting reasons • use of examples • writer's voice using 1st person pronouns"
+                },
+                {
+                  "t": "reveal",
+                  "q": "sequence words",
+                  "a": "5 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "strong adjectives",
+                  "a": "4 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "opinion starter",
+                  "a": "1 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "supporting reasons",
+                  "a": "2 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "use of examples",
+                  "a": "3 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "writer's voice using 1st person pronouns",
+                  "a": "6 (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write a paragraph of about (60-70) words including facts/some opinions about an industrial city of your choice.</b><br><b>Don't forget</b> to express your opinion and your feelings using adjectives."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🖼️ Lesson 5: Think and Create",
+          "steps": [
+            {
+              "title": "A Display Board about an Object in the Grand Egyptian Museum — ص81",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and read about the display board of Lotus Chalice</b><br><br><b>Lotus Chalice</b><br>This chalice is made of alabaster. It looks like a white lotus flower with two handles. It was found in King Tutankhamun's tomb. Now, it is in the Grand Egyptian Museum. It was used in special ceremonies like funeral rituals. It is a symbol of eternal life and beauty. People believed it helped the king live forever in the afterlife."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u5/07-text-lotus-chalice.mp3",
+                  "label": "🎧 Listen: Lotus Chalice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read then number the steps to make a display board</b><br>• Add a picture. Choose a clear photo or drawing of the object.<br>• Write a short paragraph. Use simple sentences to give information. Write about: - what the object is / - what it looks like / - where it was found / - where it is now / - what it was used for / - what it means<br>• Write the title. Write the name of the object at the top. Example: Lotus Chalice"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Number the steps",
+                  "a": "1 Write the title. 2 Add a picture. 3 Write a short paragraph. ✓ (derived: the book prints no key; the order follows the Lotus Chalice board, title, picture, paragraph)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Make another display board about another Ancient Egyptian object. Check if you have these in your display board</b><br>• Write a title • A good picture/drawing • An informative paragraph"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⚡ Quick Review — ص82",
+          "steps": [
+            {
+              "title": "Quick Review",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d</b><br>1. We saw a special ____ at the museum. a) street b) exhibition c) playground d) hospital<br>2. People use a ____ to remember their trips. a) recipe b) souvenir c) magazine d) bicycle<br>3. I ____ a travel brochure to learn about Al Galala City. a) wrote b) cooked c) read d) watched"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b) exhibition ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "b) souvenir ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "c) read ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Match the sentences to express opinions</b><br>1. I think Al Galala City is amazing<br>2. In my opinion, museums are<br>3. I believe we should visit<br><br>a) great places to learn about history.<br>b) a new city like Al Galala.<br>c) because it has clean beaches and smart services."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. I think Al Galala City is amazing",
+                  "a": "c) because it has clean beaches and smart services. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. In my opinion, museums are",
+                  "a": "a) great places to learn about history. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. I believe we should visit",
+                  "a": "b) a new city like Al Galala. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the paragraph with the Past Simple form of the verbs between brackets</b><br>Last weekend, Omar and his friend (1) ____ (are) at the new science museum. They (2) ____ (watch) a show about space. Omar (3) ____ (not understand) some parts of it. His friend (4) ____ (explain) everything to him. They (5) ____ (take) photos of the rockets and stars. At the end, the guide (6) ____ (ask) Omar if he (7) ____ (enjoy) the show. Omar (8) ____ (smile) and said, “Yes, it was amazing!”"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "were ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "watched ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "didn't understand ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4)",
+                  "a": "explained ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5)",
+                  "a": "took ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6)",
+                  "a": "asked ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(7)",
+                  "a": "enjoyed ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(8)",
+                  "a": "smiled ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>This is another ending to the story “The bundle of sticks”. Complete with your ideas</b><br>The sons looked at the sticks. One of them smiled and said, “Let's use the sticks to build something together!” ......"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص100",
+          "steps": [
+            {
+              "title": "Unit 5: Made in Egypt",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>I can</b> (I need help / I'm not sure / I got it)<br>• Talk about important places and new projects in Egypt.<br>• Understand information about Egyptian places and projects in a listening text.<br>• Read and understand texts about Egypt's modern and historical projects.<br>• Express my opinion about modern cities and clean energy.<br>• Describe a visit to a museum or a touristic place.<br>• Differentiate between /t/, /ɪd/, and /d/ sounds in past simple verbs.<br>• Answer comprehension questions and find story elements.<br>• Write a paragraph to give my opinion and give reasons.<br>• Create a display board or project about something I learned at the museum."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Unit 6: The Water Savers",
+      "description": "الوحدة السادسة: حماة المياه. قصة The Water Savers عن ثلاثة أصدقاء (نور وأحمد وفريدة) يحافظون على المياه في مدرستهم: المفردات، التعريفات، الشخصيات، القصة كاملة، أسئلة الفهم، ترتيب الأحداث، ملخص القصة، ثم Review 2 والمسرد Glossary. كل النصوص منقولة من كتاب الوزارة 2026/27 ص84-97 وص107.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u6.pdf",
+      "sections": [
+        {
+          "title": "💧 الوحدة السادسة: The Water Savers",
+          "steps": [
+            {
+              "title": "الغلاف وأهداف الوحدة — ص84-85",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 6: The Water Savers</b><br><br><b>Listening & Speaking</b><br>• Participate in pair or group discussions about the story and its moral<br>• Ask and answer simple questions about characters and events<br>• Role-play short conversations<br>• Present ideas clearly with confidence during speaking activities.<br><br><b>Values</b><br>• Being a good citizen, working together and taking care of resources<br><br><b>Reading</b><br>• Identify the main characters, setting, and key events in a short story<br>• Retell the sequence of events using their own words<br>• Understand the main idea and theme (e.g., environmental responsibility, teamwork)<br><br><b>Writing</b><br>• Make a poster or write a paragraph using story details and personal ideas<br>• Organize ideas in a logical sequence (beginning, middle, end)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📖 Vocabulary and characters",
+          "steps": [
+            {
+              "title": "Vocabulary — ص86",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u6/01-vocabulary.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Vocabulary</b><br>• <b>drip</b><br>• <b>overflow</b><br>• <b>puddle</b><br>• <b>leak</b><br>• <b>hallway</b><br>• <b>hose</b><br>• <b>tap</b><br>• <b>pipe</b><br>• <b>drop</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "drip",
+                    "overflow",
+                    "puddle",
+                    "leak",
+                    "hallway",
+                    "hose",
+                    "tap",
+                    "pipe",
+                    "drop"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Definitions and characters — ص87",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Definitions</b><br><b>dripping:</b> falling in small drops (like water from a tap)<br><b>precious:</b> very valuable; something we must protect<br><b>resources:</b> natural things that we use, like water, air, or energy<br><b>snap (her fingers):</b> to make a quick sound with your fingers – a sign of having an idea<br><b>curious:</b> wanting to know or learn more<br><b>leaky:</b> letting water (or air) escape through a hole or crack<br><b>overflow:</b> to go over the edge (e.g., when a sink is too full)<br><b>puddles:</b> small pools of water on the ground<br><b>cheerful:</b> happy, positive, bright and friendly<br><b>fix:</b> to repair something broken<br><b>spread:</b> to move to more people or places (like news or ideas)<br><b>mini-challenges:</b> small, fun competitions to see who can do something best"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>The characters of the story</b><br>Noor • Ahmed • Farida • Mr. Youssef"
+                },
+                {
+                  "t": "reveal",
+                  "q": "dripping",
+                  "a": "falling in small drops (like water from a tap) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "precious",
+                  "a": "very valuable; something we must protect ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "resources",
+                  "a": "natural things that we use, like water, air, or energy ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "snap (her fingers)",
+                  "a": "to make a quick sound with your fingers – a sign of having an idea ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "curious",
+                  "a": "wanting to know or learn more ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "leaky",
+                  "a": "letting water (or air) escape through a hole or crack ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🚰 The Story: The Water Savers",
+          "steps": [
+            {
+              "title": "Read the story — ص88-90",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u6/02-story-the-water-savers.mp3",
+                  "label": "🎧 Listen: The Water Savers"
+                },
+                {
+                  "t": "teach",
+                  "html": "In a bright and busy school, three friends–Noor, Ahmed, and Farida–were always looking for ways to help. One sunny morning, they noticed something that made them stop. A tap in the school bathroom kept dripping, even when no one used it. In the garden, water overflowed from a broken pipe and formed little puddles near the <b>walkway</b>.<br><br>“We waste too much water,” Noor said, shaking her head. She watched the drops fall one after another, knowing they were too precious to waste.<br><br>Ahmed said. “We need to take better care of our resources,” he agreed. We can't afford to be careless.”<br><br>Farida, always full of ideas, snapped her fingers. “Let's do something about it! We can be <i>Water Savers</i>! We can show everyone that small actions matter.”<br><br>They went to their teacher's office and explained their plan. “We want to do a project to help our school use water wisely,” Noor explained. Their teacher smiled brightly. “That's a wonderful idea. Go for it–and let me know how I can help.”<br><br>The next day, the three friends got to work. They started by walking around the school with a notebook, a camera, and curious eyes. Noor wrote down everything she noticed: leaky taps, students leaving water running while washing their hands, and hoses left on too long in the garden.<br><br>Ahmed used his tablet to take photos of the problems so they could show them later in their presentations. Farida, the artist, brought out her colored markers and made bright, cheerful posters. One read: <b>“Turn off the tap while brushing!”</b> Another said: <b>“Every drop counts. Fix leaks fast!”</b><br><br>They also spoke to the school cleaner, Mr. Youssef, who was surprised but pleased to see the students taking action. “I'd love your help,” he said as they watched him fix a leaking sink. He explained how a small drip could waste liters of water each day.<br><br>The kids listened carefully and learned a lot. But not everyone understood their role. One afternoon, a classmate said to them unkindly near the hallway. “Why do you care about water so much? It's just a few drops.”<br><br>Noor looked him in the eye. “Because water is life,” she said firmly. “We <i>all</i> need it, and we <i>all</i> need to protect it.”<br><br>Her friends stood beside her, proud and quiet. They didn't let the <b>bullying</b> stop them. They believed in what they were doing.<br><br>Soon, their message began to spread. The school hung their posters in bathrooms, classrooms, and near garden taps. Teachers took a few minutes each day to talk about how to save water. Some classes even had mini-challenges to see who could save the most!<br><br>One morning, the head teacher gave the children, Noor, Ahmed, and Farida certificates of achievement for their hard work. From that day on, everyone at the school became a Water Saver."
+                }
+              ]
+            },
+            {
+              "title": "1) Who said this? — ص90",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write who said this?</b><br>1. “We waste too much water.”<br>2. “We need to take better care of our resources.”<br>3. “Let's do something about it! We can be Water Savers!”<br>4. “That's a wonderful idea. Go for it - and let me know how I can help.”<br>5. “I'd love your help.”"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Noor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Ahmed ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Farida ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "Their teacher ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "Mr. Youssef ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Match, choose, true or false — ص91",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Match the words in column (A) with their meanings in column (B).</b><br>1. dripping<br>2. resources<br>3. leaky<br><br>a. things we use to live (e.g. water)<br>b. having holes or cracks<br>c. flowing in small drops"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. dripping",
+                  "a": "c. flowing in small drops ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. resources",
+                  "a": "a. things we use to live (e.g. water) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. leaky",
+                  "a": "b. having holes or cracks ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d:</b><br>1. Noor, Ahmed, and Farida were worried about the water because they ____ . a. wanted to play in the puddles b. wanted to save water c. disliked the school garden d. wanted to skip class<br>2. Farida used ____ to make posters. a. tablets b. colored markers c. notebooks d. cameras<br>3. “Every drop counts!” means “____”. a. Water is only for drinking b. Even small amounts of water matter c. Rain is coming soon d. Drops are fun to count<br>4. Mr. Youssef supported the students because ____ too. a. he wanted a break b. he cared about saving water c. the teacher asked him d. he liked their posters"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. wanted to save water (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "b. colored markers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "b. Even small amounts of water matter (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b. he cared about saving water (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write (T) True or (F) False:</b><br>1. Farida's posters had messages like “Every drop counts.”<br>2. The teacher did not support the students' plan.<br>3. The school skipped the students' posters and didn't use them.<br>4. Mr. Youssef helped the students fix a leaking sink.<br>5. Noor said, “Water is life” when a classmate bullied her.<br>6. Some classes had mini-challenges to save water."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "F (the teacher said “That's a wonderful idea”) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "F (the school hung the posters) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "F (derived: the students watched him fix the sink; he explained the drip) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.",
+                  "a": "T ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Order, summary and discussion — ص92-93",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and put the events in order:</b><br>1. The teacher was excited about the project.<br>2. The friends see water leaking in the bathroom.<br>3. The students make posters and take photos.<br>4. A classmate bullies the Water Savers group.<br>5. Noor, Ahmed and Farida talk to Mr. Youssef, the cleaner.<br>6. The school starts water-saving challenges."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Order of the events",
+                  "a": "1 The friends see water leaking in the bathroom. 2 The teacher was excited about the project. 3 The students make posters and take photos. 4 Noor, Ahmed and Farida talk to Mr. Youssef, the cleaner. 5 A classmate bullies the Water Savers group. 6 The school starts water-saving challenges. (derived from the story) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the summary of the story with these words:</b> teamwork - precious - spread - document - wasted<br>In a school near Luxor, three friends–Noor, Ahmed, and Farida–notice water being (1) ____ from leaky taps and broken pipes. Concerned about saving this (2) ____ resource, they start a project called “Water Savers.” They make posters with helpful messages about the problem, and learn from the school cleaner how small leaks waste a lot of water. Despite some bullying, they go on. Their efforts (3) ____ , helping students and teachers to save water through daily actions and fun challenges. The story shows how (4) ____ and small actions can make a big difference."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "wasted (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "precious (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "spread (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4)",
+                  "a": "teamwork (derived); the word “document” is not used ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>In groups, answer the following questions:</b><br>1. Why is saving water important?<br>2. How can small actions make a big difference?<br>3. Can one person really make a difference? Why / why not?<br>4. What are three things you can do at home to save water?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write (3-4 sentences) to answer this question:</b> “What would you do to save water at your school?”"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Poster Design:</b> Make your own “Save Water” poster with a slogan and illustration. Present it to the class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Review 2 — ص94-97",
+          "steps": [
+            {
+              "title": "1) Words, modals and past simple — ص94-95",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Match the word to its picture</b><br>souvenir • pyramid • cable car • statue • travel plan • museum<br>(Pictures: souvenirs, a woman with a map, a pyramid, a bust, a cable car, the Grand Egyptian Museum.)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "souvenir",
+                  "a": "the picture of souvenirs (derived from the pictures) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "travel plan",
+                  "a": "the woman holding a map (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "pyramid",
+                  "a": "the pyramid (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "statue",
+                  "a": "the bust (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "cable car",
+                  "a": "the cable car (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "museum",
+                  "a": "the Grand Egyptian Museum building (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct word</b><br>1. We should / mustn't throw rubbish on the beach.<br>2. You must / shouldn't drink plenty of water when you hike.<br>3. We must / should protect historical places.<br>4. You mustn't / should touch statues in the museum."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "mustn't (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "must (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "should or must (both are possible; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "mustn't (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write the correct past simple form</b><br>1. We ____ (visit) Al Galala City last year.<br>2. She ____ (see) the beautiful gardens.<br>3. My friend ____ (not go) to the museum.<br>4. I ____ (enjoy) the trip a lot."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "visited ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "saw ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "didn't go ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "enjoyed ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete with the following words:</b> Ancient - wrapped - decorate - mountains<br>1. The ____ Egyptians built pyramids thousands of years ago.<br>2. My little sister ____ her gift in shiny paper.<br>3. Let's ____ the classroom with balloons for the party!<br>4. We went hiking in the ____ during our trip."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Ancient ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "wrapped ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "decorate ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "mountains ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Read and write — ص96-97",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and answer</b><br>Noor, Ahmed, and Farida went to their teacher's office and explained their plan. “We want to do a project to help our school use water wisely,” Noor explained. Their teacher smiled brightly. “That's a wonderful idea. Go for it–and let me know how I can help.”<br><br>1. What was the children idea about?<br>2. How can the teacher help?<br>3. Did the children achieve their project?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What was the children idea about?",
+                  "a": "A project to help the school use water wisely. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How can the teacher help?",
+                  "a": "The children can let the teacher know how she can help (derived). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Did the children achieve their project?",
+                  "a": "Yes, they did. The whole school became Water Savers and the head teacher gave them certificates (from the story). ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write sentences</b><br>Write two sentences using past simple about something nice you did last weekend.<br>1. ......<br>2. ......"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Express your opinion</b><br>Write about a place in Egypt you visited or want to visit. Use adjectives and past simple.<br>“I want to visit ...... because .......”"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Project activity</b><br>Design a mini travel brochure about an Egyptian city. Draw a picture and write at least three sentences."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the story again and write what reflects these story elements in your notebook.</b><br>beginning • middle • end • moral • characters • setting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Glossary — ص107",
+          "steps": [
+            {
+              "title": "Display Board",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Display Board</b><br><b>title:</b> The name of a book, story, or display.<br><b>label:</b> Words used to name or describe items in a picture or diagram.<br><b>paragraph:</b> A group of sentences that share a topic.<br><b>character:</b> A person or animal in a story.<br><b>setting:</b> The time and place where a story happens.<br><b>main idea:</b> What a paragraph or story is mostly about.<br><b>details:</b> Information that supports the main idea.<br><b>neat:</b> Clean and orderly.<br><b>organized:</b> Arranged in a clear and tidy way."
+                },
+                {
+                  "t": "reveal",
+                  "q": "title",
+                  "a": "The name of a book, story, or display. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "label",
+                  "a": "Words used to name or describe items in a picture or diagram. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "paragraph",
+                  "a": "A group of sentences that share a topic. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "character",
+                  "a": "A person or animal in a story. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "setting",
+                  "a": "The time and place where a story happens. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Environmental Responsibility",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Environmental Responsibility</b><br><b>climate:</b> The usual weather in a place.<br><b>pollution:</b> Dirty or harmful things in the air, water, or land.<br><b>waste:</b> Things that are not needed and are thrown away.<br><b>recycle:</b> To use things again instead of throwing them away.<br><b>reuse:</b> To use something more than once.<br><b>reduce:</b> To use less of something.<br><b>protect:</b> To keep something safe from harm.<br><b>conserve:</b> To save or use something carefully.<br><b>natural resources:</b> Things found in nature like water, trees, and sunlight.<br><b>global warming:</b> The Earth getting hotter because of pollution."
+                },
+                {
+                  "t": "reveal",
+                  "q": "climate",
+                  "a": "The usual weather in a place. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "pollution",
+                  "a": "Dirty or harmful things in the air, water, or land. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "waste",
+                  "a": "Things that are not needed and are thrown away. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "recycle",
+                  "a": "To use things again instead of throwing them away. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "reuse",
+                  "a": "To use something more than once. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "reduce",
+                  "a": "To use less of something. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص100",
+          "steps": [
+            {
+              "title": "Unit 6: The Water Savers",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>I can</b> (I need help / I'm not sure / I got it)<br>• Talk about the main characters and events in The Water Savers.<br>• Retell parts of the story using my own words.<br>• Find the main ideas and details in the story.<br>• Understand and explain the order of events and character actions.<br>• Recognize and use new words and expressions from the story.<br>• Identify the plot and moral of the story.<br>• Describe the setting, characters, theme, and events clearly.<br>• Answer questions and put story events in the correct order.<br>• Write my own opinion or reflection about the story."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
