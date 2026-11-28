@@ -23,7 +23,8 @@ window.revisionData = {
     "2": "Unit 2: My Family and I",
     "3": "Unit 3: New Adventures",
     "4": "Unit 4: Let’s Tell Stories!",
-    "5": "Unit 5: Together Is Better"
+    "5": "Unit 5: Together Is Better",
+    "6": "Unit 6: Dare to Dream"
   },
   "chapters": [
     null,
@@ -4807,6 +4808,1027 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.89."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which word is in the Lesson 1 vocabulary?",
+          "options": [
+            "celebrate",
+            "swim",
+            "travel",
+            "donate"
+          ],
+          "a_ar": "celebrate",
+          "exp": "p.100."
+        },
+        {
+          "q_ar": "Number 1 in the vocabulary is:",
+          "options": [
+            "plan",
+            "goal",
+            "try",
+            "step"
+          ],
+          "a_ar": "goal",
+          "exp": "p.100."
+        },
+        {
+          "q_ar": "Number 8 in the vocabulary is:",
+          "options": [
+            "practice",
+            "plan",
+            "reach",
+            "success"
+          ],
+          "a_ar": "reach",
+          "exp": "p.100."
+        },
+        {
+          "q_ar": "Karim has a ____ to be a doctor.",
+          "options": [
+            "step",
+            "plan",
+            "success",
+            "goal"
+          ],
+          "a_ar": "goal",
+          "exp": "p.101 (derived)."
+        },
+        {
+          "q_ar": "Mariam ____ passing the exam.",
+          "options": [
+            "celebrates",
+            "tries",
+            "reaches",
+            "practices"
+          ],
+          "a_ar": "celebrates",
+          "exp": "p.101 (derived)."
+        },
+        {
+          "q_ar": "Samer is trying to get better at:",
+          "options": [
+            "drawing",
+            "football",
+            "swimming",
+            "reading"
+          ],
+          "a_ar": "football",
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "What is Samer doing every day?",
+          "options": [
+            "shopping",
+            "cooking",
+            "training",
+            "sleeping"
+          ],
+          "a_ar": "training",
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "Samer is kicking the ball and splashing in the ____.",
+          "options": [
+            "water",
+            "sand",
+            "grass",
+            "mud"
+          ],
+          "a_ar": "mud",
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "Who is Samer playing a match with?",
+          "options": [
+            "his friends",
+            "his teacher",
+            "his brother",
+            "his dad"
+          ],
+          "a_ar": "his friends",
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "How is Samer feeling at the end?",
+          "options": [
+            "very shy",
+            "very proud",
+            "very tired",
+            "very scared"
+          ],
+          "a_ar": "very proud",
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "We use the present continuous tense to talk about actions happening:",
+          "options": [
+            "last year",
+            "never",
+            "now or around now",
+            "in the past"
+          ],
+          "a_ar": "now or around now",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Which sentence is in the present continuous?",
+          "options": [
+            "Samer scored a goal.",
+            "Samer scores a goal.",
+            "Samer will score.",
+            "Samer is scoring a goal."
+          ],
+          "a_ar": "Samer is scoring a goal.",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Which is correct?",
+          "options": [
+            "The boys are celebrating.",
+            "The boys is celebrating.",
+            "The boys celebrating is.",
+            "The boys celebrate are."
+          ],
+          "a_ar": "The boys are celebrating.",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Present continuous uses the verb to be + verb with:",
+          "options": [
+            "-er",
+            "-ing",
+            "-ed",
+            "-s"
+          ],
+          "a_ar": "-ing",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Which is the present continuous form with “I”?",
+          "options": [
+            "are practicing",
+            "practiced",
+            "am practicing",
+            "is practicing"
+          ],
+          "a_ar": "am practicing",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "What season is it in “A Day To Remember”?",
+          "options": [
+            "summer",
+            "winter",
+            "autumn",
+            "spring"
+          ],
+          "a_ar": "spring",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "What is Laila spraying?",
+          "options": [
+            "water",
+            "paint",
+            "sand",
+            "milk"
+          ],
+          "a_ar": "water",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "Laila plays with her toy ____.",
+          "options": [
+            "kite",
+            "car",
+            "ball",
+            "doll"
+          ],
+          "a_ar": "car",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "What does the car bump into?",
+          "options": [
+            "a tree",
+            "a chair",
+            "a rock",
+            "a wall"
+          ],
+          "a_ar": "a rock",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "What does Laila watch at the end?",
+          "options": [
+            "a football match",
+            "a story",
+            "a movie",
+            "a funny cartoon"
+          ],
+          "a_ar": "a funny cartoon",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "Which sentence needs a question mark?",
+          "options": [
+            "Where is Laila playing",
+            "She runs in the garden",
+            "The car spins fast",
+            "Laila smiles"
+          ],
+          "a_ar": "Where is Laila playing",
+          "exp": "p.104 (derived)."
+        },
+        {
+          "q_ar": "Which cluster starts “street”?",
+          "options": [
+            "scr",
+            "str",
+            "spr",
+            "spl"
+          ],
+          "a_ar": "str",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Which word starts with spl-?",
+          "options": [
+            "street",
+            "screen",
+            "splash",
+            "spring"
+          ],
+          "a_ar": "splash",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Which word starts with scr-?",
+          "options": [
+            "spray",
+            "split",
+            "string",
+            "screen"
+          ],
+          "a_ar": "screen",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Which word starts with spr-?",
+          "options": [
+            "spring",
+            "street",
+            "splash",
+            "scratch"
+          ],
+          "a_ar": "spring",
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "What is Mona learning to do?",
+          "options": [
+            "draw",
+            "ride her red bike",
+            "swim",
+            "skate"
+          ],
+          "a_ar": "ride her red bike",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "Where is Mona practicing?",
+          "options": [
+            "in the street",
+            "at the club",
+            "in the garden",
+            "at the beach"
+          ],
+          "a_ar": "in the garden",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "What is Mona doing first?",
+          "options": [
+            "riding around the path",
+            "pushing the pedals",
+            "feeling proud",
+            "holding the bike and walking with it"
+          ],
+          "a_ar": "holding the bike and walking with it",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "What does Mona show?",
+          "options": [
+            "practice brings success",
+            "bikes are fast",
+            "gardens are big",
+            "school is fun"
+          ],
+          "a_ar": "practice brings success",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "What did Tamer study for?",
+          "options": [
+            "a speech",
+            "a math exam",
+            "a race",
+            "a football match"
+          ],
+          "a_ar": "a math exam",
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "How did Tamer feel on the exam day?",
+          "options": [
+            "sleepy",
+            "angry",
+            "nervous",
+            "excited"
+          ],
+          "a_ar": "nervous",
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "What did the teacher tell Tamer?",
+          "options": [
+            "he must try again",
+            "he was late",
+            "he can go home",
+            "he got full marks"
+          ],
+          "a_ar": "he got full marks",
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "Who did Tamer celebrate with?",
+          "options": [
+            "his family",
+            "his friends",
+            "his teacher",
+            "his dog"
+          ],
+          "a_ar": "his family",
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "What did the family say?",
+          "options": [
+            "“Be quiet!”",
+            "“Well done!”",
+            "“Goodbye!”",
+            "“Try again!”"
+          ],
+          "a_ar": "“Well done!”",
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "What is Yara?",
+          "options": [
+            "a teacher",
+            "a doctor",
+            "a fast runner",
+            "a swimmer"
+          ],
+          "a_ar": "a fast runner",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Where does Yara practice every day?",
+          "options": [
+            "at the beach",
+            "in the garden",
+            "at home",
+            "at the school field"
+          ],
+          "a_ar": "at the school field",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "What did Yara’s friend need help with?",
+          "options": [
+            "getting ready for a race",
+            "a math exam",
+            "a story",
+            "a speech"
+          ],
+          "a_ar": "getting ready for a race",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "How did they celebrate their success?",
+          "options": [
+            "with a song",
+            "with big cheers",
+            "with a cake",
+            "with a trip"
+          ],
+          "a_ar": "with big cheers",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Review: “A group working together” is a:",
+          "options": [
+            "plan",
+            "solution",
+            "team",
+            "goal"
+          ],
+          "a_ar": "team",
+          "exp": "p.114 (derived)."
+        },
+        {
+          "q_ar": "Review: “Feeling afraid or worried” is:",
+          "options": [
+            "proud",
+            "excited",
+            "happy",
+            "nervous"
+          ],
+          "a_ar": "nervous",
+          "exp": "p.114 (derived)."
+        },
+        {
+          "q_ar": "Review: “An answer to a problem” is a:",
+          "options": [
+            "solution",
+            "goal",
+            "plan",
+            "team"
+          ],
+          "a_ar": "solution",
+          "exp": "p.114 (derived)."
+        },
+        {
+          "q_ar": "Review: Omar and Ziad ____ a bridge across the stream.",
+          "options": [
+            "build",
+            "are building",
+            "built",
+            "builds"
+          ],
+          "a_ar": "are building",
+          "exp": "p.116."
+        },
+        {
+          "q_ar": "Review: Mai ____ the dog gently.",
+          "options": [
+            "touched",
+            "touch",
+            "is touching",
+            "touches"
+          ],
+          "a_ar": "is touching",
+          "exp": "p.116."
+        },
+        {
+          "q_ar": "Review: Samer ____ football now.",
+          "options": [
+            "plays",
+            "play",
+            "played",
+            "is playing"
+          ],
+          "a_ar": "is playing",
+          "exp": "p.116."
+        },
+        {
+          "q_ar": "Review: Look! The boys ____ in the garden.",
+          "options": [
+            "are running",
+            "run",
+            "ran",
+            "runs"
+          ],
+          "a_ar": "are running",
+          "exp": "p.117 (derived)."
+        },
+        {
+          "q_ar": "Review: Yesterday, Salma ____ with her doll.",
+          "options": [
+            "is playing",
+            "played",
+            "plays",
+            "playing"
+          ],
+          "a_ar": "played",
+          "exp": "p.117 (derived)."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Samer is training every day.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "Samer is playing a match with his friends.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "Samer is feeling very sad.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He is feeling very proud (p.102)."
+        },
+        {
+          "q_ar": "We use the present continuous tense to talk about actions happening now or around now.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "“The boys are celebrating” is in the present continuous.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "It is winter in “A Day To Remember”.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is spring (p.104)."
+        },
+        {
+          "q_ar": "Laila is spraying water and laughing.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "The toy car splits when it bumps into the rock.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It doesn’t split, it bounces back (p.104)."
+        },
+        {
+          "q_ar": "“spr-, spl-, str-, scr-” are three-consonant clusters.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "“Splash” begins with spl.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Mona is learning how to ride a red bike.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "Mona is practicing at the beach.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She is practicing in the garden after school (p.106)."
+        },
+        {
+          "q_ar": "Mona is showing that practice brings success.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "Tamer felt nervous on the exam day.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "Tamer got low marks.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He got full marks (p.108)."
+        },
+        {
+          "q_ar": "Tamer celebrated with his family at home.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.108."
+        },
+        {
+          "q_ar": "Yara is a fast runner.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Yara’s friend needed help getting ready for a race.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Yara and her friend ran together every day.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Yara and her friend celebrated their success with big cheers.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.110."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: Samer is trying to get better at ____.",
+          "a_ar": "football",
+          "exp": "p.102."
+        },
+        {
+          "q_ar": "Complete: Samer is scoring a ____.",
+          "a_ar": "goal",
+          "exp": "p.102/103."
+        },
+        {
+          "q_ar": "Complete: We use the present continuous tense to talk about actions happening ____ or around now.",
+          "a_ar": "now",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Write the -ing form: Samer is ____ a goal. (score)",
+          "a_ar": "scoring",
+          "exp": "p.103 (derived)."
+        },
+        {
+          "q_ar": "Complete: Laila is ____ water. (spraying)",
+          "a_ar": "spraying",
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "Rewrite: the car spins fast",
+          "a_ar": "The car spins fast.",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Write the cluster: __ing (spring)",
+          "a_ar": "spr",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Write the cluster: __ash (splash)",
+          "a_ar": "spl",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Write the cluster: __eet (street)",
+          "a_ar": "str",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Write the cluster: __een (screen)",
+          "a_ar": "scr",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Rearrange: gsnirp",
+          "a_ar": "spring",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "Rearrange: hsalps",
+          "a_ar": "splash",
+          "exp": "p.105 (derived)."
+        },
+        {
+          "q_ar": "What is Mona learning to ride?",
+          "a_ar": "her red bike",
+          "exp": "p.106."
+        },
+        {
+          "q_ar": "What did Tamer study for?",
+          "a_ar": "his math exam",
+          "exp": "p.108 (derived)."
+        },
+        {
+          "q_ar": "Who did Tamer celebrate with?",
+          "a_ar": "his family",
+          "exp": "p.108 (derived)."
+        },
+        {
+          "q_ar": "Who is a fast runner?",
+          "a_ar": "Yara",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Where does Yara practice every day?",
+          "a_ar": "at the school field",
+          "exp": "p.110."
+        },
+        {
+          "q_ar": "Rewrite: yara is a fast runner",
+          "a_ar": "Yara is a fast runner.",
+          "exp": "p.111 (derived)."
+        },
+        {
+          "q_ar": "Review: Fill in: c__e (cake)",
+          "a_ar": "ak",
+          "exp": "p.115 (derived)."
+        },
+        {
+          "q_ar": "Review: Rearrange: tiyc",
+          "a_ar": "city",
+          "exp": "p.115 (derived)."
+        },
+        {
+          "q_ar": "Review: Choose the feeling word: Tamer felt ____ after he passed the exam. (happy - scared - shy - tired - excited)",
+          "a_ar": "happy",
+          "exp": "p.116 (derived)."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the vocabulary word with its number:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "goal"
+            },
+            {
+              "id": "ب",
+              "text": "try"
+            },
+            {
+              "id": "ج",
+              "text": "step"
+            },
+            {
+              "id": "د",
+              "text": "plan"
+            },
+            {
+              "id": "ه",
+              "text": "celebrate"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "3"
+            },
+            {
+              "id": "٢",
+              "text": "6"
+            },
+            {
+              "id": "٣",
+              "text": "2"
+            },
+            {
+              "id": "٤",
+              "text": "4"
+            },
+            {
+              "id": "٥",
+              "text": "1"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.100-101 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the cluster with its word:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "spr"
+            },
+            {
+              "id": "ب",
+              "text": "spl"
+            },
+            {
+              "id": "ج",
+              "text": "str"
+            },
+            {
+              "id": "د",
+              "text": "scr"
+            },
+            {
+              "id": "ه",
+              "text": "spr + ay"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "street"
+            },
+            {
+              "id": "٢",
+              "text": "spray"
+            },
+            {
+              "id": "٣",
+              "text": "splash"
+            },
+            {
+              "id": "٤",
+              "text": "screen"
+            },
+            {
+              "id": "٥",
+              "text": "spring"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.105 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the character with the story:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Samer"
+            },
+            {
+              "id": "ب",
+              "text": "Laila"
+            },
+            {
+              "id": "ج",
+              "text": "Mona"
+            },
+            {
+              "id": "د",
+              "text": "Tamer"
+            },
+            {
+              "id": "ه",
+              "text": "Yara"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "riding a red bike"
+            },
+            {
+              "id": "٢",
+              "text": "a race"
+            },
+            {
+              "id": "٣",
+              "text": "a toy car in the garden"
+            },
+            {
+              "id": "٤",
+              "text": "a math exam"
+            },
+            {
+              "id": "٥",
+              "text": "football and a goal"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.102-110."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Review: Match the meaning with the word:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "To feel happy about what you did"
+            },
+            {
+              "id": "ب",
+              "text": "A group working together"
+            },
+            {
+              "id": "ج",
+              "text": "Something you want to achieve"
+            },
+            {
+              "id": "د",
+              "text": "Feeling afraid or worried"
+            },
+            {
+              "id": "ه",
+              "text": "An answer to a problem"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "goal"
+            },
+            {
+              "id": "٢",
+              "text": "solution"
+            },
+            {
+              "id": "٣",
+              "text": "team"
+            },
+            {
+              "id": "٤",
+              "text": "nervous"
+            },
+            {
+              "id": "٥",
+              "text": "proud"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.114 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Review: Match the sentence with the correct verb:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Omar and Ziad ____ a bridge."
+            },
+            {
+              "id": "ب",
+              "text": "Mai ____ the dog gently."
+            },
+            {
+              "id": "ج",
+              "text": "Amir ____ his speech."
+            },
+            {
+              "id": "د",
+              "text": "Samer ____ football now."
+            },
+            {
+              "id": "ه",
+              "text": "The boys ____ in the garden."
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "is practicing"
+            },
+            {
+              "id": "٢",
+              "text": "are running"
+            },
+            {
+              "id": "٣",
+              "text": "is touching"
+            },
+            {
+              "id": "٤",
+              "text": "is playing"
+            },
+            {
+              "id": "٥",
+              "text": "are building"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.116-117."
         }
       ]
     }
