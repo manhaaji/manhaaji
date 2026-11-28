@@ -1997,6 +1997,582 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "Unit 4: Everyday Life",
+      "description": "الوحدة الرابعة: الحياة اليومية. أفراد العائلة (father, mother, sister, brother, grandmother, grandfather)، وضمائر الملكية my / your و 's، والمضارع البسيط مع الروتين اليومي (wake up, eat, play, sleep, brush, read, wash, walk) وتعابير الوقت (in the morning, at night, after school)، وصوتا o و u الطويلان (nose, rose, cube, glue) وصوت th (thin, thick, thumb, thunder, math, teeth).",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u4.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الرابعة: Everyday Life",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 4: Everyday Life</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple present tense sentences to describe family members and routines<br>• Use possessive adjectives correctly in speech<br>• Recognize and repeat phonics sounds for words with the \"th\" letter sound<br>• Recognize and repeat phonics sounds in long \"o\" and \"u\" words<br><br><b>Listening</b><br>• Understand when someone introduces family members<br>• Follow simple descriptions about daily activities<br><br><b>Reading</b><br>• Recognize family vocabulary words<br>• Read simple sentences describing family routines<br><br><b>Writing</b><br>• Label family members in diagrams<br>• Write family words and simple routine sentences accurately<br>• Write short descriptive sentences about family members"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "father",
+                    "mother",
+                    "sister",
+                    "brother",
+                    "grandmother",
+                    "grandfather",
+                    "wake up",
+                    "eat"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "من يعيش معك في بيتك؟ قدّم أفراد عائلتك بالإنجليزية: «This is my …»."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "👨‍👩‍👧 Lesson 1: My Family",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u4/01-vocabulary-family.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Family</b><br>• This is my <b>father / dad</b>. = أبي<br>• This is my <b>mother / mom</b>. = أمي<br>• This is my <b>sister</b>. = أختي<br>• This is my <b>brother</b>. = أخي<br>• This is my <b>grandmother</b>. = جدتي<br>• This is my <b>grandfather</b>. = جدي<br><br><b>Look, listen, and repeat</b><br>Who is she? — This is my mother."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "father",
+                    "mother",
+                    "sister",
+                    "brother",
+                    "grandmother",
+                    "grandfather"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) Listening and Speaking — ص51",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u4/02-dialog-family-tree.mp3",
+                  "label": "🎧 Family Tree Game"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Family Tree Game:</b> Who is he/she?<br>This is my father. He is tall.<br><br><b>Practice:</b> Take turns describing your own family members using \"This is my…\" and simple descriptions.<br><b>Switch roles and repeat.</b>"
+                }
+              ]
+            },
+            {
+              "title": "3) Language in Use — my / your / 's",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>This is <b>my</b> sister.</b> We use \"my\" when something belongs to the person who is speaking.<br>Example: This is my brother.<br><br><b>This is <b>your</b> bag.</b> We use \"your\" to show that something belongs to the person you are talking to. (one or more than one)<br>Example: This is your toy. These are your toys.<br><br>When something belongs to someone, we add (<b>'s</b>) to their name to show that it is theirs.<br>Example: Ahmed has a car. It's Ahmed's car.<br><br>Q: Who's this?<br>A: This is my father. / This is your mother."
+                },
+                {
+                  "t": "reveal",
+                  "q": "When do we use \"my\"?",
+                  "a": "When something belongs to the person who is speaking. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "When do we use \"your\"?",
+                  "a": "To show that something belongs to the person you are talking to. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ahmed has a car. Say it with 's.",
+                  "a": "It's Ahmed's car. ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص52",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen, repeat then write — صورة الأم مع طفلها (المثال)",
+                  "a": "This is my mom. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ask and Answer:</b> Who is this? (ثلاث صور: أم تحمل طفلًا، ولد كبير مع طفل صغير، جدّ ينحني أمام ولد). أجب بـ <b>This is my … / This is your …</b>"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Label pictures of family members with the correct words</b> — سمِّ أفراد العائلة في الصورة (mother, father, sister, brother)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🙋 Lesson 2: All About Me",
+          "steps": [
+            {
+              "title": "1) تدريبات الكتاب ص53",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Read and match: This is my grandmother. (صورة الجدة)",
+                  "a": "c ✓ This is my grandmother."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete (word box: sister, bed, grandfather) — This is my ____. (صورة الجد)",
+                  "a": "grandfather ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — This is your ____. (صورة البنت)",
+                  "a": "sister ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer from a, b, or c — (الولد الذي عليه السهم) a) This is your grandmother. b) This is your brother. c) This is your table.",
+                  "a": "b) This is your brother. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer from a, b, or c — (الجدة التي عليها السهم) a) This is your sister. b) This is your bed. c) This is your grandmother.",
+                  "a": "c) This is your grandmother. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: is / my / father. / This",
+                  "a": "This is my father. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: father. / This / your / is",
+                  "a": "This is your father. ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص54",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Reorder to make a word (الأم): h / m / r / e / o / t",
+                  "a": "mother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder to make a word (البنتان): s / r / e / t / s / i",
+                  "a": "sister ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write two sentences about your family.</b> Example: This is my grandmother. She is kind."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> mother – father – sister – brother – grandmother – grandfather."
+                }
+              ]
+            },
+            {
+              "title": "3) Phonics Focus: Long \"o\" and \"u\" sounds — ص55",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u4/03-phonics-long-o-u.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Long \"o\" and \"u\" sounds</b><br>• <b>nose</b> = أنف<br>• <b>glue</b> = صمغ<br>• <b>rose</b> = وردة<br>• <b>cube</b> = مكعب"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "nose",
+                    "glue",
+                    "rose",
+                    "cube"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle the correct word 1: red / rose",
+                  "a": "rose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle the correct word 2: nose / net",
+                  "a": "nose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle the correct word 3: cub / cube",
+                  "a": "cube ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle the correct word 4: glue / game",
+                  "a": "glue ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter: r_se",
+                  "a": "rose ✓ (o)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter: n_se",
+                  "a": "nose ✓ (o)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter: c_be",
+                  "a": "cube ✓ (u)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter: gl_e",
+                  "a": "glue ✓ (u)"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص56",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: sero (صورة وردة)",
+                  "a": "rose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: sone (صورة أنف)",
+                  "a": "nose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: becu (صورة مكعب)",
+                  "a": "cube ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: gelu (صورة صمغ)",
+                  "a": "glue ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the following words:</b> rose – nose – cube – glue."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw and label a family tree</b> (grandfather - grandmother - father - mother - brother - sister)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏠 Lesson 3: My Life at Home",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary — ص57",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u4/04-vocabulary-routines.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Life at Home</b><br>• <b>wake up</b> = أستيقظ<br>• <b>eat</b> = آكل<br>• <b>play</b> = ألعب<br>• <b>sleep</b> = أنام<br>• <b>brush</b> = أفرّش<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>walk</b> = أمشي<br><br>What do you do in the morning?<br>I <b>brush</b> my teeth.<br>I <b>play</b>."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "wake up",
+                    "eat",
+                    "play",
+                    "sleep",
+                    "brush",
+                    "read",
+                    "wash",
+                    "walk"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) Language in Use — The Present Simple ص58",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>The Present Simple</b><br>I <b>wake</b> up at 7:00 am.<br>He eat<b>s</b> breakfast.<br><br><b>Time Expressions:</b><br>In the morning / At night / After school"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write each sentence under the correct picture — (ولد يستيقظ والساعة بجانبه)",
+                  "a": "I wake up at seven. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write each sentence under the correct picture — (ولد يأكل الإفطار)",
+                  "a": "He eats breakfast. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write each sentence under the correct picture — (ولد يلعب بالسيارة)",
+                  "a": "I play after school. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write each sentence under the correct picture — (بنت تفرّش أسنانها)",
+                  "a": "I brush my teeth at night. ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص59",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — (ولد يفرّش أسنانه) a) I brush my hair. b) I brush my teeth. c) I wash the car.",
+                  "a": "b) I brush my teeth. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — (بنت تأكل ساندويتش) a) She sleeps early. b) She eats lunch. c) She plays after school.",
+                  "a": "b) She eats lunch. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — (ولد يلعب كرة القدم) a) He plays after school. b) He sleeps after school. c) He brushes after school.",
+                  "a": "a) He plays after school. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete (read, eat, brush): My name is Sara. I wake up at seven. Then, I ____ breakfast in the morning.",
+                  "a": "eat ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "I ____ my teeth and ____ a book.",
+                  "a": "brush … read ✓ (I brush my teeth and read a book.)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — (ولد يفرّش أسنانه) a) I walk to school. b) I brush my teeth. c) I play in the morning.",
+                  "a": "b) I brush my teeth. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — (بنت تأكل الإفطار) a) She eats breakfast. b) She sleeps again. c) She plays at night.",
+                  "a": "a) She eats breakfast. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — (ولد يغسل وجهه) a) He reads a story. b) He washes his face. c) He eats a sandwich.",
+                  "a": "b) He washes his face. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✏️ Lesson 4: Me and My Family",
+          "steps": [
+            {
+              "title": "1) Listening and Speaking — ص60",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u4/05-dialog-sentence-chain.mp3",
+                  "label": "🎧 Complete the Sentence Game"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the Sentence Game</b><br>Your teacher begins: \"I wake up.\"<br>Add a sentence: \"I wake up, and I eat breakfast.\"<br><b>Keep the chain going!</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: up / wake / I / seven. / at",
+                  "a": "I wake up at seven. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: school. / after / play / They",
+                  "a": "They play after school. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters (ينتهي بـ r وفيه b): _s_u_h_b_r",
+                  "a": "brush ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters (يبدأ بـ s): _l_e_e_p_s",
+                  "a": "sleep ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters (يبدأ بـ w): _k_l_a_w",
+                  "a": "walk ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw and write:</b> Draw 1 daily activity. Write one sentence under your drawing. Example: \"I play after school.\""
+                }
+              ]
+            },
+            {
+              "title": "2) Phonics Focus: Digraph \"th\" sound — ص61-62",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u4/06-phonics-th.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Digraph \"th\" sound</b><br>• <b>thin</b> = نحيف<br>• <b>thick</b> = سميك<br>• <b>thumb</b> = إبهام<br>• <b>thunder</b> = رعد<br>• <b>math</b> = رياضيات<br>• <b>teeth</b> = أسنان"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "thin",
+                    "thick",
+                    "thumb",
+                    "thunder",
+                    "math",
+                    "teeth"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle: Tin / Thin",
+                  "a": "Thin ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle: Math / Mat",
+                  "a": "Math ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle: Thumb / lamp",
+                  "a": "Thumb ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle: Thunder / under",
+                  "a": "Thunder ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle: feet / Teeth",
+                  "a": "Teeth ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and circle: tick / Thick",
+                  "a": "Thick ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: h m t a",
+                  "a": "math ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: t h e e t",
+                  "a": "teeth ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters: b h u m t",
+                  "a": "thumb ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letters: m a _ h",
+                  "a": "math ✓ (t)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letters: _ e e _ h",
+                  "a": "teeth ✓ (t, t)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing letters: _ h _ m b",
+                  "a": "thumb ✓ (t, u)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> teeth – math – thumb."
+                }
+              ]
+            },
+            {
+              "title": "3) Self-Assessment — قيّم نفسك ص63",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can say what I do in the morning.<br>• I can say what I do at night.<br>• I can ask and answer questions using full sentences.<br>• I can say family words in English."
+                }
+              ]
+            },
+            {
+              "title": "4) مراجعة شفهية للوحدة",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "كيف تقدّم أمك بالإنجليزية؟",
+                  "a": "This is my mother. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تسأل عن شخص في الصورة؟",
+                  "a": "Who is this? / Who is she? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "متى نستخدم 's؟",
+                  "a": "عندما يملك شخص شيئًا: It's Ahmed's car. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ماذا تفعل في الصباح؟",
+                  "a": "I brush my teeth. / I play. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "اذكر كلمتين فيهما صوت th.",
+                  "a": "thin, thick, thumb, thunder, math, teeth ✓"
+                },
+                {
+                  "t": "think",
+                  "html": "اكتب جملتين عن عائلتك مثل: «This is my grandmother. She is kind.»"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

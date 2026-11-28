@@ -21,7 +21,8 @@ window.revisionData = {
   "chaptersTitles": {
     "1": "Unit 1: Let's Get Started!",
     "2": "Unit 2: Colors, Shapes, and Numbers",
-    "3": "Unit 3: Classroom Actions & Routines"
+    "3": "Unit 3: Classroom Actions & Routines",
+    "4": "Unit 4: Everyday Life"
   },
   "chapters": [
     null,
@@ -1672,6 +1673,556 @@ window.revisionData = {
             "هـ": "١"
           },
           "exp": "sit/sun = /s/، read/ruler = /r/، clap/classmate = /k/، clean/classroom = /k/، draw/door = /d/."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "This is my ____. (أبي)",
+          "options": [
+            "father",
+            "mother",
+            "sister"
+          ],
+          "a_ar": "father",
+          "exp": "father = أب."
+        },
+        {
+          "q_ar": "This is my ____. (أمي)",
+          "options": [
+            "mother",
+            "brother",
+            "grandfather"
+          ],
+          "a_ar": "mother",
+          "exp": "mother = أم."
+        },
+        {
+          "q_ar": "This is my ____. (أختي)",
+          "options": [
+            "sister",
+            "brother",
+            "father"
+          ],
+          "a_ar": "sister",
+          "exp": "sister = أخت."
+        },
+        {
+          "q_ar": "This is my ____. (أخي)",
+          "options": [
+            "brother",
+            "sister",
+            "mother"
+          ],
+          "a_ar": "brother",
+          "exp": "brother = أخ."
+        },
+        {
+          "q_ar": "This is my ____. (جدتي)",
+          "options": [
+            "grandmother",
+            "grandfather",
+            "mother"
+          ],
+          "a_ar": "grandmother",
+          "exp": "grandmother = جدة."
+        },
+        {
+          "q_ar": "This is my ____. (جدي)",
+          "options": [
+            "grandfather",
+            "grandmother",
+            "father"
+          ],
+          "a_ar": "grandfather",
+          "exp": "grandfather = جد."
+        },
+        {
+          "q_ar": "We use «____» when something belongs to the person who is speaking.",
+          "options": [
+            "my",
+            "your",
+            "the"
+          ],
+          "a_ar": "my",
+          "exp": "my للمتكلم."
+        },
+        {
+          "q_ar": "We use «____» for something that belongs to the person you are talking to.",
+          "options": [
+            "your",
+            "my",
+            "an"
+          ],
+          "a_ar": "your",
+          "exp": "your للمخاطب."
+        },
+        {
+          "q_ar": "Ahmed has a car. It's ____ car.",
+          "options": [
+            "Ahmed's",
+            "Ahmed",
+            "Ahmeds"
+          ],
+          "a_ar": "Ahmed's",
+          "exp": "نضيف 's للملكية."
+        },
+        {
+          "q_ar": "Choose the correct word for the boy: This is ____ brother.",
+          "options": [
+            "your",
+            "a",
+            "an"
+          ],
+          "a_ar": "your",
+          "exp": "This is your brother."
+        },
+        {
+          "q_ar": "Which word has the long «o» sound?",
+          "options": [
+            "nose",
+            "net",
+            "dog"
+          ],
+          "a_ar": "nose",
+          "exp": "nose فيها صوت o الطويل."
+        },
+        {
+          "q_ar": "Which word has the long «u» sound?",
+          "options": [
+            "cube",
+            "cub",
+            "cup"
+          ],
+          "a_ar": "cube",
+          "exp": "cube فيها صوت u الطويل."
+        },
+        {
+          "q_ar": "Which word means «صمغ»?",
+          "options": [
+            "glue",
+            "rose",
+            "nose"
+          ],
+          "a_ar": "glue",
+          "exp": "glue = صمغ."
+        },
+        {
+          "q_ar": "Which word has the «th» sound?",
+          "options": [
+            "thumb",
+            "tin",
+            "mat"
+          ],
+          "a_ar": "thumb",
+          "exp": "thumb تبدأ بـ th."
+        },
+        {
+          "q_ar": "Choose the right word: ____ (رعد)",
+          "options": [
+            "thunder",
+            "under",
+            "tunnel"
+          ],
+          "a_ar": "thunder",
+          "exp": "thunder = رعد."
+        },
+        {
+          "q_ar": "Which word means «أسنان»?",
+          "options": [
+            "teeth",
+            "feet",
+            "tick"
+          ],
+          "a_ar": "teeth",
+          "exp": "teeth = أسنان."
+        },
+        {
+          "q_ar": "I ____ up at seven.",
+          "options": [
+            "wake",
+            "eat",
+            "wash"
+          ],
+          "a_ar": "wake",
+          "exp": "I wake up at seven."
+        },
+        {
+          "q_ar": "He ____ breakfast.",
+          "options": [
+            "eats",
+            "eat",
+            "eating"
+          ],
+          "a_ar": "eats",
+          "exp": "مع He نضيف s: eats."
+        },
+        {
+          "q_ar": "I brush my teeth at ____.",
+          "options": [
+            "night",
+            "hair",
+            "car"
+          ],
+          "a_ar": "night",
+          "exp": "I brush my teeth at night."
+        },
+        {
+          "q_ar": "I play ____ school.",
+          "options": [
+            "after",
+            "brush",
+            "walk"
+          ],
+          "a_ar": "after",
+          "exp": "I play after school."
+        },
+        {
+          "q_ar": "What do you do in the morning?",
+          "options": [
+            "I brush my teeth.",
+            "I chair.",
+            "I table."
+          ],
+          "a_ar": "I brush my teeth.",
+          "exp": "إجابة بفعل."
+        },
+        {
+          "q_ar": "Choose the time expression:",
+          "options": [
+            "In the morning",
+            "My sister",
+            "Your bag"
+          ],
+          "a_ar": "In the morning",
+          "exp": "In the morning تعبير عن الوقت."
+        },
+        {
+          "q_ar": "(ولد يغسل وجهه)",
+          "options": [
+            "He washes his face.",
+            "He reads a story.",
+            "He eats a sandwich."
+          ],
+          "a_ar": "He washes his face.",
+          "exp": "wash = يغسل."
+        },
+        {
+          "q_ar": "(ولد يلعب كرة القدم)",
+          "options": [
+            "He plays after school.",
+            "He sleeps after school.",
+            "He brushes after school."
+          ],
+          "a_ar": "He plays after school.",
+          "exp": "play = يلعب."
+        },
+        {
+          "q_ar": "Which word means «أنام»?",
+          "options": [
+            "sleep",
+            "walk",
+            "read"
+          ],
+          "a_ar": "sleep",
+          "exp": "sleep = أنام."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "«mother» and «mom» mean the same.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "كلتاهما = أم."
+        },
+        {
+          "q_ar": "«grandfather» means «جدة».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "grandfather = جد."
+        },
+        {
+          "q_ar": "We use «my» for something that belongs to the speaker.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "my للمتكلم."
+        },
+        {
+          "q_ar": "«It's Ahmed's car.» shows that the car belongs to Ahmed.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "'s تدل على الملكية."
+        },
+        {
+          "q_ar": "«nose» has the long «o» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "nose فيها o الطويل."
+        },
+        {
+          "q_ar": "«cube» has the long «u» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "cube فيها u الطويل."
+        },
+        {
+          "q_ar": "«thumb» starts with the «th» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "thumb تبدأ بـ th."
+        },
+        {
+          "q_ar": "«math» ends with the «th» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "math تنتهي بـ th."
+        },
+        {
+          "q_ar": "We say «He eat breakfast.»",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "الصحيح: He eats breakfast."
+        },
+        {
+          "q_ar": "«In the morning» is a time expression.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "تعبير عن الوقت."
+        },
+        {
+          "q_ar": "«I wake up at seven.» is a correct sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة صحيحة."
+        },
+        {
+          "q_ar": "«walk» means «أنام».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "walk = أمشي، sleep = أنام."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: This is my ____. (الجد)",
+          "a_ar": "grandfather",
+          "exp": "This is my grandfather."
+        },
+        {
+          "q_ar": "أكمل: This is your ____. (الأخت)",
+          "a_ar": "sister",
+          "exp": "This is your sister."
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: h m t a",
+          "a_ar": "math",
+          "exp": "math"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: t h e e t",
+          "a_ar": "teeth",
+          "exp": "teeth"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: b h u m t",
+          "a_ar": "thumb",
+          "exp": "thumb"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: s e r o",
+          "a_ar": "rose",
+          "exp": "rose"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: b e c u",
+          "a_ar": "cube",
+          "exp": "cube"
+        },
+        {
+          "q_ar": "أكمل: r_se",
+          "a_ar": "o",
+          "exp": "rose"
+        },
+        {
+          "q_ar": "أكمل: He ____ breakfast. (eat)",
+          "a_ar": "eats",
+          "exp": "مع He نضيف s."
+        },
+        {
+          "q_ar": "رتّب: school. / after / play / They",
+          "a_ar": "They play after school.",
+          "exp": "They + play + after school."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "father"
+            },
+            {
+              "id": "ب",
+              "text": "mother"
+            },
+            {
+              "id": "ج",
+              "text": "sister"
+            },
+            {
+              "id": "د",
+              "text": "brother"
+            },
+            {
+              "id": "ه",
+              "text": "grandmother"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "أخي"
+            },
+            {
+              "id": "٢",
+              "text": "جدتي"
+            },
+            {
+              "id": "٣",
+              "text": "أبي"
+            },
+            {
+              "id": "٤",
+              "text": "أمي"
+            },
+            {
+              "id": "٥",
+              "text": "أختي"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "١",
+            "هـ": "٢"
+          },
+          "exp": "father=أب، mother=أم، sister=أخت، brother=أخ، grandmother=جدة."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الفعل بمعناه:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "wake up"
+            },
+            {
+              "id": "ب",
+              "text": "eat"
+            },
+            {
+              "id": "ج",
+              "text": "sleep"
+            },
+            {
+              "id": "د",
+              "text": "wash"
+            },
+            {
+              "id": "ه",
+              "text": "walk"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "أمشي"
+            },
+            {
+              "id": "٢",
+              "text": "أغسل"
+            },
+            {
+              "id": "٣",
+              "text": "أستيقظ"
+            },
+            {
+              "id": "٤",
+              "text": "أنام"
+            },
+            {
+              "id": "٥",
+              "text": "آكل"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "٤",
+            "د": "٢",
+            "هـ": "١"
+          },
+          "exp": "wake up=أستيقظ، eat=آكل، sleep=أنام، wash=أغسل، walk=أمشي."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "thin"
+            },
+            {
+              "id": "ب",
+              "text": "thumb"
+            },
+            {
+              "id": "ج",
+              "text": "thunder"
+            },
+            {
+              "id": "د",
+              "text": "teeth"
+            },
+            {
+              "id": "ه",
+              "text": "math"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "رعد"
+            },
+            {
+              "id": "٢",
+              "text": "رياضيات"
+            },
+            {
+              "id": "٣",
+              "text": "نحيف"
+            },
+            {
+              "id": "٤",
+              "text": "أسنان"
+            },
+            {
+              "id": "٥",
+              "text": "إبهام"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "١",
+            "د": "٤",
+            "هـ": "٢"
+          },
+          "exp": "thin=نحيف، thumb=إبهام، thunder=رعد، teeth=أسنان، math=رياضيات."
         }
       ]
     }
