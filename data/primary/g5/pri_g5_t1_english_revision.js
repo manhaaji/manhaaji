@@ -21,7 +21,8 @@ window.revisionData = {
   "chaptersTitles": {
     "1": "Unit 1: Food, Nature, and Culture",
     "2": "Unit 2: My Healthy Body",
-    "3": "Unit 3: When Nature Changes"
+    "3": "Unit 3: When Nature Changes",
+    "4": "Unit 4: My Community"
   },
   "chapters": [
     null,
@@ -2927,6 +2928,945 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.51 (last two derived)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Where do we play sports?",
+          "options": [
+            "at the club",
+            "at the bakery",
+            "at the restaurant",
+            "at the supermarket"
+          ],
+          "a_ar": "at the club",
+          "exp": "p.62 (derived)."
+        },
+        {
+          "q_ar": "At the ____ , you can go on rides.",
+          "options": [
+            "restaurant",
+            "theme park",
+            "bakery",
+            "supermarket"
+          ],
+          "a_ar": "theme park",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "If you want to buy groceries, go to the ____ .",
+          "options": [
+            "bakery",
+            "theme park",
+            "supermarket",
+            "club"
+          ],
+          "a_ar": "supermarket",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "You can buy bread and cakes at the ____ .",
+          "options": [
+            "club",
+            "restaurant",
+            "supermarket",
+            "bakery"
+          ],
+          "a_ar": "bakery",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "People relax and drink coffee at the ____ .",
+          "options": [
+            "coffee shop",
+            "theme park",
+            "club",
+            "supermarket"
+          ],
+          "a_ar": "coffee shop",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "I go to the ____ to eat dinner.",
+          "options": [
+            "theme park",
+            "restaurant",
+            "bakery",
+            "club"
+          ],
+          "a_ar": "restaurant",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Tamer and Adel talk about places in their ____ .",
+          "options": [
+            "village",
+            "country",
+            "neighborhood",
+            "school"
+          ],
+          "a_ar": "neighborhood",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Adel likes going to the club to play sports, video games, and ____ .",
+          "options": [
+            "swim",
+            "cook",
+            "sleep",
+            "hang out with friends"
+          ],
+          "a_ar": "hang out with friends",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Tamer usually goes to the ____ with his family.",
+          "options": [
+            "supermarket",
+            "club",
+            "bakery",
+            "theme park"
+          ],
+          "a_ar": "supermarket",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Tamer’s family often goes to ____ for dinner.",
+          "options": [
+            "villages",
+            "restaurants",
+            "clubs",
+            "bakeries"
+          ],
+          "a_ar": "restaurants",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Adel likes the coffee shop for coffee and ____ .",
+          "options": [
+            "pizza",
+            "juice",
+            "cake",
+            "bread"
+          ],
+          "a_ar": "cake",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "The bakery is near the ____ .",
+          "options": [
+            "school",
+            "club",
+            "airport",
+            "park"
+          ],
+          "a_ar": "park",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Tamer and Adel plan to go to the bakery ____ .",
+          "options": [
+            "this afternoon",
+            "tomorrow",
+            "this morning",
+            "next week"
+          ],
+          "a_ar": "this afternoon",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Which is a place for food and drink?",
+          "options": [
+            "field",
+            "coffee shop",
+            "club",
+            "theme park"
+          ],
+          "a_ar": "coffee shop",
+          "exp": "p.64 (derived)."
+        },
+        {
+          "q_ar": "Which is a place for play?",
+          "options": [
+            "coffee shop",
+            "bakery",
+            "theme park",
+            "restaurant"
+          ],
+          "a_ar": "theme park",
+          "exp": "p.64 (derived)."
+        },
+        {
+          "q_ar": "In “Life in My Village” the village has green fields, tall trees, and quiet ____ .",
+          "options": [
+            "roads",
+            "rivers",
+            "buildings",
+            "hills"
+          ],
+          "a_ar": "hills",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "The narrator lives in a cozy ____ near the community center.",
+          "options": [
+            "cottage",
+            "tower",
+            "flat",
+            "tent"
+          ],
+          "a_ar": "cottage",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "The busiest place in the village is the ____ .",
+          "options": [
+            "cottage",
+            "main square",
+            "barn",
+            "field"
+          ],
+          "a_ar": "main square",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Farmers keep animals in the ____ .",
+          "options": [
+            "squares",
+            "hills",
+            "barns",
+            "cottages"
+          ],
+          "a_ar": "barns",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "The narrator plays games at the community center every ____ .",
+          "options": [
+            "Saturday",
+            "Friday",
+            "Monday",
+            "Thursday"
+          ],
+          "a_ar": "Thursday",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "At night, the village is ____ .",
+          "options": [
+            "quiet",
+            "busy",
+            "noisy",
+            "empty of stars"
+          ],
+          "a_ar": "quiet",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "We use “at” with ____ .",
+          "options": [
+            "years",
+            "clock times and mealtimes",
+            "months and seasons",
+            "days and dates"
+          ],
+          "a_ar": "clock times and mealtimes",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "We use “in” with ____ .",
+          "options": [
+            "days and dates",
+            "mealtimes",
+            "parts of the day, months, seasons, and years",
+            "clock times"
+          ],
+          "a_ar": "parts of the day, months, seasons, and years",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "We use “on” with ____ .",
+          "options": [
+            "clock times",
+            "seasons",
+            "years",
+            "days and dates"
+          ],
+          "a_ar": "days and dates",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "I was born ____ March.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "by"
+          ],
+          "a_ar": "in",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "Let’s meet ____ 3 p.m.",
+          "options": [
+            "by",
+            "at",
+            "in",
+            "on"
+          ],
+          "a_ar": "at",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "The party is ____ Friday.",
+          "options": [
+            "at",
+            "by",
+            "on",
+            "in"
+          ],
+          "a_ar": "on",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "32 x 4 = ____",
+          "options": [
+            "108",
+            "118",
+            "138",
+            "128"
+          ],
+          "a_ar": "128",
+          "exp": "p.68."
+        },
+        {
+          "q_ar": "In the farmer problem, how many apples are in 4 boxes of 32?",
+          "options": [
+            "128 apples",
+            "36 apples",
+            "64 apples",
+            "138 apples"
+          ],
+          "a_ar": "128 apples",
+          "exp": "p.68."
+        },
+        {
+          "q_ar": "A trigraph is a group of ____ letters that represents a single sound.",
+          "options": [
+            "one",
+            "three",
+            "two",
+            "four"
+          ],
+          "a_ar": "three",
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "The trigraph “dge” sounds like ____ .",
+          "options": [
+            "i",
+            "g",
+            "j",
+            "ch"
+          ],
+          "a_ar": "j",
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "The trigraph “tch” sounds like ____ .",
+          "options": [
+            "j",
+            "i",
+            "t",
+            "ch"
+          ],
+          "a_ar": "ch",
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "The trigraph “igh” sounds like ____ .",
+          "options": [
+            "i",
+            "j",
+            "ch",
+            "g"
+          ],
+          "a_ar": "i",
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "The New Administrative Capital is ____ east of Cairo.",
+          "options": [
+            "450 km",
+            "45 km",
+            "15 km",
+            "100 km"
+          ],
+          "a_ar": "45 km",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The Iconic Tower is ____ high.",
+          "options": [
+            "45 meters",
+            "850 meters",
+            "385 meters",
+            "80 meters"
+          ],
+          "a_ar": "385 meters",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The Iconic Tower has ____ floors.",
+          "options": [
+            "18",
+            "385",
+            "45",
+            "80"
+          ],
+          "a_ar": "80",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The Iconic Tower is made of strong glass and ____ .",
+          "options": [
+            "steel",
+            "wood",
+            "mud",
+            "sand"
+          ],
+          "a_ar": "steel",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The Iconic Tower is the tallest building in ____ .",
+          "options": [
+            "Europe",
+            "Africa",
+            "Egypt only",
+            "Asia"
+          ],
+          "a_ar": "Africa",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The word “narrative” comes from “narration” or ____ .",
+          "options": [
+            "counting",
+            "reading",
+            "telling a story",
+            "drawing"
+          ],
+          "a_ar": "telling a story",
+          "exp": "p.71."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "You play sports at the club.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.62 (derived)."
+        },
+        {
+          "q_ar": "You go to the bakery to buy groceries.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "You buy bread and cakes at the bakery; groceries at the supermarket (p.62)."
+        },
+        {
+          "q_ar": "Adel likes going to the coffee shop for coffee and cake.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Tamer and Adel plan to go to the bakery this afternoon.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "Tamer’s family never goes to restaurants.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They often go to restaurants (p.63)."
+        },
+        {
+          "q_ar": "The village in the text has green fields and tall trees.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "The main square is the busiest place in the village.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Farmers keep animals in the cottages.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They keep animals in barns (p.65)."
+        },
+        {
+          "q_ar": "At night, the village is very noisy.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is quiet (p.65)."
+        },
+        {
+          "q_ar": "We use “on” with days and dates.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "We use “at” with months and seasons.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We use “in” with months and seasons (p.67)."
+        },
+        {
+          "q_ar": "The correct sentence is: My birthday is on June 8th.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "32 x 4 = 128.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.68."
+        },
+        {
+          "q_ar": "A trigraph is a group of three letters that represents a single sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "The trigraph “igh” sounds like “i”.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "The New Administrative Capital helps reduce crowding in Cairo.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The Iconic Tower is 385 meters high.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The Iconic Tower is made of wood.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is made of strong glass and steel (p.70)."
+        },
+        {
+          "q_ar": "In a first person narrative we use “I”, “me”, “my”.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "The correct sentence is: Salma was born in 2012.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.75."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "What does Adel do at the club with his friends?",
+          "a_ar": "plays sports and video games and hangs out",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "What does Adel like to have at the coffee shop?",
+          "a_ar": "coffee and cake",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "When do Tamer and Adel plan to visit the bakery?",
+          "a_ar": "this afternoon",
+          "exp": "p.63."
+        },
+        {
+          "q_ar": "أكمل: At the ____ , you can go on rides.",
+          "a_ar": "theme park",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "أكمل: If you want to buy groceries, go to the ____ .",
+          "a_ar": "supermarket",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "أكمل: I love the smell of fresh bread when I pass by the ____ . (bakery/club)",
+          "a_ar": "bakery",
+          "exp": "p.64."
+        },
+        {
+          "q_ar": "What is the busiest part of the village?",
+          "a_ar": "the main square",
+          "exp": "p.66."
+        },
+        {
+          "q_ar": "What is the village like at night?",
+          "a_ar": "quiet",
+          "exp": "p.66."
+        },
+        {
+          "q_ar": "Name two animals in village barns.",
+          "a_ar": "cows, sheep, or chickens",
+          "exp": "p.66."
+        },
+        {
+          "q_ar": "أكمل: People live in cozy ____ surrounded by green fields.",
+          "a_ar": "cottages",
+          "exp": "p.66."
+        },
+        {
+          "q_ar": "أكمل: I was born ____ March. (at/in/on)",
+          "a_ar": "in",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "أكمل: Let’s meet ____ 3 p.m. (at/in/on)",
+          "a_ar": "at",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "أكمل: The party is ____ Friday. (at/in/on)",
+          "a_ar": "on",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "احسب: 32 x 4 = ?",
+          "a_ar": "128",
+          "exp": "p.68."
+        },
+        {
+          "q_ar": "The trigraph “dge” sounds like which letter?",
+          "a_ar": "j",
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "Where is the New Administrative Capital located?",
+          "a_ar": "45 km east of Cairo",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "How tall is the Iconic Tower?",
+          "a_ar": "385 meters",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "What is modern technology used for in the new city?",
+          "a_ar": "to manage roads, water, energy, and almost everything",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "صحح: I travel to Aswan on February.",
+          "a_ar": "I travel to Aswan in February.",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "صحح: The restaurant closes on 10 p.m.",
+          "a_ar": "The restaurant closes at 10 p.m.",
+          "exp": "p.75."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the place with what we do there:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "theme park"
+            },
+            {
+              "id": "ب",
+              "text": "supermarket"
+            },
+            {
+              "id": "ج",
+              "text": "restaurant"
+            },
+            {
+              "id": "د",
+              "text": "bakery"
+            },
+            {
+              "id": "ه",
+              "text": "coffee shop"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "eat dinner"
+            },
+            {
+              "id": "٢",
+              "text": "relax and drink coffee"
+            },
+            {
+              "id": "٣",
+              "text": "buy groceries"
+            },
+            {
+              "id": "٤",
+              "text": "buy bread and cakes"
+            },
+            {
+              "id": "٥",
+              "text": "go on rides"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.75."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the village word with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "main square"
+            },
+            {
+              "id": "ب",
+              "text": "barn"
+            },
+            {
+              "id": "ج",
+              "text": "community center"
+            },
+            {
+              "id": "د",
+              "text": "cottage"
+            },
+            {
+              "id": "ه",
+              "text": "field"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a fun place to meet friends and play games"
+            },
+            {
+              "id": "٢",
+              "text": "where farmers work in the village"
+            },
+            {
+              "id": "٣",
+              "text": "where farmers keep cows, sheep, and chickens"
+            },
+            {
+              "id": "٤",
+              "text": "a cozy house near the community center"
+            },
+            {
+              "id": "٥",
+              "text": "the busiest place; people meet to shop at the market"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.65."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the preposition with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "at"
+            },
+            {
+              "id": "ب",
+              "text": "in"
+            },
+            {
+              "id": "ج",
+              "text": "on"
+            },
+            {
+              "id": "د",
+              "text": "in (parts of the day)"
+            },
+            {
+              "id": "ه",
+              "text": "at (time phrases)"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "days and dates"
+            },
+            {
+              "id": "٢",
+              "text": "at night"
+            },
+            {
+              "id": "٣",
+              "text": "months, seasons, and years"
+            },
+            {
+              "id": "٤",
+              "text": "in the afternoons"
+            },
+            {
+              "id": "٥",
+              "text": "clock times and mealtimes"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.67."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the trigraph with its word:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "igh"
+            },
+            {
+              "id": "ب",
+              "text": "dge"
+            },
+            {
+              "id": "ج",
+              "text": "tch"
+            },
+            {
+              "id": "د",
+              "text": "igh (2)"
+            },
+            {
+              "id": "ه",
+              "text": "tch (2)"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "match"
+            },
+            {
+              "id": "٢",
+              "text": "watch"
+            },
+            {
+              "id": "٣",
+              "text": "bridge"
+            },
+            {
+              "id": "٤",
+              "text": "flight"
+            },
+            {
+              "id": "٥",
+              "text": "right"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.69."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the person with where he or she likes to go:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Adel"
+            },
+            {
+              "id": "ب",
+              "text": "Tamer"
+            },
+            {
+              "id": "ج",
+              "text": "The narrator of Life in My Village"
+            },
+            {
+              "id": "د",
+              "text": "The narrator of Egypt's New City"
+            },
+            {
+              "id": "ه",
+              "text": "Farmers"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the community center and the barn"
+            },
+            {
+              "id": "٢",
+              "text": "the fields"
+            },
+            {
+              "id": "٣",
+              "text": "the supermarket and restaurants"
+            },
+            {
+              "id": "٤",
+              "text": "the Iconic Tower"
+            },
+            {
+              "id": "٥",
+              "text": "the club and the coffee shop"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.63, 65, 70 (derived)."
         }
       ]
     }

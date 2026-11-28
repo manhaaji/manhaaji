@@ -2008,6 +2008,593 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "Unit 4: My Community",
+      "description": "الوحدة الرابعة: مجتمعي. أماكن في المجتمع (restaurant, bakery, club...)، حوار Let's Go Out، القرى المصرية، حروف الجر الزمنية at/in/on، مسألة ضرب بالكلمات، الـ trigraphs (igh, dge, tch)، كتابة نص سردي عن العاصمة الإدارية الجديدة. كل النصوص منقولة من كتاب الوزارة 2026/27 ص61-76.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g5/english/u4.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص61",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 4: My Community</b><br><br><b>Speaking</b><br>• Identify different places in the community<br>• Ask and answer questions about favorite places in the community<br><br><b>Listening</b><br>• Identify specific places by listening to descriptive passages.<br>• Identify vocabulary related to places<br>• Identify trigraph sounds in spoken words<br><br><b>Reading</b><br>• Demonstrate understanding of texts about village life and new city developments<br>• Demonstrate understanding of word problems<br><br><b>Writing</b><br>• Write a first person narrative describing a place or experience using clear structure, personal voice, and descriptive language<br>• Use prepositions of time in context"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏪 Lesson 1: Places in Our Community — ص62-64",
+          "steps": [
+            {
+              "title": "Vocabulary — ص62",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look, read, and check the correct picture.</b> Where do we play sports?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/01-vocabulary.mp3",
+                  "label": "🎧 Listen, look, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and repeat.</b><br>• <b>restaurant</b><br>• <b>coffee shop</b><br>• <b>bakery</b><br>• <b>supermarket</b><br>• <b>club</b><br>• <b>theme park</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "restaurant",
+                    "coffee shop",
+                    "bakery",
+                    "supermarket",
+                    "club",
+                    "theme park"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete the sentences using the words in the box.</b> bakery - restaurant - club - coffee shop - theme park - supermarket<br>1. At the ____ , you can go on rides.<br>2. If you want to buy groceries, go to the ____ .<br>3. The ____ is a fun place to play sports.<br>4. I go to the ____ to eat dinner.<br>5. You can buy bread and cakes at the ____ .<br>6. People relax and drink coffee at the ____ ."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "theme park ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "supermarket ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "club ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "restaurant ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "bakery ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.",
+                  "a": "coffee shop ✓"
+                }
+              ]
+            },
+            {
+              "title": "Let's Go Out! — ص63",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/02-dialog-lets-go-out.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Let's Go Out!</b><br>Tamer and Adel talk about places in their neighborhood.<br><br><b>Tamer:</b> Where do you like to go in your neighborhood?<br><b>Adel:</b> I like going to the club to play sports, video games, and hang out with my friends. What about you?<br><b>Tamer:</b> I usually go to the supermarket with my family. We have fun picking out groceries together.<br><b>Adel:</b> That sounds nice! Where do you go when you're hungry?<br><b>Tamer:</b> We often go to restaurants for dinner. My family likes to try different places every weekend.<br><b>Adel:</b> That’s cool! Personally, I like going to the coffee shop for coffee and cake. It’s so relaxing.<br><b>Tamer:</b> Listen, I want to get some fresh bread from the bakery near the park. Do you want to come with me?<br><b>Adel:</b> Oh yes! I always buy a few loaves when I'm near there. Their bread is the best.<br><b>Tamer:</b> Let’s go this afternoon.<br><b>Adel:</b> Great idea!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen again and answer.</b><br>1. What does Adel do at the club with his friends?<br>2. Where does Tamer usually go for dinner?<br>3. What does Adel like to have at the coffee shop?<br>4. When do Tamer and Adel plan to visit the bakery together?<br><br><b>Think:</b> How do the places we visit help us connect with others?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "He plays sports and video games and hangs out with his friends. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "To restaurants. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Coffee and cake. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "This afternoon. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Sort, circle, complete — ص64",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, read, and sort the following.</b> restaurant • theme park • club • coffee shop<br>Places for Food and Drink | Places for Play"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Places for Food and Drink",
+                  "a": "restaurant, coffee shop (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Places for Play",
+                  "a": "theme park, club (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and circle the correct choice.</b><br>1. I go to the coffee shop/theme park for coffee and cake.<br>2. The waiter brought us a healthy meal at the supermarket/restaurant.<br>3. I love the smell of fresh bread when I pass by the bakery/club."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "coffee shop ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "restaurant ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "bakery ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the sentences using the correct word.</b><br>1. I train at the c____ every weekend.<br>2. The t____ p____ has many rides.<br>3. My mom shops at the s____ ."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "club ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "theme park ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "supermarket ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>In pairs, discuss where you like to go.</b><br>– What is your favorite place to visit in your community, and why?<br>– I like going to the club because I can play sports there and have fun."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌾 Lesson 2: Egyptian Villages — ص65-67",
+          "steps": [
+            {
+              "title": "Life in My Village — ص65",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and write the word you hear under its picture.</b> field - cottage – community center – barn – main square"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/03-text-life-in-my-village.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Life in My Village</b><br><br>I live in a small village with green fields, tall trees, and quiet hills. The people are friendly, and the village is full of life.<br><br>My family and I live in a cozy cottage near the community center. Every morning, I hear birds singing and see farmers working in the fields. The air is fresh, and everything feels calm.<br><br>The main square is the busiest place. On Saturdays, people meet there to shop at the market. Farmers keep animals like cows, sheep, and chickens in the barns. I visit my uncle's barn to help feed the animals. The community center is a fun place. I meet my friends and play games there every Thursday.<br><br>At night, the village is quiet. I walk near the fields and look at the stars. I love my village. It is a happy place to live."
+                }
+              ]
+            },
+            {
+              "title": "Comprehension — ص66",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Answer the following questions.</b><br>1. What is the busiest part of the village?<br>2. What is the village like at night?<br>3. Name two animals that you can find in village barns.<br>4. Do you think village life is better than city life? Why or why not?<br>5. What activities would you enjoy doing in this village?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "The main square. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "It is quiet. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Any two of: cows, sheep, chickens. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "Open answer (your opinion). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "Open answer. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the text using the words in the box.</b> square - meeting – animals - cottages<br>Life in a village is peaceful and simple. People live in cozy (1)____ surrounded by green fields and fresh air. There is a market in the main (2)____ where people buy and sell fresh fruit and vegetables. Farmers keep their (3)____ in barns. Children have fun at the community center."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "cottages ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "square ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "animals (the word “meeting” is not needed; derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work in pairs. Discuss and role-play.</b><br>– Which place do you like most in the village? Why?<br>– I like the barn because I enjoy spending time with the animals."
+                }
+              ]
+            },
+            {
+              "title": "Language in use: Prepositions of Time — ص67",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Prepositions of Time</b><br>We use “at” with clock times, mealtimes, and some time phrases.<br>Examples:<br>• I get up at 6 a.m. every day.<br>• The coffee shop is very busy at lunchtime.<br>• At night, the village is calm and quiet.<br>We use “in” with parts of the day, months, seasons, and years.<br>Examples:<br>• I liked visiting my uncle in the afternoons.<br>• The weather is hot in summer.<br>• I moved to Alexandria in 2020.<br>• In December, the weather is cold.<br>We use “on” with days and dates.<br>Examples:<br>• On Saturdays, everyone gathers in the community center.<br>• My birthday is on June 8th."
+                },
+                {
+                  "t": "reveal",
+                  "q": "at",
+                  "a": "clock times, mealtimes, and some time phrases ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "in",
+                  "a": "parts of the day, months, seasons, and years ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "on",
+                  "a": "days and dates ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write the correct prepositions of time.</b><br>1. I was born ____ March.<br>2. Let’s meet ____ 3 p.m.<br>3. The party is ____ Friday.<br>4. I like to relax ____ the evening."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "in ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "at ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "on ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "in ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and circle the correct prepositions of time.</b><br>I really like Fridays. In/On Fridays, I have breakfast with my family in/at the morning. Then, I meet my friends at the club in/at lunchtime. We usually play football in/at 5 p.m. I see them more in/on summer. I go to the beach in/on July and celebrate my birthday in/on August 14th."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answers (derived from the rules)",
+                  "a": "On Fridays; in the morning; at lunchtime; at 5 p.m.; in summer; in July; on August 14th ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🧮 Lesson 3: Multiply It with Words! — ص68-69",
+          "steps": [
+            {
+              "title": "Think and solve — ص68",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and solve.</b><br>A farmer has 4 boxes of apples. If each box has 32 apples, then how many apples does the farmer have in total?<br><b>First</b>, we need to understand the question. How many apples? How many boxes?<br><b>Then</b>, we put the double-digit on the top, and the single-digit on the bottom.<br><b>Finally</b>, we multiply!<br>Step 1: Multiply the ones with 4. So, 2 ones x 4 ones = 8 ones<br>Step 2: Multiply the tens with 4. So, 3 tens x 4 ones = 12 tens<br>Problem: 32 x 4 = ?<br>Solution: = 128<br>Answer: = 128 apples"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>It's easy! Now, try. Solve the following math problem.</b><br>A farmer has 3 baskets. Each basket contains 22 oranges. How many oranges does the farmer have in total?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Solution",
+                  "a": "22 x 3 = 66 (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answer",
+                  "a": "66 oranges (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Pronunciation: trigraphs — ص69",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/04-pronunciation-trigraphs.mp3",
+                  "label": "🎧 Listen"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and learn.</b><br>A trigraph is a group of three letters that represents a single sound.<br>The trigraph “dge” sounds like \"j\". Example: “bridge” is pronounced \"brij\"<br>The trigraph \"tch\" sounds like \"ch\". Example: \"match\" is pronounced \"mach\"<br>The trigraph \"igh\" sounds like \"i\". Example: \"right\" is pronounced \"rite\""
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and fill in the missing trigraph.</b> igh – dge - tch<br>1. bri___ 2. ma___ 3. r___t 4. fl___t 5. fri___ 6. wa___"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. bri",
+                  "a": "dge (bridge) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. ma",
+                  "a": "tch (match) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. r t",
+                  "a": "igh (right) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. fl t",
+                  "a": "igh (flight) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. fri",
+                  "a": "dge (fridge) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. wa",
+                  "a": "tch (watch) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and circle the word that has the trigraph you hear.</b><br>1. flight – near - witch<br>2. bright - pure – fridge<br>3. chair - fair - watch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏙️ Lesson 4: Writing — The New Administrative Capital — ص70-73",
+          "steps": [
+            {
+              "title": "Egypt's New City — ص70",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b> Why do you think Egypt is building new cities?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/05-text-egypts-new-city.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Egypt's New City</b><br><br>Egypt builds new cities almost everywhere. My family and I live in the New Administrative Capital, 45 km east of Cairo. It's a new city that helps reduce crowding in Cairo. The city is designed to be very smart. Modern technology is used to manage roads, water, energy, and almost everything.<br><br>The city has green areas everywhere. It has also government offices and important buildings. The city where I live has the tallest building in Africa, the Iconic Tower, and a new airport!<br><br>The Iconic Tower is 385 meters high and has 80 floors. It is made of strong glass and steel. From the top, I can see the whole city!<br><br>People here can find great jobs and have a peaceful life. It is my favorite city in Egypt."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. Where is the New Administrative Capital located?<br>2. How does it help Egypt?<br>3. What is modern technology used for?<br>4. How tall is the Iconic Tower?<br><br><b>Think:</b> What makes a place feel like home?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "45 km east of Cairo. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "It helps reduce crowding in Cairo. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "To manage roads, water, energy, and almost everything. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "385 meters high. ✓"
+                }
+              ]
+            },
+            {
+              "title": "First person narrative — ص71-73",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Complete using the words in bold on the previous page.</b><br>1. The city is very ____ . It uses technology everywhere.<br>2. Builders often use strong ____ to build towers.<br>3. We try to ____ crowding to keep us safe, healthy, and comfortable."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "smart (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "steel (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "reduce (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip! Writing a Narrative Text in the First Person</b><br>1. First Person: Use \"I\", \"me\", \"my\"<br>2. Setting: Where is your story happening?<br>3. Goal Setting: What do you want to do?<br>4. Description: Use the 5 senses and other adjectives.<br>5. Ending: How does the story finish?<br>The word \"narrative\" comes from \"narration\" or \"telling a story\". But, don't forget that a good story is one that readers can see in their minds (imagine). Good writers use a lot of description to do this."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>On the next page, write a narrative text about a city/village that you like.</b><br>Title / Introduction / Paragraph 1 / Paragraph 2 / Conclusion (Write about why it's your favorite place in Egypt.)<br><br><b>Let's Draw!</b> Show us the city/village you chose to write about."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Quick Review — ص75",
+          "steps": [
+            {
+              "title": "Quick Review",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and match.</b><br>1. We can relax and drink coffee at a ...<br>2. We can buy groceries at a ...<br>3. We can eat dinner at a ...<br>4. We can go on rides at a ...<br>5. We can buy bread and cakes at a ...<br>a. bakery. b. theme park. c. supermarket. d. coffee shop. e. restaurant."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "d. coffee shop ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "c. supermarket ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "e. restaurant ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b. theme park ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "a. bakery ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and correct the prepositions of time.</b><br>1. I travel to Aswan on February.<br>2. My dad watches TV on night.<br>3. We go to the club in Fridays.<br>4. Salma was born at 2012.<br>5. My sister’s birthday is in May 17th.<br>6. The restaurant closes on 10 p.m."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "in February ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "at night ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "on Fridays ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "in 2012 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "on May 17th ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.",
+                  "a": "at 10 p.m. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. Where do farmers grow food?<br>2. What do you like about the village/city where you live?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "In the fields (derived from the village text) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Open answer. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص76",
+          "steps": [
+            {
+              "title": "Unit 4",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Now I can ...</b> (I got it / I’m not sure / I need help)<br>• Identify vocabulary about places in my community.<br>• Say these trigraphs: igh – right, flight; dge – bridge, fridge; tch – match, watch<br>• Use prepositions of time. Examples: I wake up at 6 a.m. every day. The weather is hot in summer. My birthday is on June 18th.<br>• Write a narrative text."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
