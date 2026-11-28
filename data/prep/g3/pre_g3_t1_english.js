@@ -3248,5 +3248,712 @@ window.richLessonData = {
      ]
     }
    ]
+  },
+{
+   "id": 5,
+   "title": "الوحدة الخامسة: Design Thinking",
+   "description": "في هذه الوحدة: نص «Think Like a Designer»، واستماع مدونة سارة «Design Sprint»، ونص «See Through Their Eyes»، وقصة «The School Garden Project» (الفصل الخامس)، وحوار «Learning About Design Thinking»، وظروف الترتيب (First, Next, Then, Finally) وفعل الأمر، وكتابة مراجعة «Try, Learn, and Improve»، وركن التقييم.",
+   "vid": "",
+   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u5.pdf",
+   "sections": [
+    {
+     "title": "🎯 Unit 5 Learning Outcomes",
+     "steps": [
+      {
+       "title": "What you will learn",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> identify main ideas and details in texts about the innovation process; understand and explain the steps of design thinking in a reading passage.<br><b>Listening:</b> understand the main ideas and details in a design sprint blog; identify examples of problem-solving steps in spoken texts.<br><b>Speaking:</b> express ideas clearly when presenting a design solution; use design thinking vocabulary when discussing solutions and prototypes.<br><b>Writing:</b> write a review explaining the steps in a design process; use target vocabulary related to design thinking in context.<br><b>Language:</b> use sequence adverbs (first, then, next, finally) to show order in speaking and writing; use imperatives accurately to give instructions during design tasks."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📖 Lesson 1: Think Like a Designer",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What do you think a \"designer\" mainly does?<br>2. Can you name some everyday objects that are well-designed?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Think Like a Designer",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u5/01-reading-think-like-a-designer.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "🎨",
+         "text": "Designers are everyday problem-solvers. They create things that are useful, easy to understand, and fun to use. Whether it's a building, a phone app, or a daily schedule, a designer asks important questions like: \"Who will use it?\" \"What do they need?\" \"How can I make it better?\"\n\nGreat designers don't just draw pictures or make stylish objects, they explore ideas from different points of view and test simple models called prototypes. Creativity, listening, and curiosity are important skills in design. Designers think about the function of things and how people interact with them.\n\nFor example, designing a school backpack is not just about style. It's about comfort, weight, space, and safety. In the same way, a designer for life might help people organize their time or solve their problems.\n\nDesign thinking means caring about people and imagining better solutions. Anyone can be a designer — all you need is a creative mind and a need to improve the world around you.",
+         "note": "Read this text and underline the designer skills mentioned in the passage."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "stylish",
+          "creativity",
+          "point of view",
+          "prototype",
+          "schedule",
+          "comfort",
+          "relationship",
+          "solution"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "Designer skills mentioned",
+         "a": "✓ (إجابة مقترحة) Creativity, listening, and curiosity."
+        }
+       ]
+      },
+      {
+       "title": "Think about this",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. What can designers create?",
+         "a": "✓ (إجابة مقترحة) Things that are useful, easy to understand, and fun to use: a building, a phone app, a daily schedule."
+        },
+        {
+         "t": "reveal",
+         "q": "2. What is a \"prototype\"?",
+         "a": "✓ (إجابة مقترحة) A simple model of a design that designers test."
+        },
+        {
+         "t": "reveal",
+         "q": "3. How can designers explore ideas?",
+         "a": "✓ (إجابة مقترحة) From different points of view, and by testing prototypes."
+        },
+        {
+         "t": "reveal",
+         "q": "4. Besides style, what is important when designing a backpack?",
+         "a": "✓ (إجابة مقترحة) Comfort, weight, space, and safety."
+        }
+       ]
+      },
+      {
+       "title": "Vocabulary",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. Attractive in a fashionable way",
+         "a": "✓ (إجابة مقترحة) stylish"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Ability to make new ideas",
+         "a": "✓ (إجابة مقترحة) creativity"
+        },
+        {
+         "t": "reveal",
+         "q": "3. A way of looking at something",
+         "a": "✓ (إجابة مقترحة) point of view"
+        },
+        {
+         "t": "reveal",
+         "q": "4. A simple model of a design",
+         "a": "✓ (إجابة مقترحة) prototype"
+        },
+        {
+         "t": "reveal",
+         "q": "5. A list of planned activities",
+         "a": "✓ (إجابة مقترحة) schedule"
+        },
+        {
+         "t": "reveal",
+         "q": "6. A way to solve a problem",
+         "a": "✓ (إجابة مقترحة) solution (derived; the print of the word is unclear)"
+        },
+        {
+         "t": "teach",
+         "html": "Complete with: stylish – comfort – relationship – schedule"
+        },
+        {
+         "t": "reveal",
+         "q": "1. I value a strong ___ with my family.",
+         "a": "✓ (إجابة مقترحة) relationship"
+        },
+        {
+         "t": "reveal",
+         "q": "2. We need to check the train ___ before we leave.",
+         "a": "✓ (إجابة مقترحة) schedule"
+        },
+        {
+         "t": "reveal",
+         "q": "3. The old chair offered surprising ___",
+         "a": "✓ (إجابة مقترحة) comfort"
+        },
+        {
+         "t": "reveal",
+         "q": "4. Her new outfit was very ___ and comfortable.",
+         "a": "✓ (إجابة مقترحة) stylish"
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "Model: What does design thinking mean? — It means caring about people and imagining better solutions.<br><b>Topic: Think like a Designer</b><br>1. <b>Think:</b> What does it mean to think like a designer?<br>2. <b>Pair:</b> Why did you choose these words? How can thinking like a designer help people?<br>3. <b>Share:</b> Your opinions with your class."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "🎧 Lesson 2: Dream It, Build It",
+     "steps": [
+      {
+       "title": "Before you start",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What do you think a \"design sprint\" is?<br>2. How long do you think it takes to solve a design problem?"
+        }
+       ]
+      },
+      {
+       "title": "Listening: Sarah's blog",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u5/02-listen-sarah-design-sprint.mp3",
+         "label": "🎧 Listen to Sarah's blog"
+        },
+        {
+         "t": "story",
+         "emoji": "🎙️",
+         "text": "Hi, everyone! I'm Sarah, and I just finished an amazing design sprint. A design sprint is when a team solves a big problem in just five days. It sounds impossible, right? But it works!\n\nOn Sunday, we defined our problem and our challenge was: How might we help students eat healthier lunches at school? We interviewed 20 students and found that healthy food takes too long to get.\n\nMonday was ideation day. We brainstormed over 50 ideas! Some were crazy, like a robot chef, but others were practical, like a healthy food express line.\n\nOn Tuesday and Wednesday, we built prototypes. We created a simple app design and a new cafeteria layout. Nothing fancy, just enough to test our ideas.\n\nFinally, on Thursday, we tested with real students. They loved the express line idea but weren't interested in the app. Now we know what to build next!\n\nThe best part about design thinking was when we solved a real problem in just five days by putting students first.",
+         "note": "Audio script, Lesson 2 page 75 Exercise 2 (book appendix p107)."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "practical",
+          "sprint",
+          "crazy",
+          "ideation"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "Match: 1. practical 2. sprint 3. crazy 4. ideation",
+         "a": "✓ (إجابة مقترحة) practical → effective or suitable; sprint → a process of solving complex problems; crazy → very unusual; ideation → brainstorming or coming up with ideas."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What was the main problem?",
+         "a": "✓ (إجابة مقترحة) How to help students eat healthier lunches at school (healthy food takes too long to get)."
+        },
+        {
+         "t": "reveal",
+         "q": "2. Which solution did students prefer?",
+         "a": "✓ (إجابة مقترحة) The healthy food express line."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What was the crazy idea mentioned in the text?",
+         "a": "✓ (إجابة مقترحة) A robot chef."
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 1. Students brainstormed over 50 ideas.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 2. They didn't test the idea.",
+         "a": "✓ (إجابة مقترحة) F"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 3. Solving a real problem is impossible in design thinking.",
+         "a": "✓ (إجابة مقترحة) F"
+        }
+       ]
+      },
+      {
+       "title": "Speaking: Think-Pair-Share",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Topic: Design Sprint</b><br>1. <b>Think:</b> Have you ever worked on a project when you had to solve a problem quickly?<br>2. <b>Pair:</b> Do you prefer working in a team or individually when solving problems? What do you think is the hardest part of a Design Sprint?<br>3. <b>Share:</b> Your ideas with the class."
+        }
+       ]
+      },
+      {
+       "title": "Language in use: Sequence adverbs and imperatives",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Tip 1 — Sequence adverbs</b> help us organize the steps in a process: To begin with: First, / Firstly, ... Following this: Next, / Then, / After that, ... To end: Finally / Lastly / In conclusion.<br><b>Tip 2 — Imperatives</b> are commands we give to others. <b>Positive:</b> tell someone to do something (Brainstorm as many ideas as possible). <b>Negative:</b> tell someone not to do something (Don't judge ideas during brainstorming). We use \"Never\" instead of \"Don't\" for a powerful prohibition (Never waste your time)."
+        },
+        {
+         "t": "reveal",
+         "q": "Put the steps in order",
+         "a": "✓ (إجابة مقترحة) 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users. (The printed lines are jumbled, order derived from the design thinking process.)"
+        },
+        {
+         "t": "reveal",
+         "q": "1. ___ open the window. It's very cold outside.",
+         "a": "✓ (إجابة مقترحة) b. Don't (the sentence needs a negative imperative)"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Never ___ smoking. It's harmful.",
+         "a": "✓ (إجابة مقترحة) b. try"
+        },
+        {
+         "t": "reveal",
+         "q": "3. Don't ___ afraid of cats. They're cute.",
+         "a": "✓ (إجابة مقترحة) d. be"
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 1. Then, brainstorm the ideas. Next, test the phototypes.",
+         "a": "✓ (إجابة مقترحة) Then, brainstorm the ideas. Next, test the prototypes."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 2. Please, to modify your phototypes.",
+         "a": "✓ (إجابة مقترحة) Please, modify your prototypes."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 3. Didn't explore ideas from only one person or point of view.",
+         "a": "✓ (إجابة مقترحة) Don't explore ideas from only one person or point of view."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 4. In end, hard work leads to true success.",
+         "a": "✓ (إجابة مقترحة) In the end (or: In conclusion), hard work leads to true success."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 5. Eman, listens carefully to what I say.",
+         "a": "✓ (إجابة مقترحة) Eman, listen carefully to what I say."
+        },
+        {
+         "t": "reveal",
+         "q": "Mistake 6. Dessert is bad for me. Please, ever offer me any.",
+         "a": "✓ (إجابة مقترحة) Please, never offer me any."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📕 Lesson 3: See Through Their Eyes",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Have you ever tried to understand how someone else feels?<br>2. What can help a new student feel welcomed?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: See Through Their Eyes",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u5/03-reading-see-through-their-eyes.mp3",
+         "label": "🎧 Listen to the text"
+        },
+        {
+         "t": "story",
+         "emoji": "👀",
+         "text": "Omar loved designing things. One day, his teacher gave the class a challenge: \"How can we make life easier for new students at school?\" Omar had a few ideas, but his teacher stopped him. \"First, see through their eyes,\" she said. \"You need to understand how they feel.\" So Omar spent a day with a new student named Karim. He watched Karim closely. Karim didn't talk much. He looked confused and nervous. He didn't know where to sit or what to do during the break. Omar felt sorry. He remembered how hard it was when he was new.\n\nLater, Omar and his group wrote down everything they noticed. Then they brainstormed ideas. They created a \"Welcome Buddy\" plan, a school map for new students, and a break-time corner for newcomers.\n\nWhen they tested the idea, the new students smiled and felt more relaxed. Omar learned something important: Good design starts with real people—and real feelings.",
+         "note": "What's the main idea of the text?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "challenge",
+          "closely",
+          "confused",
+          "nervous",
+          "welcome",
+          "newcomers"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "What's the main idea of the text?",
+         "a": "✓ (إجابة مقترحة) Good design starts with understanding real people and their feelings."
+        }
+       ]
+      },
+      {
+       "title": "Read again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. What was Omar's challenge?",
+         "a": "✓ (إجابة مقترحة) b. To help new students feel welcome"
+        },
+        {
+         "t": "reveal",
+         "q": "2. What did Omar do first?",
+         "a": "✓ (إجابة مقترحة) b. He spent time with a new student."
+        },
+        {
+         "t": "reveal",
+         "q": "3. How did Karim feel?",
+         "a": "✓ (إجابة مقترحة) c. Nervous and confused"
+        },
+        {
+         "t": "reveal",
+         "q": "4. What did Omar learn at the end?",
+         "a": "✓ (إجابة مقترحة) c. Good design starts with real people."
+        },
+        {
+         "t": "reveal",
+         "q": "5. What did Omar do to understand Karim better?",
+         "a": "✓ (إجابة مقترحة) He spent a day with Karim and watched him closely."
+        },
+        {
+         "t": "think",
+         "html": "6. What could you do to help a new student during the break? (open)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Five: The Impact of Growth",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. What kind of growth do you think this chapter talks about: plants, people, or both?<br>2. What kind of impact can a school garden project have on a school or a person?"
+        }
+       ]
+      },
+      {
+       "title": "Reading: Chapter Five",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u5/04-story-school-garden-ch5.mp3",
+         "label": "🎧 Listen to the story"
+        },
+        {
+         "t": "story",
+         "emoji": "🌱",
+         "text": "At the end of the school year, Zeina looked around the garden and smiled. It started with just an idea. Now it was a real space—full of green plants, colors, and life. But the biggest change wasn't in the garden. It was in the students.\n\nStudents were now more careful with the school. They threw less trash on the ground and showed more respect for the environment. Nancy discovered a love for growing food and wanted to study agriculture. Noha's signs and drawings made the garden beautiful and inspired others to add art around the school.\n\nAmal, who had almost quit, became one of the most dedicated gardeners. She even came early to water the plants.\n\nZeina realized something important: being honest with others—and with yourself—helps people trust you. She had always talked about her limits and didn't pretend to be perfect. That made her a better leader.\n\nThe garden project had changed the way people treated their school and each other. It had helped students grow—not just as learners, but as people.",
+         "note": "How was the garden project at the end?"
+        },
+        {
+         "t": "chips",
+         "items": [
+          "agriculture",
+          "quit",
+          "dedicated",
+          "trust",
+          "impact"
+         ]
+        },
+        {
+         "t": "reveal",
+         "q": "How was the garden project at the end?",
+         "a": "✓ (إجابة مقترحة) A great success: the garden was full of green plants, colors and life, and it had changed the students."
+        }
+       ]
+      },
+      {
+       "title": "Read together again",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. Farmers work in the field of ___ to grow food.",
+         "a": "✓ (إجابة مقترحة) a. agriculture"
+        },
+        {
+         "t": "reveal",
+         "q": "2. After a long day's work, he decided to ___ the job and find another one.",
+         "a": "✓ (إجابة مقترحة) b. quit"
+        },
+        {
+         "t": "reveal",
+         "q": "3. She is ___ to her studies and does her homework on time.",
+         "a": "✓ (إجابة مقترحة) d. dedicated"
+        },
+        {
+         "t": "reveal",
+         "q": "4. I ___ my friends. I always ask them for advice.",
+         "a": "✓ (إجابة مقترحة) b. trust"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 1. Zeina smiled because the garden was full of green plants and colors.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 2. The biggest change happened only in the garden.",
+         "a": "✓ (إجابة مقترحة) F"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 3. Students became more respectful to the environment.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 4. Amal wasn't interested in the garden project.",
+         "a": "✓ (إجابة مقترحة) F"
+        },
+        {
+         "t": "reveal",
+         "q": "T/F 5. The garden project helped students grow not just as learners, but as people.",
+         "a": "✓ (إجابة مقترحة) T"
+        },
+        {
+         "t": "reveal",
+         "q": "1. What changes happened at the school because of the garden?",
+         "a": "✓ (إجابة مقترحة) Students were more careful, threw less trash, respected the environment, and added art around the school."
+        },
+        {
+         "t": "reveal",
+         "q": "2. How did the project affect Nancy and Amal?",
+         "a": "✓ (إجابة مقترحة) Nancy discovered a love for growing food and wanted to study agriculture; Amal became one of the most dedicated gardeners."
+        },
+        {
+         "t": "reveal",
+         "q": "3. What did Zeina realize about honesty and leadership?",
+         "a": "✓ (إجابة مقترحة) Being honest with others and yourself helps people trust you."
+        },
+        {
+         "t": "reveal",
+         "q": "4. How did Zeina's limits help her become a better leader?",
+         "a": "✓ (إجابة مقترحة) She talked about her limits and didn't pretend to be perfect, so people trusted her."
+        }
+       ]
+      },
+      {
+       "title": "Critical thinking, Life Skill and Value",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "1. Why was this chapter called \"The Impact of Growth\"?<br>2. Why do you think people respect the honest?<br>3. Mention two things you think teamwork can teach students. (open)"
+        },
+        {
+         "t": "teach",
+         "html": "<b>Life Skill — Self-Awareness:</b> Zeina understood her strengths and weaknesses and used them wisely. Think: What is one weakness you have, and one area where you could improve?<br><b>Value — Personal Growth Through Honesty:</b> Being honest with others helped Zeina connect with her team."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "💬 Lesson 5: Let's Talk - Learning About Design Thinking",
+     "steps": [
+      {
+       "title": "Before you read",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "Ask a classmate: Have you ever solved a problem by trying different ideas and making changes? How did you do it?"
+        }
+       ]
+      },
+      {
+       "title": "Conversation: Learning About Design Thinking",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u5/05-dialogue-design-thinking.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🗣️",
+         "text": "Amir: Hi Magdy, do you know what design thinking is?\nMagdy: Not really. What is it?\nAmir: It's a way to solve problems by doing some steps. First, you must understand the users and what they need. This part might take some time, but it's important.\nMagdy: Okay, what comes next?\nAmir: Next, think of many ideas. Be creative and don't worry about being perfect.\nMagdy: Got it. Then?\nAmir: Then, you should make a simple model or drawing called a prototype.\nMagdy: Is it okay if it's not perfect?\nAmir: Yes! Design thinking is a process where you improve your prototype many times.\nMagdy: That makes sense. What happens after making the prototype?\nAmir: Finally, test it and ask people what they think. Then, fix it and make it better. Keep it practical and useful.\nMagdy: Thanks! So, first understand, then brainstorm, next make a prototype, and keep improving it.\nAmir: Exactly! If you do this, you might make something really great."
+        },
+        {
+         "t": "teach",
+         "html": "<b>Conversation Tip:</b> Ask questions to keep the conversation clear and active. When you're learning something new, like design thinking, it's helpful to ask questions like \"What's next?\" or \"Is it okay if...?\" This shows you're interested and helps you understand better. It also keeps the talk flowing naturally."
+        },
+        {
+         "t": "reveal",
+         "q": "1. What is the first step in the design thinking process?",
+         "a": "✓ (إجابة مقترحة) Understand the users and what they need."
+        },
+        {
+         "t": "reveal",
+         "q": "2. Summarize the main steps of design thinking in the conversation.",
+         "a": "✓ (إجابة مقترحة) First understand the users, then brainstorm many ideas, next make a simple prototype, test it and ask people, then keep improving it."
+        },
+        {
+         "t": "reveal",
+         "q": "3. Why do you think being practical is important when designing something?",
+         "a": "✓ (إجابة مقترحة) Because a design must be useful and work in real life (open answer)."
+        }
+       ]
+      },
+      {
+       "title": "Role-Play",
+       "blocks": [
+        {
+         "t": "audio",
+         "src": "/audio/prep/g3/pre_g3_t1_english/u5/06-roleplay-layla-omar.mp3",
+         "label": "🎧 Listen to the conversation"
+        },
+        {
+         "t": "story",
+         "emoji": "🎭",
+         "text": "Layla: Do you know what design thinking is?\nOmar: A little bit. It's about solving problems, right?\nLayla: Yes! First, you need to understand the people who will use your idea.\nOmar: Okay, and then?\nLayla: Then you brainstorm, which means coming up with many creative ideas.\nOmar: Sounds fun!\nLayla: After that, build a simple prototype and test it.\nOmar: And if it doesn't work?\nLayla: That's okay. The process can be improved, so you try again till it gets better.\nOmar: Got it! Keep it practical and useful.",
+         "note": "Work with a partner. Read the short conversation, then switch roles."
+        },
+        {
+         "t": "teach",
+         "html": "<b>Real Talk Tip:</b> Repeat key words to show you're listening and learning. When someone teaches you something new, repeating important words like \"prototype\" in your reply helps you understand and remember. Example: A: \"We start by building a prototype.\" B: \"Ah, so the prototype is like a test model, right?\""
+        },
+        {
+         "t": "teach",
+         "html": "Vocabulary: match 1. come up with 2. make sense 3. perfect 4. process with: a series of steps or actions taken to achieve something; logically correct, easy to understand; to invent or think of an idea or plan; as good as possible, ideal."
+        },
+        {
+         "t": "reveal",
+         "q": "Match",
+         "a": "✓ (إجابة مقترحة) 1 come up with → to invent or think of an idea or plan; 2 make sense → logically correct, easy to understand; 3 perfect → as good as possible, ideal; 4 process → a series of steps or actions taken to achieve something."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✏️ Lesson 6: Try, Learn, and Improve - Writing a Review",
+     "steps": [
+      {
+       "title": "Before you write: Let's get ready",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Target language:</b> First, I tried to solve the problem, but it was difficult. Next, I asked my friend for help. Finally, I improved my skills and felt more confident."
+        },
+        {
+         "t": "chips",
+         "items": [
+          "challenges",
+          "define",
+          "prototype",
+          "solution",
+          "brainstorm",
+          "practical",
+          "buddy",
+          "sprint",
+          "closely",
+          "crazy",
+          "confused"
+         ]
+        },
+        {
+         "t": "teach",
+         "html": "<b>Tip — Writing about a problem-solving process:</b> Start with the problem: explain what issues your group wants to solve. State your idea or solution: use phrases like \"Our idea is to ...\" or \"We decided ...\". Explain how you will test the idea: \"We will test it by ...\" Telling the feedback / describing how you will improve it: \"If students like it, we will ...; if they don't like it, we can ...\""
+        }
+       ]
+      },
+      {
+       "title": "Writing: Complete with sequence adverbs",
+       "blocks": [
+        {
+         "t": "story",
+         "emoji": "📝",
+         "text": "Helping Students Remember Homework\n(1) ___, our group wants to solve the problem of students forgetting their homework. Our idea is to make a colorful homework reminder chart that students can keep in their desks.\n(2) ___, we will test it by giving the chart to a group of students and ask them to use it for one week. (3) ___, we will ask for feedback from the students and teachers. If students like it, we will print more charts.\n(4) ___ if they don't, we can change the design or add space for parents' notes."
+        },
+        {
+         "t": "reveal",
+         "q": "Blanks",
+         "a": "✓ (إجابة مقترحة) (1) First (2) Next (3) Then / After that (4) Finally (low confidence on (4), the book gives no key; \"Otherwise\" would also fit the sense)"
+        },
+        {
+         "t": "think",
+         "html": "<b>Your task:</b> Write a review of about (110) words describing your group's design project."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "✅ Assessment Corner + Self-Reflection",
+     "steps": [
+      {
+       "title": "A. Vocabulary",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. In my point of ___, Egypt is the best.",
+         "a": "✓ (إجابة مقترحة) view"
+        },
+        {
+         "t": "reveal",
+         "q": "2. Ali's solutions were ___. He could solve the problem.",
+         "a": "✓ (إجابة مقترحة) practical"
+        },
+        {
+         "t": "reveal",
+         "q": "3. To ___ means to clearly state the problem you want to solve.",
+         "a": "✓ (إجابة مقترحة) define"
+        }
+       ]
+      },
+      {
+       "title": "B. Language",
+       "blocks": [
+        {
+         "t": "reveal",
+         "q": "1. ___ hesitate. Trust your abilities.",
+         "a": "✓ (إجابة مقترحة) d. Don't"
+        },
+        {
+         "t": "reveal",
+         "q": "2. ___ your time and effort.",
+         "a": "✓ (إجابة مقترحة) d. Save"
+        },
+        {
+         "t": "reveal",
+         "q": "3. My grandpa ___ aged 82.",
+         "a": "✓ (إجابة مقترحة) b. dies (derived; the book's blank is unclear, the only idiomatic fit is a verb; the sentence may be missing words)"
+        }
+       ]
+      },
+      {
+       "title": "C. Writing",
+       "blocks": [
+        {
+         "t": "think",
+         "html": "Write a paragraph of about (110) words about using the design thinking process to solve a problem. Use sequence adverbs. (open)"
+        }
+       ]
+      },
+      {
+       "title": "Self-Reflection",
+       "blocks": [
+        {
+         "t": "teach",
+         "html": "<b>Reading:</b> I can find the main ideas and details in texts about design thinking. I can explain the steps of design thinking after reading a text.<br><b>Listening:</b> I can understand the main ideas in a design sprint blog. I can find examples of problem-solving steps when I listen.<br><b>Speaking:</b> I can share my solution ideas clearly using design thinking words. I can explain my ideas confidently in class.<br><b>Writing:</b> I can write a paragraph explaining the steps in a design or solution. I can use design thinking words when I write.<br><b>Life Skills and Core Values:</b> I can use creativity to find new ideas and solutions. I can work well with others to solve problems together. I can take initiative by sharing my ideas with my team."
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }]
 };

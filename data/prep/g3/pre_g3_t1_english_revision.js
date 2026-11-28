@@ -20,7 +20,7 @@ window.revisionData = {
  ],
  "chaptersTitles": {
   "1": "الوحدة الأولى: Personal Identity",
-     "2": "الوحدة الثانية: Communication with Family and Friends",    "3": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",    "4": "الوحدة الرابعة: Screen Time"
+     "2": "الوحدة الثانية: Communication with Family and Friends",    "3": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",    "4": "الوحدة الرابعة: Screen Time",    "5": "الوحدة الخامسة: Design Thinking"
  },
  "chapters": [
   null,
@@ -3421,6 +3421,871 @@ window.revisionData = {
       "ب": "٥"
      },
      "exp": "Connectors (derived)"
+    }
+   ]
+  },
+{
+   "mcq": [
+    {
+     "q_ar": "Designers are everyday ......",
+     "options": [
+      "problem-solvers",
+      "drivers",
+      "teachers"
+     ],
+     "a_ar": "problem-solvers",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "A simple model of a design is a ......",
+     "options": [
+      "prototype",
+      "schedule",
+      "comfort"
+     ],
+     "a_ar": "prototype",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Great designers explore ideas from different ......",
+     "options": [
+      "points of view",
+      "countries",
+      "books"
+     ],
+     "a_ar": "points of view",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Which skill is important in design?",
+     "options": [
+      "curiosity",
+      "laziness",
+      "fear"
+     ],
+     "a_ar": "curiosity",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "When designing a school backpack, what matters besides style?",
+     "options": [
+      "comfort, weight, space, and safety",
+      "only color",
+      "only price"
+     ],
+     "a_ar": "comfort, weight, space, and safety",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Design thinking means ......",
+     "options": [
+      "caring about people and imagining better solutions",
+      "drawing only",
+      "buying things"
+     ],
+     "a_ar": "caring about people and imagining better solutions",
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "'Stylish' means ......",
+     "options": [
+      "attractive in a fashionable way",
+      "very unusual",
+      "a list of plans"
+     ],
+     "a_ar": "attractive in a fashionable way",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Schedule' is ......",
+     "options": [
+      "a list of planned activities",
+      "a simple model",
+      "a way of looking"
+     ],
+     "a_ar": "a list of planned activities",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Creativity' is the ability to ......",
+     "options": [
+      "make new ideas",
+      "sleep",
+      "copy"
+     ],
+     "a_ar": "make new ideas",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "In Sarah's design sprint, the team solved a problem in ......",
+     "options": [
+      "five days",
+      "five months",
+      "one hour"
+     ],
+     "a_ar": "five days",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "The challenge was how to help students eat ...... lunches.",
+     "options": [
+      "healthier",
+      "bigger",
+      "cheaper"
+     ],
+     "a_ar": "healthier",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "The team interviewed ...... students.",
+     "options": [
+      "20",
+      "50",
+      "5"
+     ],
+     "a_ar": "20",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "The crazy idea was ......",
+     "options": [
+      "a robot chef",
+      "a healthy express line",
+      "a new app"
+     ],
+     "a_ar": "a robot chef",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Students loved the ......",
+     "options": [
+      "express line idea",
+      "app idea",
+      "long line"
+     ],
+     "a_ar": "express line idea",
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "'Ideation' means ......",
+     "options": [
+      "brainstorming",
+      "very unusual",
+      "effective"
+     ],
+     "a_ar": "brainstorming",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "'Practical' means ......",
+     "options": [
+      "effective or suitable",
+      "very unusual",
+      "a process"
+     ],
+     "a_ar": "effective or suitable",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "The sequence adverb that ends a process is ......",
+     "options": [
+      "Finally",
+      "First",
+      "Next"
+     ],
+     "a_ar": "Finally",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "The sequence adverb that begins a process is ......",
+     "options": [
+      "First",
+      "Finally",
+      "Lastly"
+     ],
+     "a_ar": "First",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Choose: ...... brainstorm as many ideas as possible.",
+     "options": [
+      "Do",
+      "Don't",
+      "Never"
+     ],
+     "a_ar": "Do",
+     "exp": "Imperatives"
+    },
+    {
+     "q_ar": "A negative imperative tells someone ......",
+     "options": [
+      "not to do something",
+      "to do something",
+      "to wait"
+     ],
+     "a_ar": "not to do something",
+     "exp": "Imperatives"
+    },
+    {
+     "q_ar": "Choose: ...... waste your time. (powerful prohibition)",
+     "options": [
+      "Never",
+      "Always",
+      "Please do"
+     ],
+     "a_ar": "Never",
+     "exp": "Imperatives"
+    },
+    {
+     "q_ar": "Choose: Don't ...... afraid of cats.",
+     "options": [
+      "be",
+      "being",
+      "been"
+     ],
+     "a_ar": "be",
+     "exp": "Imperatives"
+    },
+    {
+     "q_ar": "Choose: ...... hesitate. Trust your abilities.",
+     "options": [
+      "Don't",
+      "Aren't",
+      "Isn't"
+     ],
+     "a_ar": "Don't",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Choose: ...... your time and effort.",
+     "options": [
+      "Save",
+      "Saving",
+      "Saves"
+     ],
+     "a_ar": "Save",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Omar's challenge was to help new students feel ......",
+     "options": [
+      "welcome",
+      "tired",
+      "angry"
+     ],
+     "a_ar": "welcome",
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "Omar first ......",
+     "options": [
+      "spent a day with a new student",
+      "drew a map",
+      "asked friends"
+     ],
+     "a_ar": "spent a day with a new student",
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "Karim felt ......",
+     "options": [
+      "nervous and confused",
+      "excited",
+      "angry"
+     ],
+     "a_ar": "nervous and confused",
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "Omar learned that good design starts with ......",
+     "options": [
+      "real people",
+      "money",
+      "luck"
+     ],
+     "a_ar": "real people",
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "Nancy wanted to study ......",
+     "options": [
+      "agriculture",
+      "art",
+      "medicine"
+     ],
+     "a_ar": "agriculture",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Noha's signs and drawings ......",
+     "options": [
+      "made the garden beautiful",
+      "damaged the garden",
+      "were thrown away"
+     ],
+     "a_ar": "made the garden beautiful",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Amal became one of the most ...... gardeners.",
+     "options": [
+      "dedicated",
+      "lazy",
+      "angry"
+     ],
+     "a_ar": "dedicated",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Zeina realized that being honest helps people ...... you.",
+     "options": [
+      "trust",
+      "blame",
+      "copy"
+     ],
+     "a_ar": "trust",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "'Dedicated' means ......",
+     "options": [
+      "working hard for something",
+      "lazy",
+      "late"
+     ],
+     "a_ar": "working hard for something",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Amir says the first step is to understand ......",
+     "options": [
+      "the users and what they need",
+      "the prototype",
+      "the test"
+     ],
+     "a_ar": "the users and what they need",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "A prototype is a simple ...... or drawing.",
+     "options": [
+      "model",
+      "book",
+      "test"
+     ],
+     "a_ar": "model",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "In the end, you should ...... the prototype and ask people.",
+     "options": [
+      "test",
+      "hide",
+      "sell"
+     ],
+     "a_ar": "test",
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "Real Talk Tip: repeat ...... to show you're listening.",
+     "options": [
+      "key words",
+      "your name",
+      "the date"
+     ],
+     "a_ar": "key words",
+     "exp": "Role-play"
+    }
+   ],
+   "tf": [
+    {
+     "q_ar": "Designers just draw pictures.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "They explore ideas and test prototypes."
+    },
+    {
+     "q_ar": "Creativity, listening, and curiosity are important skills in design.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "Anyone can be a designer.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Reading"
+    },
+    {
+     "q_ar": "A prototype is a finished product.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It is a simple model."
+    },
+    {
+     "q_ar": "Sarah's design sprint took five days.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "Students brainstormed over 50 ideas.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "The team didn't test the ideas.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "They tested with real students."
+    },
+    {
+     "q_ar": "Solving a real problem is impossible in design thinking.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Listening"
+    },
+    {
+     "q_ar": "\"Don't judge ideas during brainstorming\" is a negative imperative.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Tip"
+    },
+    {
+     "q_ar": "\"Please, to modify your prototypes\" is correct.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Please, modify your prototypes."
+    },
+    {
+     "q_ar": "\"Eman, listens carefully\" is correct.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "listen"
+    },
+    {
+     "q_ar": "Omar first spent a day with a new student named Karim.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "Karim looked confident and happy.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "Confused and nervous."
+    },
+    {
+     "q_ar": "The new students smiled when they tested the idea.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "The biggest change in the garden was only in the plants.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It was in the students."
+    },
+    {
+     "q_ar": "Students threw less trash on the ground.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Amal wasn't interested in the garden project at the end.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "She became dedicated."
+    },
+    {
+     "q_ar": "Being honest helps people trust you.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Design thinking is a process where you improve your prototype many times.",
+     "a_ar": "صح",
+     "isCorrect": true,
+     "exp": "Dialogue"
+    },
+    {
+     "q_ar": "A prototype must be perfect.",
+     "a_ar": "خطأ",
+     "isCorrect": false,
+     "exp": "It's okay if it's not perfect."
+    }
+   ],
+   "text": [
+    {
+     "q_ar": "Complete: I value a strong ...... with my family.",
+     "a_ar": "relationship",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: We need to check the train ...... before we leave.",
+     "a_ar": "schedule",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: The old chair offered surprising ......",
+     "a_ar": "comfort",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: Her new outfit was very ...... and comfortable.",
+     "a_ar": "stylish",
+     "exp": "Vocab"
+    },
+    {
+     "q_ar": "Complete: In my point of ......, Egypt is the best.",
+     "a_ar": "view",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: Ali's solutions were ...... He could solve the problem.",
+     "a_ar": "practical",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: To ...... means to clearly state the problem you want to solve.",
+     "a_ar": "define",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: ...... hesitate. Trust your abilities.",
+     "a_ar": "Don't",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: ...... your time and effort.",
+     "a_ar": "Save",
+     "exp": "Assessment"
+    },
+    {
+     "q_ar": "Complete: ......, identify the problem by talking to users. (first step)",
+     "a_ar": "First",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Complete: ......, test the prototype with real users. (last step)",
+     "a_ar": "Finally",
+     "exp": "Grammar"
+    },
+    {
+     "q_ar": "Complete: Please, ...... offer me any dessert. (strong prohibition)",
+     "a_ar": "never",
+     "exp": "Imperatives"
+    },
+    {
+     "q_ar": "Complete: Omar spent a day with a new student named ......",
+     "a_ar": "Karim",
+     "exp": "See Through Their Eyes"
+    },
+    {
+     "q_ar": "Complete: Farmers work in the field of ...... to grow food.",
+     "a_ar": "agriculture",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Complete: After a long day's work, he decided to ...... the job.",
+     "a_ar": "quit",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Complete: She is ...... to her studies and does her homework on time.",
+     "a_ar": "dedicated",
+     "exp": "Garden ch5"
+    },
+    {
+     "q_ar": "Complete: I ...... my friends. I always ask them for advice.",
+     "a_ar": "trust",
+     "exp": "Garden ch5"
+    }
+   ],
+   "matching": [
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "stylish"
+      },
+      {
+       "id": "ب",
+       "text": "creativity"
+      },
+      {
+       "id": "ج",
+       "text": "point of view"
+      },
+      {
+       "id": "د",
+       "text": "prototype"
+      },
+      {
+       "id": "هـ",
+       "text": "schedule"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "ability to make new ideas"
+      },
+      {
+       "id": "٢",
+       "text": "a simple model of a design"
+      },
+      {
+       "id": "٣",
+       "text": "attractive in a fashionable way"
+      },
+      {
+       "id": "٤",
+       "text": "a list of planned activities"
+      },
+      {
+       "id": "٥",
+       "text": "a way of looking at something"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 1"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "practical"
+      },
+      {
+       "id": "ب",
+       "text": "sprint"
+      },
+      {
+       "id": "ج",
+       "text": "crazy"
+      },
+      {
+       "id": "د",
+       "text": "ideation"
+      },
+      {
+       "id": "هـ",
+       "text": "define"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "very unusual"
+      },
+      {
+       "id": "٢",
+       "text": "to clearly state the problem you want to solve"
+      },
+      {
+       "id": "٣",
+       "text": "a process of solving complex problems"
+      },
+      {
+       "id": "٤",
+       "text": "effective or suitable"
+      },
+      {
+       "id": "٥",
+       "text": "brainstorming or coming up with ideas"
+      }
+     ],
+     "answer": {
+      "ج": "١",
+      "هـ": "٢",
+      "ب": "٣",
+      "أ": "٤",
+      "د": "٥"
+     },
+     "exp": "Vocab Lesson 2 (last pair from Assessment)"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "come up with"
+      },
+      {
+       "id": "ب",
+       "text": "make sense"
+      },
+      {
+       "id": "ج",
+       "text": "perfect"
+      },
+      {
+       "id": "د",
+       "text": "process"
+      },
+      {
+       "id": "هـ",
+       "text": "dedicated"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "logically correct; easy to understand"
+      },
+      {
+       "id": "٢",
+       "text": "a series of steps or actions taken to achieve something"
+      },
+      {
+       "id": "٣",
+       "text": "to invent or think of an idea or plan"
+      },
+      {
+       "id": "٤",
+       "text": "working hard and giving effort to something"
+      },
+      {
+       "id": "٥",
+       "text": "as good as possible; ideal"
+      }
+     ],
+     "answer": {
+      "ب": "١",
+      "د": "٢",
+      "أ": "٣",
+      "هـ": "٤",
+      "ج": "٥"
+     },
+     "exp": "Vocab Lesson 5 (last pair derived)"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each word with its meaning:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "agriculture"
+      },
+      {
+       "id": "ب",
+       "text": "quit"
+      },
+      {
+       "id": "ج",
+       "text": "trust"
+      },
+      {
+       "id": "د",
+       "text": "dedicated"
+      },
+      {
+       "id": "هـ",
+       "text": "impact"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "giving a lot of time and effort"
+      },
+      {
+       "id": "٢",
+       "text": "growing food and farming"
+      },
+      {
+       "id": "٣",
+       "text": "a strong effect on someone or something"
+      },
+      {
+       "id": "٤",
+       "text": "to believe someone is honest and reliable"
+      },
+      {
+       "id": "٥",
+       "text": "to leave or stop a job"
+      }
+     ],
+     "answer": {
+      "د": "١",
+      "أ": "٢",
+      "هـ": "٣",
+      "ج": "٤",
+      "ب": "٥"
+     },
+     "exp": "Garden ch5 vocab (meanings derived)"
+    },
+    {
+     "type": "matching",
+     "q_ar": "Match each sequence adverb with its place in the process:",
+     "colA": [
+      {
+       "id": "أ",
+       "text": "First"
+      },
+      {
+       "id": "ب",
+       "text": "Next"
+      },
+      {
+       "id": "ج",
+       "text": "Then"
+      },
+      {
+       "id": "د",
+       "text": "After that"
+      },
+      {
+       "id": "هـ",
+       "text": "Finally"
+      }
+     ],
+     "colB": [
+      {
+       "id": "١",
+       "text": "to end"
+      },
+      {
+       "id": "٢",
+       "text": "to begin with"
+      },
+      {
+       "id": "٣",
+       "text": "following this, after the first step"
+      },
+      {
+       "id": "٤",
+       "text": "following this"
+      },
+      {
+       "id": "٥",
+       "text": "later in the process"
+      }
+     ],
+     "answer": {
+      "هـ": "١",
+      "أ": "٢",
+      "ج": "٣",
+      "ب": "٤",
+      "د": "٥"
+     },
+     "exp": "Sequence adverbs (derived)"
     }
    ]
   }]
