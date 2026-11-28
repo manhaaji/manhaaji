@@ -881,7 +881,7 @@
                             userConnections = {};
                         }
                     }
-                    let correctConnections = q.answers || {};
+                    let correctConnections = q.answers || q.answer || {};
                     let questionScore = 0;
                     let totalPairs = Object.keys(correctConnections).length;
                     let correctCount = 0;
