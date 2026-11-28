@@ -34,7 +34,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u1/01-vocabulary.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u1/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -87,7 +87,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u1/02-dialog-where-life-flows.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u1/02-dialog-where-life-flows.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -323,7 +323,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u1/03-story-the-giving-tree.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u1/03-story-the-giving-tree.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -402,7 +402,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u1/04-pronunciation-consonant-clusters.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u1/04-pronunciation-consonant-clusters.mp3",
                   "label": "🎧 Listen"
                 },
                 {
@@ -462,7 +462,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u1/05-text-koshari.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u1/05-text-koshari.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -634,7 +634,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u2/01-dialog-fit-fast-and-feeling-good.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u2/01-dialog-fit-fast-and-feeling-good.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -729,7 +729,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u2/02-text-adams-journey.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u2/02-text-adams-journey.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -890,7 +890,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u2/03-text-our-bodys-super-pump.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u2/03-text-our-bodys-super-pump.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -904,7 +904,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u2/04-pronunciation-syllables.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u2/04-pronunciation-syllables.mp3",
                   "label": "🎧 Listen"
                 },
                 {
@@ -975,7 +975,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u2/05-text-healthcare-heroes.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u2/05-text-healthcare-heroes.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1192,7 +1192,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/01-vocabulary.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u3/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -1251,7 +1251,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/02-dialog-when-nature-strikes.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u3/02-dialog-when-nature-strikes.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1359,7 +1359,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/03-text-weather-in-ancient-egypt.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u3/03-text-weather-in-ancient-egypt.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1501,7 +1501,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/04-story-the-two-frogs.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u3/04-story-the-two-frogs.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1591,7 +1591,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/05-pronunciation-vowel-digraphs.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u3/05-pronunciation-vowel-digraphs.mp3",
                   "label": "🎧 Listen"
                 },
                 {
@@ -1646,7 +1646,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/06-text-lilys-flowers.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u3/06-text-lilys-flowers.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2042,7 +2042,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/01-vocabulary.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u4/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -2101,7 +2101,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/02-dialog-lets-go-out.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u4/02-dialog-lets-go-out.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2209,7 +2209,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/03-text-life-in-my-village.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u4/03-text-life-in-my-village.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2365,7 +2365,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/04-pronunciation-trigraphs.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u4/04-pronunciation-trigraphs.mp3",
                   "label": "🎧 Listen"
                 },
                 {
@@ -2426,7 +2426,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u4/05-text-egypts-new-city.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u4/05-text-egypts-new-city.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2629,7 +2629,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/01-vocabulary.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u5/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
                 },
                 {
@@ -2683,7 +2683,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/02-dialog-treasures-of-egypt.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u5/02-dialog-treasures-of-egypt.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2781,7 +2781,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/03-text-hidden-treasures.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u5/03-text-hidden-treasures.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2938,7 +2938,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/04-story-just-watch.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u5/04-story-just-watch.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3054,7 +3054,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/05-pronunciation-prefixes.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u5/05-pronunciation-prefixes.mp3",
                   "label": "🎧 Listen"
                 },
                 {
@@ -3120,7 +3120,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/06-text-i-am-water.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u5/06-text-i-am-water.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3245,7 +3245,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u6/01-vocabulary.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u6/01-vocabulary.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -3327,7 +3327,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g5/pri_g5_t1_english/u6/02-story-the-talking-earth.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g5/pri_g5_t1_english/u6/02-story-the-talking-earth.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {

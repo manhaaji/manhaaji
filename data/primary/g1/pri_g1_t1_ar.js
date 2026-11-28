@@ -16,7 +16,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u1/01-story.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/01-story.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -53,7 +53,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u1/02-nasheed.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/02-nasheed.mp3",
                   "label": "🎧 استمع للنشيد"
                 },
                 {
@@ -121,19 +121,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/a.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/a.mp3"
                     ],
                     [
                       "أَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-fatha.mp3"
                     ],
                     [
                       "أُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-damma.mp3"
                     ],
                     [
                       "أِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-kasra.mp3"
                     ]
                   ]
                 },
@@ -183,19 +183,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/b.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/b.mp3"
                     ],
                     [
                       "بَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/b-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/b-fatha.mp3"
                     ],
                     [
                       "بُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/b-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/b-damma.mp3"
                     ],
                     [
                       "بِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/b-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/b-kasra.mp3"
                     ]
                   ]
                 },
@@ -236,19 +236,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/m.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/m.mp3"
                     ],
                     [
                       "مَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/m-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/m-fatha.mp3"
                     ],
                     [
                       "مُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/m-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/m-damma.mp3"
                     ],
                     [
                       "مِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/m-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/m-kasra.mp3"
                     ]
                   ]
                 },
@@ -289,19 +289,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/h.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/h.mp3"
                     ],
                     [
                       "حَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/h-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/h-fatha.mp3"
                     ],
                     [
                       "حُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/h-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/h-damma.mp3"
                     ],
                     [
                       "حِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/h-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/h-kasra.mp3"
                     ]
                   ]
                 },
@@ -347,19 +347,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/g.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/g.mp3"
                     ],
                     [
                       "جَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/g-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/g-fatha.mp3"
                     ],
                     [
                       "جُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/g-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/g-damma.mp3"
                     ],
                     [
                       "جِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/g-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/g-kasra.mp3"
                     ]
                   ]
                 },
@@ -399,19 +399,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/d.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/d.mp3"
                     ],
                     [
                       "دَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/d-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/d-fatha.mp3"
                     ],
                     [
                       "دُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/d-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/d-damma.mp3"
                     ],
                     [
                       "دِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/d-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/d-kasra.mp3"
                     ]
                   ]
                 },
@@ -452,19 +452,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh.mp3"
                     ],
                     [
                       "خَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh-fatha.mp3"
                     ],
                     [
                       "خُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh-damma.mp3"
                     ],
                     [
                       "خِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/kh-kasra.mp3"
                     ]
                   ]
                 },
@@ -505,19 +505,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/t.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/t.mp3"
                     ],
                     [
                       "تَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/t-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/t-fatha.mp3"
                     ],
                     [
                       "تُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/t-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/t-damma.mp3"
                     ],
                     [
                       "تِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u1/letters/t-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/letters/t-kasra.mp3"
                     ]
                   ]
                 },
@@ -538,7 +538,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u1/11-reader.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u1/11-reader.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -616,7 +616,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u2/01-story.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/01-story.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -653,7 +653,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u2/02-nasheed.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/02-nasheed.mp3",
                   "label": "🎧 استمع للنشيد"
                 },
                 {
@@ -727,19 +727,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/l.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/l.mp3"
                     ],
                     [
                       "لَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/l-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/l-fatha.mp3"
                     ],
                     [
                       "لُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/l-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/l-damma.mp3"
                     ],
                     [
                       "لِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/l-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/l-kasra.mp3"
                     ]
                   ]
                 },
@@ -780,19 +780,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/s.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/s.mp3"
                     ],
                     [
                       "سَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/s-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/s-fatha.mp3"
                     ],
                     [
                       "سُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/s-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/s-damma.mp3"
                     ],
                     [
                       "سِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/s-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/s-kasra.mp3"
                     ]
                   ]
                 },
@@ -833,19 +833,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/n.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/n.mp3"
                     ],
                     [
                       "نَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/n-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/n-fatha.mp3"
                     ],
                     [
                       "نُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/n-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/n-damma.mp3"
                     ],
                     [
                       "نِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/n-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/n-kasra.mp3"
                     ]
                   ]
                 },
@@ -885,19 +885,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/r.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/r.mp3"
                     ],
                     [
                       "رَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/r-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/r-fatha.mp3"
                     ],
                     [
                       "رُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/r-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/r-damma.mp3"
                     ],
                     [
                       "رِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/r-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/r-kasra.mp3"
                     ]
                   ]
                 },
@@ -943,19 +943,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/f.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/f.mp3"
                     ],
                     [
                       "فَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/f-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/f-fatha.mp3"
                     ],
                     [
                       "فُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/f-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/f-damma.mp3"
                     ],
                     [
                       "فِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/f-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/f-kasra.mp3"
                     ]
                   ]
                 },
@@ -996,19 +996,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/k.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/k.mp3"
                     ],
                     [
                       "كَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/k-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/k-fatha.mp3"
                     ],
                     [
                       "كُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/k-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/k-damma.mp3"
                     ],
                     [
                       "كِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/k-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/k-kasra.mp3"
                     ]
                   ]
                 },
@@ -1049,19 +1049,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/q.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/q.mp3"
                     ],
                     [
                       "قَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/q-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/q-fatha.mp3"
                     ],
                     [
                       "قُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/q-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/q-damma.mp3"
                     ],
                     [
                       "قِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u2/letters/q-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/letters/q-kasra.mp3"
                     ]
                   ]
                 },
@@ -1082,7 +1082,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u2/10-reader.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u2/10-reader.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1159,7 +1159,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u3/01-story.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/01-story.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1190,7 +1190,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u3/02-nasheed.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/02-nasheed.mp3",
                   "label": "🎧 استمع للنشيد"
                 },
                 {
@@ -1250,19 +1250,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/y.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/y.mp3"
                     ],
                     [
                       "يَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/y-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/y-fatha.mp3"
                     ],
                     [
                       "يُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/y-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/y-damma.mp3"
                     ],
                     [
                       "يِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/y-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/y-kasra.mp3"
                     ]
                   ]
                 },
@@ -1303,19 +1303,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain.mp3"
                     ],
                     [
                       "عَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain-fatha.mp3"
                     ],
                     [
                       "عُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain-damma.mp3"
                     ],
                     [
                       "عِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ain-kasra.mp3"
                     ]
                   ]
                 },
@@ -1356,19 +1356,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh.mp3"
                     ],
                     [
                       "شَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh-fatha.mp3"
                     ],
                     [
                       "شُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh-damma.mp3"
                     ],
                     [
                       "شِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/sh-kasra.mp3"
                     ]
                   ]
                 },
@@ -1408,19 +1408,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/w.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/w.mp3"
                     ],
                     [
                       "وَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/w-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/w-fatha.mp3"
                     ],
                     [
                       "وُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/w-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/w-damma.mp3"
                     ],
                     [
                       "وِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/w-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/w-kasra.mp3"
                     ]
                   ]
                 },
@@ -1466,19 +1466,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha.mp3"
                     ],
                     [
                       "هَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha-fatha.mp3"
                     ],
                     [
                       "هُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha-damma.mp3"
                     ],
                     [
                       "هِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/ha-kasra.mp3"
                     ]
                   ]
                 },
@@ -1518,19 +1518,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh.mp3"
                     ],
                     [
                       "ذَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh-fatha.mp3"
                     ],
                     [
                       "ذُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh-damma.mp3"
                     ],
                     [
                       "ذِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/dh-kasra.mp3"
                     ]
                   ]
                 },
@@ -1571,19 +1571,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh.mp3"
                     ],
                     [
                       "ظَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh-fatha.mp3"
                     ],
                     [
                       "ظُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh-damma.mp3"
                     ],
                     [
                       "ظِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/letters/zh-kasra.mp3"
                     ]
                   ]
                 },
@@ -1604,7 +1604,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u3/10-reader.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u3/10-reader.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1683,7 +1683,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u4/01-story.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/01-story.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {
@@ -1721,7 +1721,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u4/02-nasheed.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/02-nasheed.mp3",
                   "label": "🎧 استمع للنشيد"
                 },
                 {
@@ -1786,19 +1786,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/z.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/z.mp3"
                     ],
                     [
                       "زَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/z-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/z-fatha.mp3"
                     ],
                     [
                       "زُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/z-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/z-damma.mp3"
                     ],
                     [
                       "زِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/z-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/z-kasra.mp3"
                     ]
                   ]
                 },
@@ -1839,19 +1839,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt.mp3"
                     ],
                     [
                       "طَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt-fatha.mp3"
                     ],
                     [
                       "طُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt-damma.mp3"
                     ],
                     [
                       "طِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/tt-kasra.mp3"
                     ]
                   ]
                 },
@@ -1892,19 +1892,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss.mp3"
                     ],
                     [
                       "صَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss-fatha.mp3"
                     ],
                     [
                       "صُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss-damma.mp3"
                     ],
                     [
                       "صِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/ss-kasra.mp3"
                     ]
                   ]
                 },
@@ -1950,19 +1950,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd.mp3"
                     ],
                     [
                       "ضَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd-fatha.mp3"
                     ],
                     [
                       "ضُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd-damma.mp3"
                     ],
                     [
                       "ضِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/dd-kasra.mp3"
                     ]
                   ]
                 },
@@ -2003,19 +2003,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/th.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/th.mp3"
                     ],
                     [
                       "ثَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/th-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/th-fatha.mp3"
                     ],
                     [
                       "ثُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/th-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/th-damma.mp3"
                     ],
                     [
                       "ثِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/th-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/th-kasra.mp3"
                     ]
                   ]
                 },
@@ -2056,19 +2056,19 @@ window.richLessonData = {
                   "snds": [
                     [
                       "الحرف",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh.mp3"
                     ],
                     [
                       "غَ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh-fatha.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh-fatha.mp3"
                     ],
                     [
                       "غُ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh-damma.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh-damma.mp3"
                     ],
                     [
                       "غِ",
-                      "/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh-kasra.mp3"
+                      "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/letters/gh-kasra.mp3"
                     ]
                   ]
                 },
@@ -2089,7 +2089,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g1/pri_g1_t1_ar/u4/09-reader.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g1/pri_g1_t1_ar/u4/09-reader.mp3",
                   "label": "🎧 استمع للقصة"
                 },
                 {

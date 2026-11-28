@@ -38,7 +38,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u1/01-listen.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u1/01-listen.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى النَّصِّ"
                 }
               ]
@@ -126,7 +126,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u1/02-reading1.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u1/02-reading1.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى النَّصِّ"
                 },
                 {
@@ -422,7 +422,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u1/03-reading2.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u1/03-reading2.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى النَّصِّ"
                 },
                 {
@@ -675,7 +675,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u1/04-poem.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u1/04-poem.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى الْقَصِيدَةِ"
                 },
                 {
@@ -887,7 +887,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u2/01-listen.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u2/01-listen.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى النَّصِّ"
                 }
               ]
@@ -961,7 +961,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u2/02-reading1.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u2/02-reading1.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى النَّصِّ"
                 },
                 {
@@ -1330,7 +1330,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u2/03-reading2.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u2/03-reading2.mp3",
                   "label": "🎧 اسْتَمِعْ إِلَى النَّصِّ"
                 },
                 {
@@ -1772,7 +1772,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u3/01-listen.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u3/01-listen.mp3",
                   "label": "🎧 استمع إلى النص"
                 },
                 {
@@ -1899,7 +1899,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u3/02-jaza.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u3/02-jaza.mp3",
                   "label": "🎧 استمع إلى النص"
                 },
                 {
@@ -2264,7 +2264,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u3/03-mustaqbal.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u3/03-mustaqbal.mp3",
                   "label": "🎧 استمع إلى النص"
                 },
                 {
@@ -2686,7 +2686,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u3/04-poem.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u3/04-poem.mp3",
                   "label": "🎧 استمع إلى الأبيات"
                 },
                 {
@@ -2857,7 +2857,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/prep/g3/pre_g3_t1_arabic/u3/05-eval-listen.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/prep/g3/pre_g3_t1_arabic/u3/05-eval-listen.mp3",
                   "label": "🎧 أولًا: نص الاستماع"
                 },
                 {

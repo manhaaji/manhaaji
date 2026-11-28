@@ -30,7 +30,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/01-greetings-and-introductions.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/01-greetings-and-introductions.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -84,7 +84,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/02-dialog-meeting-a-new-friend.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/02-dialog-meeting-a-new-friend.mp3",
                   "label": "🎧 Listen, repeat, and act with a friend"
                 },
                 {
@@ -199,7 +199,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/03-classroom-phrases.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/03-classroom-phrases.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -271,7 +271,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/04-phonics-digraph-wh.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/04-phonics-digraph-wh.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -415,7 +415,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/05-describing-people.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/05-describing-people.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -613,7 +613,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/06-reading-mona.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/06-reading-mona.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -704,7 +704,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/07-daily-routines.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/07-daily-routines.mp3",
                   "label": "🎧 Listen, repeat, and say"
                 },
                 {
@@ -743,7 +743,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/08-reading-amir.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/08-reading-amir.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -920,7 +920,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u1/09-reading-sara.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u1/09-reading-sara.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -990,7 +990,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/01-meet-my-family.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/01-meet-my-family.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -1022,7 +1022,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/02-my-his-her.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/02-my-his-her.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -1142,7 +1142,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/03-celebrations.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/03-celebrations.mp3",
                   "label": "🎧 Listen and discuss"
                 },
                 {
@@ -1173,7 +1173,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/04-phonics-x.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/04-phonics-x.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -1245,7 +1245,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/05-family-helps-me.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/05-family-helps-me.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -1254,7 +1254,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/06-reading-nour.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/06-reading-nour.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1287,7 +1287,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/07-phonics-ph.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/07-phonics-ph.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -1374,7 +1374,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/08-jobs.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u2/08-jobs.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -1475,7 +1475,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/01-places-around-me.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/01-places-around-me.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -1524,7 +1524,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/02-youssefs-busy-day.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/02-youssefs-busy-day.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1567,7 +1567,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/03-phonics-double-consonants.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/03-phonics-double-consonants.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -1662,7 +1662,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/04-egypts-landmarks.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/04-egypts-landmarks.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -1703,7 +1703,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/05-lailas-holiday-adventure.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/05-lailas-holiday-adventure.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1746,7 +1746,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/06-phonics-ck.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/06-phonics-ck.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -1896,7 +1896,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/07-prepositions-of-place.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/07-prepositions-of-place.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -1921,7 +1921,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/08-samy-and-the-toy-car.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/08-samy-and-the-toy-car.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1953,7 +1953,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/09-school-trip-to-the-zoo.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/09-school-trip-to-the-zoo.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -1996,7 +1996,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/10-past-simple-verbs.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u3/10-past-simple-verbs.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -2442,7 +2442,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/01-our-emotions.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/01-our-emotions.mp3",
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
@@ -2473,7 +2473,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/02-adam-and-omar.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/02-adam-and-omar.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2505,7 +2505,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/03-past-simple-irregular.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/03-past-simple-irregular.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -2595,7 +2595,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/04-phonics-hard-c.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/04-phonics-hard-c.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -2671,7 +2671,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/05-a-helping-hand.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/05-a-helping-hand.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2775,7 +2775,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/06-phonics-soft-c.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/06-phonics-soft-c.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -2850,7 +2850,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/07-sara-short-story.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/07-sara-short-story.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -2877,7 +2877,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/08-a-big-win.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u4/08-a-big-win.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3047,7 +3047,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/01-teamwork-and-chores.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/01-teamwork-and-chores.mp3",
                   "label": "🎧 Listen, repeat, and say"
                 },
                 {
@@ -3103,7 +3103,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/02-having-fun.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/02-having-fun.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3155,7 +3155,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/03-teamwork-at-school.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/03-teamwork-at-school.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3164,7 +3164,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/04-phonics-hard-g.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/04-phonics-hard-g.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -3243,7 +3243,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/05-we-share-we-care.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/05-we-share-we-care.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3349,7 +3349,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/06-we-win-together.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/06-we-win-together.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3425,7 +3425,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/07-phonics-soft-g.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/07-phonics-soft-g.mp3",
                   "label": "🎧 Listen and say"
                 },
                 {
@@ -3522,7 +3522,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/08-i-help-my-community.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/08-i-help-my-community.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3544,7 +3544,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u5/09-we-help-our-neighborhood.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u5/09-we-help-our-neighborhood.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3695,7 +3695,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/01-my-goal-my-dream.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/01-my-goal-my-dream.mp3",
                   "label": "🎧 Listen, repeat, and say"
                 },
                 {
@@ -3751,7 +3751,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/02-samers-goal.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/02-samers-goal.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3783,7 +3783,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/03-a-day-to-remember.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/03-a-day-to-remember.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3825,7 +3825,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/04-phonics-three-consonant-clusters.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/04-phonics-three-consonant-clusters.mp3",
                   "label": "🎧 Listen and repeat"
                 },
                 {
@@ -3896,7 +3896,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/05-monas-bike.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/05-monas-bike.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3953,7 +3953,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/06-i-did-it.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/06-i-did-it.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {
@@ -3995,7 +3995,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "/audio/primary/g3/pri_g3_t1_english/u6/07-helping-others-succeed.mp3",
+                  "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g3/pri_g3_t1_english/u6/07-helping-others-succeed.mp3",
                   "label": "🎧 Listen and read"
                 },
                 {

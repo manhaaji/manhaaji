@@ -16,7 +16,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -200,7 +200,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -318,7 +318,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/03-lesson3.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -380,7 +380,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/04-tawassu.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/04-tawassu.mp3",
          "label": "🎧 استمع لنص «هيا نتوسع»"
         },
         {
@@ -489,7 +489,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/05-lesson4.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/05-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {
@@ -654,7 +654,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/06-lesson5.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/06-lesson5.mp3",
          "label": "🎧 استمع للدرس الخامس"
         },
         {
@@ -784,7 +784,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u1/07-enrichment.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u1/07-enrichment.mp3",
          "label": "🎧 استمع للقصة"
         },
         {
@@ -926,7 +926,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u2/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u2/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -1071,7 +1071,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u2/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u2/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -1151,7 +1151,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u2/03-lesson3.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u2/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -1252,7 +1252,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u2/04-tawassu.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u2/04-tawassu.mp3",
          "label": "🎧 استمع لنص «هيا نتوسع»"
         },
         {
@@ -1348,7 +1348,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u3/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u3/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -1463,7 +1463,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u3/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u3/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -1613,7 +1613,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u3/03-lesson3.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u3/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -1753,7 +1753,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u3/04-lesson4.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u3/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {
@@ -1885,7 +1885,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u3/05-tawassu.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u3/05-tawassu.mp3",
          "label": "🎧 استمع لنص «هيا نتوسع»"
         },
         {
@@ -1972,7 +1972,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u4/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u4/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         },
         {
@@ -2076,7 +2076,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u4/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u4/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -2241,7 +2241,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u4/03-lesson3.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u4/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         },
         {
@@ -2330,7 +2330,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u4/04-lesson4.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u4/04-lesson4.mp3",
          "label": "🎧 استمع للدرس الرابع"
         },
         {
@@ -2467,7 +2467,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u4/05-lesson5.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u4/05-lesson5.mp3",
          "label": "🎧 استمع للدرس الخامس"
         },
         {
@@ -2584,7 +2584,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u4/06-tawassu.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u4/06-tawassu.mp3",
          "label": "🎧 استمع لنص «هيا نتوسع»"
         },
         {
@@ -2692,7 +2692,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u5/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u5/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -2794,7 +2794,7 @@ window.richLessonData = {
        "blocks": [
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u5/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u5/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         },
         {
@@ -2983,7 +2983,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u5/03-lesson3.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u5/03-lesson3.mp3",
          "label": "🎧 استمع للدرس الثالث"
         }
        ]
@@ -3271,7 +3271,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u6/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u6/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -3401,7 +3401,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u6/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u6/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -3639,7 +3639,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u7/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u7/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -3760,7 +3760,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u7/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u7/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
@@ -4010,7 +4010,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u8/01-lesson1.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u8/01-lesson1.mp3",
          "label": "🎧 استمع للدرس الأول"
         }
        ]
@@ -4140,7 +4140,7 @@ window.richLessonData = {
         },
         {
          "t": "audio",
-         "src": "/audio/primary/g4/pri_g4_t1_science/u8/02-lesson2.mp3",
+         "src": "https://cdn.jsdelivr.net/gh/manhaaji/manhaaji-audio@main/audio/primary/g4/pri_g4_t1_science/u8/02-lesson2.mp3",
          "label": "🎧 استمع للدرس الثاني"
         }
        ]
