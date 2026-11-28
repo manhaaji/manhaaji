@@ -20,7 +20,8 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Food, Nature, and Culture",
-    "2": "Unit 2: My Healthy Body"
+    "2": "Unit 2: My Healthy Body",
+    "3": "Unit 3: When Nature Changes"
   },
   "chapters": [
     null,
@@ -1954,6 +1955,978 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "pp.36, 38."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which weather event burns through forests and homes?",
+          "options": [
+            "a wildfire",
+            "a flood",
+            "a drought",
+            "a sandstorm"
+          ],
+          "a_ar": "a wildfire",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "A drought happens when there is ____ for a long time.",
+          "options": [
+            "lightning",
+            "no rain",
+            "too much water",
+            "strong wind"
+          ],
+          "a_ar": "no rain",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "A flood is when there’s too much ____ covering dry land.",
+          "options": [
+            "fire",
+            "wind",
+            "water",
+            "sand"
+          ],
+          "a_ar": "water",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "In a heat wave, the temperature is ____ for days.",
+          "options": [
+            "very low",
+            "normal",
+            "rainy",
+            "dangerously high"
+          ],
+          "a_ar": "dangerously high",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "A sandstorm is a severe wind that carries ____ and dust.",
+          "options": [
+            "sand",
+            "water",
+            "snow",
+            "fire"
+          ],
+          "a_ar": "sand",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "In a thunderstorm, children are afraid of the ____ .",
+          "options": [
+            "heat",
+            "lightning",
+            "sand",
+            "drought"
+          ],
+          "a_ar": "lightning",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "Mazen and Dina talk about ____ .",
+          "options": [
+            "food",
+            "school trips",
+            "extreme weather",
+            "sports"
+          ],
+          "a_ar": "extreme weather",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "Mazen's uncle’s house was ____ by the flood.",
+          "options": [
+            "built",
+            "sold",
+            "painted",
+            "damaged"
+          ],
+          "a_ar": "damaged",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "After the flood, Mazen’s uncle stayed with them for ____ .",
+          "options": [
+            "a few days",
+            "a year",
+            "one hour",
+            "never"
+          ],
+          "a_ar": "a few days",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "The dialog says there was no rain for months in ____ .",
+          "options": [
+            "Brazil",
+            "China",
+            "Egypt",
+            "Canada"
+          ],
+          "a_ar": "China",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "The wildfire in the dialog is in a forest in the ____ .",
+          "options": [
+            "Egypt",
+            "Italy",
+            "U.S.A.",
+            "China"
+          ],
+          "a_ar": "U.S.A.",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "The wildfire spreads quickly because it’s dry and the ____ are strong.",
+          "options": [
+            "rivers",
+            "trees",
+            "roads",
+            "winds"
+          ],
+          "a_ar": "winds",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "In a wildfire many trees burned down and animals lost their ____ .",
+          "options": [
+            "homes",
+            "food",
+            "tails",
+            "names"
+          ],
+          "a_ar": "homes",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "I was ____ in my car during the flood. I couldn’t move.",
+          "options": [
+            "planet",
+            "stuck",
+            "spread",
+            "news"
+          ],
+          "a_ar": "stuck",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "To save our ____ , we must keep it clean.",
+          "options": [
+            "stuck",
+            "damaged",
+            "planet",
+            "news"
+          ],
+          "a_ar": "planet",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "The Nile gave water and rich ____ to Ancient Egypt.",
+          "options": [
+            "rocks",
+            "snow",
+            "ice",
+            "soil"
+          ],
+          "a_ar": "soil",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "To control floods, the Ancient Egyptians built canals and ____ .",
+          "options": [
+            "basins",
+            "bridges",
+            "towers",
+            "boats"
+          ],
+          "a_ar": "basins",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "To solve droughts, the Ancient Egyptians made ____ systems.",
+          "options": [
+            "phone",
+            "irrigation",
+            "heating",
+            "cooling"
+          ],
+          "a_ar": "irrigation",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "Sandstorms in Ancient Egypt were called ____ .",
+          "options": [
+            "Basin",
+            "Delta",
+            "Khamsin",
+            "Nile"
+          ],
+          "a_ar": "Khamsin",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "People built homes with thick ____ to protect themselves from sand.",
+          "options": [
+            "glass",
+            "wood",
+            "metal",
+            "mud bricks"
+          ],
+          "a_ar": "mud bricks",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "During droughts the Nile’s water became ____ .",
+          "options": [
+            "low",
+            "high",
+            "clean",
+            "cold"
+          ],
+          "a_ar": "low",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "We use the past simple to talk about ____ actions or events.",
+          "options": [
+            "daily",
+            "finished",
+            "future",
+            "unfinished"
+          ],
+          "a_ar": "finished",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "The negative past simple is made with “didn’t” + ____ .",
+          "options": [
+            "-ing form",
+            "to be",
+            "the infinitive form of the verb",
+            "the past form"
+          ],
+          "a_ar": "the infinitive form of the verb",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "With the verb “to be” we put “not” after ____ .",
+          "options": [
+            "did",
+            "do",
+            "have",
+            "was/were"
+          ],
+          "a_ar": "was/were",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "Choose: Why didn’t you ____ to school yesterday?",
+          "options": [
+            "go",
+            "went",
+            "going",
+            "goes"
+          ],
+          "a_ar": "go",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "Choose: They ____ the zoo last weekend.",
+          "options": [
+            "visiting",
+            "visited",
+            "visit",
+            "visits"
+          ],
+          "a_ar": "visited",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "The two frogs lived in a small ____ near the edge of the village.",
+          "options": [
+            "river",
+            "house",
+            "pond",
+            "well"
+          ],
+          "a_ar": "pond",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "The two frogs had fun catching ____ .",
+          "options": [
+            "fish",
+            "birds",
+            "rats",
+            "flies"
+          ],
+          "a_ar": "flies",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "Why did the frogs leave the pond?",
+          "options": [
+            "It started to dry up in the heat.",
+            "It was too cold.",
+            "They were bored.",
+            "A snake came."
+          ],
+          "a_ar": "It started to dry up in the heat.",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "The frogs found a deep ____ .",
+          "options": [
+            "river",
+            "well",
+            "pond",
+            "lake"
+          ],
+          "a_ar": "well",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "Why did the second frog not want to live in the well?",
+          "options": [
+            "It was dirty.",
+            "It was far away.",
+            "The water might dry up and they would get stuck.",
+            "It was too small."
+          ],
+          "a_ar": "The water might dry up and they would get stuck.",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "“Leap” means ____ .",
+          "options": [
+            "protected from danger",
+            "to swim",
+            "to sleep",
+            "to jump high and far in one big movement"
+          ],
+          "a_ar": "to jump high and far in one big movement",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "“Safely” means ____ .",
+          "options": [
+            "protected from danger",
+            "to jump high",
+            "in a hurry",
+            "very hot"
+          ],
+          "a_ar": "protected from danger",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "A well is ____ .",
+          "options": [
+            "a kind of tree",
+            "a deep hole dug in the ground to find water",
+            "an area of water smaller than a lake",
+            "a small insect"
+          ],
+          "a_ar": "a deep hole dug in the ground to find water",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "A vowel digraph is two vowels that make ____ sound.",
+          "options": [
+            "no",
+            "three",
+            "one",
+            "two"
+          ],
+          "a_ar": "one",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "In “boat” the ‘oa’ makes the long ____ sound.",
+          "options": [
+            "e",
+            "a",
+            "u",
+            "o"
+          ],
+          "a_ar": "o",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "In “flood” the ‘oo’ makes a short ____ sound.",
+          "options": [
+            "u",
+            "o",
+            "e",
+            "i"
+          ],
+          "a_ar": "u",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "Lily saw big fluffy clouds floating ____ .",
+          "options": [
+            "low",
+            "upside down",
+            "fast",
+            "away"
+          ],
+          "a_ar": "upside down",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "Lily fixed the problem with a gentle ____ .",
+          "options": [
+            "song",
+            "jump",
+            "whisper",
+            "shout"
+          ],
+          "a_ar": "whisper",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "In a fiction plot, the climax is ____ .",
+          "options": [
+            "the problem",
+            "the ending",
+            "the beginning",
+            "the most exciting part"
+          ],
+          "a_ar": "the most exciting part",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "In Review 1: Some animals, like crocodiles, ____ to get food.",
+          "options": [
+            "hunt",
+            "play",
+            "keep",
+            "sail"
+          ],
+          "a_ar": "hunt",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "In Review 1: The ____ systems brought water to crops in Ancient Egypt.",
+          "options": [
+            "wind",
+            "irrigation",
+            "mud brick",
+            "sandstorm"
+          ],
+          "a_ar": "irrigation",
+          "exp": "p.57."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "A drought happens when there is no rain for a long time.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "A sandstorm is a severe wind that carries sand and dust.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "Mazen's uncle’s house was not damaged by the flood.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It was damaged (p.43)."
+        },
+        {
+          "q_ar": "A wildfire spreads quickly when it’s dry and the winds are strong.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "The Nile River flooded every year in Ancient Egypt.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "Floods never damaged farms in Ancient Egypt.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Sometimes floods were too strong and damaged farms (p.45)."
+        },
+        {
+          "q_ar": "The Ancient Egyptians had modern machines.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They didn’t have modern machines (p.45)."
+        },
+        {
+          "q_ar": "Sandstorms were called Khamsin.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "We use “didn’t” + infinitive to make negative sentences in the past simple.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "“Did ...?” is used to make questions in the past simple.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "The two frogs lived together in a pond.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "The two frogs had fun catching fish.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They caught flies (p.49)."
+        },
+        {
+          "q_ar": "There was enough water in the pond in the summer.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The pond started to dry up (p.49)."
+        },
+        {
+          "q_ar": "The two frogs decided to live in the well.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They decided not to (p.49)."
+        },
+        {
+          "q_ar": "The story tells us to think before we make a decision.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.49 (derived)."
+        },
+        {
+          "q_ar": "A vowel digraph is when two vowels appear together and make just one sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "In “boat,” the ‘oa’ makes a long ‘o’ sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "Lily’s clouds turned right side up after she whispered.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "A fiction story is based on real things that happened.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is made-up (p.52)."
+        },
+        {
+          "q_ar": "Extreme weather is much stronger and more dangerous than usual weather.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.58."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "What does a drought mean? (no ... for a long time)",
+          "a_ar": "no rain",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "أكمل: A wildfire ... burns through ____ and homes.",
+          "a_ar": "forests",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "What happened in Mazen and Dina’s city last week?",
+          "a_ar": "There was a flood.",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "أكمل: I was ____ in my car during the flood. I couldn’t move.",
+          "a_ar": "stuck",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "أكمل: I heard on the ____ that there was a bad storm in the village.",
+          "a_ar": "news",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "أكمل: Medhat’s house was ____ after the storm hit it.",
+          "a_ar": "damaged",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "What did the Ancient Egyptians make to bring water to their fields during droughts?",
+          "a_ar": "irrigation systems",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "What did they build to control the water of the floods?",
+          "a_ar": "canals and basins",
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "أكمل: The floods brought water and ____ to the land.",
+          "a_ar": "rich soil",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "أكمل: The Ancient Egyptians found smart ways to ____ .",
+          "a_ar": "survive",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "أكمل: They ____ (visit) the zoo last weekend.",
+          "a_ar": "visited",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "أكمل: Why didn’t you ____ (went) to school yesterday?",
+          "a_ar": "go",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "اكتب بالنفي: Malik watched TV early last night.",
+          "a_ar": "Malik didn’t watch TV early last night.",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "What did the frogs catch every day?",
+          "a_ar": "flies",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "Why did the frogs decide not to live in the well?",
+          "a_ar": "The water might dry up and they would get stuck at the bottom.",
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "أكمل: Once, there were two frogs who couldn’t live in a pond any longer. So they decided to look for a new ____ .",
+          "a_ar": "home",
+          "exp": "p.50."
+        },
+        {
+          "q_ar": "أكمل: The ____ sailed across the lake. (meet - boat - weak - floods)",
+          "a_ar": "boat",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "What is a vowel digraph?",
+          "a_ar": "two vowels together that make just one sound",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "What is the problem part of a plot?",
+          "a_ar": "Something goes wrong",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "What does the word “worried” mean?",
+          "a_ar": "unhappy or afraid that something bad may happen",
+          "exp": "p.55 (derived)."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the weather with what happens:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "wildfire"
+            },
+            {
+              "id": "ب",
+              "text": "thunderstorm"
+            },
+            {
+              "id": "ج",
+              "text": "sandstorm"
+            },
+            {
+              "id": "د",
+              "text": "heat wave"
+            },
+            {
+              "id": "ه",
+              "text": "drought"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a severe wind that carries sand and dust"
+            },
+            {
+              "id": "٢",
+              "text": "no rain for a long time"
+            },
+            {
+              "id": "٣",
+              "text": "children are afraid of the lightning"
+            },
+            {
+              "id": "٤",
+              "text": "the temperature is dangerously high for days"
+            },
+            {
+              "id": "٥",
+              "text": "burns through forests and homes"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.42."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the problem with the Ancient Egyptians’ solution:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "floods"
+            },
+            {
+              "id": "ب",
+              "text": "droughts"
+            },
+            {
+              "id": "ج",
+              "text": "sandstorms"
+            },
+            {
+              "id": "د",
+              "text": "no modern machines"
+            },
+            {
+              "id": "ه",
+              "text": "heat, sand, and floods"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "built homes with thick mud bricks"
+            },
+            {
+              "id": "٢",
+              "text": "worked hard and protected themselves"
+            },
+            {
+              "id": "٣",
+              "text": "made irrigation systems"
+            },
+            {
+              "id": "٤",
+              "text": "used simple tools"
+            },
+            {
+              "id": "٥",
+              "text": "built canals and basins"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.45."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "safely"
+            },
+            {
+              "id": "ب",
+              "text": "leap"
+            },
+            {
+              "id": "ج",
+              "text": "pond"
+            },
+            {
+              "id": "د",
+              "text": "well"
+            },
+            {
+              "id": "ه",
+              "text": "flies"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "an area of water, usually smaller than a lake"
+            },
+            {
+              "id": "٢",
+              "text": "small insects with two thin, small wings"
+            },
+            {
+              "id": "٣",
+              "text": "to jump high and far in one big movement"
+            },
+            {
+              "id": "٤",
+              "text": "a deep hole dug in the ground to find water"
+            },
+            {
+              "id": "٥",
+              "text": "protected from danger"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.48."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the plot part with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Beginning"
+            },
+            {
+              "id": "ب",
+              "text": "Problem"
+            },
+            {
+              "id": "ج",
+              "text": "Middle"
+            },
+            {
+              "id": "د",
+              "text": "Climax"
+            },
+            {
+              "id": "ه",
+              "text": "Ending"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "The character tries to fix it"
+            },
+            {
+              "id": "٢",
+              "text": "The problem is solved"
+            },
+            {
+              "id": "٣",
+              "text": "Something goes wrong"
+            },
+            {
+              "id": "٤",
+              "text": "The most exciting part"
+            },
+            {
+              "id": "٥",
+              "text": "Meet the characters and setting"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.52."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its vowel digraph sound:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "leap"
+            },
+            {
+              "id": "ب",
+              "text": "flood"
+            },
+            {
+              "id": "ج",
+              "text": "boat"
+            },
+            {
+              "id": "د",
+              "text": "feet"
+            },
+            {
+              "id": "ه",
+              "text": "book"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "oa makes a long o sound"
+            },
+            {
+              "id": "٢",
+              "text": "oo"
+            },
+            {
+              "id": "٣",
+              "text": "oo makes a short u sound"
+            },
+            {
+              "id": "٤",
+              "text": "ee"
+            },
+            {
+              "id": "٥",
+              "text": "ea makes the long e sound"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.51 (last two derived)."
         }
       ]
     }

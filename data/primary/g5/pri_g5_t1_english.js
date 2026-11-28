@@ -1158,6 +1158,856 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "Unit 3: When Nature Changes",
+      "description": "الوحدة الثالثة: حين تتغير الطبيعة. الطقس القاسي (thunderstorm, flood, drought, wildfire...)، الطقس في مصر القديمة، الماضي البسيط Past Simple، قصة The Two Frogs، حروف العلة المزدوجة vowel digraphs، كتابة قصة خيالية وعمل كولاج، ثم Review 1 على الوحدات 1-3. كل النصوص منقولة من كتاب الوزارة 2026/27 ص41-60.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g5/english/u3.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص41",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 3: When Nature Changes</b><br><br><b>Speaking</b><br>• Describe different weather conditions<br>• Talk about past events using the past simple tense<br>• Recognize and repeat vowel digraph in common words<br><br><b>Listening</b><br>• Answer questions based on conversations about environmental changes<br>• Identify vocabulary related to weather in a listening text<br><br><b>Reading</b><br>• Answer comprehension questions on extreme weather conditions<br>• Identify elements (characters and moral) in a fictional story<br><br><b>Writing</b><br>• Complete sentences using the past simple tense correctly<br>• Write a fiction story"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⛈️ Lesson 1: Weather Wonders and Warnings! — ص42-44",
+          "steps": [
+            {
+              "title": "Vocabulary — ص42",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the picture and answer.</b> Is it safe to go outside in this weather? Why?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/01-vocabulary.mp3",
+                  "label": "🎧 Listen, look, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and repeat.</b><br>• <b>thunderstorm</b><br>• <b>sandstorm</b><br>• <b>flood</b><br>• <b>drought</b><br>• <b>wildfire</b><br>• <b>heat wave</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "thunderstorm",
+                    "sandstorm",
+                    "flood",
+                    "drought",
+                    "wildfire",
+                    "heat wave"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and match.</b><br>1. A wildfire ...<br>2. In a thunderstorm, ...<br>3. A sandstorm ...<br>4. A flood ...<br>5. In a heat wave, ...<br>6. A drought ...<br><br>a. children are afraid of the lightning.<br>b. is when there’s too much water covering dry land.<br>c. is a severe wind that carries sand and dust through the air making it hard to breathe.<br>d. burns through forests and homes.<br>e. happens when there is no rain for a long time.<br>f. the temperature is dangerously high for days."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. A wildfire ...",
+                  "a": "d. burns through forests and homes. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. In a thunderstorm, ...",
+                  "a": "a. children are afraid of the lightning. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. A sandstorm ...",
+                  "a": "c. is a severe wind that carries sand and dust through the air making it hard to breathe. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. A flood ...",
+                  "a": "b. is when there’s too much water covering dry land. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. In a heat wave, ...",
+                  "a": "f. the temperature is dangerously high for days. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. A drought ...",
+                  "a": "e. happens when there is no rain for a long time. ✓"
+                }
+              ]
+            },
+            {
+              "title": "When Nature Strikes! — ص43",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/02-dialog-when-nature-strikes.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>When Nature Strikes!</b><br>Mazen and Dina are talking about extreme weather.<br><br><b>Mazen:</b> Dina, did you hear about the flood in our city last week? It was terrible.<br><b>Dina:</b> Yes, Mazen! I saw it on the news. The water covered the streets, and many cars got stuck. It looked scary.<br><b>Mazen:</b> Yes, my uncle’s house was damaged. The water flooded his living room, and he had to stay with us for a few days.<br><b>Dina:</b> That's so sad. I hope he’s okay now. Floods are terrible. And now there’s a drought—no rain in China for months! Farmers can’t grow crops because there's no water.<br><b>Mazen:</b> Yes, droughts are awful! The land gets so dry that animals can’t find water. And I heard that a wildfire is spreading in the forest in the U.S.A.<br><b>Dina:</b> Oh no! Is it close to the mountains?<br><b>Mazen:</b> Yes, and it spreads quickly because it's dry there, and the winds are so strong. Sadly, many trees burned down, and animals lost their homes.<br><b>Dina:</b> What a pity! Let’s learn more about how we can stay safe and help our planet."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Answer the following questions about the text.</b><br>1. What happened in Mazen and Dina’s city last week?<br>2. How did the flood affect Mazen’s uncle?<br>3. Why can’t farmers grow food in the US?<br>4. What can Mazen and Dina do to help the planet?<br><br><b>Think:</b> How do weather changes affect people, animals, and places we know?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "There was a flood. The water covered the streets and many cars got stuck. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "His house was damaged. The water flooded his living room and he stayed with Mazen’s family for a few days. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "(As printed) In the text, farmers can’t grow crops because of the drought in China, where there is no water; the U.S.A. is where the wildfire is. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "Open answer. In the dialog they say they will learn more about how to stay safe and help the planet. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Words and pictures — ص44",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the word that describes the picture.</b> 1. s... 2. f... 3. d... (picture exercise)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and circle the correct word.</b><br>1. A lot of trees burned down in a wildfire/drought.<br>2. During a heat wave/flood, the weather is very hot.<br>3. A thunderstorm/drought can prevent farmers from growing food."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "wildfire ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "heat wave ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "drought ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the sentences using the words in the box.</b> damaged – spread – planet – news – stuck<br>1. I was ____ in my car during the flood. I couldn’t move.<br>2. The wildfire ____ quickly in the forest.<br>3. I heard on the ____ that there was a bad storm in the village.<br>4. Medhat’s house was ____ after the storm hit it.<br>5. To save our ____ , we must keep it clean."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "stuck ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "spread ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "news ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "damaged ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "planet ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work with your partner. Read the example and describe the pictures.</b><br>In Picture (1), there is a heat wave. The man is feeling very hot."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏺 Lesson 2: Extreme Weather in Ancient Egypt — ص45-47",
+          "steps": [
+            {
+              "title": "The Weather in Ancient Egypt — ص45",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and answer.</b> Do you think the weather was different in Ancient Egypt?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/03-text-weather-in-ancient-egypt.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>The Weather in Ancient Egypt</b><br><br>Ancient Egypt had weather that made farming possible, even in the desert. The Nile River gave water and rich soil, which helped crops grow. But sometimes, the weather also brought problems like floods, droughts, and sandstorms.<br><br><b>Floods:</b> The Nile River flooded every year. The water brought rich soil to the land, which helped crops grow. But sometimes, the floods were too strong and damaged farms. To stop this, the Ancient Egyptians built canals and basins to control the water and spread it over their fields.<br><br><b>Droughts:</b> Droughts happened when there was not enough rain. The Nile’s water became low, and the land became dry. Crops could not grow. To solve this, the Ancient Egyptians made irrigation systems to bring water to their fields.<br><br><b>Sandstorms:</b> Sandstorms, called Khamsin, brought strong, hot winds with sand. It was hard to see and breathe. People stayed inside to stay safe. They built their homes with thick mud bricks to protect themselves from the wind and sand.<br><br>The Ancient Egyptians didn’t have modern machines, but they found smart ways to survive. They worked hard, used simple tools, and protected themselves from heat, sand, and floods.<br><br><b>Think:</b> How does weather affect the way people live, both in the past and now?"
+                }
+              ]
+            },
+            {
+              "title": "Comprehension — ص46",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. The floods brought water and ____ to the land. a. sand b. rich soil c. rocks d. heat<br>2. Droughts made the Nile’s water ____ . a. soil b. spread c. high d. low<br>3. The ____ protected the Ancient Egyptians from sandstorms. a. mud bricks b. wood c. pyramids d. metal<br>4. The Ancient Egyptians found smart ways to ____ . a. damage b. breathe c. grow d. survive"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. rich soil ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "d. low ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "a. mud bricks ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "d. survive ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. What did the Ancient Egyptians use to bring water to their crops during droughts?<br>2. What did the Ancient Egyptians do to stop the flood damage?<br>3. Describe the weather in Ancient Egypt."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "They made irrigation systems. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "They built canals and basins to control the water and spread it over their fields. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "(derived) It made farming possible, but it also brought floods, droughts, and hot sandstorms (Khamsin). ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work in pairs. Discuss and role-play.</b><br>– When there is a heat wave, I have cool drinks. What do you do?<br>– I stay in the shade and wear a hat! I, also, splash water on my face to cool down. What do you do during a thunderstorm?"
+                }
+              ]
+            },
+            {
+              "title": "Language in use: Past Simple — ص47",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Past Simple</b><br>We use the past simple to talk about finished actions or events in the past.<br>Example: In Ancient Egypt, the Nile River flooded every year.<br>We use “didn't” + the infinitive form of the verb to make negative sentences in the past simple.<br>Example: The Ancient Egyptians didn’t have modern tools to help them.<br>But with verb \"to be”, we put “not” after “was/were”.<br>Example: Droughts happened when there was not enough rain.<br>We use “Did ...?” or “Wh-word + did ...?” +the infinitive form of the verb to make the question form.<br>Example: What did the Ancient Egyptians do when the river flooded?<br>But with verb \"to be”, we use “Was/Were ...?” or “Wh-word + was/were ...?”.<br>Example: Were there sandstorms in the past?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write the correct form of the word(s) between brackets.</b><br>1. They ____ (visit) the zoo last weekend.<br>2. I ____ (am) so excited about my trip two days ago.<br>3. ____ (Do) the teacher give us homework last Monday?<br>4. Why didn’t you ____ (went) to school yesterday?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "visited ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "was ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Did ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "go ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Re-write the following sentences in the negative form.</b><br>1. Malik watched TV early last night.<br>2. She saw a nice animal yesterday.<br>3. They were at the club a week ago."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Malik didn’t watch TV early last night. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "She didn’t see a nice animal yesterday. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "They weren’t (were not) at the club a week ago. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🐸 Lesson 3: Story Time — The Two Frogs — ص48-51",
+          "steps": [
+            {
+              "title": "Before reading — ص48",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the pictures and answer.</b> How do changes in weather affect our daily lives?<br><br><b>Read, look, and number.</b><br>1. A pond is an area of water, usually smaller than a lake.<br>2. A well is a deep hole dug in the ground to find water.<br>3. Flies are small insects with two thin, small wings.<br><br><b>Match the words to their meanings.</b><br>1. safely 2. leap<br>a. to jump high and far in one big movement<br>b. protected from danger"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. safely",
+                  "a": "b. protected from danger ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. leap",
+                  "a": "a. to jump high and far in one big movement ✓"
+                }
+              ]
+            },
+            {
+              "title": "The Two Frogs — ص49",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/04-story-the-two-frogs.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>The Two Frogs</b><br><br>Once upon a time, in a small and quiet village, there were two frogs who were best friends. They lived together in a small pond near the edge of the village. The pond was their home, and they loved it very much. Every day, they had fun catching flies, swimming in the cool water, and resting under the warm sun.<br><br>One summer, the weather became extremely hot. The sun was strong, and the pond started to dry up. The frogs got worried. They knew they couldn’t stay in the pond any longer because there wasn’t enough water for them. They decided to leave the pond and look for a new home where they could live safely.<br><br>The two frogs leaped through fields and grass, looking for another pond. After a long time, they saw a deep well. One of the frogs said, “This well looks like a great place for us to live! The water is cool, and it’s very deep. We can swim here all day.”<br><br>The other frog thought for a moment and said, “The water is nice now, but what if it dries up one day? If that happens, we will get stuck at the bottom of the well, and we won’t be able to get out.”<br><br>The first frog thought about what his friend said, then agreed. They decided not to live in the well. Instead, they kept leaping and searching for a safe home.<br><br><b>Think:</b> How can thinking before making a choice help us stay safe?"
+                }
+              ]
+            },
+            {
+              "title": "After reading — ص50",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write T (True) or F (False).</b><br>1. The two frogs lived together in a pond.<br>2. The two frogs had a lot of fun catching fish.<br>3. There was enough water in the pond in the summer.<br>4. The two frogs decided to live in the well.<br>5. The story tells us to think before we make a decision."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "F (they caught flies) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "F (the pond started to dry up) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "F ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "T (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the summary with the words in the box.</b> deep - well - home<br>Once, there were two frogs who couldn’t live in a pond any longer. So, they decided to look for a new (1)____ . After a long time, they saw a (2)____ well. One of the frogs said, “This (3)____ looks like a great place for us to live!” But the other frog thought it wasn’t safe. So, they searched for a better home."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "home ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "deep ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "well ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. Where was the pond?<br>2. Where did the two frogs go to find a new home?<br>3. Why did the two frogs decide not to live in the well?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "In a small and quiet village, near the edge of the village. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "They leaped through fields and grass and found a deep well. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Because the water might dry up and they would get stuck at the bottom of the well. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Discuss in groups.</b> If you were one of the two frogs, what would you do? Share a time when you thought carefully before making a decision."
+                }
+              ]
+            },
+            {
+              "title": "Pronunciation: vowel digraphs — ص51",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/05-pronunciation-vowel-digraphs.mp3",
+                  "label": "🎧 Listen"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and learn.</b><br>A vowel digraph is when two vowels appear together and make just one sound.<br><b>Examples:</b><br>leap: in \"leap,\" the 'ea' makes the long 'e' sound.<br>flood: In \"flood,\" the 'oo' makes a short 'u' sound.<br>boat: In \"boat,\" the 'oa' makes a long 'o' sound."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and circle the words with vowel digraphs.</b><br>read • cup • thumb • book • hot • goat • feet • well • hear • foot • frog"
+                },
+                {
+                  "t": "reveal",
+                  "q": "The words with vowel digraphs",
+                  "a": "read, book, goat, feet, hear, foot (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Circle the vowel digraph in the following sentences.</b><br>1. I like to eat green peas.<br>2. We read two books last week.<br>3. The gazelle leaped over the small stream.<br>4. The heavy flood covered the roads."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Fill in the blanks.</b> meet - boat - weak - floods<br>1. The ____ sailed across the lake.<br>2. It's nice to ____ my teacher at the break.<br>3. The ____ made the plants ____ ."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "boat ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "meet ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "floods ... weak (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 4: Writing — Once Upon My Imagination — ص52-53",
+          "steps": [
+            {
+              "title": "Lily's flowers get sunshine!",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b> Do you think gentle whispers might change things?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u3/06-text-lilys-flowers.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Lily's flowers get sunshine!</b><br><br>Once upon a time, in a cozy little house, lived a girl named Lily. One sunny morning, Lily looked out her window and saw something strange. Big, fluffy clouds were floating upside down! \"Oh no!\" she cried. \"How will my flowers get sunshine if the clouds are upside down?\"<br><br>Lily thought hard. She remembered her grandma saying that sometimes, a gentle whisper could fix things. So, Lily opened her window and whispered, \"Please, dear clouds, turn right side up!\"<br><br>Slowly and magically, the clouds began to flip. One by one, they turned over, showing their bright, sunny sides. Lily clapped her hands with joy. The sun shone brightly, and the flowers smiled.<br><br>Lily knew that even big problems could be solved with a little bit of kindness and a gentle whisper."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Fiction</b><br>Fiction story is a made-up story created from the imagination, not based on real things that happened.<br><b>Plot</b><br>Beginning — Meet the characters and setting<br>Problem — Something goes wrong<br>Middle — The character tries to fix it<br>Climax — The most exciting part<br>Ending — The problem is solved"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Beginning",
+                  "a": "Meet the characters and setting ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Problem",
+                  "a": "Something goes wrong ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Middle",
+                  "a": "The character tries to fix it ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Climax",
+                  "a": "The most exciting part ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ending",
+                  "a": "The problem is solved ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🖼️ Lesson 5: Think and Create — A Collage — ص54",
+          "steps": [
+            {
+              "title": "Nature's Different Moods",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read below to make your own collage.</b><br>First: Find and cut out photos of many different weather conditions.<br>Then: Glue them together. (the pictures are allowed to overlap)<br><br>Now, make your own collage about \"Nature's Different Moods\".<br><b>Ask a Friend</b><br>1. What do you think of my collage?<br>2. Which picture or part do you like the most? Why?<br>3. What is one thing you would add or change?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Quick Review — ص55",
+          "steps": [
+            {
+              "title": "Quick Review",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and write.</b> (six weather pictures: 1 drought, 2 flood, 3 wildfire, 4 thunderstorm, 5 heat wave, 6 sandstorm)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1",
+                  "a": "drought (derived from the picture) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2",
+                  "a": "flood (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3",
+                  "a": "wildfire (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4",
+                  "a": "thunderstorm (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5",
+                  "a": "heat wave (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6",
+                  "a": "sandstorm (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the text using the past tense of the verbs in the box.</b> go - enjoy - are - celebrate - is - have<br>Last November, I had a lot of things to do. On Tuesday, November 2nd, I ____ dinner at Grandpa’s house. The food ____ delicious. On Saturday, November 6th, I ____ to a nice concert. Two days later, I ____ myself at Mariam’s party. Yesterday, my family and I ____ my birthday. We ____ so happy."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1",
+                  "a": "had ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2",
+                  "a": "was ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3",
+                  "a": "went ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4",
+                  "a": "enjoyed ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5",
+                  "a": "celebrated ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6",
+                  "a": "were ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and answer.</b><br>One summer, the weather became very hot. The frogs got worried because the pond was dry. They decided to look for a new home to live in safely.<br>1. Where and when does the story happen?<br>2. What does the word “worried” mean?<br>3. What did the frogs decide to do because the pond was dry?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "In a small village, in the summer (derived from the story) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "unhappy or afraid that something bad may happen (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "They decided to look for a new home to live in safely. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص56",
+          "steps": [
+            {
+              "title": "Unit 3",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Now I can ...</b> (I got it / I’m not sure / I need help)<br>• Identify vocabulary about extreme weather.<br>• Say these sounds. A vowel digraph is when two vowels appear together and make just one sound: leaped, flood, boat<br>• Fiction story is making up a story that is not real."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔁 Review 1 — ص57-59",
+          "steps": [
+            {
+              "title": "Words and vocabulary — ص57",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and sort the words below into their categories.</b><br>storm – crocodile – lungs – heat wave – muscles – water weeds<br>My Body | Extreme Weather | The Nile River"
+                },
+                {
+                  "t": "reveal",
+                  "q": "My Body",
+                  "a": "lungs, muscles (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Extreme Weather",
+                  "a": "storm, heat wave (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "The Nile River",
+                  "a": "crocodile, water weeds (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. The ____ systems brought water to crops in Ancient Egypt. a. mud brick b. sandstorm c. irrigation d. wind<br>2. Exercising and sleeping enough are good for our ____ . a. mental health b. snack c. medicine d. knowledge<br>3. Some animals, like crocodiles, ____ to get food. a. play b. keep c. sail d. hunt<br>4. I saw a deep ____ that was full of water last week. a. tool b. well c. frog d. sun"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "c. irrigation ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "a. mental health ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "d. hunt ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b. well ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and fill in the missing letters.</b> 1. __ __ uck 2. __ __ ag 3. br __ __ d 4. __ __ ant"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "truck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "flag (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "bread (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "plant (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Grammar — ص58",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write the correct form of the word(s) between brackets.</b><br>1. Adel eats ____ (a) apple every day.<br>2. I don’t go to the club. I ____ (always) go there.<br>3. My sister didn’t ____ (went) to the bakery shop yesterday.<br>4. Hala ____ (never) plays tennis. She likes playing it.<br>5. I didn’t buy ____ (some) toys today.<br>6. ____ (Was) you at school last week?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "an ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "never (derived; the item is printed this way) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "go ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "always (derived; the item is printed this way) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "any ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.",
+                  "a": "Were ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Re-write the sentences using the instructions between brackets.</b><br>1. He doesn’t watch TV at night. (use “never”)<br>2. I drank some milk yesterday. (change to a negative statement)<br>3. Yes, there was a new city built in Egypt last year. (change to a question)<br>4. He never sleeps early. (use \"always\")<br>5. Bananas are not good for my health. (change to a positive statement)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "He never watches TV at night. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "I didn’t drink any milk yesterday. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Was there a new city built in Egypt last year? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "Bananas are good for my health. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Reading and writing — ص58-59",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text and answer the questions.</b><br>Extreme weather is very different from the usual weather we see every day. It can be much stronger and more dangerous. Examples of extreme weather include heavy storms, hot heat waves, strong sandstorms, big floods, and long droughts. These weather events can damage houses, roads, and farms. People and animals may suffer when extreme weather happens. That’s why it’s important to learn about these events and how to stay safe during them. They can happen anywhere in the world."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>A. Choose the correct answer from a, b, c or d:</b><br>1. Extreme weather can ____ homes and farms. a. help b. damage c. live d. stay<br>2. The underlined word “droughts” means a long time without ____ . a. food b. home c. rain d. air<br><b>B. Answer the following questions:</b><br>3. What is extreme weather?<br>4. List two types of extreme weather mentioned in the text.<br>5. Summarize the text in one sentence."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. damage ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "c. rain ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Weather that is very different from the usual weather; it is much stronger and more dangerous. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "Any two of: heavy storms, heat waves, sandstorms, floods, droughts. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "Open answer. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write a fiction story of about (30-40) words about an impossible thing.</b> I imagine ..."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — Review 1 — ص60",
+          "steps": [
+            {
+              "title": "Review 1",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Now I can ...</b> (I got it / I’m not sure / I need help)<br>• Identify vocabulary about life in the Nile River.<br>• Identify vocabulary about health: fit – mental health – stressed – lungs – muscles<br>• Identify vocabulary about extreme weather.<br>• Say these sounds: pl plant, tr truck - tree, dr drink, bl black, cr crops<br>• Say one-syllable words: arm – jump – meet – bread – leaf – feed – pot – flag<br>• Say these sounds: leaped, flood, boat"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
