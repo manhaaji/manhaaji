@@ -1518,6 +1518,1049 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "Unit 4: My Body and Senses",
+      "description": "الوحدة الرابعة: أعضاء الجسم (head, eye, ear, nose, mouth, tongue, arms, hand, legs, foot/feet, toes)، والحواس الخمس (see, hear, smell, taste, touch)، وحروف Rr و Ee و Cc و Kk وكلماتها.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/english/u4.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الرابعة: My Body and Senses",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 4: My Body and Senses</b><br>في نهاية الوحدة يستطيع التلميذ أن:<br>• Identify basic body parts.<br>• Identify the five senses.<br>• Describe each sense and its related body part.<br>• Identify the formation, sound, and words that begin with the letters Rr, Ee, Cc, and Kk.<br>• Name and count body parts using complete sentences.<br>• Trace and write letters Rr, Ee, Cc, and Kk in their uppercase and lowercase forms."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "head",
+                    "eye",
+                    "ear",
+                    "nose",
+                    "mouth",
+                    "tongue",
+                    "hand",
+                    "foot",
+                    "see",
+                    "hear",
+                    "smell",
+                    "taste",
+                    "touch"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "أغمض عينيك واسمع صوتًا في الفصل. بأي حاسة سمعته؟ وبأي عضو؟"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🧍 Lesson 1: Head to Toe",
+          "steps": [
+            {
+              "title": "1) أعضاء الجسم Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u4/01-vocabulary-body.mp3",
+                  "label": "🎧 Listen, point, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Body</b><br>• <b>head</b> = رأس<br>• <b>eye</b> = عين<br>• <b>ear</b> = أذن<br>• <b>nose</b> = أنف<br>• <b>mouth</b> = فم<br>• <b>tongue</b> = لسان<br>• <b>arms</b> = ذراعان<br>• <b>hand</b> = يد<br>• <b>legs</b> = ساقان<br>• <b>foot / feet</b> = قدم / قدمان<br>• <b>toes</b> = أصابع القدم<br><br><b>I have 2 eyes. I have 2 ears. I have 1 mouth.</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "head",
+                    "eye",
+                    "ear",
+                    "nose",
+                    "mouth",
+                    "tongue",
+                    "arms",
+                    "hand",
+                    "legs",
+                    "foot",
+                    "feet",
+                    "toes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 2 eyes. (صورة أذنين وصورة عينين):",
+                  "a": "نحيط صورة العينين ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 1 nose. (صورة أنف وصورة عينين):",
+                  "a": "نحيط صورة الأنف ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 2 legs. (صورة فم وصورة ساقين):",
+                  "a": "نحيط صورة الساقين ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 1 mouth. (صورة عينين وصورة فم):",
+                  "a": "نحيط صورة الفم ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 2 feet. (صورة قدمان وصورة قدم):",
+                  "a": "نحيط صورة القدمين ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 5 toes. (صورة قدم يظهر عليها خمسة أصابع):",
+                  "a": "نحيط صورة القدم ذات الأصابع الخمسة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and choose the number — I have ( 1 - 2 ) arms. (بنت رافعة ذراعيها):",
+                  "a": "2 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and choose the number — I have ( 1 - 2 ) eyes.",
+                  "a": "2 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and choose the number — I have ( 1 - 2 ) head.",
+                  "a": "1 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and choose the number — I have ( 1 - 2 ) hands.",
+                  "a": "2 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look, then match — eyes:",
+                  "a": "صورة العينين (الثالثة) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look, then match — ears:",
+                  "a": "صورة الأذنين (الرابعة) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look, then match — tongue:",
+                  "a": "صورة اللسان (الثانية) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look, then match — hand:",
+                  "a": "صورة اليد (الأولى) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 2 of them. (قدم – قدمان – فم – عينان):",
+                  "a": "قدمان ✓ وعينان ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 1. (فم – وجه – يد – أنف):",
+                  "a": "فم ✓ وأنف ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, then circle — I have 2 of them. (ذراع – أذن – قدمان – ساقان):",
+                  "a": "أذن ✓ وقدمان ✓ وساقان ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "تدريب <b>Draw the missing parts of the face</b>: ارسم الأجزاء الناقصة في الوجهين (الحاجبان، العينان، الأنف، الفم) في كتابك."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 2: Phonics (Rr – Ee)",
+          "steps": [
+            {
+              "title": "1) صوت الحرف Rr وكلماته",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u4/02-phonics-rr-ee.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Rr</b> — صوت /r/<br>• <b>red</b> = أحمر<br>• <b>ring</b> = خاتم<br>• <b>rabbit</b> = أرنب<br>• <b>robot</b> = روبوت<br>• <b>rocket</b> = صاروخ<br><br><b>Letter Ee</b> — صوت /e/<br>• <b>eggplant</b> = باذنجان<br>• <b>egg</b> = بيضة<br>• <b>elephant</b> = فيل<br>• <b>enter</b> = يدخل<br>• <b>elbow</b> = كوع"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "red",
+                    "ring",
+                    "rabbit",
+                    "robot",
+                    "rocket",
+                    "eggplant",
+                    "egg",
+                    "elephant",
+                    "enter",
+                    "elbow"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Rr):",
+                  "a": "rocket ✓ – robot ✓ – ring ✓ – red (اللون الأحمر) ✓ (ولا نحيط: السمكة – النمر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then match the pictures that start with letter (Ee):",
+                  "a": "egg ✓ – enter (الباب) ✓ – elbow ✓ – eggplant ✓ (ولا نطابق: الشجرة – الثعلب)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that start with the letter (Rr):",
+                  "a": "ring ✓ – rocket ✓ – rabbit ✓ – robot ✓ (ولا نحيط: النمر – النعامة – الموز – الحِبر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that start with the letter (Ee):",
+                  "a": "egg (البيضة المقلية) ✓ – elephant ✓ – enter ✓ – eggplant ✓ – elbow ✓ (ولا نحيط: الشوكة – الشجرة – الأقحوان – التفاحة – الكرة الزرقاء – الببغاء)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — enter:",
+                  "a": "e ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — rabbit:",
+                  "a": "r ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — egg:",
+                  "a": "e ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — ring:",
+                  "a": "r ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — elbow:",
+                  "a": "e ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "تدريبات الكتاب: <b>Trace and write the letter (Rr)</b> و<b>(Ee)</b> — تتبّع الحرفين في كتابك."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "👀 Lesson 3: My 5 Senses",
+          "steps": [
+            {
+              "title": "1) الحوار: My 5 Senses",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u4/03-dialog-senses.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🌸",
+                  "text": "Aly: Hi, Omar!\nOmar: Hi, Aly. Let's talk about our senses.\nAly: Great idea. Tell me—what can you see?\nOmar: I can see the teacher and the desk.\nAly: Look! A flower!\nOmar: Wow! I can see it with my eyes.\nAly: I can smell it with my nose. It smells nice!\nOmar: I can hear the teacher with my ears.\nAly: I can touch the desk with my hands.\nOmar: I have an apple. I can taste it with my tongue!\nAly: Yummy! We use our five senses every day!\nBoth: Yes! See, hear, smell, taste, and touch!",
+                  "note": "حوار بين علي وعمر عن الحواس الخمس؛ مثّلاه مع زميلك."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u4/04-senses-sentences.mp3",
+                  "label": "🎧 Listen, point, then repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My 5 Senses</b><br>• <b>I can taste with my tongue.</b><br>• <b>I can hear with my ears.</b><br>• <b>I can smell with my nose.</b><br>• <b>I can touch with my hands.</b><br>• <b>I can see with my eyes.</b><br><br>hear = يسمع — touch = يلمس — see = يرى — taste = يتذوق — smell = يشم"
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then circle — I can ….. with my eyes. ( see - taste )",
+                  "a": "see ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then circle — I can ….. with my ears. ( touch - hear )",
+                  "a": "hear ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then circle — I can ….. with my nose. ( smell - see )",
+                  "a": "smell ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then circle — I can ….. with my tongue. ( hear - taste )",
+                  "a": "taste ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then match — I can see with my eyes.",
+                  "a": "صورة العينين (الثالثة) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then match — I can smell with my nose.",
+                  "a": "صورة الأنف (الأولى) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then match — I can taste with my tongue.",
+                  "a": "صورة الفم واللسان (الثانية) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, look at the picture, then match — I can hear with my ears.",
+                  "a": "صورة الأذن (الرابعة) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and circle the sense you use — النوتة الموسيقية:",
+                  "a": "hear (الأذن) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and circle the sense you use — الزهور:",
+                  "a": "smell (الأنف) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and circle the sense you use — الشمس:",
+                  "a": "see (العين) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and circle the sense you use — المثلجات (الآيس كريم):",
+                  "a": "taste (الفم واللسان) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and match it to the sense — الولد يتحدث في الهاتف:",
+                  "a": "ear (hear) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and match it to the sense — القمر والنجوم:",
+                  "a": "eye (see) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and match it to the sense — الفراولة:",
+                  "a": "mouth/tongue (taste) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture and match it to the sense — الزهرة:",
+                  "a": "nose (smell) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 4: Phonics (Cc – Kk)",
+          "steps": [
+            {
+              "title": "1) صوت الحرف Cc وكلماته",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u4/05-phonics-cc-kk.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Cc</b> — صوت /k/<br>• <b>carrot</b> = جزر<br>• <b>cake</b> = كيكة<br>• <b>cat</b> = قطة<br>• <b>cup</b> = كوب<br>• <b>car</b> = سيارة<br><br><b>Letter Kk</b> — صوت /k/<br>• <b>key</b> = مفتاح<br>• <b>kangaroo</b> = كنغر<br>• <b>king</b> = ملك<br>• <b>kitchen</b> = مطبخ<br>• <b>kite</b> = طائرة ورقية"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "carrot",
+                    "cake",
+                    "cat",
+                    "cup",
+                    "car",
+                    "key",
+                    "kangaroo",
+                    "king",
+                    "kitchen",
+                    "kite"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Cc):",
+                  "a": "cake ✓ – cat ✓ – cup ✓ – carrot ✓ (ولا نحيط: التفاحة – الموز – البطة – الحلزون)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the objects that start with the letter (Kk):",
+                  "a": "key ✓ – king ✓ – kangaroo ✓ (ولا نطابق: السمكة – الكوب – النمر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the pictures, then trace the letters — الجزر:",
+                  "a": "C c ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the pictures, then trace the letters — الكنغر:",
+                  "a": "K k ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — cake:",
+                  "a": "c ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — kangaroo:",
+                  "a": "k ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — kite:",
+                  "a": "k ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — king:",
+                  "a": "k ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — key:",
+                  "a": "k ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — carrot:",
+                  "a": "c ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — cat:",
+                  "a": "c ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — kitchen:",
+                  "a": "k ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, then trace the beginning letter — car:",
+                  "a": "c ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "تدريبات الكتاب: <b>Trace and write the letter (Cc)</b> و<b>(Kk)</b> — تتبّع الحرفين في كتابك."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Unit 5: On the Farm",
+      "description": "الوحدة الخامسة: حيوانات المزرعة (cow, duck, horse, chicken) ووصف الحجم (big / small)، والأرقام من 6 إلى 10، وحروف Mm و Gg و Oo و Ff وكلماتها.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/english/u5.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الخامسة: On the Farm",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 5: On the Farm</b><br>في نهاية الوحدة يستطيع التلميذ أن:<br>• Name farm animals and the food they give using complete sentences.<br>• Answer simple questions related to counting and describing animals.<br>• Identify the formation, sound and words that begin with the letters Mm, Gg, Oo, and Ff.<br>• Describe animal sizes using opposite words.<br>• Recognize the formation of numbers 6 to 10 and match them with their correct values.<br>• Trace and write letters Mm, Gg, Oo, and Ff in their uppercase and lowercase forms."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cow",
+                    "duck",
+                    "horse",
+                    "chicken",
+                    "big",
+                    "small",
+                    "farm",
+                    "6",
+                    "7",
+                    "8",
+                    "9",
+                    "10"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "ما الحيوانات التي تعيش في المزرعة؟ وما أكبر حيوان رأيته في حياتك؟"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🐄 Lesson 1: Welcome to the Farm",
+          "steps": [
+            {
+              "title": "1) الحوار: Welcome to the Farm",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u5/02-dialog-farm.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🐮",
+                  "text": "Noor: Look at the cow!\nZiad: Wow! The cow is big!\nNoor: And look at the duck!\nZiad: The duck is small.\nNoor: Do you see the horse?\nZiad: Yes! The horse is big, too.\nNoor: What about the chicken?\nZiad: The chicken is small.\nNoor: I love farm animals!",
+                  "note": "حوار بين نور وزياد في المزرعة؛ مثّلاه مع زميلك، ثم أشر إلى الحيوان الذي يُذكر."
+                },
+                {
+                  "t": "teach",
+                  "html": "في الحوار يصف زياد ونور الحيوانات بكلمتَي <b>big</b> (كبير) و<b>small</b> (صغير).<br>• The cow is big. = البقرة كبيرة.<br>• The duck is small. = البطة صغيرة."
+                }
+              ]
+            },
+            {
+              "title": "2) حيوانات المزرعة Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u5/01-vocabulary-farm.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Farm Animals</b><br>• <b>cow</b> = بقرة — The cow is big.<br>• <b>duck</b> = بطة — The duck is small.<br>• <b>horse</b> = حصان — The horse is big.<br>• <b>chicken</b> = دجاجة — The chicken is small.<br><br><b>big</b> = كبير &nbsp; <b>small</b> = صغير &nbsp; <b>farm</b> = مزرعة"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cow",
+                    "duck",
+                    "horse",
+                    "chicken",
+                    "big",
+                    "small",
+                    "farm"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen and repeat — cow: The cow is big. (صورة بقرة)",
+                  "a": "The cow is big. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and repeat — duck: The duck is small. (صورة بطة)",
+                  "a": "The duck is small. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and repeat — horse: The horse is big. (صورة حصان)",
+                  "a": "The horse is big. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and repeat — chicken: The chicken is small. (صورة دجاجة)",
+                  "a": "The chicken is small. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the animals that belong on the farm: (بطة – حصان – كتكوت – قطة / دجاجة – بقرة – كلب – سلحفاة)",
+                  "a": "نحيط: البطة ✓ – الحصان ✓ – الكتكوت ✓ – الدجاجة ✓ – البقرة ✓ (ولا نحيط: القطة – الكلب – السلحفاة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mark the picture that matches each sentence — The cow is big. (بقرة أو طائر أزرق)",
+                  "a": "نضع علامة على صورة البقرة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mark the picture that matches each sentence — The duck is small. (حصان أو بطة)",
+                  "a": "نضع علامة على صورة البطة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mark the picture that matches each sentence — The horse is big. (حصان أو دجاجة)",
+                  "a": "نضع علامة على صورة الحصان ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mark the picture that matches each sentence — The chicken is small. (دجاجة أو بقرة)",
+                  "a": "نضع علامة على صورة الدجاجة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — صورة بقرة والكلمة (cow)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — صورة بطة والكلمة (horse)",
+                  "a": "✘"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — صورة حصان والكلمة (duck)",
+                  "a": "✘"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — صورة دجاجة والكلمة (chicken)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that show something big: (أتوبيس – كوب / منزل – مفتاح / فيل – نملة / حوت – فأر)",
+                  "a": "نحيط: الأتوبيس ✓ – المنزل ✓ – الفيل ✓ – الحوت ✓ (ولا نحيط: الكوب – المفتاح – النملة – الفأر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — The chicken is small. (صورة بقرة وصورة دجاجة صغيرة)",
+                  "a": "نحيط صورة الدجاجة الصغيرة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — The cow is big. (صورة دجاجة وصورة بقرة كبيرة)",
+                  "a": "نحيط صورة البقرة الكبيرة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — The horse is big. (صورة حصان وصورة بطة)",
+                  "a": "نحيط صورة الحصان ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — The duck is small. (صورة بطة وصورة حصان)",
+                  "a": "نحيط صورة البطة ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 2: Phonics (Mm – Gg)",
+          "steps": [
+            {
+              "title": "1) صوت الحرف Mm وكلماته",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u5/03-phonics-mm-gg.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Mm</b> — صوت /m/<br>• <b>moon</b> = قمر<br>• <b>monkey</b> = قرد<br>• <b>milk</b> = لبن<br>• <b>mango</b> = مانجو<br>• <b>mouse</b> = فأر<br><br><b>Letter Gg</b> — صوت /g/<br>• <b>grapes</b> = عنب<br>• <b>guitar</b> = جيتار<br>• <b>goat</b> = عنزة<br>• <b>girl</b> = بنت<br>• <b>gloves</b> = قفازان"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "moon",
+                    "monkey",
+                    "milk",
+                    "mango",
+                    "mouse",
+                    "grapes",
+                    "guitar",
+                    "goat",
+                    "girl",
+                    "gloves"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Mm:",
+                  "a": "moon – monkey – milk – mango – mouse ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Mm) in its uppercase and lowercase forms:",
+                  "a": "M m ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Mm): (قرد – مانجو – لبن – فأر / دكان – أتوبيس)",
+                  "a": "نحيط: القرد ✓ – المانجو ✓ – اللبن ✓ – الفأر ✓ (ولا نحيط: الدكان – الأتوبيس)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Gg:",
+                  "a": "grapes – guitar – goat – girl – gloves ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Gg) in its uppercase and lowercase forms:",
+                  "a": "G g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Gg): (بنت – عنب – جيتار / باب – جزرة – فأر)",
+                  "a": "نحيط: البنت ✓ – العنب ✓ – الجيتار ✓ (ولا نحيط: الباب – الجزرة – الفأر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and circle the beginning letter — girl: (g / m)",
+                  "a": "g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and circle the beginning letter — milk: (m / g)",
+                  "a": "m ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and circle the beginning letter — gloves: (g / m)",
+                  "a": "g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter — (m)ango",
+                  "a": "m ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter — (g)rapes",
+                  "a": "g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter — (m)ouse",
+                  "a": "m ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter — (g)uitar",
+                  "a": "g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the beginning letter — girl (g / m)",
+                  "a": "g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the beginning letter — grapes (m / g)",
+                  "a": "g ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the beginning letter — monkey (g / m)",
+                  "a": "m ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the beginning letter — moon (m / g)",
+                  "a": "m ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔢 Lesson 3: Numbers From 6 to 10",
+          "steps": [
+            {
+              "title": "1) الحوار: Numbers From 6 to 10",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u5/04-dialog-numbers.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🐴",
+                  "text": "Sara: Hi, Tamer!\nTamer: Hi, Sara!\nSara: How many horses can you see?\nTamer: I can see 7 horses!\nSara: Let's count the ducks.\nTamer: Okay! 1, 2, 3, 4, 5, 6, 7, 8, and 9\nSara: There are 9 ducks!\nTamer: That's a lot of animals!\nSara: Counting farm animals is fun.",
+                  "note": "حوار بين سارة وتامر عن العدّ؛ عُدّا معهما بصوت عالٍ."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u5/05-numbers-6-10.mp3",
+                  "label": "🎧 Listen, count, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Numbers 6 – 10</b><br>• 6 = six<br>• 7 = seven<br>• 8 = eight<br>• 9 = nine<br>• 10 = ten<br><br><b>How many horses can you see? — I can see 7 horses.</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "6 six",
+                    "7 seven",
+                    "8 eight",
+                    "9 nine",
+                    "10 ten"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Look at the number. Color the correct number of objects, then trace — 6 (باذنجان)",
+                  "a": "نلوّن 6 حبات باذنجان ونكتب 6 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the number. Color the correct number of objects, then trace — 7 (بصل)",
+                  "a": "نلوّن 7 حبات بصل ونكتب 7 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the number. Color the correct number of objects, then trace — 8 (ثوم)",
+                  "a": "نلوّن 8 حبات ثوم ونكتب 8 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the number. Color the correct number of objects, then trace — 9 (فلفل حار)",
+                  "a": "نلوّن 9 حبات فلفل ونكتب 9 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the number. Color the correct number of objects, then trace — 10 (فراولة)",
+                  "a": "نلوّن 10 حبات فراولة ونكتب 10 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and ✔ the correct picture — I can see 6 ducks. (6 بطط أو حصانان)",
+                  "a": "✔ صورة البط ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and ✔ the correct picture — I can see 7 birds. (7 طيور أو بقرة)",
+                  "a": "✔ صورة الطيور ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and ✔ the correct picture — I can see 10 stars. (10 نجوم أو زهرتان)",
+                  "a": "✔ صورة النجوم ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, count, and ✔ the correct picture — I can see 8 pens. (8 أقلام أو كتابان)",
+                  "a": "✔ صورة الأقلام ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — 7 سمكات ومكتوب 6",
+                  "a": "✘ (عدد السمك 7)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — 8 زهرات ومكتوب 8",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — 6 تفاحات ومكتوب 8",
+                  "a": "✘ (عدد التفاح 6)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture, and ✘ if it doesn't — 9 ضفادع ومكتوب 9",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the objects and match them to the correct number — تفاح (6) / أقلام (7) / ضفادع (9) / كتاكيت (10) / زهور (8):",
+                  "a": "تفاح 6 ✓ – أقلام 7 ✓ – ضفادع 9 ✓ – كتاكيت 10 ✓ – زهور 8 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the fruits and write the number in the box — أناناس:",
+                  "a": "10 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the fruits and write the number in the box — تفاح:",
+                  "a": "8 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the fruits and write the number in the box — بطيخ:",
+                  "a": "6 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the fruits and write the number in the box — مانجو:",
+                  "a": "7 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the fruits and write the number in the box — برتقال:",
+                  "a": "9 ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 4: Phonics (Oo – Ff)",
+          "steps": [
+            {
+              "title": "1) صوت الحرف Oo وكلماته",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u5/06-phonics-oo-ff.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Oo</b> — صوت /o/<br>• <b>octopus</b> = أخطبوط<br>• <b>on</b> = على<br>• <b>ostrich</b> = نعامة<br>• <b>olive</b> = زيتونة<br><br><b>Letter Ff</b> — صوت /f/<br>• <b>fan</b> = مروحة<br>• <b>fox</b> = ثعلب<br>• <b>fish</b> = سمكة<br>• <b>fork</b> = شوكة<br>• <b>frog</b> = ضفدع"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "octopus",
+                    "on",
+                    "ostrich",
+                    "olive",
+                    "fan",
+                    "fox",
+                    "fish",
+                    "fork",
+                    "frog"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Oo:",
+                  "a": "octopus – on – ostrich – olive ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Oo) in its uppercase and lowercase forms:",
+                  "a": "O o ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Oo): (حصان – نعامة – باندا – جزرة – زيتونة – قطة)",
+                  "a": "نحيط: النعامة ✓ – الزيتونة ✓ (ولا نحيط: الحصان – الباندا – الجزرة – القطة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Ff:",
+                  "a": "fan – fox – fish – fork – frog ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace then write the letter (Ff) in its uppercase and lowercase forms:",
+                  "a": "F f ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and match the pictures that start with the letter (Ff): (شجرة – برتقالة / سمكة – ضفدع – ثعلب – شوكة)",
+                  "a": "نطابق: السمكة ✓ – الضفدع ✓ – الثعلب ✓ – الشوكة ✓ (ولا نطابق: الشجرة – البرتقالة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the pictures, and trace the beginning letter — سمكة:",
+                  "a": "F f ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the pictures, and trace the beginning letter — أخطبوط:",
+                  "a": "O o ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and trace the beginning letter — on:",
+                  "a": "o ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and trace the beginning letter — ostrich:",
+                  "a": "o ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and trace the beginning letter — fork:",
+                  "a": "f ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and trace the beginning letter — fan:",
+                  "a": "f ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and trace the beginning letter — frog:",
+                  "a": "f ✓"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
