@@ -2412,6 +2412,611 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "Unit 4: Let’s Tell Stories!",
+      "description": "الوحدة الرابعة: لنحكي القصص. المشاعر، كلمات الربط، الماضي البسيط (الأفعال المنتظمة وغير المنتظمة)، نطق حرف c الصلب /k/ والناعم /s/، وقصص قصيرة. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u4.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص67",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 4: Let’s Tell Stories!</b><br><b>Speaking:</b> express emotions and respond to questions using complete sentences; retell key events from short stories in correct sequence; pronounce hard and soft “c” sounds correctly.<br><b>Listening:</b> identify different emotions in listening tasks; recall events from the short stories.<br><b>Reading:</b> understand simple sentences expressing emotions.<br><b>Writing:</b> write simple sentences expressing emotions; write simple sentences using the past tense and correct punctuation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "😊 Lesson 1: How We Feel — ص68-73",
+          "steps": [
+            {
+              "title": "Our Emotions — ص68-69",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/01-our-emotions.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Our Emotions</b><br>1. happy<br>2. sad<br>3. excited<br>4. angry<br>5. shy<br>6. tired<br>7. bored<br>8. scared"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "happy",
+                    "sad",
+                    "excited",
+                    "angry",
+                    "shy",
+                    "tired",
+                    "bored",
+                    "scared"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ask and answer in pairs</b><br>• How do you feel?<br>• I feel so happy!<br>• How do you feel when you play with your friends?"
+                }
+              ]
+            },
+            {
+              "title": "Adam and Omar in the Garden — ص70",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/02-adam-and-omar.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the story and find linking words</b><br>Adam and Omar were playing in the garden when they heard a cat cry. Then, they quickly followed the sound, and soon they saw the cat stuck in a fence. Because the hole was small, Adam held the fence while Omar carefully pulled the cat out. Finally, the cat jumped free and licked their hands. Since they worked as a team, they saved the cat. They felt happy and proud."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip:</b> Linking words make the story clear and easy to follow. First, Then, After that, Finally."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write the linking words you found:</b> a. ____ b. ____"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Then (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "Finally (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: Past Simple Tense — ص71",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/03-past-simple-irregular.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Past Simple Tense</b><br>We use the past tense to talk about something that happened.<br>• Irregular verbs are special words! We DO NOT add -ed to make the past tense. Their past tense form is different.<br>Examples: go → went, eat → ate<br>She went to the park.<br><b>Listen and repeat.</b><br>is → was<br>are → were<br>do → did<br>see → saw<br>come → came<br>have → had"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Circle the correct verb in the past</b><br>1. Adam and Omar (are - were) playing in the park.<br>2. They (saw - see) a cat in trouble.<br>3. The cat (jumped - jump) free.<br>4. Omar (pull - pulled) the cat out.<br>5. Both boys (felt - feel) proud."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "were ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "saw ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "jumped ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "pulled ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "felt ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Describe how the two boys felt</b><br>They were ______ and ______."
+                },
+                {
+                  "t": "reveal",
+                  "q": "They were ___ and ___.",
+                  "a": "happy and proud (derived from the story) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Read Again and Punctuation — ص72",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the story again and answer the questions</b><br>a. Where did Adam and Omar go?<br>b. What was the problem?<br>c. How did they solve it? (Written answers; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Add a period or question mark to the sentences below</b><br>a. Do you like going to the amusement park<br>b. We went to the supermarket yesterday<br>c. Where is the nearest hospital<br>d. I saw the Pyramids with my family<br>e. Did you visit the Cairo Tower last year"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": ". (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": ". (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "? (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: Hard “c” = /k/ — ص73",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/04-phonics-hard-c.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Hard “c” = /k/ sound</b><br>“c” makes a hard /k/ sound when it is followed by (a, o or u) or at the end of a word as “ck”.<br>Examples: cat, came, cold, carry"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cat",
+                    "came",
+                    "cold",
+                    "carry"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Read and circle words with /k/ sound</b><br>Adam and Omar were playing in the park when they heard a cat cry. Then, they quickly followed the sound, and soon they saw the cat stuck in a fence. Because the hole was small, Adam held the fence while Omar carefully pulled the cat out. Finally, the cat jumped free and licked their hands. Since they worked as a team, they saved the cat, they felt happy and proud."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Listen and fill in the missing letters</b> a. _ at • b. _ ry • c. li_ked • d. _ arefully<br><b>5. Rearrange the letters to make a word</b> a. t a c • b. y c r • c. s c k t u • d. i k c l d e"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4a. _ at",
+                  "a": "c: cat (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4b. _ ry",
+                  "a": "c: cry (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4c. li_ked",
+                  "a": "c: licked (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4d. _ arefully",
+                  "a": "c: carefully (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5a. t a c",
+                  "a": "cat (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5b. y c r",
+                  "a": "cry (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5c. s c k t u",
+                  "a": "stuck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5d. i k c l d e",
+                  "a": "licked (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 2: A Helping Hand — ص74-77",
+          "steps": [
+            {
+              "title": "Reading and Writing — ص74",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/05-a-helping-hand.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the following story</b><br>One sunny day, Sara went to the park because she was bored. She drew a picture with her pencil. She was happy and smiled at her friend. Then she fell and hurt her knee. Sara felt sad and scared. Her friend helped her stand up. Sara said, “Thank you”, and smiled again. Now she was tired, but she felt better."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Past Simple Tense</b><br>Sara went to the park.<br>She drew a picture.<br>She fell and hurt her knee.<br>Her friend helped her.<br><b>Remember:</b> go → went • draw → drew • fall → fell • help → helped"
+                }
+              ]
+            },
+            {
+              "title": "Practice — ص75",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>2. Circle the past tense verb</b><br>a. Sara (go – went) to the park.<br>b. She (draw – drew) a picture.<br>c. She (fall – fell) and hurt her knee.<br>d. Her friend (help – helped) her."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "went ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "drew ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "fell ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "helped ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Circle the correct word to complete the sentence</b><br>a. Sara (cried – smiled) at her friend’s nice face.<br>b. She (felt – feel) sad when she fell.<br>c. She (feel – felt) better after her friend helped her."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "smiled ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "felt ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "felt ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Complete using: then, but, and</b><br><i>Note: Then: to talk about what happens next. But: to talk about something different. And: to add more or join.</i><br>a. Sara played on the swings. ______ she fell.<br>b. She was hurt, ______ her friend helped her.<br>c. Her friend helped, ______ Sara felt better."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Then (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "but (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "and (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Rewrite each sentence with capital letters and a period</b><br>a. one sunny day, sara went to the city park<br>b. she drew a picture with her pencil<br>c. she smiled at her friend’s nice face"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "One sunny day, Sara went to the city park. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "She drew a picture with her pencil. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "She smiled at her friend’s nice face. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: Soft “c” = /s/ — ص76",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/06-phonics-soft-c.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Soft “c” = /s/ sound</b><br>“c” makes the soft /s/ sound when followed by (e, i, or y).<br>Example: face - nice"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "face",
+                    "nice"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Fill in the missing letter</b> a. _ i t y • b. _ a c e • c. _ i c e • d. _ e n c i l<br><b>2. Rearrange the letters to make a word</b> a. y t i c • b. e f a c • c. c i e n • d. l i c n e p<br><b>3. Look at the list of words below, and:</b> a. Circle the words where “c” makes the /s/ sound. b. Underline the words where “c” makes the /k/ sound. c. Then, sort the words into the correct box.<br>Word List: cat – city – ice – cold – pencil – coat – nice – face – cup – cent"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1a. _ i t y",
+                  "a": "c: city (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1b. _ a c e",
+                  "a": "f: face (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1c. _ i c e",
+                  "a": "n: nice (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1d. _ e n c i l",
+                  "a": "p: pencil (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2a. y t i c",
+                  "a": "city (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2b. e f a c",
+                  "a": "face (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2c. c i e n",
+                  "a": "nice (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2d. l i c n e p",
+                  "a": "pencil (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Soft “c” sound /s/",
+                  "a": "city, ice, pencil, nice, face, cent (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Hard “c” sound /k/",
+                  "a": "cat, cold, coat, cup (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Short Story and Speaking — ص77",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/07-sara-short-story.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Listen and read the following short story to the class</b><br>One sunny day, Sara went to the park with her friend. She played on the swings. Then, she fell and hurt her knee. Her friend helped her. Sara smiled."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Read and answer</b><br>a. What did Sara feel when she fell?<br>b. How did Sara feel after her friend helped her? (Written answers; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Ask and answer in pairs</b><br>• I was excited when I went to the zoo.<br>• I felt scared when I watched a scary movie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⚽ Lesson 3: A Big Win — ص78-80",
+          "steps": [
+            {
+              "title": "Read and Underline the Emotions — ص78",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u4/08-a-big-win.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read and underline the emotions in the story</b><br>Omar was nervous before his first football match. When the match started, he was worried about making mistakes. But after he scored a goal, Omar felt proud of himself. He was happy when his team won the game."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Read again and write the past tense verbs in the story</b> (Written answer; teach-only.)<br><b>3. Write one sentence to express your feelings</b><br>Example: “I felt happy when I received a gift” (Open writing; teach-only.)"
+                }
+              ]
+            },
+            {
+              "title": "Practice — ص79",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>4. Choose the correct verb in the past simple tense</b><br>a. Omar (is – was) nervous before the match.<br>b. He (start – started) playing.<br>c. He (score – scored) a goal.<br>d. He (feel – felt) proud.<br>e. His team (win – won) the game."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "was ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "started ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "scored ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "felt ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "won ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Choose the correct word</b><br>a. Omar was (nervous – happy) before the match.<br>b. He was (worried – excited) about making mistakes.<br>c. He (felt – feel) proud after scoring a goal.<br>d. He was (sad – happy) when his team won."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "nervous ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "worried ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "felt ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "happy ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Fill in the missing linking word</b> (when - but - after)<br>a. Omar was nervous ______ the match started.<br>b. ______ he scored a goal, he felt proud.<br>c. He was worried, ______ he didn’t stop."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "when ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "After ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "but ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>7. Write each sentence with correct capital letters and punctuation</b><br>a. omar was nervous before his first football match<br>b. when the match started, he was worried about making mistakes<br>c. he scored a goal and felt proud<br>d. he was happy when his team won the game"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Omar was nervous before his first football match. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "When the match started, he was worried about making mistakes. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "He scored a goal and felt proud. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "He was happy when his team won the game. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "My Feelings — ص80",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>My Feelings</b><br>Draw a small picture of yourself feeling happy, sad, scared, angry, or tired then write a sentence about your feelings. For example: I felt excited.<br>Now write a sentence using the past tense. Example: I felt happy when I saw my friend. (Drawing and open writing; teach-only.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⭐ Self-Assessment — ص81",
+          "steps": [
+            {
+              "title": "Self-Assessment",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> (Not yet / Sometimes / Always)<br>• I can name and describe different emotions.<br>• I can describe how I feel and how others feel.<br>• I can describe past events using past simple tense.<br>• I can read short stories."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

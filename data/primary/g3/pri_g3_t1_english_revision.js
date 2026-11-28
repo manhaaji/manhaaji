@@ -21,7 +21,8 @@ window.revisionData = {
   "chaptersTitles": {
     "1": "Unit 1: Let's Learn Together!",
     "2": "Unit 2: My Family and I",
-    "3": "Unit 3: New Adventures"
+    "3": "Unit 3: New Adventures",
+    "4": "Unit 4: Let’s Tell Stories!"
   },
   "chapters": [
     null,
@@ -2883,6 +2884,967 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "pp.47, 51, 58 (derived)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which word is NOT an emotion in “Our Emotions”?",
+          "options": [
+            "garden",
+            "happy",
+            "scared",
+            "bored"
+          ],
+          "a_ar": "garden",
+          "exp": "p.68 (derived)."
+        },
+        {
+          "q_ar": "How do you feel? — I feel so ____!",
+          "options": [
+            "hands",
+            "happy",
+            "garden",
+            "fence"
+          ],
+          "a_ar": "happy",
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "Which emotion is in the list of Our Emotions?",
+          "options": [
+            "nervous",
+            "worried",
+            "shy",
+            "proud"
+          ],
+          "a_ar": "shy",
+          "exp": "p.68."
+        },
+        {
+          "q_ar": "Where were Adam and Omar playing?",
+          "options": [
+            "in the museum",
+            "at school",
+            "at the zoo",
+            "in the garden"
+          ],
+          "a_ar": "in the garden",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "What did Adam and Omar hear?",
+          "options": [
+            "a cat cry",
+            "a dog bark",
+            "a bell",
+            "a bird sing"
+          ],
+          "a_ar": "a cat cry",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "Where was the cat stuck?",
+          "options": [
+            "in a box",
+            "in a fence",
+            "in a tree",
+            "under the couch"
+          ],
+          "a_ar": "in a fence",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "Who held the fence?",
+          "options": [
+            "the cat",
+            "their mother",
+            "Adam",
+            "Omar"
+          ],
+          "a_ar": "Adam",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "Who carefully pulled the cat out?",
+          "options": [
+            "Adam",
+            "the cat",
+            "a teacher",
+            "Omar"
+          ],
+          "a_ar": "Omar",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "Which linking word starts the last event in the story?",
+          "options": [
+            "Finally",
+            "Because",
+            "Since",
+            "While"
+          ],
+          "a_ar": "Finally",
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "Past tense of is:",
+          "options": [
+            "had",
+            "was",
+            "were",
+            "did"
+          ],
+          "a_ar": "was",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of are:",
+          "options": [
+            "did",
+            "came",
+            "were",
+            "was"
+          ],
+          "a_ar": "were",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of do:",
+          "options": [
+            "was",
+            "saw",
+            "had",
+            "did"
+          ],
+          "a_ar": "did",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of see:",
+          "options": [
+            "saw",
+            "came",
+            "see",
+            "were"
+          ],
+          "a_ar": "saw",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of come:",
+          "options": [
+            "had",
+            "came",
+            "saw",
+            "did"
+          ],
+          "a_ar": "came",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of have:",
+          "options": [
+            "did",
+            "saw",
+            "had",
+            "was"
+          ],
+          "a_ar": "had",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of go:",
+          "options": [
+            "goed",
+            "gone",
+            "go",
+            "went"
+          ],
+          "a_ar": "went",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of eat:",
+          "options": [
+            "ate",
+            "eated",
+            "eats",
+            "eat"
+          ],
+          "a_ar": "ate",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Adam and Omar ____ playing in the park.",
+          "options": [
+            "is",
+            "were",
+            "are",
+            "was"
+          ],
+          "a_ar": "were",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Both boys ____ proud.",
+          "options": [
+            "feels",
+            "feeling",
+            "felt",
+            "feel"
+          ],
+          "a_ar": "felt",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Irregular verbs do NOT add ____ to make the past tense.",
+          "options": [
+            "-ing",
+            "-s",
+            "-er",
+            "-ed"
+          ],
+          "a_ar": "-ed",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "“c” makes a hard /k/ sound when followed by:",
+          "options": [
+            "a, o or u",
+            "e, i or y",
+            "b or d",
+            "m or n"
+          ],
+          "a_ar": "a, o or u",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "“c” makes the soft /s/ sound when followed by:",
+          "options": [
+            "l or r",
+            "e, i or y",
+            "a, o or u",
+            "t or p"
+          ],
+          "a_ar": "e, i or y",
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "Which word has a soft “c”?",
+          "options": [
+            "cold",
+            "cup",
+            "city",
+            "cat"
+          ],
+          "a_ar": "city",
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "Which word has a hard “c”?",
+          "options": [
+            "city",
+            "nice",
+            "face",
+            "cat"
+          ],
+          "a_ar": "cat",
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "Why did Sara go to the park?",
+          "options": [
+            "because she was bored",
+            "because she was angry",
+            "because she was sick",
+            "because it was raining"
+          ],
+          "a_ar": "because she was bored",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "What did Sara draw with?",
+          "options": [
+            "her finger",
+            "her pencil",
+            "a marker",
+            "a brush"
+          ],
+          "a_ar": "her pencil",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "What happened to Sara?",
+          "options": [
+            "She missed the bus.",
+            "She broke her pencil.",
+            "She fell and hurt her knee.",
+            "She lost her bag."
+          ],
+          "a_ar": "She fell and hurt her knee.",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Who helped Sara stand up?",
+          "options": [
+            "her mother",
+            "her teacher",
+            "her brother",
+            "her friend"
+          ],
+          "a_ar": "her friend",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Past tense of draw:",
+          "options": [
+            "drew",
+            "drawed",
+            "draws",
+            "drawn"
+          ],
+          "a_ar": "drew",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Past tense of fall:",
+          "options": [
+            "fall",
+            "fell",
+            "falled",
+            "falls"
+          ],
+          "a_ar": "fell",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Past tense of help:",
+          "options": [
+            "help",
+            "holp",
+            "helped",
+            "helps"
+          ],
+          "a_ar": "helped",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Which word is used to talk about what happens next?",
+          "options": [
+            "but",
+            "and",
+            "because",
+            "then"
+          ],
+          "a_ar": "then",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "Which word is used to talk about something different?",
+          "options": [
+            "but",
+            "then",
+            "and",
+            "when"
+          ],
+          "a_ar": "but",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "Which word is used to add more or join?",
+          "options": [
+            "after",
+            "and",
+            "then",
+            "but"
+          ],
+          "a_ar": "and",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "Omar was ____ before his first football match.",
+          "options": [
+            "proud",
+            "tired",
+            "nervous",
+            "happy"
+          ],
+          "a_ar": "nervous",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "How did Omar feel after he scored a goal?",
+          "options": [
+            "bored",
+            "scared",
+            "shy",
+            "proud"
+          ],
+          "a_ar": "proud",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Omar was happy when his ____ won the game.",
+          "options": [
+            "team",
+            "class",
+            "sister",
+            "friend"
+          ],
+          "a_ar": "team",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Past tense of win:",
+          "options": [
+            "win",
+            "won",
+            "winned",
+            "wins"
+          ],
+          "a_ar": "won",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Omar was nervous ____ the match started.",
+          "options": [
+            "after",
+            "and",
+            "when",
+            "but"
+          ],
+          "a_ar": "when",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "He was worried, ____ he didn’t stop.",
+          "options": [
+            "when",
+            "after",
+            "then",
+            "but"
+          ],
+          "a_ar": "but",
+          "exp": "p.79 (derived)."
+        },
+        {
+          "q_ar": "____ he scored a goal, he felt proud.",
+          "options": [
+            "After",
+            "When",
+            "But",
+            "Because"
+          ],
+          "a_ar": "After",
+          "exp": "p.79 (derived)."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "“How do you feel?” is a question about emotions.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.69."
+        },
+        {
+          "q_ar": "Adam and Omar were playing in the garden when they heard a cat cry.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The cat was stuck in a fence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "Omar held the fence and Adam pulled the cat out.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Adam held the fence while Omar pulled the cat out (p.70)."
+        },
+        {
+          "q_ar": "In the end, the boys felt happy and proud.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.70."
+        },
+        {
+          "q_ar": "The past tense of go is goed.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is went (p.71)."
+        },
+        {
+          "q_ar": "Irregular verbs add -ed to make the past tense.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They do NOT add -ed (p.71)."
+        },
+        {
+          "q_ar": "The past tense of see is saw.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "The past tense of have is had.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "“c” makes a hard /k/ sound before a, o or u.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.73."
+        },
+        {
+          "q_ar": "“c” makes the soft /s/ sound before e, i or y.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "The word “face” has a soft “c”.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.76."
+        },
+        {
+          "q_ar": "Sara went to the park because she was bored.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Sara did not get hurt in the story.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She fell and hurt her knee (p.74)."
+        },
+        {
+          "q_ar": "Sara’s friend helped her stand up.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "“Then” is used to talk about what happens next.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "“But” is used to add more or join.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "“And” adds more or joins; “but” talks about something different (p.75)."
+        },
+        {
+          "q_ar": "Omar was nervous before his first football match.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Omar’s team lost the game.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "His team won the game (p.78)."
+        },
+        {
+          "q_ar": "The past tense of win is won.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.79."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Past tense of is:",
+          "a_ar": "was",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of are:",
+          "a_ar": "were",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of do:",
+          "a_ar": "did",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of see:",
+          "a_ar": "saw",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of come:",
+          "a_ar": "came",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of have:",
+          "a_ar": "had",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of go:",
+          "a_ar": "went",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of eat:",
+          "a_ar": "ate",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Past tense of draw:",
+          "a_ar": "drew",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Past tense of fall:",
+          "a_ar": "fell",
+          "exp": "p.74."
+        },
+        {
+          "q_ar": "Past tense of feel:",
+          "a_ar": "felt",
+          "exp": "p.75."
+        },
+        {
+          "q_ar": "Past tense of win:",
+          "a_ar": "won",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Complete: They ____ a cat in trouble. (saw - see)",
+          "a_ar": "saw",
+          "exp": "p.71."
+        },
+        {
+          "q_ar": "Complete: Sara played on the swings. ____ she fell. (then, but, and)",
+          "a_ar": "Then",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "Complete: She was hurt, ____ her friend helped her. (then, but, and)",
+          "a_ar": "but",
+          "exp": "p.75 (derived)."
+        },
+        {
+          "q_ar": "Complete: Omar was nervous ____ the match started. (when - but - after)",
+          "a_ar": "when",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Rearrange the letters: t a c",
+          "a_ar": "cat",
+          "exp": "p.73 (derived)."
+        },
+        {
+          "q_ar": "Rearrange the letters: y t i c",
+          "a_ar": "city",
+          "exp": "p.76 (derived)."
+        },
+        {
+          "q_ar": "Rearrange the letters: e f a c",
+          "a_ar": "face",
+          "exp": "p.76 (derived)."
+        },
+        {
+          "q_ar": "Add the correct mark: Where is the nearest hospital _",
+          "a_ar": "?",
+          "exp": "p.72 (derived)."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the base verb with its past tense:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "is"
+            },
+            {
+              "id": "ب",
+              "text": "are"
+            },
+            {
+              "id": "ج",
+              "text": "do"
+            },
+            {
+              "id": "د",
+              "text": "see"
+            },
+            {
+              "id": "ه",
+              "text": "come"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "did"
+            },
+            {
+              "id": "٢",
+              "text": "came"
+            },
+            {
+              "id": "٣",
+              "text": "were"
+            },
+            {
+              "id": "٤",
+              "text": "saw"
+            },
+            {
+              "id": "٥",
+              "text": "was"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.71."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the base verb with its past tense:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "go"
+            },
+            {
+              "id": "ب",
+              "text": "eat"
+            },
+            {
+              "id": "ج",
+              "text": "draw"
+            },
+            {
+              "id": "د",
+              "text": "fall"
+            },
+            {
+              "id": "ه",
+              "text": "help"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "drew"
+            },
+            {
+              "id": "٢",
+              "text": "helped"
+            },
+            {
+              "id": "٣",
+              "text": "ate"
+            },
+            {
+              "id": "٤",
+              "text": "fell"
+            },
+            {
+              "id": "٥",
+              "text": "went"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.71, 74."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with the sound of “c”:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "cat"
+            },
+            {
+              "id": "ب",
+              "text": "city"
+            },
+            {
+              "id": "ج",
+              "text": "coat"
+            },
+            {
+              "id": "د",
+              "text": "nice"
+            },
+            {
+              "id": "ه",
+              "text": "cup"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "hard /k/ (o)"
+            },
+            {
+              "id": "٢",
+              "text": "hard /k/ (u)"
+            },
+            {
+              "id": "٣",
+              "text": "soft /s/"
+            },
+            {
+              "id": "٤",
+              "text": "soft /s/ (e)"
+            },
+            {
+              "id": "٥",
+              "text": "hard /k/"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.73, 76 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the linking word with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "then"
+            },
+            {
+              "id": "ب",
+              "text": "but"
+            },
+            {
+              "id": "ج",
+              "text": "and"
+            },
+            {
+              "id": "د",
+              "text": "Finally"
+            },
+            {
+              "id": "ه",
+              "text": "First"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to add more or join"
+            },
+            {
+              "id": "٢",
+              "text": "the first event in a story"
+            },
+            {
+              "id": "٣",
+              "text": "to talk about something different"
+            },
+            {
+              "id": "٤",
+              "text": "the last event in the story"
+            },
+            {
+              "id": "٥",
+              "text": "to talk about what happens next"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.70, 75."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the character with what happened:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Adam"
+            },
+            {
+              "id": "ب",
+              "text": "Omar"
+            },
+            {
+              "id": "ج",
+              "text": "Sara"
+            },
+            {
+              "id": "د",
+              "text": "Sara’s friend"
+            },
+            {
+              "id": "ه",
+              "text": "Omar’s team"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "fell and hurt her knee"
+            },
+            {
+              "id": "٢",
+              "text": "won the game"
+            },
+            {
+              "id": "٣",
+              "text": "pulled the cat out"
+            },
+            {
+              "id": "٤",
+              "text": "helped Sara stand up"
+            },
+            {
+              "id": "٥",
+              "text": "held the fence"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.70, 74, 78."
         }
       ]
     }
