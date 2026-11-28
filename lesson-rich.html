@@ -129,6 +129,13 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 .form-chip { background:#fff; border:2px solid var(--secondary); color:var(--primary); border-radius:12px; padding:6px 16px; font-weight:900; font-size:1.3rem; }
 .word-cards { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:12px 0; }
 .word-card { background:#fff; border-radius:16px; padding:12px 16px; text-align:center; box-shadow:0 4px 12px rgba(0,0,0,.08); border-bottom:4px solid var(--secondary); min-width:86px; }
+.aud-row { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0; align-items:center; }
+.audbtn { display:inline-flex; align-items:center; gap:7px; background:#eef5fc; border:2px solid #d6e7f7; color:#0056b3; border-radius:22px; padding:8px 16px; font-family:'Cairo'; font-weight:800; font-size:.9rem; cursor:pointer; transition:all .2s; }
+.audbtn.sm { padding:5px 12px; font-size:.82rem; }
+.audbtn:hover { transform:translateY(-1px); box-shadow:0 4px 10px rgba(0,86,179,.15); }
+.audbtn.playing { background:linear-gradient(135deg,#00a8cc,#0056b3); color:#fff; border-color:transparent; }
+.audbtn i { font-size:.85rem; }
+.aud-sub { font-size:.8rem; color:#7f8c8d; font-weight:700; }
 .word-card .wc-e { font-size:2.1rem; }
 .word-card .wc-w { font-weight:900; color:var(--primary); font-size:1.15rem; margin-top:4px; }
 </style>
@@ -212,6 +219,33 @@ function init(){
   build();
 }
 /* ---------- عارض البلوكات ---------- */
+/* ---------- الصوت ---------- */
+let curAud=null, curAudBtn=null;
+function audBtnHtml(src,label,small){
+  return `<button class="audbtn${small?' sm':''}" data-src="${src}" data-label="${label}" onclick="playAud(this)"><i class="fas fa-play"></i> ${label}</button>`;
+}
+function setAudBtn(btn,on){
+  btn.classList.toggle('playing',on);
+  btn.innerHTML=`<i class="fas fa-${on?'pause':'play'}"></i> ${btn.dataset.label}`;
+}
+function playAud(btn){
+  if(curAud && curAudBtn===btn && !curAud.paused){ curAud.pause(); return; }
+  if(curAud){ curAud.pause(); }
+  if(!btn._au){
+    btn._au=new Audio(btn.dataset.src);
+    btn._au.addEventListener('ended',()=>{ setAudBtn(btn,false); curAud=null; curAudBtn=null; });
+    btn._au.addEventListener('pause',()=>setAudBtn(btn,false));
+    btn._au.addEventListener('play',()=>setAudBtn(btn,true));
+    btn._au.addEventListener('error',()=>{ btn.style.display='none'; });
+  }
+  curAud=btn._au; curAudBtn=btn;
+  btn._au.play().catch(()=>{ btn.style.display='none'; });
+}
+function hideDeadAudio(scope){
+  (scope||document).querySelectorAll('.audbtn').forEach(btn=>{
+    fetch(btn.dataset.src,{method:'HEAD'}).then(r=>{ if(!r.ok) btn.remove(); }).catch(()=>btn.remove());
+  });
+}
 function renderBlock(b){
   switch(b.t){
     case 'bignum': return `<div class="bignum">${b.num}</div>` + (b.word?`<div class="numword">${b.word}</div>`:'');
@@ -232,8 +266,10 @@ function renderBlock(b){
     case 'letter': return `<div class="letter-hero"><div class="letter-big">${b.letter}</div><div class="letter-sound"><div class="ls-l">صوت الحرف</div><div class="ls-s">${b.word}</div></div></div>` +
       `<div class="forms-row">${b.forms.map(f=>`<span class="form-chip">${f}</span>`).join('')}</div>` +
       (b.note?`<div class="teach">${b.note}</div>`:'') +
-      `<div class="word-cards">${b.words.map(w=>`<div class="word-card"><div class="wc-e">${w.e}</div><div class="wc-w">${w.w}</div></div>`).join('')}</div>`;
+      `<div class="word-cards">${b.words.map(w=>`<div class="word-card"><div class="wc-e">${w.e}</div><div class="wc-w">${w.w}</div></div>`).join('')}</div>` +
+      (b.snds?`<div class="aud-row">${b.snds.map(s=>audBtnHtml(s[1],s[0],true)).join('')}</div>`:'');
     case 'compare': return `<div class="compare-box">${b.left}<span class="cmp-sym">${b.sym}</span>${b.right}</div>`;
+    case 'audio': return `<div class="aud-row">${audBtnHtml(b.src,b.label||'🎧 استمع')}${b.sub?`<span class="aud-sub">${b.sub}</span>`:''}</div>`;
     default: return '';
   }
 }
@@ -253,6 +289,7 @@ function stepCard(title, blocksHtml){
     `<div class="step-nav"><button class="sn prev">↑ الخطوة السابقة</button><button class="sn next">الخطوة التالية ↓</button></div>`;
   J.appendChild(d);
   steps.push({num:step, title:title, el:d});
+  hideDeadAudio(d);
 }
 function build(){
   (unit.sections||[]).forEach(sec=>{
