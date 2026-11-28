@@ -1,0 +1,2440 @@
+window.richLessonData = {
+  "pageTitle": "الإعدادية | الصف الأول | اللغة الإنجليزية | الترم الأول",
+  "units": [
+    {
+      "id": 1,
+      "title": "الوحدة الأولى: Life in a Digital World",
+      "description": "Unit 1 (Life in a Digital World): Tarek's blog post «A Day in My Digital Life»، Ayman's talk and the hybrid bus listening, adverbs of frequency and parts of speech, Joury's email «Digital Devices»، word families, the story «The Magic Classroom» (Chapter One), writing an email to a friend, capital letters, the team project, and the Assessment Corner.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/english/u1.pdf",
+      "sections": [
+        {
+          "title": "📖 Lesson 1: A Day in My Digital Life",
+          "steps": [
+            {
+              "title": "Before you start",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learning outcomes (Unit 1: Life in a Digital World)</b><br><b>Reading:</b> identify the main idea of a blog post about technology; identify specific details; use context clues to infer the meanings of words.<br><b>Listening:</b> identify the main idea and specific details when people talk about digital devices.<br><b>Speaking:</b> express personal experiences and opinions about digital devices.<br><b>Language:</b> present simple and adverbs of frequency; parts of speech (noun, verb, adjective).<br><b>Writing:</b> write an email about a daily routine using technology."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What technology do you use every day?<br>2. What do you usually do on your phone or tablet during the day?<br>3. Do you think you can live without using digital devices? Why?"
+                },
+                {
+                  "t": "think",
+                  "html": "Open answers. Use full sentences: <i>I use my phone every day. I usually watch videos on my tablet.</i>"
+                }
+              ]
+            },
+            {
+              "title": "Reading: Tarek's blog post",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u1/01-reading-blog.mp3",
+                  "label": "🎧 Listen to the blog post"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💻",
+                  "text": "Hi everyone! My name is Tarek, and I want to share my digital day with you.<br><br>I always start my morning by checking my phone. I usually have three or four messages from my school friends. Sometimes, my cousin from Alexandria sends me funny pictures.<br><br>At breakfast, I often use my tablet to search for news. My favorite app shows me interesting facts about animals and space. I never eat without looking at something on my screen – I know it's not a good habit!<br><br>At school, we sometimes use the smartboard in our science class. Our teacher shows us amazing videos about planets and animals. I love watching them! We also use computers in our computer class twice a week. I'm learning to type faster – I can type 25 words per minute now!<br><br>After school, I always do my homework first. I usually search for information on my laptop when I need help with my projects. My favorite website has lots of useful information for students.<br><br>In the evening, I sometimes play online games with my friends. We usually play for one hour, then we stop. My parents always remind me to take breaks from the screen.<br><br>Before bedtime, I often read ebooks on my tablet. I love adventure stories! But I always use the \"night mode\" so the screen doesn't hurt my eyes.<br><br>I think technology is amazing, but I'm learning to use it wisely. What about you? How do you use technology in your day?",
+                  "note": "\"A Day in My Digital Life\". Bold words in the book: digital, search, screen, smartboard, laptop, website, ebooks, night mode."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read Tarek's blog post. Why does Tarek use the night mode?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Why does Tarek use the night mode?",
+                  "a": "So the screen doesn't hurt his eyes. ✓",
+                  "exp": "Last paragraph: \"I always use the night mode so the screen doesn't hurt my eyes.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "What does Tarek usually do first in the morning?",
+                  "a": "He checks his phone. ✓",
+                  "exp": "\"I always start my morning by checking my phone.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "What does Tarek do at breakfast?",
+                  "a": "He often uses his tablet to search for news. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "How many words per minute can Tarek type now?",
+                  "a": "25 words per minute. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "What does Tarek's family remind him to do?",
+                  "a": "His parents remind him to take breaks from the screen. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Think about this + Vocabulary",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "3. Answer the following questions.<br>1. What is the main idea of the blog?<br>2. Why do you think we should take breaks from screens?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What is the main idea of the blog? (إجابة مقترحة)",
+                  "a": "Tarek describes how he uses digital devices during his day and says he is learning to use technology wisely. ✓",
+                  "exp": "The book gives no model answer."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why do you think we should take breaks from screens? (إجابة مقترحة)",
+                  "a": "Breaks protect our eyes, help us sleep better and give us time for family, friends and outdoor activities. ✓",
+                  "exp": "Open question. The book gives no model answer."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: Parts of Speech</b><br>A <b>noun</b>: a word that names a person, thing, animal or place.<br>A <b>verb</b>: a word that shows an action.<br>An <b>adjective</b>: a word that describes nouns."
+                },
+                {
+                  "t": "chips",
+                  "html": "<b>4. Classify the following words in the suitable parts of speech:</b>",
+                  "items": [
+                    "digital",
+                    "screen",
+                    "amazing",
+                    "remind",
+                    "search",
+                    "website"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website. (إجابة مقترحة)",
+                  "a": "Noun: screen, website. Verb: remind, search. Adjective: digital, amazing. ✓",
+                  "exp": "Note: <i>search</i> can also be a noun, and <i>screen</i> can be a verb. Here we use the meanings from the blog."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "5. Match the words from column A with the suitable meanings from column B.<br>A: 1. screen 2. ebook 3. laptop 4. night mode 5. smartboard 6. website<br>B: a darker screen setting to protect your eyes in low light / a page on the internet that gives information or lets you do things online / a portable computer / an electronic book you can read on a screen instead of on paper / an interactive board used in classrooms for teaching lessons / a flat surface on which pictures or words are shown"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Match A with B.",
+                  "a": "1 screen = a flat surface on which pictures or words are shown<br>2 ebook = an electronic book you can read on a screen instead of on paper<br>3 laptop = a portable computer<br>4 night mode = a darker screen setting to protect your eyes in low light<br>5 smartboard = an interactive board used in classrooms for teaching lessons<br>6 website = a page on the internet that gives information or lets you do things online ✓",
+                  "exp": "Derived from the definitions (the book gives no key)."
+                }
+              ]
+            },
+            {
+              "title": "Speaking: Think-Pair-Share",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Speaking",
+                  "html": "6. Ask and answer about your daily routine.<br><b>Topic:</b> Your daily routine<br>1. <b>Think:</b> How do you spend your day? What things do you do every day?<br>2. <b>Pair:</b> Ask your partner: How do you start your morning? What do you do after school?<br>3. <b>Share:</b> Discuss your routine with the class.<br><i>Speech bubbles: \"What are the two things Tarek usually does with his tablet?\" / \"He searches for news and reads ebooks.\"</i>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "What are the two things Tarek usually does with his tablet?",
+                  "a": "He searches for news and reads ebooks. ✓",
+                  "exp": "This answer is printed in the book's speech bubble."
+                },
+                {
+                  "t": "think",
+                  "html": "Open task. Model: <i>I usually wake up at 7. I always check my phone. After school I often do my homework on my laptop.</i> (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: How We Use Technology",
+          "steps": [
+            {
+              "title": "Before you start + Listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. How much time do you spend on your phone or tablet every day?<br>2. Do you need to balance using digital devices with outdoor activities?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u1/02-listening-ayman.mp3",
+                  "label": "🎧 Listen to Ayman's talk"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Hi, I'm Ayman, a 13-year-old student. I love my digital life! Every day, I spend about three hours on my smartphone. I use social media to chat with my friends and watch funny videos on the internet. It is fun but sometimes I spend too much time online. My mom says I need to reduce my screen time because it affects my sleep. She's right. Sometimes I feel tired in the morning. I also use my tablet for homework, like researching for projects. Digital devices are great, but I think we need to balance them with outdoor activities.",
+                  "note": "Audioscript, Lesson 2 page 16 Exercise 2 (book appendix, p. 104)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "2. Listen to Ayman's talk and match the words to their definitions.<br>(A) 1. digital 2. screen time 3. social media<br>(B) the time you spend using devices like phones or computers / using computer technology or electronic devices / online platforms where people connect and share content"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Match the words to their definitions.",
+                  "a": "1 digital = using computer technology or electronic devices<br>2 screen time = the time you spend using devices like phones or computers<br>3 social media = online platforms where people connect and share content ✓",
+                  "exp": "Derived from the definitions and the audioscript (the book gives no key)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listen again",
+                  "html": "3. Listen again and put (T) True or (F) False.<br>1. Ayman is 13 years old.<br>2. Ayman spends five hours on his phone every day.<br>3. Ayman's mom says screen time affects his sleep.<br>4. Ayman never uses his tablet for homework."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1 Ayman is 13 years old.",
+                  "a": "T ✓",
+                  "exp": "\"I'm Ayman, a 13-year-old student.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2 Ayman spends five hours on his phone every day.",
+                  "a": "F ✗",
+                  "exp": "He spends about three hours."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3 Ayman's mom says screen time affects his sleep.",
+                  "a": "T ✓",
+                  "exp": "\"My mom says I need to reduce my screen time because it affects my sleep.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4 Ayman never uses his tablet for homework.",
+                  "a": "F ✗",
+                  "exp": "He uses his tablet for homework, like researching for projects."
+                }
+              ]
+            },
+            {
+              "title": "Listening: Egypt's Hybrid Bus",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u1/03-listening-hybrid-bus.mp3",
+                  "label": "🎧 Listen to the social media post"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🚌",
+                  "text": "Egypt has launched its first hybrid bus in Aswan. It runs on both electricity and diesel, helping reduce pollution and protect the environment. The bus was made by an Egyptian company and includes modern technology like smart navigation and quiet engines. It supports Egypt's Vision 2030 for clean, smart cities. Most parts of the bus are made locally, creating jobs. This bus is just the start of Egypt's journey to greener, smarter transportation.",
+                  "note": "Audioscript, Lesson 2 page 16 Exercise 4 (book appendix, p. 104)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "4. Listen to the social media post about Egypt's Hybrid Bus and answer the questions.<br>1. What kind of energy does the hybrid bus use?<br>2. Where did Egypt launch the hybrid bus?<br>3. How does the bus help the environment?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What kind of energy does the hybrid bus use?",
+                  "a": "It uses both electricity and diesel. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Where did Egypt launch the hybrid bus?",
+                  "a": "In Aswan. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How does the bus help the environment?",
+                  "a": "It helps reduce pollution and protect the environment. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Speaking + Language in use: adverbs of frequency",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Speaking",
+                  "html": "5. Ask and answer about Technology.<br><b>Topic:</b> Daily Technology Habits<br>1. <b>Think:</b> What devices do you use every day? Why?<br>2. <b>Pair:</b> What device do you use most? When do you use it? Why do you use it?<br>3. <b>Share:</b> Your opinions with the class."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: present simple</b><br>• We use the present simple tense to express facts, habits and daily routine.<br>• I run ... / He runs ...<br>• She usually cycles to school.<br>• I don't ride bikes.<br>• Does Noha speak English?<br>• Do you enjoy your routine?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Adverbs of Frequency</b> (chart in the book): <b>always</b> (100%), <b>usually</b> (90%), <b>often</b> (70%), <b>sometimes</b> (50%), <b>rarely</b> (10%), <b>never</b> (0%).<br>1. Adverbs of frequency with present simple tell us how often something happens.<br>A: How often do you use the computer in your school?<br>B: I ........ (50%) use the computer in my science class.<br>2. Use adverbs of frequency before the main verb but after (be):<br>- He ........ (70%) uses his tablet for homework.<br>- I ........ (100%) check my emails in the morning.<br>- Ali is ........ (0%) late for school."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. Read and complete: I ........ (50%) use the computer in my science class.",
+                  "a": "sometimes ✓",
+                  "exp": "50% = sometimes."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. He ........ (70%) uses his tablet for homework.",
+                  "a": "often ✓",
+                  "exp": "70% = often."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. I ........ (100%) check my emails in the morning.",
+                  "a": "always ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. Ali is ........ (0%) late for school.",
+                  "a": "never ✓",
+                  "exp": "After the verb <i>be</i>: Ali is never late."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "7. Complete the sentences with the correct adverb of frequency.<br>1. I ........ use my tablet to do homework. (70%)<br>2. I ........ watch videos on my phone. (90%)<br>3. I ........ take my mobile phone to school. (0%)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1",
+                  "a": "I often use my tablet to do homework. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2",
+                  "a": "I usually watch videos on my phone. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.3",
+                  "a": "I never take my mobile phone to school. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Writing",
+                  "html": "8. Write 3 sentences about brother/sister's daily habits using adverbs of frequency."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8. (إجابة مقترحة)",
+                  "a": "My sister always checks her emails in the morning. She usually watches videos on her phone. She sometimes plays online games. ✓",
+                  "exp": "Open writing task. Sample answer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✉️ Lesson 3: Digital Devices",
+          "steps": [
+            {
+              "title": "Before you start + Reading: Joury's email",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you start",
+                  "html": "1. Answer the following questions.<br>1. What digital devices do you usually use at school or home?<br>2. Do digital devices help you in your day? Why/Why not?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u1/04-reading-email.mp3",
+                  "label": "🎧 Listen to the email"
+                },
+                {
+                  "t": "story",
+                  "emoji": "✉️",
+                  "text": "To: Talia@moe.com\nFrom: Joury@moe.com\nSubject: Digital Devices\n\nHi Talia,\n\nHow are you? Today I want to tell you about the digital devices I use every day to achieve my tasks.\n\nFirst, I always do my homework on the computer. I use the keyboard to write my assignments. It is used for writing and typing. I also use the mouse to move around the screen and click on things.\n\nWhen I watch videos or listen to music, I use my headphones or speakers. If I want to make a video call with my friends online, I use the webcam.\n\nSometimes, I have to record a presentation for class; that's when I use the microphone. At school, my teacher uses a smartboard to show us pictures, videos, and notes.\n\nAt the end of the day, I print my homework using the printer. It's super helpful!\n\nWrite soon and tell me about the digital devices you use.\n\nLove,\n\nJoury",
+                  "note": "Bold words in the book: digital, keyboard, mouse, headphones, speakers, webcam, microphone, smartboard, printer."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the email and answer the question. How many digital devices does Joury use?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How many digital devices does Joury use? (إجابة مقترحة، ثقة منخفضة)",
+                  "a": "Seven: keyboard, mouse, headphones/speakers, webcam, microphone, smartboard (her teacher uses it) and printer. ✓",
+                  "exp": "LOW CONFIDENCE: the book gives no key and the count depends on whether headphones/speakers and the smartboard are counted separately. Please review."
+                }
+              ]
+            },
+            {
+              "title": "Read again",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "a. Read again and choose the correct answer.<br>1. What digital device does Joury use to write her assignments? a. printer b. mouse c. keyboard d. webcam<br>2. Why does Joury use a microphone? a. To talk to friends online. b. To write her homework. c. To record class presentations. d. To listen to music.<br>3. Which device is used to make video calls? a. headphones b. webcam c. smartboard d. printer<br>4. What does Joury say about the printer? a. It helps her watch videos. b. It is used to write notes. c. It is very helpful. d. It is used to talk online."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1",
+                  "a": "c. keyboard ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2",
+                  "a": "c. To record class presentations. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.3",
+                  "a": "b. webcam ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.4",
+                  "a": "c. It is very helpful. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "b. Read again and answer the following questions.<br>5. How often does Joury use the digital devices?<br>6. Why do you think the smartboard is an important device?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.5 How often does Joury use the digital devices? (إجابة مقترحة)",
+                  "a": "She uses them every day. ✓",
+                  "exp": "The email says: \"the digital devices I use every day\"."
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.6 Why is the smartboard an important device? (إجابة مقترحة)",
+                  "a": "Teachers use it to show pictures, videos and notes, so students learn better. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            },
+            {
+              "title": "Word-building skills",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: Word families</b><br>All words belong to families. There are different types of word families. One type of word family involves words that come from the same root word.<br><b>3. Read and learn.</b><br>board: keyboard, board game, smartboard, noticeboard<br>work: worker, homework, workbook, schoolwork"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Word-building skills",
+                  "html": "4. Use an online dictionary or a search engine to complete the diagram.<br>phone: ........ / web: ........<br>5. Create a word family for two more of the words from your knowledge."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Complete the word families. (إجابة مقترحة)",
+                  "a": "phone: smartphone, headphones, telephone, phone call.<br>web: website, webcam, webpage, web browser. ✓",
+                  "exp": "Open task: the book leaves the diagram blank."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Create a word family for two more words. (إجابة مقترحة)",
+                  "a": "book: notebook, bookshop, ebook, bookmark. / school: schoolwork, schoolbag, schoolyard, school bus. ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Lesson 4: Story Time - The Magic Classroom",
+          "steps": [
+            {
+              "title": "Chapter One: The First Challenge",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you read, discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Do you like to work with others? Why?<br>2. Do you have shy and nervous friends?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u1/05-story-magic-classroom.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🪄",
+                  "text": "In a cheerful village school, the children loved discovering new things. One day, their teacher, Mr. Adam, made an exciting announcement. \"Next week, we will enter the Magic Classroom,\" he said. \"To succeed, you need to show responsibility and work together.\"\n\nThe children were curious and excited. When the day came, they walked through a glowing door and found themselves in a room filled with floating puzzles, shining books, and magical clues. On the wall, a message read: \"Only those who collaborate and stay curious can unlock the mysteries.\"\n\nSara, who was always eager to learn, said, \"Let's think carefully and help each other.\" Omar, who sometimes felt shy, looked nervous. Zain, calm and kind, encouraged him, \"We'll do it together.\"\n\nTheir first challenge was a locked box. They shared ideas and solved the challenge by working as a team. As the box clicked open, a bright light appeared, and a new challenge was waiting. They smiled, ready for whatever came next.",
+                  "note": "Bold words in the book: cheerful, announcement, responsibility, curious, collaborate, mysteries, challenge. Note: the book's audioscript is not printed for this story, so the audio manifest uses the printed story text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. Name the children mentioned in the text."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Name the children mentioned in the text.",
+                  "a": "Sara, Omar and Zain. ✓",
+                  "exp": "Their teacher is Mr. Adam."
+                }
+              ]
+            },
+            {
+              "title": "Read together again",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "3. Match the words from column A with the suitable meanings from column B.<br>A: 1. cheerful 2. curious 3. collaborate 4. challenge<br>B: something that is difficult and tests someone's ability to compete / to work with another person or a group of people / happy and positive person / feeling interested in learning and knowing"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Match A with B.",
+                  "a": "1 cheerful = happy and positive person<br>2 curious = feeling interested in learning and knowing<br>3 collaborate = to work with another person or a group of people<br>4 challenge = something that is difficult and tests someone's ability to compete ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 Omar felt ........ at the beginning. a. sad b. nervous c. excited d. happy",
+                  "a": "b. nervous ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2 Who made the announcement? a. Sara b. Omar c. Zain d. Mr. Adam",
+                  "a": "d. Mr. Adam ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3 How did the children manage to solve the first challenge? a. They fought together b. They shared ideas c. They helped other teams d. They made a map",
+                  "a": "b. They shared ideas ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4 The children felt ........ after they opened the box. a. angry b. scared c. happy d. worried",
+                  "a": "c. happy ✓",
+                  "exp": "They smiled, ready for whatever came next."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1 What was Mr. Adam's advice?",
+                  "a": "\"To succeed, you need to show responsibility and work together.\" ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2 Who was always eager to learn?",
+                  "a": "Sara. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3 What did the children love doing in the village school?",
+                  "a": "They loved discovering new things. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 Critical thinking: Why do you think children were curious and excited about the Magic Classroom? (إجابة مقترحة)",
+                  "a": "Because it was a new, magical place with puzzles and clues, and they love discovering new things. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2 Why do you think sharing ideas is useful? (إجابة مقترحة)",
+                  "a": "Different ideas help us solve problems faster and learn from each other. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 5: An Email to a Friend",
+          "steps": [
+            {
+              "title": "Before you write + Writing",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target language</b><br>- I <b>always check</b> my mobile phone.<br>- Teachers <b>usually use</b> a smartboard to help us learn well.<br><b>Target vocabulary</b> (include at least 6 words in your email): tablet, ebooks, digital, phone, online, messages, smartboard, search, screen, websites, camera, tool.<br><b>Helpful Hints:</b> Start your email with: Hi [friend's name]. Say why you are writing. Use short and simple sentences. Finish your email with a closing sentence/phrase like: Write back soon! or Talk to you later!"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u1/06-writing-email-listen.mp3",
+                  "label": "🎧 Listen and check"
+                },
+                {
+                  "t": "story",
+                  "emoji": "✉️",
+                  "text": "To: ayman@moe.com\nFrom: ahmed@moe.com\nSubject: My Digital Day\n\nHi Ayman,\n\nHow are you? I want to tell you about my (1) ........ day. When I get up, I always check my (2) ........ . I read (3) ........ from my friends and reply to them.\nThen, I have breakfast while I use my (4) ........ to search for the latest news. At school, teachers usually use a (5) ........ to help us learn well. We always use computers in the ICT class.\nAfter school, I often go online searching for the information for my homework. I always take information from the (6) ........ I trust. In the evening, I sometimes play (7) ........ games with my friends. I never read (8) ........ on my tablet.\nI think they are boring. My mother always says, \"Reading is better than playing online games.\" What about you?\nWrite back and tell me about your digital day.\nyours,\nAhmed",
+                  "note": "Read and complete. Listen and check. Audio text from appendix (Lesson 5 page 22). Anomaly: the printed appendix ends \"Write back and tell me about your digital enjoyable.\" while the book email says \"digital day\". Manifest uses the appendix text verbatim; please check which is intended."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the email: blanks (1) to (8) (answers from the audioscript)",
+                  "a": "(1) digital (2) phone (3) messages (4) tablet (5) smartboard (6) websites (7) online (8) ebooks ✓",
+                  "exp": "From the audioscript: \"my digital day\", \"check my mobile phone\" is printed in the book Target language, while the audioscript says \"check my phone\". Blank (2) = phone."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Your task",
+                  "html": "<b>Your task:</b> Write an email to a friend of (80-100) words telling him/her about your daily routine using technology."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your task: sample email (إجابة مقترحة)",
+                  "a": "Hi Sara,<br>How are you? I want to tell you about my digital day. When I get up, I always check my phone. I usually read messages from my friends. At school, we sometimes use a smartboard. After school, I often search for information on websites for my homework. In the evening, I rarely play online games. I never use my tablet at night. What about you?<br>Write back soon!<br>Omar ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Marks: Capital letters",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Capital letters are used:</b><br>1. At the beginning of a sentence. <i>The sun rises early in the morning.</i><br>2. For proper nouns. <i>Maha, Aswan, Egypt, Africa, Cairo Tower</i><br>3. With days, months and holidays, but not seasons. <i>Monday, January, Christmas</i> (but: spring, fall)<br>4. For languages and nationalities. <i>Spanish, Egyptian, English, Arabic</i><br>5. With the pronoun \"I\". <i>Rana and I love to read books.</i>"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Practice",
+                  "html": "<b>Practice:</b> Rewrite the following sentences using correct punctuation.<br>1. i went to alexandria last june.<br>2. my friend ahmed lives on nahas street.<br>3. she said, \"i love to visit london in spring.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 1",
+                  "a": "I went to Alexandria last June. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 2",
+                  "a": "My friend Ahmed lives on Nahas Street. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 3",
+                  "a": "She said, \"I love to visit London in spring.\" ✓",
+                  "exp": "The book prints this sentence with no opening quotation mark; add it when rewriting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 6: Team-Project Roundtable",
+          "steps": [
+            {
+              "title": "Class performance",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Roundtable Rules:</b> Everyone gets a chance to speak. Listen carefully to your classmates. Be kind and respectful. Try to speak in full sentences."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 1",
+                  "html": "<b>Activity 1 Circle Sharing.</b> Sit in groups and follow these steps.<br>1. Write one word, phrase, or idea that you learned or liked from this unit.<br>2. Pass the paper to the next person in the circle.<br>3. Read what is already written, then add your own word or idea underneath.<br>4. Keep passing the paper until everyone has written their ideas.<br>5. Then, talk about the words and ideas you saw in your group's paper.<br>6. Finally, each group shares their favorite ideas with the whole class."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 2",
+                  "html": "<b>Activity 2 Group Discussion.</b> Discuss these questions in your group.<br>1. What advice would you give to a younger student about using technology?<br>2. What is the most important thing everyone should know before going online?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 2.1 Advice for a younger student (إجابة مقترحة)",
+                  "a": "Use technology wisely, take breaks from the screen, and ask an adult if you are not sure. ✓",
+                  "exp": "Open discussion."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 2.2 Most important thing before going online (إجابة مقترحة)",
+                  "a": "Never share your personal information and only use websites you trust. ✓",
+                  "exp": "Open discussion."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 3",
+                  "html": "<b>Activity 3 Digital Safety poster.</b> Design an eye-catching poster that teaches others how to stay safe online.<br>Instructions: include at least 5 safety tips; use digital vocabulary; add drawings or pictures; make it colorful and easy to read. Optional: create a catchy slogan (e.g., \"Think Before You Click!\" or \"Stay Smart Online!\").<br>What you need: paper, pens, markers/colors.<br>Presentation: present your poster to the class or display it on your classroom wall."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 3: sample safety tips (إجابة مقترحة)",
+                  "a": "1. Don't share passwords. 2. Don't talk to strangers online. 3. Think before you click. 4. Use websites you trust. 5. Take breaks from the screen. ✓",
+                  "exp": "Open project. Sample tips."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "Assessment Corner",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>A. Vocabulary</b><br>1. Read and complete using the words from the box: printer - speaker - keyboard - microphone<br>1. A ........ is a device that produces sound from a computer, phone, or music player.<br>2. A ........ is a device used to type letters, numbers, and commands into a computer.<br>3. A ........ is a device used for printing text or images on paper."
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1 A ........ produces sound from a computer, phone, or music player.",
+                  "a": "speaker ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 A ........ is used to type letters, numbers, and commands into a computer.",
+                  "a": "keyboard ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3 A ........ is used for printing text or images on paper.",
+                  "a": "printer ✓",
+                  "exp": "<i>microphone</i> is the extra word in the box."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>B. Language</b><br>2. Write five (5) sentences about yourself using the following: 1. (always) 2. (usually) 3. (often) 4. (sometimes) 5. (never)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2 (إجابة مقترحة)",
+                  "a": "1. I always check my phone in the morning. 2. I usually do my homework on my laptop. 3. I often watch videos. 4. I sometimes play online games. 5. I never use my phone in class. ✓",
+                  "exp": "Open writing task. Sample answer."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>C. Writing</b><br>3. Write an email of (80-100) words about digital devices."
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.3 Writing tips",
+                  "a": "Start with Hi + name, say why you are writing, use short simple sentences, include at least 6 target words, and end with Write back soon! ✓",
+                  "exp": "Open task. Use the sample email in Lesson 5."
+                }
+              ]
+            },
+            {
+              "title": "My Self-Reflection",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listening:</b> I can identify the main idea when people talk about using digital devices. I can understand specific details about how people use technology.<br><b>Speaking:</b> I can orally express my personal experiences and opinions about digital devices.<br><b>Reading:</b> I can identify the main idea of a blog post about technology. I can find and understand specific details in a text about technology. I can guess the meaning of new words in a text.<br><b>Writing:</b> I can write about my technology routine: morning, school, after-school, and evening. I can include at least one question for my friend. I can write (80-100) words. My email sounds friendly and simple.<br><b>Vocabulary:</b> I can use words about technology accurately when speaking and writing.<br><b>Language:</b> I can use the present simple tense and adverbs of frequency to talk and write about my digital habits. I can recognize and differentiate between different parts of speech (e.g., nouns, verbs, adjectives).<br><b>Life Skills & Values:</b> I can use digital tools responsibly and effectively. I can stay safe and protect my personal information online."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+{
+      "id": 2,
+      "title": "الوحدة الثانية: Learning to Learn",
+      "description": "Unit 2 (Learning to Learn): learning styles and the text «Different Ways People Learn»، the listening texts about learning how to learn and Ahmed's talk, can/can't and the present continuous, «Benefits of Learning Together» and spidergrams, the story «The Magic Classroom» (Chapter Two: The Power of Unity), writing «My Learning Plan», period and question mark, the team project, and the Assessment Corner.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/english/u2.pdf",
+      "sections": [
+        {
+          "title": "🧭 Lesson 1: My Learning Journey",
+          "steps": [
+            {
+              "title": "Learning outcomes + Find your learning style",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learning outcomes (Unit 2: Learning to Learn)</b><br><b>Reading:</b> identify the main idea in texts about learning styles and tools; identify specific details about learning strategies and methods; relate reading to personal experiences with learning.<br><b>Listening:</b> identify the main idea and specific details in audio texts about learning goals and strategies.<br><b>Speaking:</b> express personal learning styles, habits and preferences; share and reflect on learning experiences in small groups.<br><b>Language:</b> use \"can\" accurately; use the present continuous tense correctly.<br><b>Writing:</b> write short descriptive sentences about personal learning styles; write about a learning app, website or activity."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Pre-reading: Find Your Learning Style",
+                  "html": "1. Read and choose the answer that best describes you: \"Always\", or \"Never\". Put a check mark (✓) and count.<br>1. I learn best when my study space is organized.<br>2. I learn best when I can touch things, move around, or do activities with my hands.<br>3. I understand better when teachers talk with a lot of energy and passion.<br>4. I like to use neat notes, colorful pens, and pictures to help me remember things.<br>5. I like to say things out loud to remember them, or talk about topics with friends.<br>6. When I study, I need to take short breaks and move my body.<br>7. When I have a problem, I like to write or draw it to see the answer.<br>8. I like teachers who use examples from real life and let us do hands-on activities.<br>9. I learn best in quiet places, away from talking or music."
+                },
+                {
+                  "t": "teach",
+                  "html": "Count the \"Always\" answers in the table: Visual / Auditory / Kinesthetic.<br>1. If \"yellow\" has the most, you're a \"visual\" learner.<br>2. If \"red\" has the most, you are an \"auditory\" learner.<br>3. If \"green\" has the most, you are a \"kinesthetic\" learner."
+                },
+                {
+                  "t": "think",
+                  "html": "Personal task. The book colours the statements by style but the colours are not readable in text form, so we give no key for each statement. (إجابة مقترحة) By meaning: 4 and 7 = visual; 3, 5 and 9 hint at auditory (9 = prefers quiet); 2, 6 and 8 = kinesthetic; 1 = study habit. LOW confidence: please check the colours on book page 28."
+                }
+              ]
+            },
+            {
+              "title": "Reading: Different Ways People Learn",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u2/01-reading-learning-styles.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🧠",
+                  "text": "Every person learns differently. Some people learn best by seeing information. These are visual learners. They like to read books, look at pictures, and use colorful notes. Visual learners often make maps and charts to organize information.\n\nOther people learn best by hearing information. These are auditory learners. They like to listen to music while studying, discuss topics with friends, and hear explanations from teachers. Auditory learners often repeat information out loud to remember it.\n\nSome people learn best by moving and touching. These are kinesthetic learners. They like to do experiments, build models, and take breaks to move around. Kinesthetic learners often use their hands to help them think.\n\nUnderstanding your learning style helps you study better. When you know how you learn best, you can choose the right methods for yourself. This makes learning easier and more enjoyable.",
+                  "note": "\"Different Ways People Learn\". Bold words in the book: visual, maps, charts, organize, auditory, explanations, kinesthetic, experiments."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. What happens when you know how you learn best?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What happens when you know how you learn best?",
+                  "a": "You can choose the right methods for yourself, and this makes learning easier and more enjoyable. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "3. Read the following text again, then answer the questions.<br>1. What is the main idea of this text?<br>2. How can understanding your learning style help you?<br>3. What are the three learning styles in the text?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1 What is the main idea of this text? (إجابة مقترحة)",
+                  "a": "People learn in different ways (visual, auditory, kinesthetic), and knowing your style helps you learn better. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2 How can understanding your learning style help you?",
+                  "a": "It helps you study better and choose the right methods for yourself. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3 What are the three learning styles in the text?",
+                  "a": "Visual, auditory and kinesthetic. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "4. Match the words from column A with the suitable meanings from column B.<br>A: 1. visual 2. mind maps 3. auditory 4. kinesthetic 5. organize<br>B: related to hearing things / a visual tool used to organize information / to arrange or put things in a particular order or a neat way / related to sight and seeing / related to hands-on activities and physical action"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Match A with B.",
+                  "a": "1 visual = related to sight and seeing<br>2 mind maps = a visual tool used to organize information<br>3 auditory = related to hearing things<br>4 kinesthetic = related to hands-on activities and physical action<br>5 organize = to arrange or put things in a particular order or a neat way ✓",
+                  "exp": "Derived from the definitions (no key in the book)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "5. Ask and answer about your learning style.<br><b>Topic:</b> Your learning style<br>1. <b>Think:</b> What are learning styles? Do you think everyone learns the same way? Why / Why not?<br>2. <b>Pair:</b> Ask your partner: What learning style do you prefer? What things help you learn best?<br>3. <b>Share:</b> Your opinions with the class.<br><i>Speech bubbles: \"Which learning style suits you best?\" / \"I learn best by hearing information.\"</i>"
+                },
+                {
+                  "t": "think",
+                  "html": "Open task. Model: <i>I am a visual learner. I learn best when I use colorful notes and mind maps.</i> (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: Learning Challenges and Solutions",
+          "steps": [
+            {
+              "title": "Before you start + Listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What problems do you have while studying?<br>2. Do you prefer working individually or in a team?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u2/02-listening-learn-to-learn.mp3",
+                  "label": "🎧 Listen to the audio text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Learning how to learn is one of the most important skills for students. Every person has a different learning style. Some students learn best by reading. Others by listening, and some by doing activities. The key is to find your own style that works. Good learners don't just memorize information- they understand it. They ask questions, take notes, and review regularly. When studying becomes difficult, good learners take breaks and try different methods. The most successful students are those who never stop trying to improve their learning techniques.",
+                  "note": "Audioscript, Lesson 2 page 30 Exercise 2 (book appendix, p. 104)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "2. Listen to the audio text and match the words in column A with their meanings in column B.<br>A: 1. techniques 2. review 3. regularly 4. improve 5. successful<br>B: looking at something again to remember it / special methods or ways of doing something / to make something better / achieving what you wanted to do / doing something often at the same times"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Match A with B.",
+                  "a": "1 techniques = special methods or ways of doing something<br>2 review = looking at something again to remember it<br>3 regularly = doing something often at the same times<br>4 improve = to make something better<br>5 successful = achieving what you wanted to do ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listen again",
+                  "html": "3. Listen again to the audio text and write True or False.<br>1. All students have the same learning style.<br>2. Good learners ask questions and review regularly.<br>3. Taking breaks is not helpful when studying is difficult.<br>4. The most successful students try to improve their learning techniques."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1 All students have the same learning style.",
+                  "a": "False ✗",
+                  "exp": "\"Every person has a different learning style.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2 Good learners ask questions and review regularly.",
+                  "a": "True ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3 Taking breaks is not helpful when studying is difficult.",
+                  "a": "False ✗",
+                  "exp": "Good learners take breaks and try different methods."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4 The most successful students try to improve their learning techniques.",
+                  "a": "True ✓"
+                }
+              ]
+            },
+            {
+              "title": "Listening: Ahmed's talk",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u2/03-listening-ahmed.mp3",
+                  "label": "🎧 Listen to Ahmed's talk"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Hi, I'm Ahmed, a 12-year-old student. I've learned how to study better this year. First, I organize my notes in folders so I can find them easily. I also make a study schedule every week. This helps me focus on one subject at a time. My teacher says good study habits are important for success. For example, I study in a quiet room and turn off my phone to avoid distractions. Sometimes, it is hard to stay focus, but I take short breaks to relax. Learning to learn makes schoolwork easier and more enjoyable!",
+                  "note": "Audioscript, Lesson 2 page 30 Exercise 4 (book appendix, pp. 104-105). The appendix prints \"hard to stay focus\" (sic)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "4. Listen to Ahmed's talk and answer these questions.<br>1. How does Ahmed organize his notes?<br>2. What does Ahmed do to avoid distractions while studying?<br>3. Why does Ahmed take short breaks?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 How does Ahmed organize his notes?",
+                  "a": "He organizes his notes in folders. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2 What does Ahmed do to avoid distractions while studying?",
+                  "a": "He studies in a quiet room and turns off his phone. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3 Why does Ahmed take short breaks?",
+                  "a": "To relax (because it is sometimes hard to stay focused). ✓"
+                }
+              ]
+            },
+            {
+              "title": "Speaking + Language in use",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Speaking",
+                  "html": "5. Ask and answer about a learning experience.<br><b>Topic:</b> An Unforgettable Learning Experience<br>1. <b>Think:</b> What is one learning experience you will never forget? What was difficult about it?<br>2. <b>Pair:</b> What happened during the learning experience? How did you feel at the beginning, and how did that change over time?<br>3. <b>Share:</b> your opinions with the class."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip 1: Can / Can't</b><br>- We use (can + inf.) to say what we are able to do. We <b>can remember</b> well when we get enough sleep.<br>- We use (cannot/can't + inf.) to say what we are not able to do. I <b>can't answer</b> the question because it's difficult.<br><b>Tip 2: The present continuous tense</b><br>- We use the present continuous to talk about actions that are happening now.<br>- To form it, we use verb (to be) and the (-ing) form of the main verb.<br>- I <b>am reading</b> short stories at the moment. He <b>is practicing</b> hard to get ready for the competition. We<b>'re trying</b> to solve the problem together."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "6. Complete the sentences with the correct form of the verbs.<br>1. I ........ (revise) my vocabulary notes right now.<br>2. Layla ........ (use) an app to learn words at the moment.<br>3. We ........ (can't) focus better when we have a goal.<br>4. We ........ (can) understand well when we are distracted."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1",
+                  "a": "I am revising my vocabulary notes right now. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2",
+                  "a": "Layla is using an app to learn words at the moment. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.3 (can't) focus better when we have a goal",
+                  "a": "We can focus better when we have a goal. ✓",
+                  "exp": "LOW confidence: the book says \"(can't)\" but the sentence only makes sense with \"can\" (a goal helps focus). Please check the book's intention."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.4 (can) understand well when we are distracted",
+                  "a": "We can't understand well when we are distracted. ✓",
+                  "exp": "LOW confidence: the book says \"(can)\" but meaning needs \"can't\". Items 3 and 4 look swapped in the book."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "7. Rewrite the following sentences in the present continuous tense.<br>1. We do experiments in the lab.<br>2. I get better step by step.<br>3. The students revise for the exams.<br>4. He researches information on the internet."
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1",
+                  "a": "We are doing experiments in the lab. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2",
+                  "a": "I am getting better step by step. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.3",
+                  "a": "The students are revising for the exams. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.4",
+                  "a": "He is researching information on the internet. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "8. Find the mistakes in the following sentences and correct them.<br>1. I'm learn new vocabulary for the English class at the moment.<br>2. She can swims very well.<br>3. They were playing football in the playground right now.<br>4. My favorite subject is English; I can't speak it very well."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.1",
+                  "a": "I'm learning new vocabulary for the English class at the moment. ✓",
+                  "exp": "After am/is/are use verb + -ing."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.2",
+                  "a": "She can swim very well. ✓",
+                  "exp": "After can use the base verb."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.3",
+                  "a": "They are playing football in the playground right now. ✓",
+                  "exp": "Right now needs the present continuous, not the past."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.4 (إجابة مقترحة)",
+                  "a": "My favorite subject is English; I can speak it very well. ✓",
+                  "exp": "LOW confidence: the sentence is odd (favorite subject but can't speak well). The likely mistake is \"can't\": it should be \"can\", or change the first part to \"My favorite subject is English; I can't speak it very well yet.\""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 3: Benefits of Learning Together",
+          "steps": [
+            {
+              "title": "Before you start + Reading",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you start",
+                  "html": "1. Answer the following questions.<br>1. What is your favorite sport?<br>2. Where do you play it?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u2/04-reading-learning-together.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "👥",
+                  "text": "Learning in groups has more benefits than learning alone. When students work in large or small groups, they share opinions, discuss problems, and find solutions to them. Teamwork helps students develop their skills and be confident. It also helps them know how to communicate with others and understand them. When a student shares their opinion about a topic, they learn how to express themselves freely using their own words. Teamwork teaches students cooperation and leadership; it also helps them to be creative thinkers. Learning with others also helps students to make new friends because they spend much time with each other doing projects, solving problems, and doing experiments.\n\nModern technology makes group learning very enjoyable. Students can use apps and websites on the internet to find information about their work. Using digital devices creates powerful learning experiences.",
+                  "note": "Bold words in the book: benefits, develop, confident, communicate, cooperation, leadership, creative, solutions, apps, digital devices, experiences."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. Do students enjoy group learning?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Do students enjoy group learning?",
+                  "a": "Yes. Modern technology makes group learning very enjoyable. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Read again",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "a. Read again and choose the correct answer.<br>1. The text is about ........ a. Studying alone is better than working in groups. b. Technology makes school easier. c. Learning with others has many benefits. d. Students should use apps for every lesson.<br>2. According to the text, how does group learning help students? a. They watch videos together. b. It helps them make new friends. c. They use smartphones. d. They take tests together.<br>3. What life skills does the text say students can learn from working in teams? a. Reading and writing b. Cooking and cleaning c. Cooperation and leadership d. Drawing and painting<br>4. The underlined word \"apps\" most likely means ........ a. tools and devices b. food and drinks c. advertisements d. computer programs"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1",
+                  "a": "c. Learning with others has many benefits. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2",
+                  "a": "b. It helps them make new friends. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.3",
+                  "a": "c. Cooperation and leadership ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.4",
+                  "a": "d. computer programs ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "b. Read again and answer the following questions.<br>5. Why do you think working in a group can help students feel more confident when learning a new language? Give one reason.<br>6. How can students use technology to work together?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.5 (إجابة مقترحة)",
+                  "a": "Because they share opinions and learn to express themselves freely in a friendly group. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.6",
+                  "a": "They can use apps and websites on the internet to find information about their work, and digital devices to create learning experiences. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Word-building skills: spidergram",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: spidergram</b><br>- A spidergram is a diagram that helps us organize ideas.<br>- It looks like a spider with legs!<br>- The main idea is in the middle.<br>- The \"legs\" show supporting details / ideas / examples."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Word-building skills",
+                  "html": "3. Read and learn. Spidergram: DIGITAL LEARNING TOOLS with legs: Benefits, Devices, Apps, Study tools, Media.<br>4. Read and complete the spidergram: My Favorite Learning App (centre) with 4 empty legs.<br>5. Write one thing you learned today while working in your group."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Complete the spidergram. (إجابة مقترحة)",
+                  "a": "My Favorite Learning App: name of the app / what it does / when I use it / why I like it. ✓",
+                  "exp": "Open task: the book leaves the legs blank."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Write one thing you learned today in your group. (إجابة مقترحة)",
+                  "a": "I learned that sharing ideas helps us solve problems faster. ✓",
+                  "exp": "Open task."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Lesson 4: Story Time - The Magic Classroom, Chapter Two",
+          "steps": [
+            {
+              "title": "The Power of Unity",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you read, discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What does <b>courage</b> mean?<br>2. How does courage help you pass hard situations?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.1 What does courage mean? (إجابة مقترحة)",
+                  "a": "Being confident and not afraid. ✓",
+                  "exp": "The book's vocabulary exercise defines it as \"being confident, not afraid\"."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.2 How does courage help you pass hard situations? (إجابة مقترحة)",
+                  "a": "It helps us keep trying even when we are scared. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u2/05-story-magic-classroom-ch2.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🌉",
+                  "text": "The next time the students entered, the Magic Classroom was more difficult. In front of the children was an invisible bridge. A glowing sign read: \"Only those with respect, ambition, and courage can cross.\"\n\nSara thought for a moment. \"Respect means we listen and care for each other.\"\n\nZain added, \"Ambition means we believe in our success.\"\n\nOmar took a deep breath, \"Courage means we try even when we are scared.\"\n\nThey stepped onto the invisible bridge, holding hands and encouraging one another. Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet. When Omar hesitated, his friends cheered him on, reminding him he wasn't alone.\n\nAt the end of the bridge, a golden door appeared with a message: \"Determination opens every door. Never give up.\"\n\nThe team tried many ideas but nothing worked. Hours passed. They refused to quit. Finally, Omar whispered, \"Let's sing together. Maybe unity is the key.\"\n\nThey sang, and slowly, the golden door opened. They clapped and laughed, proud of their teamwork.",
+                  "note": "Bold words in the book: invisible, respect, ambition, courage, breath, beneath, hesitated, determination, unity. No audioscript in the appendix, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. What did the children do in front of the invisible bridge?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What did the children do in front of the invisible bridge?",
+                  "a": "They thought about the sign (respect, ambition, courage), then stepped onto the bridge holding hands and encouraging one another. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Read together again",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "3. Match the words from column A with the suitable meanings from column B.<br>A: 1. invisible 2. respect 3. courage 4. ambition<br>B: showing care and kindness to others / a strong desire to achieve / cannot be seen / being confident, not afraid"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Match A with B.",
+                  "a": "1 invisible = cannot be seen<br>2 respect = showing care and kindness to others<br>3 courage = being confident, not afraid<br>4 ambition = a strong desire to achieve ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 The children crossed the bridge holding their hands.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2 The sign for the bridge listed \"Kindness\" as a required quality.",
+                  "a": "F ✗",
+                  "exp": "The sign listed respect, ambition and courage."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3 The bridge appeared instantly as they stepped on it.",
+                  "a": "F ✗",
+                  "exp": "It appeared slowly beneath their feet."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4 Unity can't help them open the golden door.",
+                  "a": "F ✗",
+                  "exp": "Unity (singing together) opened the door."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1 What did Sara think about respect?",
+                  "a": "\"Respect means we listen and care for each other.\" ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2 What did they find at the end of the bridge?",
+                  "a": "A golden door with a message: \"Determination opens every door. Never give up.\" ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3 Who hesitated on the bridge?",
+                  "a": "Omar. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Life skills:</b> To succeed in life, you should have ambition and courage. Never give up; determination opens every door."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 Critical thinking: How did the kind words help the children? (إجابة مقترحة)",
+                  "a": "They encouraged each other, so the bridge appeared and Omar felt he wasn't alone. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2 \"Maybe unity is the key.\" What does this sentence mean? (إجابة مقترحة)",
+                  "a": "Working together as one team is what solves the problem. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.3 What message does Chapter Two give? (إجابة مقترحة)",
+                  "a": "Respect, courage, ambition and unity help us succeed, and we should never give up. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 5: My Learning Plan",
+          "steps": [
+            {
+              "title": "Before you write + Writing",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target language</b><br>• I <b>can</b> make videos.<br>• I <b>am practicing</b> vocabulary right now.<br><b>Target vocabulary</b> (include at least 6 words): improve - ideas - practice - try - visual - mistakes - mind maps - organize.<br><b>Helping Hints:</b> Start with a topic sentence. Use describing details. Stick to one place or one event."
+                },
+                {
+                  "t": "story",
+                  "emoji": "📝",
+                  "text": "My Learning Plan\n\nTo improve my English, I use learning styles when I study at home and at school.\nIn English class, I try to (1) ........ at the front to see the board clearly. To practice writing, I (2) ........ 3 - 5 sentences each day about what I did. I can record my voice to (3) ........ and know the correct pronunciation of words.\nSometimes, I can (4) ........ videos to help me as I can learn better when I listen and see at the same time.\nNow, I am (5) ........ vocabulary anywhere. I always (6) ........ to my friends in English. We like to draw diagrams to remind us.",
+                  "note": "Read and complete. The book has no audio or key for this task."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete My Learning Plan (إجابة مقترحة، ثقة متوسطة)",
+                  "a": "(1) sit (2) write (3) listen (4) watch (5) practicing (6) talk / speak ✓",
+                  "exp": "No key in the book. Derived from context. LOW confidence on (3) listen and (6) talk/speak."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Your task",
+                  "html": "<b>Your task:</b> Now, it's your turn to write your own learning habits. Write a paragraph of (80-100) words about \"Your learning habits\"."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your task: sample paragraph (إجابة مقترحة)",
+                  "a": "I am a visual learner. To improve my English, I use colorful notes and mind maps to organize new words. In class, I try to sit at the front to see the board clearly. I can record my voice to listen and practice pronunciation. Sometimes I watch videos because I learn better when I listen and see at the same time. I make mistakes, but I try again and practice every day. ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Marks: a period (.) and a question mark (?)",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "- We use a <b>period (.)</b> at the end of a statement (a normal sentence). <i>He plays football. We are friends.</i><br>- We use a <b>question mark (?)</b> at the end of a sentence to indicate that it is a question. <i>Have you ever been to Luxor? What are you doing?</i>"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Practice",
+                  "html": "<b>Practice:</b> Rewrite the following sentences using correct punctuation marks.<br>- how are you feeling today<br>- can you help me with this problem<br>- my brother adel is 8 years old<br>- i live in tahrir street<br>- nada's father is a doctor"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 1",
+                  "a": "How are you feeling today? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 2",
+                  "a": "Can you help me with this problem? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 3",
+                  "a": "My brother Adel is 8 years old. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 4",
+                  "a": "I live in Tahrir Street. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 5",
+                  "a": "Nada's father is a doctor. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 6: Team-Project Roundtable",
+          "steps": [
+            {
+              "title": "Class performance",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Speaking Tip - sentence starters:</b> \"I learned that... because...\". \"One problem I had... but I solved it by...\". \"I think it's good to...\". \"I learn best when I... so I like to...\". \"I think it's important to...\". \"My advice for a new learner is to...\""
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 1",
+                  "html": "<b>Activity 1 Circle Sharing.</b> Sit in groups, and let's look back at everything we learned in this unit!"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 2",
+                  "html": "<b>Activity 2 Group Discussion.</b> Discuss these questions in your group.<br>1. Why is thinking about our learning important?<br>2. Tell about a time when learning was hard. What helped you?<br>3. What new ideas did you discover about how you learn best?<br>4. What advice would you give to someone who wants to be a better learner?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 2.1 Why is thinking about our learning important? (إجابة مقترحة)",
+                  "a": "It helps us find the methods that work best for us and improve. ✓",
+                  "exp": "Open discussion."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 3",
+                  "html": "<b>Activity 3 My Learning Journal.</b> Create a journal to <b>reflect on your learning</b> and <b>plan how to become a better learner</b>.<br>Instructions: Describe how you learn best (for example: by reading, doing, listening, or watching). Write about something you are proud of in your learning. Set at least one goal to become a better learner. List steps you will take to reach your goal(s). Make your journal creative with drawings, colors, or pictures.<br>Presentation: Share your journal with your group first, then share your favorite parts with the class."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 3: sample goal (إجابة مقترحة)",
+                  "a": "Goal: improve my English vocabulary. Steps: 1. learn five new words every day; 2. make mind maps; 3. practice with a friend. ✓",
+                  "exp": "Open project."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "Assessment Corner",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>A. Vocabulary</b> 1. Choose the correct answer from a, b, c or d.<br>1. ........ learners learn best when they watch videos. a. Auditory b. Mental c. Kinesthetic d. Visual<br>2. Teachers have a strong ........ skills to organize work in classrooms. a. leadership b. art c. digital d. science<br>3. ........ is exchanging information through speaking, writing, or using other signals. a. Dictation b. Communication c. Distraction d. Leadership<br>4. To think ........ means to think in a new and unusual way. a. simply b. creatively c. quietly d. loudly<br>5. You should ........ your time to succeed. a. waste b. develop c. organize d. dry"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1",
+                  "a": "d. Visual ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2",
+                  "a": "a. leadership ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3",
+                  "a": "b. Communication ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.4",
+                  "a": "b. creatively ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.5",
+                  "a": "c. organize ✓",
+                  "exp": "\"Organize your time\" is the best fit. (derived, no key in the book)"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>B. Language</b> 2. Complete the sentences with the correct form of \"Present Continuous\".<br>1. Listen! The girls ........ (sing).<br>2. She ........ (study) for her math test right now.<br>3. We ........ (practice) pronunciation in the class at the moment.<br>4. They ........ (do) their homework this evening."
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.1",
+                  "a": "are singing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2",
+                  "a": "is studying ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3",
+                  "a": "are practicing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.4",
+                  "a": "are doing ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>C. Writing</b> 3. Write a paragraph of about (80-100) words about how to use different learning styles."
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.3 Writing tips",
+                  "a": "Name the three styles (visual, auditory, kinesthetic), give one example of what each learner does, say which one you are, and use present simple and present continuous. ✓",
+                  "exp": "Open task."
+                }
+              ]
+            },
+            {
+              "title": "My Self-Reflection",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listening:</b> I can identify the main idea about learning goals and strategies. I can identify specific details about setting and achieving personal learning goals.<br><b>Speaking:</b> I can express personal learning styles, habits, and preferences. I can share and reflect on learning experiences.<br><b>Reading:</b> I can identify the main idea in texts about learning styles and tools. I can identify specific details about different learning strategies and methods. I can relate reading content to personal experiences with learning.<br><b>Writing:</b> I can write short descriptive sentences about personal learning styles and habits.<br><b>Vocabulary:</b> I can use vocabulary about learning challenges.<br><b>Language:</b> I can use \"can\" to describe learning abilities. I can use \"present continuous tense\" correctly.<br><b>Life Skills & Values:</b> I can work as part of a team. I can use spidergrams to help me organize my ideas."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+{
+      "id": 3,
+      "title": "الوحدة الثالثة: Role Models",
+      "description": "Unit 3 (Role Models): the text «Dr. Samira Moussa»، Noha's blog and the Ahmed El-Mansy dialog, the past simple, «Dr. Gamal Hemdan»، suffixes and prefixes, the story «The Magic Classroom» (Chapter Three: The Greatest Lessons)، «Dr Mohamed Ghoniem» biography writing, commas, the team project, the Assessment Corner, and Review 1 (Units 1-3) folded in.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/english/u3.pdf",
+      "sections": [
+        {
+          "title": "🦸 Lesson 1: An Egyptian Hero",
+          "steps": [
+            {
+              "title": "Learning outcomes + Before you start",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learning outcomes (Unit 3: Role Models)</b><br><b>Reading:</b> identify specific details about a role model's actions and qualities; use context clues to understand vocabulary related to leadership and personal qualities.<br><b>Listening:</b> identify the main idea in interviews about role models; identify specific details such as what a role model did, their impact, and their personal qualities.<br><b>Speaking:</b> talk about a personal role model using past simple and key vocabulary; discuss leadership qualities in pairs or groups.<br><b>Language:</b> identify and use regular and irregular past simple verbs; use past simple to ask and answer questions.<br><b>Writing:</b> write a paragraph about someone students admire using past simple; express personal feelings about the qualities and actions of a role model."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What do you think makes a person a hero in your community?<br>2. Do you have an inspiring person in your life? Who is this person?<br>3. What qualities (for example: kindness, determination, courage) do you think a scientist needs to help their community?"
+                }
+              ]
+            },
+            {
+              "title": "Reading: Dr. Samira Moussa",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/01-reading-samira-moussa.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "👩‍🔬",
+                  "text": "Dr. Samira Moussa was a true hero who continues to inspire people today. She was born in Egypt in 1917 and showed a great love for science from a young age. She was determined to study physics and became one of the first Egyptian women to get a PhD in Atomic Radiation.\n\nSamira was kind and always wanted to help her community. She believed that science should be used for peace and to improve people's lives. She often said, \"My wish for cancer treatment is to be as cheap as aspirin.\" She worked hard in research and taught students at Cairo University.\n\nShe traveled to the United States to continue her research and to share knowledge with other scientists. Her achievement in science and her moving spirit made her a symbol of hope for many Egyptian girls.\n\nSadly, she died in a car accident in 1952, but her work still inspires scientists around the world. Dr. Samira Moussa's story teaches us to be brave, caring, and determined in helping our community.",
+                  "note": "Bold words in the book: hero, inspire, determined, kind, achievement."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. Why was Samira Moussa a symbol of hope for many Egyptian girls?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why was Samira Moussa a symbol of hope for many Egyptian girls?",
+                  "a": "Because of her achievement in science and her moving spirit. She was one of the first Egyptian women to get a PhD in Atomic Radiation. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "3. Read again. Answer the following questions.<br>1. When and where was Dr. Samira Moussa born?<br>2. What was Samira Moussa's wish?<br>3. Why do you think Samira Moussa is an inspiring woman for many girls?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1 When and where was Dr. Samira Moussa born?",
+                  "a": "In Egypt in 1917. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2 What was Samira Moussa's wish?",
+                  "a": "\"My wish for cancer treatment is to be as cheap as aspirin.\" ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3 Why is she inspiring for many girls? (إجابة مقترحة)",
+                  "a": "Because she was determined, studied physics, became one of the first Egyptian women to get a PhD, and used science to help people. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "4. Match the words from column A to their meanings in column B.<br>A: 1. hero 2. kind 3. determined 4. achievement<br>B: a person who does great things for others / success in reaching a goal / friendly and caring / not giving up easily"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Match A with B.",
+                  "a": "1 hero = a person who does great things for others<br>2 kind = friendly and caring<br>3 determined = not giving up easily<br>4 achievement = success in reaching a goal ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "5. Ask your partner about his / her role model.<br><b>Topic:</b> The scientist you admire<br>1. <b>Think:</b> Who is your favorite scientist?<br>2. <b>Pair:</b> Ask your partner: What's the scientist's name? When and where was he/she born? What did he/she study? Where? What discoveries/inventions was he/she known for?<br>3. <b>Share:</b> Share your ideas with the class.<br><i>Speech bubbles: \"Who is your role model?\" / \"Dr. Magdi Yacoub.\"</i>"
+                },
+                {
+                  "t": "think",
+                  "html": "Open task. Model: <i>My favorite scientist is Dr. Magdi Yacoub. He was born in Egypt. He studied medicine.</i> (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: Heroes and Role Models",
+          "steps": [
+            {
+              "title": "Before you start + Listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Who is your role model?<br>2. What qualities do you admire most in your role model?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/02-listening-noha-blog.mp3",
+                  "label": "🎧 Listen to Noha's blog post"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "My role model is my mother. She works very hard every day and always helps others. Even when she's tired, she smiles and takes care of our family. She inspires me to work hard at school and to be kind to everyone.\n\nI respect her because she never gives up, even when things are difficult. She teaches me that being strong doesn't mean never feeling sad – it means keeping going. When I grow up, I want to be just like her. That's why my mother is my favorite role model.",
+                  "note": "Audioscript, Lesson 2 page 44 Exercise 2 (book appendix, p. 105)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "2. Listen to Noha's blog post and match the words to their definitions.<br>(A) 1. inspire 2. respect 3. role model<br>(B) to feel admiration for someone / someone you admire and try to be like / to motivate or encourage"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Match the words to their definitions.",
+                  "a": "1 inspire = to motivate or encourage<br>2 respect = to feel admiration for someone<br>3 role model = someone you admire and try to be like ✓",
+                  "exp": "Derived from the definitions."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listen again",
+                  "html": "3. Listen again to Noha's post and write True or False.<br>1. Noha's role model is her father.<br>2. Noha's mother works hard and helps others.<br>3. Noha wants to be like her mother when she grows up.<br>4. Noha's mother sometimes gives up when things are difficult."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "False ✗",
+                  "exp": "Her role model is her mother."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "True ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "True ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4",
+                  "a": "False ✗",
+                  "exp": "\"She never gives up, even when things are difficult.\""
+                }
+              ]
+            },
+            {
+              "title": "Listening: dialog about Ahmed El-Mansy",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/03-listening-ahmed-el-mansy.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Omar: Hi, Nada. Do you know Ahmed El-Mansy?\nNada: Yes, of course. He's a brave Egyptian hero.\nOmar: What was his job?\nNada: He was an officer in the Egyptian army.\nOmar: What did he do for Egypt?\nNada: He fought the terrorists and protected our country.\nOmar: How did he and his soldiers fight?\nNada: They defended their camp bravely and did not give up during the attack.\nOmar: That's very brave! Did he save any soldiers?\nNada: Yes, he helped and saved many soldiers before he died.\nOmar: Why do people love him so much?\nNada: Because he loved Egypt and gave his life to keep it safe.\nOmar: What lesson do we learn from him?\nNada: We learn to love our country, be brave, and help others.\nOmar: Yes, we should always remember him as a true hero.\nNada: Of course, Omar. He will always live in our hearts.",
+                  "note": "Audioscript, Lesson 3 page 44 (book appendix, p. 105). The book prints it under 'Lesson 3 page 44', but it matches Lesson 2 exercise 4 (Ahmed El-Mansy): please confirm."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "4. Listen to the dialog about Ahmed El-Mansy and answer the questions:<br>1. What did the soldiers do during the attack?<br>2. What lesson can we learn from this story?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 What did the soldiers do during the attack?",
+                  "a": "They defended their camp bravely and did not give up. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2 What lesson can we learn from this story?",
+                  "a": "We learn to love our country, be brave, and help others. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "5. Ask and answer about heroes and role models.<br><b>Topic:</b> Your Role Model<br>1. <b>Think:</b> What do you think makes someone a hero?<br>2. <b>Pair:</b> How can you describe a true hero? What qualities do you think a hero should have?<br>3. <b>Share:</b> Your opinions with the class."
+                }
+              ]
+            },
+            {
+              "title": "Language in use: the past simple",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: The Past Simple</b><br>– We use the past simple to talk about actions that started and ended in the past.<br>• We add \"-ed\" to regular verbs in the past simple.<br>• Irregular verbs aren't formed by adding \"-ed\" to the infinitive form.<br>• Dr Samira Mousa <b>was</b> a hero.<br>• We <b>moved</b> to Luxor three years ago.<br>• Nada <b>didn't</b> go to school yesterday.<br>• Where <b>did</b> you go <b>last summer</b>?<br><b>Verb to be in the past simple:</b> I / he / she / it → <b>was</b>; we / you / they → <b>were</b>."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "6. Complete the sentences with the correct form of the verb in brackets.<br>1. What ........ (do) you do last Friday?<br>2. I ........ (spend) two hours studying English yesterday.<br>3. We ........ (be) happy because my brother ........ (buy) a new car last week.<br>4. She ........ (visit) her grandma two days ago.<br>5. My friend ........ (is) absent yesterday."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1",
+                  "a": "did ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2",
+                  "a": "spent ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.3",
+                  "a": "were ... bought ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.4",
+                  "a": "visited ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.5",
+                  "a": "was ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "7. Rewrite the following sentences in the past simple tense.<br>1. When does your dad travel for work?<br>2. Where does Aziz go on vacation?<br>3. I help my brother with his homework.<br>4. She isn't visiting her grandpa.<br>5. He isn't late for school."
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.1",
+                  "a": "When did your dad travel for work? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.2",
+                  "a": "Where did Aziz go on vacation? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.3",
+                  "a": "I helped my brother with his homework. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.4 (إجابة مقترحة)",
+                  "a": "She didn't visit her grandpa. ✓",
+                  "exp": "Past simple negative of \"visit\"."
+                },
+                {
+                  "t": "reveal",
+                  "q": "7.5",
+                  "a": "He wasn't late for school. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "8. Correct the mistakes in the following sentences.<br>1. I <u>help</u> my mom in the kitchen yesterday.<br>2. They <u>don't</u> go on a trip last week.<br>3. Last year, my dad <u>get</u> a new job and moved to Dubai.<br>4. They <u>are</u> at the park last week.<br>5. <u>Were</u> Adel late for school yesterday?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.1",
+                  "a": "I helped my mom in the kitchen yesterday. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.2",
+                  "a": "They didn't go on a trip last week. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.3",
+                  "a": "Last year, my dad got a new job and moved to Dubai. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.4",
+                  "a": "They were at the park last week. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8.5",
+                  "a": "Was Adel late for school yesterday? ✓",
+                  "exp": "Adel is singular: was."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📖 Lesson 3: A Great Egyptian Thinker - Dr. Gamal Hemdan",
+          "steps": [
+            {
+              "title": "Reading",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you start",
+                  "html": "1. Answer the following questions.<br>1. Do you have a role model?<br>2. Is your role model a family member, famous person, athlete, teacher, or someone else?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/04-reading-gamal-hemdan.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "📚",
+                  "text": "Dr. Gamal Hemdan was a famous Egyptian geographer and writer. He was born in 1928 in Qalyubia, Egypt. He studied geography at Cairo University and later got his PhD from a university in England. Dr. Hemdan was not only a scientist, but also a deep thinker. He combined geography, history, and politics to explain why Egypt is a very special country.\n\nHis most famous book is \"The Personality of Egypt\", where he wrote about Egypt's land, its people, and its important role in history. He also wrote books about the Suez Canal.\n\nDr. Hemdan won many awards, including the State Appreciation Award in 1986 and a top medal in science and arts. He was known for his strong ideas. He believed Egypt's location makes it powerful.\n\nHis works still help students and scientists understand Egypt better. He died in 1993, but his books are still important today."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text about Dr. Gamal Hemdan.<br>a. Read the text again and choose the correct answer.<br>1. Dr. Gamal Hemdan was interested in ........ a. geography b. music c. arts d. acting<br>2. Dr. Gamal Hemdan was not only a scientist but also a/an ........ a. geologist b. thinker c. actor d. doctor<br>3. Dr. Gamal Hemdan ........ the State Appreciation Award in 1986. a. sent b. won c. made d. lost<br>4. He believed that Egypt's ........ made it strong and powerful. a. climate b. people c. awards d. location"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1",
+                  "a": "a. geography ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2",
+                  "a": "b. thinker ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.3",
+                  "a": "b. won ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.4",
+                  "a": "d. location ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "b. Answer the following questions.<br>5. What was Dr. Gamal Hemdan famous for?<br>6. Why do many people see Dr. Hemdan as a role model?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.5 What was Dr. Gamal Hemdan famous for?",
+                  "a": "He was a famous Egyptian geographer and writer. His most famous book is \"The Personality of Egypt\". ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.6 Why do many people see Dr. Hemdan as a role model? (إجابة مقترحة)",
+                  "a": "Because he was a deep thinker with strong ideas, he explained why Egypt is special, won many awards, and his books still help students and scientists. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            },
+            {
+              "title": "Word-building skills: suffixes and prefixes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Tips - Suffixes:</b> A suffix is a letter or a group of letters that you add to the end of a word to make a new word. think (verb) + er → \"thinker\".<br><b>Prefixes:</b> A prefix is a group of letters we add to the beginning of a word to change its meaning. (un) + happy → unhappy; (ir) + responsible → irresponsible.<br>The root of the word is the base word before adding a prefix or suffix.<br>Table: -ful: power → powerful (adjective); -ist: tour → tourist; -ment: agree → agreement; -er: think → thinker."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Word-building skills",
+                  "html": "3. Read the tips then fill in the missing space (part of speech for -ist, -ment, -er).<br>4. Match the word to its opposite. A: 1. afraid 2. correct 3. like 4. regular. B: irregular / dislike / incorrect / unafraid.<br>5. Add a suffix or prefix to each root word to create a new word. (ir– -er -ful un– dis– -ment in–): 1. help 2. pay 3. ... happy 4. ... correct 5. sing 6. ... responsible 7. ... like 8. ... usual"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Part of speech",
+                  "a": "-ist: tourist = noun<br>-ment: agreement = noun<br>-er: thinker = noun ✓",
+                  "exp": "Derived (the book leaves these blank)."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Match the word to its opposite",
+                  "a": "1 afraid ↔ unafraid<br>2 correct ↔ incorrect<br>3 like ↔ dislike<br>4 regular ↔ irregular ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Add a suffix or prefix",
+                  "a": "1 helpful (or helper)<br>2 payment<br>3 unhappy<br>4 incorrect<br>5 singer<br>6 irresponsible<br>7 dislike<br>8 unusual ✓",
+                  "exp": "Item 1 can be helpful or helper; item 2 can be payment or payer; the book gives no key."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Lesson 4: Story Time - The Magic Classroom, Chapter Three",
+          "steps": [
+            {
+              "title": "The Greatest Lessons",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you read, discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Do you think the children will reach the final room?<br>2. What do you think they will find in the final room?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/05-story-magic-classroom-ch3.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🪄",
+                  "text": "Inside the final room, the children found a glowing book on a crystal stand. Mr. Adam appeared with a warm smile. \"You have completed the Magic Classroom,\" he said. \"But remember, the real magic is not in the puzzles, it is in the values you showed.\"\n\nHe opened the magical book, and glowing words appeared: \"Responsibility. Curiosity. Teamwork. Respect. Determination. Courage.\"\n\nSara smiled, \"We solved every problem by working together.\"\n\nZain added, \"We respected each other and stayed curious.\"\n\nOmar grinned, \"I had courage because my friends believed in me.\"\n\nMr. Adam nodded, \"You also showed honesty—doing the right thing even when no one was watching.\"\n\nThe children returned to their classroom, their hearts full of pride and happiness. From that day on, they promised to use these values in everything they did—at school, at home, and online.\n\nThey knew that the greatest lessons they had learned were not about magic, but about kindness, respect, and never giving up on themselves or each other.",
+                  "note": "Bold words in the book: grinned, nodded, honesty, kindness. No appendix audioscript, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. What were the greatest lessons the children learned?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What were the greatest lessons the children learned?",
+                  "a": "The greatest lessons were not about magic, but about kindness, respect, and never giving up on themselves or each other. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "3. Read and complete the sentences with the correct words from the box: Determination – Grin – curious – Nod<br>1. ........ means to move the head up and down to show agreement.<br>2. To be keen to learn or know more about something means ........ .<br>3. ........ is to smile.<br>4. ........ means not giving up, even when things are hard."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "Nod ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "curious ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "Grin ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4",
+                  "a": "Determination ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "4. Choose the correct answer from a, b, c or d.<br>1. The children found a ........ in the final room. a. glowing book b. magic world c. locked door d. treasure box<br>2. Sara said that they ........ so they solved every problem. a. left the room b. worked together c. stayed inside d. asked the teacher<br>3. The children promised to ........ after leaving the room. a. play more games b. stop being curious c. use values they learned in life d. forget the final lesson"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1",
+                  "a": "a. glowing book ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "b. worked together ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "c. use values they learned in life ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1 Where was the glowing book?",
+                  "a": "On a crystal stand in the final room. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2 How did the children show honesty? (إجابة مقترحة)",
+                  "a": "By doing the right thing even when no one was watching. ✓",
+                  "exp": "Mr. Adam's words; the book gives no model answer."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3 Who did the children see in the final room?",
+                  "a": "Mr. Adam. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 Critical thinking: How do you think the children helped Omar to change? (إجابة مقترحة)",
+                  "a": "They encouraged him and believed in him, so he gained courage. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2 Why do you think the teacher was proud of the children? (إجابة مقترحة)",
+                  "a": "Because they showed values like teamwork, respect, courage and honesty, not only solved puzzles. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 5: A Hero Who Made a Difference - Dr Mohamed Ghoniem",
+          "steps": [
+            {
+              "title": "Before you write + Writing",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target language</b><br>- He <b>helped</b> many patients in his community.<br>- He <b>didn't stop</b> when he faced problems.<br><b>Target vocabulary</b> (include at least 6 words in your role model biography): hero – inspire – brave – determined – caring – leader – community – achievement – admire – dedication – overcome – challenges.<br><b>Tips:</b> 1. Start by saying who your role model is and why you chose them. 2. Describe what they did using the past simple tense (e.g., helped, worked, became, inspired). 3. Mention the qualities that make them famous (e.g., brave, kind, determined)."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/06-reading-mohamed-ghoniem.mp3",
+                  "label": "🎧 Listen to the completed text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "✍️",
+                  "text": "1. Read and complete from the box: achievements – hero – community – determined – inspires – healthier – difference\n\nDr. Mohamed Ghoniem is a famous Egyptian doctor and a (1) hero to many people. He is a (2) determined doctor who worked hard to help people with kidney diseases. Dr. Ghoniem's (3) achievements are many, as he developed new methods for kidney transplants and helped many patients in his (4) community.\n\nHe is brave because he worked in difficult situations and did not stop when he faced problems. Dr. Ghoniem is also very kind to his patients, always taking time to listen to them. Many young doctors say that Dr. Ghoniem (5) inspires them to become better doctors and to help others.\n\nHis work is important not only in Egypt, but also around the world. Dr. Ghoniem shows us that one person can make a big (6) difference when they care about and love their work. He teaches us that true heroes are those who help people and make their communities stronger and (7) healthier.",
+                  "note": "The book shows the passage with numbered blanks (1)-(7); the filled words are marked here with the numbers. The audio manifest uses the completed text."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Complete from the box",
+                  "a": "(1) hero (2) determined (3) achievements (4) community (5) inspires (6) difference (7) healthier ✓",
+                  "exp": "Derived from the grammar and meaning; the box words each fit exactly one blank."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Your task",
+                  "html": "<b>Your task 2:</b> Write a biography of (80-100) words describing someone you admire."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your task: sample biography (إجابة مقترحة)",
+                  "a": "My role model is Dr. Magdi Yacoub. He is a famous Egyptian doctor. He was born in Cairo in 1935. He studied medicine and became a heart surgeon. He helped many patients and built a hospital in Aswan. He is brave, kind and determined. He didn't stop when he faced problems. He inspires me to work hard and help my community. ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Marks: Comma (,)",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>We use a comma (,) when:</b><br>• <b>Listing items:</b> I bought apples, oranges, bananas, and grapes.<br>• <b>Joining clauses with linking words:</b> I wanted to help, but I didn't know how.<br>• <b>Addressing people:</b> Soha, could you help me?"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Practice",
+                  "html": "<b>Practice:</b> Punctuate the following sentences.<br>1. i studied English math science and had some rest<br>2. nada would you help me with my project"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 1",
+                  "a": "I studied English, math, science, and had some rest. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Practice 2",
+                  "a": "Nada, would you help me with my project? ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 6: Team-Project Roundtable",
+          "steps": [
+            {
+              "title": "Class performance",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Activity 1",
+                  "html": "<b>Activity 1 Circle sharing.</b> Sit in groups, and let's look back at everything we learned in this unit!"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 2",
+                  "html": "<b>Activity 2 Group discussion.</b> Discuss these questions in your group.<br>1. Who is your role model? Why did you choose this person? What makes them special to you?<br>2. What is the most important lesson you learned from your role model that can help you in your life?"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 3",
+                  "html": "<b>Activity 3 My role model poster.</b> Create a poster about someone you really admire. Show why they are special and how they inspire you to think about your future. You can work in pairs or small groups:<br>- Choose a famous person, (someone in your family, or community).<br>- Write their name at the top of the poster and add a picture (drawn or printed).<br>- Write 3 - 5 interesting facts about their life and achievements.<br>- Write 3 - 4 strengths or good qualities they have.<br>- Add one sentence explaining how they inspire you and how they impact your future.<br><b>Presentation:</b> Present your poster to your group first, then share it with the whole class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "Assessment Corner",
+              "blocks": [
+                {
+                  "t": "story",
+                  "emoji": "🏊",
+                  "text": "Malak is a young swimmer from Egypt. She started swimming when she was five. At 17, she went to the Olympics. People admire her because she works hard and never gives up. She inspires young girls to follow their dreams.\n\nMalak trains every day and has won many national and international medals. She dreams of becoming a world champion and hopes to open a swimming school in Egypt to help children learn how to swim. Her family and coaches support her journey, and she says believing in yourself is the first step to success.",
+                  "note": "A. Reading, exercise 1: Read the short biography and answer the questions."
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.a When did Malak start swimming?",
+                  "a": "When she was five. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.b Why do people admire her?",
+                  "a": "Because she works hard and never gives up. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.c Who does she inspire?",
+                  "a": "Young girls (to follow their dreams). ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>B. Vocabulary</b> 2. Choose the correct answer from a, b, c or d.<br>1. Patients feel better after taking the ........ regularly. a. knowledge b. accidents c. treatment d. researches<br>2. My teacher is my ........ because she works hard and always helps her students. a. role model b. achievement c. thinker d. medal<br>3. We all ........ Malak for working hard and never giving up on her goals. a. admire b. determine c. agree d. appear<br>4. Winning the gold medal was a big ........ for our team. a. example b. achievement c. heart d. community"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.1",
+                  "a": "c. treatment ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2",
+                  "a": "a. role model ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3",
+                  "a": "a. admire ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.4",
+                  "a": "b. achievement ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>C. Language</b> 3. Complete the sentences using the past simple.<br>1. The soldiers ........ (fight) bravely to protect their country in 1973.<br>2. She ........ (be) a great leader in the project last year.<br>3. They ........ (have) a big dream.<br>4. We ........ (learn) about role models in class last week."
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.1",
+                  "a": "fought ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.2",
+                  "a": "was ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.3",
+                  "a": "had ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "C.4",
+                  "a": "learned ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>D. Writing</b> 4. Write a biography of (80-100) words about someone you admire. Use past simple and vocabulary from this unit."
+                }
+              ]
+            },
+            {
+              "title": "My Self-Reflection",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listening:</b> I can understand the main idea of an interview about a role model. I can find specific information like what someone did and why they are admired.<br><b>Speaking:</b> I can talk about a person I admire using past tense verbs. I can speak clearly and confidently when presenting.<br><b>Reading:</b> I can understand a short biography about a role model. I can use context clues to understand new vocabulary related to leadership and character.<br><b>Writing:</b> I can write a biography about someone I admire. I can describe what they did using the past simple tense.<br><b>Vocabulary:</b> I can understand and use words like inspire, admire, leader, and courage.<br><b>Language:</b> I can use past simple verbs (regular and irregular) to describe actions in the past. I can ask and answer questions using the past simple tense.<br><b>Life Skills & Values:</b> I can show empathy and respect when I listen to others' stories. I can work well with my group."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔁 Review 1 (Units 1-3, folded into Unit 3)",
+          "steps": [
+            {
+              "title": "Review 1, Lesson 1: vocabulary and listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - Lesson 1",
+                  "html": "1. Complete the sentences with words from the list: smartboard – sad – respect – kinesthetic – goal – cheerful – achievement<br>1. My main ........ for this year is to learn to search online.<br>2. The students used the ........ to share their ideas in the classroom.<br>3. She is always ........ , even when things are difficult.<br>4. Many people prefer ........ learning, where they learn by doing activities.<br>5. It's important to show ........ for different cultures.<br>6. Winning the championship was a huge ........ for the team.<br>7. She looked ........ when she heard the bad news."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.1",
+                  "a": "goal ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.2",
+                  "a": "smartboard ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.3",
+                  "a": "cheerful ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.4",
+                  "a": "kinesthetic ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.5",
+                  "a": "respect ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.6",
+                  "a": "achievement ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.7",
+                  "a": "sad ✓"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/07-review1-monorail.mp3",
+                  "label": "🎧 Listen: The Cairo Monorail Project"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🚝",
+                  "text": "The Cairo Monorail Project\n\nThe Cairo Monorail is considered an important transportation project in Egypt because it helps solve traffic problems and makes traveling easier for people in crowded cities like Cairo. It connects important areas such as downtown Cairo with Giza and the New Administrative Capital.\n\nThe monorail will improve the daily life of Egyptian citizens in many ways. First, it will reduce travel time, making it faster for people to move between different parts of the city. Second, it will help reduce pollution because it uses electricity instead of fuel.\n\nThere are some main differences between the monorail and other types of public transportation. Unlike traditional trains or buses, the monorail runs above the ground on a single rail, so it doesn't get stuck in traffic. Also, it's faster, quieter, and more modern than older systems.\n\nOne of the project's goals is to encourage people to use public transportation instead of private cars. This helps reduce traffic and protect the environment. The monorail is a smart and clean way to travel in Egypt's big cities.",
+                  "note": "Audioscript, Review 1 Lesson 1 page 55 Exercise 2 (book appendix, p. 105)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - listening",
+                  "html": "2. a. Listen to the audio text and answer the following questions:<br>1. Why is the Cairo Monorail considered an important transportation project in Egypt?<br>2. In what ways will the Monorail improve the daily life of Egyptian citizens?<br>3. What are the main differences between the Monorail and other types of public transportation in Cairo? Mention two.<br>b. Listen again and put T (True) or F (False):<br>1. The Monorail will only connect downtown Cairo with Giza.<br>2. The Cairo Monorail is a traditional railway system that runs underground.<br>3. One of the aims of the project to encourage people to use public transportation instead of private cars."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2a.1",
+                  "a": "Because it helps solve traffic problems and makes traveling easier for people in crowded cities like Cairo. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2a.2",
+                  "a": "It will reduce travel time and reduce pollution (it uses electricity instead of fuel). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2a.3",
+                  "a": "It runs above the ground on a single rail so it doesn't get stuck in traffic; it is faster, quieter and more modern. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2b.1",
+                  "a": "F ✗",
+                  "exp": "It also connects the New Administrative Capital."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2b.2",
+                  "a": "F ✗",
+                  "exp": "It runs above the ground on a single rail."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2b.3",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u3/08-review1-digital-learning.mp3",
+                  "label": "🎧 Listen: Digital learning"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💻",
+                  "text": "Digital learning has become a key part of modern education. With devices like tablets, smartboards, and smartphones, students can learn anywhere and work with others around the world. Online learning needs focus and motivation, but it also gives students the chance to learn in their own way.\n\nTechnology helps improve communication through apps and group chats ,and it builds important skills .However, technology alone isn't enough—teachers and community support are still very important in education.",
+                  "note": "Audioscript, Review 1 Lesson 1 page 55 Exercise 3 (book appendix, p. 106). Punctuation spacing (\" ,and\", \" .However\") is as printed."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - listening",
+                  "html": "3. Listen and answer the questions below:<br>1. What are some digital devices used in modern learning?<br>2. What does online learning need students to be?<br>3. How can technology help to improve communications?<br>4. In what way does digital learning improve communication skills?<br>5. Why are people still important in education, even with technology?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "Tablets, smartboards and smartphones. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "Online learning needs focus and motivation. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "Through apps and group chats. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. In what way does digital learning improve communication skills? (إجابة مقترحة)",
+                  "a": "Students use apps and group chats to talk and work with others around the world. ✓",
+                  "exp": "Derived from the audioscript; the book gives no key."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Why are people still important in education, even with technology? (إجابة مقترحة)",
+                  "a": "Because technology alone isn't enough: teachers and community support are still very important. ✓",
+                  "exp": "Derived from the audioscript."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - writing",
+                  "html": "4. Writing an email: Imagine you are having some trouble understanding a topic in your class. Write an email to your teacher of (80-100) words, explaining your difficulty and asking for help.<br>To write an email: add a clear subject line; add a polite greeting; mention the topic you find it difficult; explain why you are finding it difficult; ask for suggestions or resources that might help; add a polite closing."
+                }
+              ]
+            },
+            {
+              "title": "Review 1, Lesson 2: words, reading, dialog",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Word Classification",
+                  "html": "1. Classify the following words into the correct categories: digital – experiment – caring – screen – kinesthetic – determined – website – auditory – hero – ebook – visual – brave. (Table: Technology / Learning Styles / Personal Qualities; examples given: digital, kinesthetic, caring.)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Classify the words",
+                  "a": "Technology: digital, screen, website, ebook<br>Learning Styles: kinesthetic, auditory, visual, experiment<br>Personal Qualities: caring, determined, hero, brave ✓",
+                  "exp": "LOW confidence on 'experiment' (learning style activity) and 'hero' (quality). Derived, no key."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - Lesson 2",
+                  "html": "2. Complete the following sentences using words from the list below: collaborate - monitor - organize - progress - confident - challenge - peaceful<br>1. Students need to ........ their time before exams.<br>2. The teacher will ........ our performance during the test.<br>3. Working together helps us ........ better.<br>4. She feels ........ about her presentation skills.<br>5. Learning a new language is always a ........ .<br>6. We should watch our ........ in each subject.<br>7. The library provides a ........ place to study."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.1",
+                  "a": "organize ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.2",
+                  "a": "monitor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.3",
+                  "a": "collaborate ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.4",
+                  "a": "confident ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.5",
+                  "a": "challenge ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.6",
+                  "a": "progress ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.7",
+                  "a": "peaceful ✓"
+                },
+                {
+                  "t": "story",
+                  "emoji": "📖",
+                  "text": "Technology has changed the way students learn. With devices like tablets and laptops, they can access information easily and learn at their own speed. Different students learn in different ways—some by seeing, some by listening, and others by doing activities. Modern classrooms now have smartboards and video calls, which help students learn better and connect with people around the world.\n\nBut there are also problems. Students need to learn how to use technology wisely and stay focused without getting distracted. Still, technology makes learning more interesting and helps students get ready for the future. A good mix of old and new learning methods is important.",
+                  "note": "Review 1, Lesson 2, exercise 3: passage."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - Lesson 2",
+                  "html": "3. Read the passage, then answer.<br>a. Choose the correct answer from a, b, c or d:<br>1. Students use digital devices like tablets and laptops to ........ a. play games in class b. take breaks from learning c. access information and communicate d. avoid doing homework<br>2. One challenge of digital learning is that students must ........ a. stop using the internet completely b. learn to use technology wisely and stay focused c. ignore their classmates d. study only with books<br>b. Answer the following questions:<br>3. Mention some digital devices students use to learn today.<br>4. Name three types of learning styles mentioned in the text.<br>5. How do modern classrooms use technology to improve learning?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1",
+                  "a": "c. access information and communicate ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2",
+                  "a": "b. learn to use technology wisely and stay focused ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.3",
+                  "a": "Tablets and laptops (also smartboards and video calls in classrooms). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.4",
+                  "a": "Seeing (visual), listening (auditory) and doing activities (kinesthetic). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.5",
+                  "a": "They have smartboards and video calls, which help students learn better and connect with people around the world. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - dialog",
+                  "html": "4. Complete the dialog between Ahmed and Mariam:<br>Ahmed: Hi Mariam! What are you doing? You look very focused.<br>Mariam: Hi Ahmed! I'm actually trying to organize my notes for the history project. It's a bit of a challenge.<br>Ahmed: (1) ........ ?<br>Mariam: Oh, thank you! I'm using a new app that helps create mind maps.<br>Ahmed: That sounds really helpful. I usually just write everything down.<br>Mariam: (2) ........ .<br>Ahmed: Wow, that's smart! I often find it hard to remember all the details.<br>Mariam: Exactly! It really helps to see the connections visually."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Complete the dialog (إجابة مقترحة، ثقة منخفضة)",
+                  "a": "(1) Can I help you with that? / Would you like some help?<br>(2) With mind maps I can see how the ideas connect, so it is easier to remember the details. ✓",
+                  "exp": "LOW confidence: open completion; the book gives no key."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - Language",
+                  "html": "5. Read and circle the correct word.<br>1. My brother (always watching / always watches) TV in the evening.<br>2. A fish (can / can't) fly, but it (can / can't) swim.<br>3. Yesterday, I (go / went) to the library.<br>4. She (is writing / writes) an email right now.<br>5. The cat sat (on / under) the mat."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1",
+                  "a": "always watches ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2",
+                  "a": "can't ... can ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3",
+                  "a": "went ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.4",
+                  "a": "is writing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.5 (إجابة مقترحة)",
+                  "a": "on ✓",
+                  "exp": "Both fit grammatically; \"on the mat\" is the usual phrase."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 1 - Writing",
+                  "html": "6. Writing a Short Biography: Choose someone you admire who shows great courage or determination. In your notebook, write a short biography of (80-100) words. You can use the following ideas: • Their names and what they are known for • Why you consider them a role model and how they inspire you"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }]
+};

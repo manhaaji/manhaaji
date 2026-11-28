@@ -20,7 +20,9 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Amazing Places in Egypt",
-    "2": "Unit 2: Our Nature"
+    "2": "Unit 2: Our Nature",
+    "3": "Unit 3: Community Builders",
+    "4": "Unit 4: Resources Around Us"
   },
   "chapters": [
     null,
@@ -1863,6 +1865,2115 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.31-32 (Tip)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which job fixes vehicles?",
+          "options": [
+            "mechanic",
+            "tailor",
+            "architect",
+            "paramedic"
+          ],
+          "a_ar": "mechanic",
+          "exp": "p.37-38."
+        },
+        {
+          "q_ar": "Which job designs buildings?",
+          "options": [
+            "architect",
+            "tailor",
+            "street cleaner",
+            "delivery person"
+          ],
+          "a_ar": "architect",
+          "exp": "p.39, p.50."
+        },
+        {
+          "q_ar": "Which job makes and fixes clothes (e.g. an old dress)?",
+          "options": [
+            "tailor",
+            "mechanic",
+            "paramedic",
+            "architect"
+          ],
+          "a_ar": "tailor",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "Which job helps people in emergencies?",
+          "options": [
+            "paramedic",
+            "architect",
+            "tailor",
+            "delivery person"
+          ],
+          "a_ar": "paramedic",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Which job helps people cross the road and controls cars?",
+          "options": [
+            "traffic officer",
+            "street cleaner",
+            "mechanic",
+            "tailor"
+          ],
+          "a_ar": "traffic officer",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Which job helps keep the city beautiful by cleaning the streets?",
+          "options": [
+            "street cleaner",
+            "architect",
+            "paramedic",
+            "tailor"
+          ],
+          "a_ar": "street cleaner",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Which job brings food or packages to places?",
+          "options": [
+            "delivery person",
+            "street cleaner",
+            "mechanic",
+            "architect"
+          ],
+          "a_ar": "delivery person",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "Water resources engineers make sure people get ____ .",
+          "options": [
+            "clean water",
+            "new cars",
+            "fresh bread",
+            "safe roads"
+          ],
+          "a_ar": "clean water",
+          "exp": "p.39, p.103."
+        },
+        {
+          "q_ar": "“Community” means ____ .",
+          "options": [
+            "a group of people who live or work together in the same place",
+            "a sudden situation that needs quick help",
+            "not afraid to do scary things",
+            "things people use to travel"
+          ],
+          "a_ar": "a group of people who live or work together in the same place",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "“Research” means ____ .",
+          "options": [
+            "to look for information to learn more about something",
+            "not afraid to do difficult things",
+            "make something happen or stop",
+            "a sudden situation"
+          ],
+          "a_ar": "to look for information to learn more about something",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "“Vehicles” are ____ .",
+          "options": [
+            "things that people use to travel, like cars, buses, and bikes",
+            "jobs in the city",
+            "parts of a plant",
+            "places to play"
+          ],
+          "a_ar": "things that people use to travel, like cars, buses, and bikes",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "An “emergency” is ____ .",
+          "options": [
+            "a sudden situation that needs quick help",
+            "a group of people",
+            "a kind of vehicle",
+            "a long trip"
+          ],
+          "a_ar": "a sudden situation that needs quick help",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "“Brave” means ____ .",
+          "options": [
+            "not afraid to do difficult or scary things",
+            "very tired",
+            "always late",
+            "very noisy"
+          ],
+          "a_ar": "not afraid to do difficult or scary things",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "“Control” means ____ .",
+          "options": [
+            "make something happen or stop",
+            "look for information",
+            "a group of people",
+            "a sudden situation"
+          ],
+          "a_ar": "make something happen or stop",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "What is Omar doing?",
+          "options": [
+            "Research about jobs that help the community",
+            "Fixing a car",
+            "Cleaning the street",
+            "Writing a story"
+          ],
+          "a_ar": "Research about jobs that help the community",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Why does Youssef want to be a mechanic?",
+          "options": [
+            "He likes fixing things",
+            "He likes cooking",
+            "He likes drawing",
+            "He likes running"
+          ],
+          "a_ar": "He likes fixing things",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "What job does Salma want to have?",
+          "options": [
+            "Paramedic",
+            "Mechanic",
+            "Architect",
+            "Tailor"
+          ],
+          "a_ar": "Paramedic",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "What does Omar call the paramedic's job?",
+          "options": [
+            "A brave job",
+            "A boring job",
+            "An easy job",
+            "A noisy job"
+          ],
+          "a_ar": "A brave job",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Who is doing research about jobs that help the community?",
+          "options": [
+            "Omar",
+            "Youssef",
+            "Salma",
+            "Mariam"
+          ],
+          "a_ar": "Omar",
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "The traffic officer helps people ____ the road.",
+          "options": [
+            "cross",
+            "make",
+            "paint",
+            "build"
+          ],
+          "a_ar": "cross",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "Mechanics fix ____ .",
+          "options": [
+            "vehicles",
+            "computers",
+            "dresses",
+            "buildings"
+          ],
+          "a_ar": "vehicles",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "Which sentence uses “able to” correctly?",
+          "options": [
+            "She is able to speak with the traffic officer.",
+            "She able to speaks English.",
+            "She is able speak English.",
+            "She is can speak English."
+          ],
+          "a_ar": "She is able to speak with the traffic officer.",
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "After “can/can't” we use ____ .",
+          "options": [
+            "the infinitive form of the verb",
+            "verb + ing",
+            "verb + ed",
+            "to be"
+          ],
+          "a_ar": "the infinitive form of the verb",
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "I can play football outside.",
+            "I can plays football outside.",
+            "I am can play football outside.",
+            "I can to play football outside."
+          ],
+          "a_ar": "I can play football outside.",
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "They are able to sing beautifully.",
+            "They able to sing beautifully.",
+            "They are able sing beautifully.",
+            "They is able to sing beautifully."
+          ],
+          "a_ar": "They are able to sing beautifully.",
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "In “The Proud Rose”, the rose was proud of ____ .",
+          "options": [
+            "how she looked",
+            "her thorns",
+            "her water",
+            "her roots"
+          ],
+          "a_ar": "how she looked",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "The cactus was covered in ____ .",
+          "options": [
+            "long, sharp thorns",
+            "red petals",
+            "bright colors",
+            "flowers"
+          ],
+          "a_ar": "long, sharp thorns",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "Why did the rose become weak and thirsty?",
+          "options": [
+            "The summer was very hot and there was no water",
+            "The cactus took her water",
+            "The bird ate her petals",
+            "She was too proud"
+          ],
+          "a_ar": "The summer was very hot and there was no water",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "What did the bird do to the cactus?",
+          "options": [
+            "It pecked at it and drank water from inside",
+            "It broke its thorns",
+            "It built a nest",
+            "It ate its flowers"
+          ],
+          "a_ar": "It pecked at it and drank water from inside",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "How did the rose feel when she saw the bird drink from the cactus?",
+          "options": [
+            "surprised",
+            "angry",
+            "sleepy",
+            "bored"
+          ],
+          "a_ar": "surprised",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "What did the rose say to the cactus?",
+          "options": [
+            "She said sorry and asked for some water",
+            "She asked him to leave",
+            "She laughed at him",
+            "She asked the bird for help"
+          ],
+          "a_ar": "She said sorry and asked for some water",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "What did the rose never do again?",
+          "options": [
+            "Judge anyone by how they looked",
+            "Grow in the desert",
+            "Drink water",
+            "Talk to a bird"
+          ],
+          "a_ar": "Judge anyone by how they looked",
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "A moral is ____ .",
+          "options": [
+            "the lesson or message we learn from a story",
+            "a character in a story",
+            "the place of a story",
+            "the end of a sentence"
+          ],
+          "a_ar": "the lesson or message we learn from a story",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "Thorns are ____ .",
+          "options": [
+            "the sharp points that grow on the stem or branch of a plant to protect it",
+            "the soft, colorful parts of a flower",
+            "a kind of bird",
+            "a desert"
+          ],
+          "a_ar": "the sharp points that grow on the stem or branch of a plant to protect it",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "Petals are ____ .",
+          "options": [
+            "the soft, colorful parts of a flower that surround its center",
+            "sharp points on a plant",
+            "a kind of water",
+            "a part of a bird"
+          ],
+          "a_ar": "the soft, colorful parts of a flower that surround its center",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "In “tailor”, the stress is on ____ .",
+          "options": [
+            "the first syllable",
+            "the second syllable",
+            "the third syllable",
+            "every syllable"
+          ],
+          "a_ar": "the first syllable",
+          "exp": "p.45 (Tip: TAI-lor)."
+        },
+        {
+          "q_ar": "In “mechanic”, the stress is on ____ .",
+          "options": [
+            "the second syllable",
+            "the first syllable",
+            "the third syllable",
+            "the last letter only"
+          ],
+          "a_ar": "the second syllable",
+          "exp": "p.45 (Tip: me-CHAN-ic)."
+        },
+        {
+          "q_ar": "Dr. Mostafa El-Sayed was born in ____ .",
+          "options": [
+            "Egypt in 1933",
+            "the United States in 1933",
+            "Cairo in 1953",
+            "Alexandria in 1923"
+          ],
+          "a_ar": "Egypt in 1933",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Where did Dr. El-Sayed study before going to the United States?",
+          "options": [
+            "Ain Shams University in Cairo",
+            "Cairo University",
+            "Alexandria University",
+            "Harvard"
+          ],
+          "a_ar": "Ain Shams University in Cairo",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Dr. El-Sayed became a global expert in ____ .",
+          "options": [
+            "chemistry and nanoscience",
+            "music and art",
+            "sports and games",
+            "farming and trade"
+          ],
+          "a_ar": "chemistry and nanoscience",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "El-Sayed's Rule is ____ .",
+          "options": [
+            "a scientific idea that was named after him",
+            "a school law",
+            "a poem",
+            "a kind of gold"
+          ],
+          "a_ar": "a scientific idea that was named after him",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Gold nanoparticles can help doctors detect and treat some types of ____ .",
+          "options": [
+            "cancer",
+            "colds",
+            "broken bones",
+            "headaches"
+          ],
+          "a_ar": "cancer",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Which award did Dr. El-Sayed receive?",
+          "options": [
+            "The U.S. National Medal of Science",
+            "The Nobel Peace Prize",
+            "The Olympic medal",
+            "The Oscar"
+          ],
+          "a_ar": "The U.S. National Medal of Science",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "In the Food Waste poster, which is a SOLUTION?",
+          "options": [
+            "Plan meals",
+            "Restaurants throw away leftover food",
+            "More garbage",
+            "Many poor people don't get food"
+          ],
+          "a_ar": "Plan meals",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "In the Food Waste poster, which is a CAUSE?",
+          "options": [
+            "No easy way to donate extra food",
+            "Support food banks",
+            "Shop smart",
+            "Store food properly"
+          ],
+          "a_ar": "No easy way to donate extra food",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "In the Food Waste poster, which is an EFFECT?",
+          "options": [
+            "Wasting food wastes money and water",
+            "People make more food than they eat",
+            "Feed animals leftovers",
+            "Plan meals"
+          ],
+          "a_ar": "Wasting food wastes money and water",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "Whiskers is ____ .",
+          "options": [
+            "a small kitten",
+            "a big dog",
+            "a bird",
+            "a rose"
+          ],
+          "a_ar": "a small kitten",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "Ali tells his friends to ____ .",
+          "options": [
+            "recycle paper and bottles",
+            "throw rubbish in the playground",
+            "stay at home",
+            "buy new bags"
+          ],
+          "a_ar": "recycle paper and bottles",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "A fish ____ walk, but it ____ swim.",
+          "options": [
+            "can't / can",
+            "can / can't",
+            "is able / can",
+            "can't / can't"
+          ],
+          "a_ar": "can't / can",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "We put bottles and paper in the ____ box.",
+          "options": [
+            "recycling",
+            "uniform",
+            "emergency",
+            "vehicle"
+          ],
+          "a_ar": "recycling",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "We call 123 in case of ____ .",
+          "options": [
+            "emergency",
+            "community",
+            "bin",
+            "uniform"
+          ],
+          "a_ar": "emergency",
+          "exp": "p.51."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "The cactus grows in the desert.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.42-43."
+        },
+        {
+          "q_ar": "Thorns are the soft, colorful parts of a flower.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Thorns are sharp points; petals are the soft colorful parts. p.42."
+        },
+        {
+          "q_ar": "Mechanics fix vehicles.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "A water resources engineer makes sure people get clean water.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Youssef wants to be a paramedic.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Youssef wants to be a mechanic; Salma wants to be a paramedic. p.103."
+        },
+        {
+          "q_ar": "Omar is doing research about jobs that help the community.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "Street cleaners help keep the city beautiful.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.103."
+        },
+        {
+          "q_ar": "The traffic officer helps people cross the road.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "At the beginning, the rose liked the cactus.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She thought he was unpleasant. p.43."
+        },
+        {
+          "q_ar": "The rose didn't say sorry to the cactus.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She said sorry. p.43-44."
+        },
+        {
+          "q_ar": "The bird drank some water from inside the rose.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "From inside the cactus. p.43-44."
+        },
+        {
+          "q_ar": "The kind cactus shared his water with the rose.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "The rose never judged anyone by how they looked again.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.43."
+        },
+        {
+          "q_ar": "We use “can” followed by the infinitive form of the verb to talk about ability in the present.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "We say “She is able to speaking English.”",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "able to + infinitive: She is able to speak English. p.41."
+        },
+        {
+          "q_ar": "Dr. Mostafa El-Sayed was born in 1933.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Dr. El-Sayed studied only in the United States.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He studied at Ain Shams University in Cairo before going to the United States. p.46."
+        },
+        {
+          "q_ar": "Nanoscience is the study of very tiny things.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Gold nanoparticles can help doctors detect and treat some types of cancer.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "In Food Waste, “Store food properly” is one of the solutions.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.48."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: A ____ fixes vehicles.",
+          "a_ar": "mechanic",
+          "exp": "p.37-38."
+        },
+        {
+          "q_ar": "أكمل: Water resources ____ make sure people get clean water. (doctors / engineers)",
+          "a_ar": "engineers",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: The traffic officer helps people ____ the road. (make / cross)",
+          "a_ar": "cross",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: The ____ fixed my old dress. (cleaners / research / emergency / important / tailor)",
+          "a_ar": "tailor",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: Adam is doing ____ for school. (cleaners / research / emergency / important / tailor)",
+          "a_ar": "research",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: Yesterday, I saw a paramedic helping people in an ____ . (cleaners / research / emergency / important / tailor)",
+          "a_ar": "emergency",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: Street ____ help keep the city beautiful. (cleaners / research / emergency / important / tailor)",
+          "a_ar": "cleaners",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: Every job is ____ and matters. (cleaners / research / emergency / important / tailor)",
+          "a_ar": "important",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: She ____ (not can) walk to school.",
+          "a_ar": "can't",
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "أكمل: I am ____ (able) run fast.",
+          "a_ar": "able to",
+          "exp": "p.41."
+        },
+        {
+          "q_ar": "The cactus grows in the ____ .",
+          "a_ar": "desert",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "The thorns are very ____ . I can't touch them.",
+          "a_ar": "sharp",
+          "exp": "p.42."
+        },
+        {
+          "q_ar": "In a (1) ____ desert, there lived a rose. (dry / proud / soft)",
+          "a_ar": "dry",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "She was very ____ and often made fun of the rough cactus. (dry / proud / soft)",
+          "a_ar": "proud",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "Feeling sorry, the rose ____ . (said sorry / soft / water)",
+          "a_ar": "said sorry",
+          "exp": "p.44."
+        },
+        {
+          "q_ar": "Dr. El-Sayed became an expert in chemistry and ____ .",
+          "a_ar": "nanoscience",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Dr. El-Sayed has received the U.S. National ____ of Science.",
+          "a_ar": "Medal",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Always throw rubbish in the ____ . (vehicle / community / uniform / emergency / bin / recycling)",
+          "a_ar": "bin",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "A ____ is a group of people who live together. (vehicle / community / uniform / emergency / bin / recycling)",
+          "a_ar": "community",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "Doctors and paramedics wear a ____ . (vehicle / community / uniform / emergency / bin / recycling)",
+          "a_ar": "uniform",
+          "exp": "p.51."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the job with what it does:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "mechanic"
+            },
+            {
+              "id": "ب",
+              "text": "traffic officer"
+            },
+            {
+              "id": "ج",
+              "text": "street cleaner"
+            },
+            {
+              "id": "د",
+              "text": "paramedic"
+            },
+            {
+              "id": "ه",
+              "text": "water resources engineer"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "cleans the streets and helps keep the city beautiful"
+            },
+            {
+              "id": "٢",
+              "text": "makes sure we get clean water"
+            },
+            {
+              "id": "٣",
+              "text": "helps people cross the road and controls cars"
+            },
+            {
+              "id": "٤",
+              "text": "helps people in emergencies"
+            },
+            {
+              "id": "٥",
+              "text": "fixes vehicles"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "Audio Script p.103; p.39."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "community"
+            },
+            {
+              "id": "ب",
+              "text": "research"
+            },
+            {
+              "id": "ج",
+              "text": "vehicles"
+            },
+            {
+              "id": "د",
+              "text": "emergency"
+            },
+            {
+              "id": "ه",
+              "text": "brave"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "things that people use to travel, like cars, buses, and bikes"
+            },
+            {
+              "id": "٢",
+              "text": "not afraid to do difficult or scary things"
+            },
+            {
+              "id": "٣",
+              "text": "to look for information to learn more about something"
+            },
+            {
+              "id": "٤",
+              "text": "a sudden situation that needs quick help"
+            },
+            {
+              "id": "٥",
+              "text": "a group of people who live or work together in the same place"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.37."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the problem with its solution:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "a lot of trash and plastic on the streets"
+            },
+            {
+              "id": "ب",
+              "text": "no safe place to play outside"
+            },
+            {
+              "id": "ج",
+              "text": "people don't know their neighbors"
+            },
+            {
+              "id": "د",
+              "text": "broken swings and dirty benches"
+            },
+            {
+              "id": "ه",
+              "text": "people throw garbage near the park"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "organize a “Meet Your Neighbors” day"
+            },
+            {
+              "id": "٢",
+              "text": "clean it at the weekend and make posters"
+            },
+            {
+              "id": "٣",
+              "text": "build a new community center or a safe playground"
+            },
+            {
+              "id": "٤",
+              "text": "ask the city to fix the equipment and clean the park"
+            },
+            {
+              "id": "٥",
+              "text": "start a community cleanup day and put more trash bins"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.53 (items 1-4); the last pair is from the dialog, p.103-104."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the part of the poster Food Waste with an example:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Cause"
+            },
+            {
+              "id": "ب",
+              "text": "Effect"
+            },
+            {
+              "id": "ج",
+              "text": "Solution"
+            },
+            {
+              "id": "د",
+              "text": "Cause (2)"
+            },
+            {
+              "id": "ه",
+              "text": "Solution (2)"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "support food banks"
+            },
+            {
+              "id": "٢",
+              "text": "plan meals"
+            },
+            {
+              "id": "٣",
+              "text": "many poor people don't get food"
+            },
+            {
+              "id": "٤",
+              "text": "no easy way to donate extra food"
+            },
+            {
+              "id": "٥",
+              "text": "people make more food than they eat"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.48."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning (The Proud Rose):",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "thorns"
+            },
+            {
+              "id": "ب",
+              "text": "petals"
+            },
+            {
+              "id": "ج",
+              "text": "peck"
+            },
+            {
+              "id": "د",
+              "text": "unpleasant"
+            },
+            {
+              "id": "ه",
+              "text": "moral"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "hit or pick up something with a beak"
+            },
+            {
+              "id": "٢",
+              "text": "the lesson or message we learn from a story"
+            },
+            {
+              "id": "٣",
+              "text": "soft, colorful parts of a flower"
+            },
+            {
+              "id": "٤",
+              "text": "not nice, makes you feel unhappy or uncomfortable"
+            },
+            {
+              "id": "٥",
+              "text": "sharp points that grow on a plant to protect it"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.42."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "“Ancient” means ____ .",
+          "options": [
+            "very old; from a long time ago",
+            "from recent times; not old",
+            "something used to make things",
+            "to make something look nice"
+          ],
+          "a_ar": "very old; from a long time ago",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "“Modern” means ____ .",
+          "options": [
+            "from recent times; not old",
+            "very old",
+            "to continue to exist",
+            "covered with cloth"
+          ],
+          "a_ar": "from recent times; not old",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "“Material” means ____ .",
+          "options": [
+            "something used to make things",
+            "to continue to exist for a long time",
+            "very old",
+            "to make something beautiful"
+          ],
+          "a_ar": "something used to make things",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "“Survive” means ____ .",
+          "options": [
+            "to continue to exist for a long time",
+            "to make something look nice",
+            "very old",
+            "from recent times"
+          ],
+          "a_ar": "to continue to exist for a long time",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "“Decorate” means ____ .",
+          "options": [
+            "to make something look nice or beautiful",
+            "to wrap something",
+            "a very old thing",
+            "to write on papyrus"
+          ],
+          "a_ar": "to make something look nice or beautiful",
+          "exp": "p.56-57."
+        },
+        {
+          "q_ar": "“Wrapped” means ____ .",
+          "options": [
+            "covered something by putting material or cloth around it",
+            "from a long time ago",
+            "used to make things",
+            "continue to exist"
+          ],
+          "a_ar": "covered something by putting material or cloth around it",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "What is Omar working on?",
+          "options": [
+            "A history project",
+            "A science project",
+            "A math test",
+            "A reading assignment"
+          ],
+          "a_ar": "A history project",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "Which material did the Ancient Egyptians use for writing?",
+          "options": [
+            "Papyrus",
+            "Linen",
+            "Clay",
+            "Stone"
+          ],
+          "a_ar": "Papyrus",
+          "exp": "p.56-57."
+        },
+        {
+          "q_ar": "What material is still used today in buildings?",
+          "options": [
+            "Stone",
+            "Clay",
+            "Linen",
+            "Papyrus"
+          ],
+          "a_ar": "Stone",
+          "exp": "p.56, p.104."
+        },
+        {
+          "q_ar": "What did Ancient Egyptians carve statues from?",
+          "options": [
+            "Granite",
+            "Clay",
+            "Gold",
+            "Wood"
+          ],
+          "a_ar": "Granite",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "What is linen made from?",
+          "options": [
+            "Flax",
+            "Cotton",
+            "Wool",
+            "Papyrus"
+          ],
+          "a_ar": "Flax",
+          "exp": "p.56, p.105."
+        },
+        {
+          "q_ar": "Ancient Egyptians used ____ to wrap mummies.",
+          "options": [
+            "linen",
+            "granite",
+            "papyrus",
+            "stones"
+          ],
+          "a_ar": "linen",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "We use colored ____ to make beautiful jewelry.",
+          "options": [
+            "stones",
+            "temples",
+            "papyrus",
+            "granite"
+          ],
+          "a_ar": "stones",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "In Egypt, we have many ____ that we can visit.",
+          "options": [
+            "temples",
+            "linen",
+            "papyrus",
+            "granite"
+          ],
+          "a_ar": "temples",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "According to the text, energy from the sun and wind is ____ .",
+          "options": [
+            "clean and doesn't pollute",
+            "dirty",
+            "very expensive",
+            "endless oil"
+          ],
+          "a_ar": "clean and doesn't pollute",
+          "exp": "p.58."
+        },
+        {
+          "q_ar": "Egypt has lots of ____ , so using more solar panels saves money.",
+          "options": [
+            "sunshine",
+            "rain",
+            "snow",
+            "forests"
+          ],
+          "a_ar": "sunshine",
+          "exp": "p.58."
+        },
+        {
+          "q_ar": "We use ____ to get energy from the sun.",
+          "options": [
+            "solar panels",
+            "wind turbines",
+            "greenhouses",
+            "fridges"
+          ],
+          "a_ar": "solar panels",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "Gases from cars and buses can ____ the air.",
+          "options": [
+            "pollute",
+            "clean",
+            "charge",
+            "protect"
+          ],
+          "a_ar": "pollute",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "Don't ____ water when you brush your teeth.",
+          "options": [
+            "waste",
+            "use",
+            "harm",
+            "close"
+          ],
+          "a_ar": "waste",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "We must ____ the Earth from pollution.",
+          "options": [
+            "protect",
+            "forget",
+            "use",
+            "leave"
+          ],
+          "a_ar": "protect",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "“Climate” means ____ .",
+          "options": [
+            "the usual weather in a place over a long time",
+            "a kind of energy",
+            "a type of car",
+            "a solar panel"
+          ],
+          "a_ar": "the usual weather in a place over a long time",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "We use “must” to say something is ____ .",
+          "options": [
+            "very important or a rule",
+            "not allowed",
+            "a good idea",
+            "not a good idea"
+          ],
+          "a_ar": "very important or a rule",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "We use “mustn't” to say something is ____ .",
+          "options": [
+            "not allowed",
+            "very important",
+            "a good idea",
+            "possible"
+          ],
+          "a_ar": "not allowed",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "We use “should” to ____ .",
+          "options": [
+            "give advice or a good idea",
+            "say something is not allowed",
+            "say a rule",
+            "say something is finished"
+          ],
+          "a_ar": "give advice or a good idea",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "We use “shouldn't” to say something is ____ .",
+          "options": [
+            "not a good idea",
+            "a rule",
+            "very important",
+            "not allowed by law"
+          ],
+          "a_ar": "not a good idea",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "After a modal verb we use ____ .",
+          "options": [
+            "the infinitive form of the verb",
+            "verb + ing",
+            "verb + ed",
+            "verb + s"
+          ],
+          "a_ar": "the infinitive form of the verb",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "You must turn off the lights to save energy.",
+            "You must turns off the lights to save energy.",
+            "You must turning off the lights.",
+            "You must to turn off the lights."
+          ],
+          "a_ar": "You must turn off the lights to save energy.",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Choose the correct sentence.",
+          "options": [
+            "You mustn't throw rubbish on the ground.",
+            "You don't must throw rubbish on the ground.",
+            "You mustn't throwing rubbish.",
+            "You must not to throw rubbish."
+          ],
+          "a_ar": "You mustn't throw rubbish on the ground.",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "We call the valuable things under the ground in Egypt ____ .",
+          "options": [
+            "minerals",
+            "fabrics",
+            "plants",
+            "vehicles"
+          ],
+          "a_ar": "minerals",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Oil is ____ .",
+          "options": [
+            "a black liquid",
+            "a yellow metal",
+            "a strong metal",
+            "a kind of rock"
+          ],
+          "a_ar": "a black liquid",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "We find oil deep under the ground, especially in ____ .",
+          "options": [
+            "the Western Desert and Sinai",
+            "the Nile Delta",
+            "Alexandria",
+            "Fayoum"
+          ],
+          "a_ar": "the Western Desert and Sinai",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Natural gas is used for ____ .",
+          "options": [
+            "cooking, heating, and making electricity",
+            "making jewelry",
+            "writing",
+            "carving statues"
+          ],
+          "a_ar": "cooking, heating, and making electricity",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Egypt still finds gold in ____ .",
+          "options": [
+            "the Eastern Desert",
+            "the Nile",
+            "the Western Desert",
+            "Sinai only"
+          ],
+          "a_ar": "the Eastern Desert",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Iron is used to make ____ .",
+          "options": [
+            "steel",
+            "paper",
+            "plastic",
+            "glass"
+          ],
+          "a_ar": "steel",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Ancient Egyptians used gold to make jewelry for ____ .",
+          "options": [
+            "kings and queens",
+            "farmers",
+            "workers",
+            "traders only"
+          ],
+          "a_ar": "kings and queens",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "The soil in Egypt contains minerals which help ____ .",
+          "options": [
+            "plants grow big and strong",
+            "cars go",
+            "houses stand",
+            "water flow"
+          ],
+          "a_ar": "plants grow big and strong",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Which word has the long /uː/ sound?",
+          "options": [
+            "moon",
+            "book",
+            "foot",
+            "look"
+          ],
+          "a_ar": "moon",
+          "exp": "p.64."
+        },
+        {
+          "q_ar": "Which word has the short /ʊ/ sound?",
+          "options": [
+            "good",
+            "spoon",
+            "moon",
+            "school"
+          ],
+          "a_ar": "good",
+          "exp": "p.64."
+        },
+        {
+          "q_ar": "Plastic is made from ____ .",
+          "options": [
+            "oil",
+            "sand",
+            "trees",
+            "clay"
+          ],
+          "a_ar": "oil",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Glass is made from ____ .",
+          "options": [
+            "sand",
+            "oil",
+            "trees",
+            "flax"
+          ],
+          "a_ar": "sand",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Bricks are made by mixing ____ .",
+          "options": [
+            "clay and water",
+            "sand and oil",
+            "paper and water",
+            "gold and iron"
+          ],
+          "a_ar": "clay and water",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Paper is made from ____ .",
+          "options": [
+            "trees",
+            "sand",
+            "oil",
+            "clay"
+          ],
+          "a_ar": "trees",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Omar found information by ____ .",
+          "options": [
+            "reading a book and searching the internet with his dad",
+            "asking a doctor",
+            "watching TV only",
+            "visiting the High Dam"
+          ],
+          "a_ar": "reading a book and searching the internet with his dad",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Man-made resources are ____ .",
+          "options": [
+            "things people create using natural materials",
+            "things found under the ground",
+            "animals",
+            "kinds of weather"
+          ],
+          "a_ar": "things people create using natural materials",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Where is the High Dam?",
+          "options": [
+            "Aswan",
+            "Cairo",
+            "Alexandria",
+            "Fayoum"
+          ],
+          "a_ar": "Aswan",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "The High Dam holds a large lake called ____ .",
+          "options": [
+            "Lake Nasser",
+            "Lake Qarun",
+            "Lake Timsah",
+            "Lake Mariout"
+          ],
+          "a_ar": "Lake Nasser",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "Egyptians built the High Dam between ____ .",
+          "options": [
+            "1960 and 1970",
+            "1860 and 1870",
+            "1930 and 1940",
+            "1980 and 1990"
+          ],
+          "a_ar": "1960 and 1970",
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "Farmers use the water of the High Dam for ____ .",
+          "options": [
+            "irrigation",
+            "jewelry",
+            "steel",
+            "writing"
+          ],
+          "a_ar": "irrigation",
+          "exp": "p.67."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Ancient Egyptians used stone, clay, papyrus, linen, wood, and gold.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "Nour saw a picture of a papyrus scroll in a museum.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.104."
+        },
+        {
+          "q_ar": "Stone is not used in modern buildings.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Stone is used in modern buildings. p.104."
+        },
+        {
+          "q_ar": "Linen is made from flax.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Ancient Egyptians carved huge statues from granite.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Clay was used to make pots, jars and bricks.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.105."
+        },
+        {
+          "q_ar": "Energy is endless, so we can waste it.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Energy is not endless, so we must use it wisely. p.58."
+        },
+        {
+          "q_ar": "Energy from the sun and wind pollutes the air.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is clean and doesn't pollute. p.58."
+        },
+        {
+          "q_ar": "Cars and buses use fuel which pollutes the air.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.58."
+        },
+        {
+          "q_ar": "We should turn off lights and devices when not in use.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.58."
+        },
+        {
+          "q_ar": "We use “mustn't” to give advice.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "“Mustn't” says something is not allowed. p.60."
+        },
+        {
+          "q_ar": "You should walk to school if it's close.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.60 (example)."
+        },
+        {
+          "q_ar": "Oil is found in the air.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It is found deep under the ground. p.62-63."
+        },
+        {
+          "q_ar": "Egypt sells oil to other countries.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "The Ancient Egyptians made jewelry from natural gas.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They made jewelry from gold. p.62."
+        },
+        {
+          "q_ar": "Steel is used for cars and buildings.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Paper is made from trees.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Omar's project was about man-made resources.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "The High Dam crosses the Nile River in Aswan.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.67."
+        },
+        {
+          "q_ar": "It took around ten years to build the High Dam.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.67."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: Ancient Egyptians used ____ to wrap mummies. (linen / stones / temples / papyrus / granite)",
+          "a_ar": "linen",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "أكمل: We use colored ____ to make beautiful jewelry. (linen / stones / temples / papyrus / granite)",
+          "a_ar": "stones",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "أكمل: Ancient Egyptians carved huge statues from ____ . (linen / stones / temples / papyrus / granite)",
+          "a_ar": "granite",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "أكمل: In Egypt, we have many ____ that we can visit. (linen / stones / temples / papyrus / granite)",
+          "a_ar": "temples",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "أكمل: The Ancient Egyptians used ____ to write on. (linen / stones / temples / papyrus / granite)",
+          "a_ar": "papyrus",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "أكمل: Decorate/Ancient means to make something look nice or beautiful.",
+          "a_ar": "Decorate",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "أكمل: To wrap/survive is to continue to exist for a long time.",
+          "a_ar": "survive",
+          "exp": "p.57."
+        },
+        {
+          "q_ar": "The usual weather in a place over a long time is called ____ .",
+          "a_ar": "climate",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "To make the air, water, or land dirty or unsafe is to ____ it.",
+          "a_ar": "pollute",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "We use solar ____ to get energy from the sun.",
+          "a_ar": "panels",
+          "exp": "p.58-59."
+        },
+        {
+          "q_ar": "We use “____” to say something is not allowed.",
+          "a_ar": "mustn't",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "You ____ turn off the lights to save energy. (must / mustn't)",
+          "a_ar": "must",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "You ____ waste water when washing your hands. (should / shouldn't)",
+          "a_ar": "shouldn't",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "We call the valuable things under the ground in Egypt ____ .",
+          "a_ar": "minerals",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Oil is a black ____ .",
+          "a_ar": "liquid",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "We use iron to make ____ .",
+          "a_ar": "steel",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Egypt finds gold in the ____ Desert.",
+          "a_ar": "Eastern",
+          "exp": "p.62."
+        },
+        {
+          "q_ar": "Plastic is made from ____ .",
+          "a_ar": "oil",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "Bricks are made by mixing clay and ____ .",
+          "a_ar": "water",
+          "exp": "p.65."
+        },
+        {
+          "q_ar": "The High Dam holds a large lake called Lake ____ .",
+          "a_ar": "Nasser",
+          "exp": "p.67."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "material"
+            },
+            {
+              "id": "ب",
+              "text": "survive"
+            },
+            {
+              "id": "ج",
+              "text": "ancient"
+            },
+            {
+              "id": "د",
+              "text": "decorate"
+            },
+            {
+              "id": "ه",
+              "text": "modern"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "very old; from a long time ago"
+            },
+            {
+              "id": "٢",
+              "text": "from recent times; not old"
+            },
+            {
+              "id": "٣",
+              "text": "to continue to exist for a long time"
+            },
+            {
+              "id": "٤",
+              "text": "to make something look nice or beautiful"
+            },
+            {
+              "id": "٥",
+              "text": "something used to make things"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.56."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the modal verb with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "must"
+            },
+            {
+              "id": "ب",
+              "text": "mustn't"
+            },
+            {
+              "id": "ج",
+              "text": "should"
+            },
+            {
+              "id": "د",
+              "text": "shouldn't"
+            },
+            {
+              "id": "ه",
+              "text": "infinitive"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "advice or a good idea"
+            },
+            {
+              "id": "٢",
+              "text": "the verb form that follows a modal verb"
+            },
+            {
+              "id": "٣",
+              "text": "something is not allowed"
+            },
+            {
+              "id": "٤",
+              "text": "something is not a good idea"
+            },
+            {
+              "id": "٥",
+              "text": "something is very important or a rule"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.60."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the mineral with what it is used for:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "natural gas"
+            },
+            {
+              "id": "ب",
+              "text": "gold"
+            },
+            {
+              "id": "ج",
+              "text": "iron"
+            },
+            {
+              "id": "د",
+              "text": "oil"
+            },
+            {
+              "id": "ه",
+              "text": "soil minerals"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "making steel for buildings"
+            },
+            {
+              "id": "٢",
+              "text": "help plants grow big and strong"
+            },
+            {
+              "id": "٣",
+              "text": "making jewelry"
+            },
+            {
+              "id": "٤",
+              "text": "a black liquid that Egypt sells to other countries"
+            },
+            {
+              "id": "٥",
+              "text": "cooking and heating homes"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.62-63."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the man-made resource with its raw material:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "plastic"
+            },
+            {
+              "id": "ب",
+              "text": "glass"
+            },
+            {
+              "id": "ج",
+              "text": "bricks"
+            },
+            {
+              "id": "د",
+              "text": "paper"
+            },
+            {
+              "id": "ه",
+              "text": "cloth bags"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "clay and water"
+            },
+            {
+              "id": "٢",
+              "text": "used instead of plastic ones"
+            },
+            {
+              "id": "٣",
+              "text": "sand"
+            },
+            {
+              "id": "٤",
+              "text": "trees"
+            },
+            {
+              "id": "٥",
+              "text": "oil"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.65."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the material with its use in Ancient Egypt:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "linen"
+            },
+            {
+              "id": "ب",
+              "text": "granite"
+            },
+            {
+              "id": "ج",
+              "text": "papyrus"
+            },
+            {
+              "id": "د",
+              "text": "gold and colorful stones"
+            },
+            {
+              "id": "ه",
+              "text": "clay"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "writing"
+            },
+            {
+              "id": "٢",
+              "text": "pots, jars, bricks and amulets"
+            },
+            {
+              "id": "٣",
+              "text": "carving huge statues"
+            },
+            {
+              "id": "٤",
+              "text": "making jewelry"
+            },
+            {
+              "id": "٥",
+              "text": "wrapping mummies"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.57, 104-105."
         }
       ]
     }

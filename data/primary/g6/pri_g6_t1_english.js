@@ -1470,6 +1470,1713 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "Unit 3: Community Builders",
+      "description": "الوحدة الثالثة: بُناة المجتمع. الوظائف التي تخدم المجتمع، والتحدث عن القدرة والإذن باستخدام can / can't / able to، وقصة The Proud Rose وعبرتها، وسيرة ذاتية للعالم المصري د. مصطفى السيد، ونطق الكلمات ذات المقطعين والثلاثة وموضع النبر، وحل مشكلة في المجتمع (Food Waste)، مع المراجعة Review 1. كل النصوص منقولة من كتاب الوزارة 2026/27 ص36-53، مع نصوص الاستماع من Audio Script ص103-104.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u3.pdf",
+      "sections": [
+        {
+          "title": "🏗️ الوحدة الثالثة: Community Builders",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes — ص36",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 3: Community Builders</b><br><b>Learning Outcomes</b><br><br><b>Listening</b><br>• Identify features of different jobs needed in the community<br>• Follow conversations about helping the community<br>• Recognize two and three syllable words with long sounds<br><br><b>Speaking</b><br>• Describe jobs that help build a community<br>• Talk about ability and permission using can/can't/able to<br><br><b>Reading</b><br>• Identify key vocabulary in reading texts<br>• Identify the moral and characters of a fictional story<br>• Recognize elements and specific details in a biography<br><br><b>Writing</b><br>• Write a biography of a famous Egyptian person<br>• Create a poster identifying and solving a community problem"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "👷 Lesson 1: Jobs that Help the Community",
+          "steps": [
+            {
+              "title": "1) Think, listen and match — ص37",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b><br>What jobs do you think communities will need in the future?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u3/01-vocabulary.mp3",
+                  "label": "🎧 Listen, look, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and repeat.</b><br>• <b>paramedic</b><br>• <b>architect</b><br>• <b>water resources engineer</b><br>• <b>mechanic</b><br>• <b>tailor</b><br>• <b>delivery person</b><br>• <b>street cleaner</b><br>• <b>traffic officer</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "paramedic",
+                    "architect",
+                    "water resources engineer",
+                    "mechanic",
+                    "tailor",
+                    "delivery person",
+                    "street cleaner",
+                    "traffic officer"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Match.</b><br>1. community<br>2. research<br>3. vehicles<br>4. emergency<br>5. brave<br>6. control<br><br>a. to look for information to learn more about something<br>b. not afraid to do difficult or scary things<br>c. things that people use to travel, like cars, buses, and bikes<br>d. a group of people who live or work together in the same place<br>e. make something happen or stop<br>f. a sudden situation that needs quick help"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. community",
+                  "a": "d: a group of people who live or work together in the same place ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. research",
+                  "a": "a: to look for information to learn more about something ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. vehicles",
+                  "a": "c: things that people use to travel, like cars, buses, and bikes ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. emergency",
+                  "a": "f: a sudden situation that needs quick help ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. brave",
+                  "a": "b: not afraid to do difficult or scary things ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. control",
+                  "a": "e: make something happen or stop ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Listen and answer — ص38",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u3/02-dialog-community-jobs.mp3",
+                  "label": "🎧 Listen: Omar, Youssef and Salma"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen to the conversation.</b> (Audio Script, p.103)<br><br><b>Omar:</b> Hi, Youssef! Hi, Salma!<br><b>Youssef:</b> Hey, Omar! What are you doing?<br><b>Omar:</b> I'm doing research about jobs that help our community.<br><b>Salma:</b> That sounds fun! Can we help?<br><b>Omar:</b> Sure! I want to make a list of jobs and how they help the community.<br><b>Youssef:</b> Great idea. I want to be a mechanic.<br><b>Salma:</b> Why a mechanic?<br><b>Youssef:</b> Because mechanics fix vehicles, and I like fixing things.<br><b>Omar:</b> That's cool! I want to be a water resources engineer.<br><b>Salma:</b> What do water resources engineers do?<br><b>Omar:</b> They make sure we get clean water in our homes and schools.<br><b>Youssef:</b> That's a very important job!<br><b>Salma:</b> I want to be a paramedic. They help people in emergencies.<br><b>Omar:</b> That's a brave job. You'll help save lives.<br><b>Youssef:</b> I also like the job of a traffic officer.<br><b>Salma:</b> Me too. They help people cross the road and control cars.<br><b>Omar:</b> What about a street cleaner?<br><b>Salma:</b> They clean the streets and help keep the city beautiful."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen again and answer.</b><br>1. Why do all the students think these jobs are important?<br>2. Who is doing research about jobs that help the community?<br>3. Why does Youssef want to be a mechanic?<br>4. How do paramedics help people?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Why do all the students think these jobs are important?",
+                  "a": "Because they help the community and the people in it (derived from the conversation). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Who is doing research about jobs that help the community?",
+                  "a": "Omar. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why does Youssef want to be a mechanic?",
+                  "a": "Because mechanics fix vehicles, and he likes fixing things. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. How do paramedics help people?",
+                  "a": "They help people in emergencies. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen again and choose.</b><br>1. What is Omar doing? (c) Doing research about jobs that help the community<br>2. What job does Youssef want to have? (c) Mechanic<br>3. Why does Youssef want that job? (c) He enjoys fixing things<br>4. What job does Omar want? (b) Water resources engineer<br>5. What do water resources engineers do? (c) Provide clean water<br>6. What job does Salma want? (a) Paramedic<br>7. How do paramedics help people? (b) They help people in emergencies"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What is Omar doing?",
+                  "a": "Doing research about jobs that help the community ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What job does Youssef want to have?",
+                  "a": "Mechanic ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why does Youssef want that job?",
+                  "a": "He enjoys fixing things ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What job does Omar want?",
+                  "a": "Water resources engineer ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. What do water resources engineers do?",
+                  "a": "Provide clean water ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. What job does Salma want?",
+                  "a": "Paramedic ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7. How do paramedics help people?",
+                  "a": "They help people in emergencies ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Vocabulary practice — ص39",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and complete.</b><br>1. a _ _ _ _ _ _ _ _<br>2. p _ _ _ _ _ _ _<br>3. t _ _ _ _ _<br>4. m _ _ _ _ _ _ _<br>(Four job pictures.)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. a ...",
+                  "a": "architect ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. p ...",
+                  "a": "paramedic ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. t ...",
+                  "a": "tailor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. m ...",
+                  "a": "mechanic ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and choose.</b><br>1. A street cleaner/delivery person brings food, or packages to places.<br>2. Water resources doctors / engineers make sure people get clean water.<br>3. Mechanics fix vehicles / computers.<br>4. The traffic officer helps people make / cross the road."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. A street cleaner/delivery person brings food, or packages to places.",
+                  "a": "delivery person ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Water resources doctors / engineers make sure people get clean water.",
+                  "a": "engineers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Mechanics fix vehicles / computers.",
+                  "a": "vehicles ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The traffic officer helps people make / cross the road.",
+                  "a": "cross ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete using the words in the box.</b><br>cleaners - research - emergency - important - tailor<br>1. The ____ fixed my old dress.<br>2. Adam is doing ____ for school.<br>3. Yesterday, I saw a paramedic helping people in an ____ .<br>4. Street ____ help keep the city beautiful.<br>5. Every job is ____ and matters."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The ____ fixed my old dress.",
+                  "a": "tailor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Adam is doing ____ for school.",
+                  "a": "research ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Yesterday, I saw a paramedic helping people in an ____ .",
+                  "a": "emergency ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Street ____ help keep the city beautiful.",
+                  "a": "cleaners ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Every job is ____ and matters.",
+                  "a": "important ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Discuss.</b><br>1. What other jobs do you think are important?<br>2. What do you do to help your community?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌍 Lesson 2: Let's Help our Community",
+          "steps": [
+            {
+              "title": "1) Look, listen and discuss — ص40",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the picture, then answer.</b><br>1. What problem do you see in this picture?<br>2. What can you do to solve this problem?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u3/03-dialog-helping-community.mp3",
+                  "label": "🎧 Listen: Mariam, Hadi and Nour"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and choose.</b> (Audio Script, pp.103-104)<br><br><b>Mariam:</b> Look at all the garbage near the park. It looks terrible.<br><b>Hadi:</b> I know. People throw garbage everywhere. That's not okay.<br><b>Nour:</b> We need to do something. It's bad for the environment.<br><b>Mariam:</b> You're right. We can clean it this weekend.<br><b>Hadi:</b> Yes, I can bring some garbage bags.<br><b>Nour:</b> I can ask my teacher to let us make posters to hang around the park.<br><b>Mariam:</b> That's a great idea! I'll write, “Please use the bin.”<br><b>Hadi:</b> Can we ask other students to join us?<br><b>Nour:</b> Yes, we can. I'm sure our classmates will be able to help too.<br><b>Mariam:</b> But there's another problem – traffic near the school.<br><b>Hadi:</b> It's very noisy and dangerous.<br><b>Nour:</b> We can't cross the road safely in the morning.<br><b>Mariam:</b> Maybe we can ask our principal to help.<br><b>Hadi:</b> Can she talk to someone about it?<br><b>Nour:</b> Yes! She may be able to speak with the traffic officer.<br><b>Nour:</b> I think we should make signs that say “Drive Slowly!”<br><b>Mariam:</b> Can we give the signs to parents and drivers?<br><b>Hadi:</b> Yes, we can, and we should also walk or ride bikes when we can.<br><b>Nour:</b> That's better for our health, too.<br><b>Mariam:</b> My little brother can't ride a bike yet, but he walks.<br><b>Hadi:</b> My sister is young, but she's able to ride with me.<br><b>Nour:</b> When we all help, things get better"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Answers (Exercise 2):</b> 1. noisy  2. posters  3. help  4. slowly  5. ride"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answer 1",
+                  "a": "noisy (c) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answer 2",
+                  "a": "posters (a) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answer 3",
+                  "a": "help (b) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answer 4",
+                  "a": "slowly (d) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Answer 5",
+                  "a": "ride (a) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Discuss.</b><br>1. What can we do to stop wasting water?<br>2. What does Hady suggest students could do instead of using cars?<br>3. What other problems do you see around you? What can you do to help solve them?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What does Hady suggest students could do instead of using cars?",
+                  "a": "Walk or ride bikes (from the conversation: “we should also walk or ride bikes when we can”). ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Language in Use: can / can't / able to — ص41",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Using can/can't/able to</b><br>We use “can/can't” followed by “the infinitive form of the verb” to talk about ability in the present.<br>• I can bring some garbage bags.<br>• We can't cross the road safely in the morning.<br><br>We use verb to be (am/is/are) + able to + (infinitive form of the verb) to show ability in the present.<br>• She is able to speak with the traffic officer.<br>• My sister is able to ride a bike."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Put the words in order.</b><br>1. play / I / outside / can / football.<br>2. speak / well / She's / English / able to / very.<br>3. clean / room / Can / the / today / they ?<br>4. able to / They / sing / are / beautifully."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "I can play football outside. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "She's able to speak English very well. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Can they clean the room today? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "They are able to sing beautifully. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write the correct form of the word(s) in brackets.</b><br>1. She ____ (not can) walk to school.<br>2. I am ____ (able) run fast.<br>3. ____ (Can't) they do the research? - Yes, they can."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. She ____ (not can) walk to school.",
+                  "a": "can't ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. I am ____ (able) run fast.",
+                  "a": "able to ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. ____ (Can't) they do the research? - Yes, they can.",
+                  "a": "Can ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌹 Lesson 3: The Proud Rose",
+          "steps": [
+            {
+              "title": "1) Before reading — ص42",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b><br>What can you see in the picture? How do you feel about it?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, look and number.</b><br>1. <b>Thorns</b> are the sharp points that grow on the stem or branch of a plant to protect it.<br>2. <b>Petals</b> are the soft, colorful parts of a flower that surround its center.<br>3. To <b>peck</b> is to hit or pick up something with a beak, like a bird does.<br>4. <b>Unpleasant</b> is when something is not nice and makes you feel unhappy or uncomfortable."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Which picture goes with: peck?",
+                  "a": "The bird / woodpecker picture (derived from the pictures) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Which picture goes with: thorns?",
+                  "a": "The cactus thorns picture (derived from the pictures) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Which picture goes with: unpleasant?",
+                  "a": "The garbage bin picture (derived from the pictures) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Which picture goes with: petals?",
+                  "a": "The yellow flower picture (derived from the pictures) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete.</b><br>1. The cactus grows in the ____ .<br>2. The thorns are very ____ . I can't touch them."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The cactus grows in the ____ .",
+                  "a": "desert ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. The thorns are very ____ . I can't touch them.",
+                  "a": "sharp ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip:</b> Every story has a moral. A moral is the lesson or message we learn from a story. It usually teaches us the difference between right and wrong, and helps us think about how we should act in real life."
+                }
+              ]
+            },
+            {
+              "title": "2) The text — ص43",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u3/04-text-the-proud-rose.mp3",
+                  "label": "🎧 Listen: The Proud Rose"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and answer.</b> Have you ever helped someone in need? What did you do?<br><br><b>The Proud Rose</b><br><br>Once upon a time, in a dry desert far away, there lived a beautiful rose. She had soft red petals that sparkled in the sunlight and gave off a sweet, lovely smell. Every <b>creature</b> in the desert admired her beauty, and the rose knew it. She was very proud of how she looked and believed she was the most special plant in the desert.<br><br>Growing next to the rose was an old, rough cactus. He was covered in long, sharp thorns and didn't have any flowers or <b>bright</b> colors. The rose didn't like the cactus at all. She looked at him every day and thought he was <b>unpleasant</b> to look at. “Why do you have so many thorns?” she would ask. “You're so rough and unpleasant to look at.” Even though the cactus never said anything mean back, the rose kept making fun of him.<br><br><b>Seasons</b> passed, and one year, the summer was much hotter than usual. The sun <b>shone</b>, and the desert grew even drier. All the small plants began to dry up. Soon, the beautiful rose started to lose her color. Her petals became dry and <b>weak</b>. She was very thirsty, but there was no water anywhere. One day, the rose saw a small bird fly down and gently <b>peck</b> at the cactus. The bird drank some water from inside the cactus and flew away, happy and <b>refreshed</b>.<br><br>The rose was surprised. She didn't know the cactus had water inside. Feeling <b>embarrassed</b>, the rose spoke to the cactus. “I'm sorry for the way I treated you,” she said. “I didn't know you were so strong and helpful. Could you please give me some water?” The kind cactus smiled and shared his water with the rose.<br><br>Slowly, the rose came back to life. From that day on, she never judged anyone by how they looked again."
+                }
+              ]
+            },
+            {
+              "title": "3) Comprehension — ص44",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Answer the questions.</b><br>1. What happened to the rose in the summer?<br>2. How did the rose feel about how the cactus looked?<br>3. What did the cactus do for the rose when she asked for help?<br>4. What did the bird do to get water?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What happened to the rose in the summer?",
+                  "a": "The summer was much hotter than usual and the desert grew drier. The rose lost her color and her petals became dry and weak. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How did the rose feel about how the cactus looked?",
+                  "a": "She thought he was unpleasant to look at. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What did the cactus do for the rose when she asked for help?",
+                  "a": "He smiled and shared his water with her. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What did the bird do to get water?",
+                  "a": "It pecked at the cactus and drank some water from inside it. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write (T) True or (F) False.</b><br>1. The kind cactus shared his stored water with the rose.<br>2. At the beginning, the rose liked the cactus.<br>3. The rose didn't say sorry to the cactus.<br>4. The bird drank some water from inside the rose.<br>5. The cactus and the rose became friends."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The kind cactus shared his stored water with the rose.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. At the beginning, the rose liked the cactus.",
+                  "a": "F (she thought he was unpleasant) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. The rose didn't say sorry to the cactus.",
+                  "a": "F (she said sorry) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The bird drank some water from inside the rose.",
+                  "a": "F (from inside the cactus) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. The cactus and the rose became friends.",
+                  "a": "T (the summary on p.44 says they became good friends) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the summary.</b><br>said sorry - soft - rose - cactus - water - dry - proud<br>In a (1) ____ desert, there lived a (2) ____ with (3) ____ red petals. She was very (4) ____ and often made fun of the rough (5) ____ covered in sharp thorns. During a very hot summer, the desert became even drier, and the rose became weak and thirsty. One day, she saw a bird drink (6) ____ from inside the cactus. Feeling sorry, she (7) ____ , and the kind cactus shared his water with her, and they became good friends."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "dry ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "rose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "soft ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4)",
+                  "a": "proud ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5)",
+                  "a": "cactus ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6)",
+                  "a": "water ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(7)",
+                  "a": "said sorry ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Discuss.</b><br>1. What is the moral of the story?<br>2. If you were the cactus, what would you have done? Why?"
+                }
+              ]
+            },
+            {
+              "title": "4) Pronunciation: syllables and stress — ص45",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u3/05-pronunciation-syllables-stress.mp3",
+                  "label": "🎧 Listen and clap"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and clap for each syllable.</b><br>tailor • mechanic • vehicle • architect • traffic • officer"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "tailor",
+                    "mechanic",
+                    "vehicle",
+                    "architect",
+                    "traffic",
+                    "officer"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip:</b> Stress is the part of the word we say louder and stronger. In one-syllable words, the whole word is stressed. NURSE. In two-syllable words, stress is usually on the first syllable. tailor → TAI-lor. In some three-syllable words, stress is on the second syllable. mechanic → me-CHAN-ic."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the stress in “tailor”?",
+                  "a": "On the first syllable: TAI-lor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the stress in “mechanic”?",
+                  "a": "On the second syllable: me-CHAN-ic ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔬 Lesson 4: A Biography of an Egyptian Hero",
+          "steps": [
+            {
+              "title": "1) Read — ص46",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b> Who's your favorite famous Egyptian person?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u3/06-text-biography-el-sayed.mp3",
+                  "label": "🎧 Listen: Dr. Mostafa El Sayed"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Dr. Mostafa El Sayed: Science With a Golden Touch</b><br><br>Dr. Mostafa El-Sayed is a <b>brilliant</b> Egyptian scientist! He was born in Egypt in 1933 and had a great love for learning from a young age. He studied at Ain Shams University in Cairo before going to the United States to continue his scientific research.<br><br>Dr. El-Sayed became a <b>global expert</b> in chemistry and <b>nanoscience</b>. Nanoscience is the study of very tiny things - much smaller than a human hair. One of his most important discoveries is called El-Sayed's Rule, a scientific idea that was named after him.<br><br>One of his biggest achievements is his work with tiny gold particles. He found out how these “gold <b>nanoparticles</b>” can be used to help doctors detect and treat some types of <b>cancer</b>.<br><br>Because of his important discoveries, Dr. El-Sayed has received many major <b>awards</b>, including the U.S. National Medal of Science. He's a true hero of science and a source of pride for Egypt!"
+                }
+              ]
+            },
+            {
+              "title": "2) Answer and write — ص47",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Answer.</b><br>1. Where was Mostafa El-Sayed born?<br>2. What did Dr. El-Sayed become an expert in?<br>3. How could El-Sayed help doctors detect and treat some types of cancer?<br>4. Why do you think Egypt is proud of Dr. El-Sayed?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where was Mostafa El-Sayed born?",
+                  "a": "In Egypt (in 1933). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What did Dr. El-Sayed become an expert in?",
+                  "a": "Chemistry and nanoscience. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How could El-Sayed help doctors detect and treat some types of cancer?",
+                  "a": "With his work on tiny gold particles (gold nanoparticles). ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: Tips for writing a biography</b><br>1. Start with key facts<br>2. Tell about their early life<br>3. Say what they did<br>4. Use the correct time order<br>5. Add fun facts<br>6. Use clear and simple language<br>7. End with their impact"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text about Dr. Mostafa El-Sayed again. Then, write these sentences in the correct order, from 1 to 4.</b><br>A. He became an expert in chemistry and nanoscience.<br>B. Mostafa El-Sayed is a brilliant Egyptian scientist!<br>C. He found out tiny gold particles can help doctors fight cancer.<br>D. He studied in Egypt and then in the United States."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Correct order",
+                  "a": "B 1, D 2, A 3, C 4 (derived from the text order) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write.</b> Write a biography (60-70 words) about your favorite famous Egyptian person."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎨 Lesson 5: Think and Create",
+          "steps": [
+            {
+              "title": "1) Let's Solve a Community Problem — ص48",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Food Waste In Egypt</b><br><br><b>Causes</b><br>• People make more food than they eat.<br>• Restaurants throw away leftover food.<br>• No easy way to donate extra food.<br>• People don't think about wasting food.<br><br><b>Effects</b><br>• Good food is thrown away.<br>• Many poor people don't get food.<br>• Wasting food wastes money and water.<br>• More garbage, which causes more pollution.<br><br><b>Solutions</b><br>• Plan meals.<br>• Shop smart.<br>• Support food banks.<br>• Feed animals leftovers.<br>• Store food properly."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work in groups.</b> Identify a problem in your community and suggest some creative solutions. Answer these questions to help you: 1. What are the causes? 2. What are the effects? 3. What are the solutions?<br><b>Rate your work:</b> We used a main heading and sub-headings. We added pictures and details."
+                }
+              ]
+            },
+            {
+              "title": "2) Quick Review — ص49",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Label the pictures</b> (the 8 jobs): paramedic, architect, water resources engineer, mechanic, tailor, delivery person, street cleaner, traffic officer."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Choose can, can't or able to.</b> (as in the book key)<br>1. Can a delivery person ride motorcycles?<br>2. My brother is able to fix my computer.<br>3. Ali can't run fast. He hurt his leg.<br>4. She is able to answer all the questions of the test.<br>5. My little brother can't write yet, but he's learning.<br>6. Laila and Hana are able to finish their homework before dinner.<br>7. Can you speak French? Yes, I can.<br>8. I can't go to the park today. I have a lot of work to do."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Read and answer.</b><br>Mostafa El-Sayed is a famous Egyptian scientist born in 1933 who became an expert in chemistry and nanoscience. After studying in Cairo, he continued his research in the United States. He is known for “El-Sayed's Rule” and his work with gold nanoparticles to help detect and treat cancer. His discoveries have earned him many important awards, and he is a great source of pride for Egypt.<br>1. Where was Mostafa El-Sayed born and where did he continue his research?<br>2. What scientific field is Dr. El-Sayed an expert in?<br>3. How were gold nanoparticles used in his research?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What scientific field is Dr. El-Sayed an expert in?",
+                  "a": "Chemistry and nanoscience. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How were gold nanoparticles used in his research?",
+                  "a": "To help detect and treat cancer. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. ...where did he continue his research?",
+                  "a": "In the United States (the passage says he was born in 1933; the book's biography on p.46 says he was born in Egypt). ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Review 1 — ص50-53",
+          "steps": [
+            {
+              "title": "Exercises 1-2 — ص50-51",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Match and write.</b><br>a. tailor  b. paramedic  c. architect  d. mechanic  e. traffic officer  f. teacher<br>1. Helps people cross the road safely.<br>2. Makes clothes.<br>3. Designs buildings.<br>4. Fixes cars.<br>5. Helps sick or injured people.<br>6. Works in a classroom."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Helps people cross the road safely.",
+                  "a": "traffic officer ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Makes clothes.",
+                  "a": "tailor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Designs buildings.",
+                  "a": "architect ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Fixes cars.",
+                  "a": "mechanic ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Helps sick or injured people.",
+                  "a": "paramedic ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. Works in a classroom.",
+                  "a": "teacher ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Complete using the words in the box.</b><br>vehicle - community - uniform - emergency - bin - recycling<br>1. Always throw rubbish in the ____ .<br>2. A ____ is a group of people who live together.<br>3. Doctors and paramedics wear a ____ .<br>4. We put bottles and paper in the ____ box.<br>5. We call 123 in case of ____ .<br>6. A bus is a kind of ____ ."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Always throw rubbish in the ____ .",
+                  "a": "bin ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. A ____ is a group of people who live together.",
+                  "a": "community ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Doctors and paramedics wear a ____ .",
+                  "a": "uniform ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. We put bottles and paper in the ____ box.",
+                  "a": "recycling ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. We call 123 in case of ____ .",
+                  "a": "emergency ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. A bus is a kind of ____ .",
+                  "a": "vehicle ✓"
+                }
+              ]
+            },
+            {
+              "title": "Exercises 3-4 — ص51",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. Circle the correct word.</b><br>1. Do you usually (go - goes) out with your friends?<br>2. The children ( are playing - play ) in the park today.<br>3. We ( am not listening - are not listening) to the radio at the moment.<br>4. He ( isn't riding - aren't riding ) his bicycle this afternoon.<br>5. Ali (visit - visits) his grand parents every Saturday.<br>6. ( Am - Is ) the cat sleeping on the couch?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Do you usually (go - goes) out with your friends?",
+                  "a": "go ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. The children ( are playing - play ) in the park today.",
+                  "a": "are playing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. We ( am not listening - are not listening) to the radio at the moment.",
+                  "a": "are not listening ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. He ( isn't riding - aren't riding ) his bicycle this afternoon.",
+                  "a": "isn't riding ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Ali (visit - visits) his grand parents every Saturday.",
+                  "a": "visits ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. ( Am - Is ) the cat sleeping on the couch?",
+                  "a": "Is ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Complete with can, can't or able to.</b><br>1. A fish ____ walk, but it ____ swim.<br>2. She ____ swim, so she wears a life jacket in the pool.<br>3. We have a new car, so now we are ____ visit our family more often.<br>4. Are you ____ lift this box? It's very heavy!<br>5. My little brother ____ tie his shoes yet, but he's learning.<br>6. They have practiced a lot, so they are ____ play the song perfectly now."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. A fish ... walk, but it ... swim.",
+                  "a": "can't / can ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. She ... swim, so she wears a life jacket in the pool.",
+                  "a": "can't (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. ...we are ... visit our family more often.",
+                  "a": "able to ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Are you ... lift this box?",
+                  "a": "able to ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. My little brother ... tie his shoes yet",
+                  "a": "can't (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. ...they are ... play the song perfectly now.",
+                  "a": "able to ✓"
+                }
+              ]
+            },
+            {
+              "title": "Exercises 5-9 — ص52-53",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>5. Read and answer.</b><br>“Ali always helps his friends at school. He picks up rubbish in the playground and puts it in the bin. He tells his friends to recycle paper and bottles. Ali thinks everyone should keep the school clean.”<br>1. What does Ali do in the playground?<br>2. What does he tell his friends?<br>3. Do you think Ali is helpful? Why?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What does Ali do in the playground?",
+                  "a": "He picks up rubbish and puts it in the bin. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What does he tell his friends?",
+                  "a": "To recycle paper and bottles. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Story Elements</b><br>One sunny morning, in a cozy house next to a big, green park, a small kitten named Whiskers was playing. He loved to chase butterflies. Suddenly, a big, noisy dog ran by, and Whiskers got scared! He ran away quickly, right into the middle of the big park. Now, Whiskers was all alone and didn't know how to find his way back home. He started to meow sadly.<br>1. Who are the characters in this story?<br>2. What is the setting of this story? (Where and when does it happen?)<br>3. What is one important event that happens in the story?<br>4. What is the problem in this story?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Who are the characters in this story?",
+                  "a": "Whiskers (a small kitten) and a big, noisy dog. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What is the setting of this story?",
+                  "a": "One sunny morning, in a cozy house next to a big, green park. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What is one important event that happens in the story?",
+                  "a": "A big, noisy dog ran by, and Whiskers got scared and ran away into the middle of the park. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What is the problem in this story?",
+                  "a": "Whiskers was all alone and didn't know how to find his way back home. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>7. Make a poster.</b><br>Instructions: Design a poster to tell people how to keep their community clean."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>8. Reflection question.</b><br>Write two sentences about how you help your family or community."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>9. Match the Problem to its Solution!</b><br>Read each problem in Column A. Then, find the best solution for it in Column B.<br><b>Problems:</b> There is a lot of trash and plastic on the streets. / Many children don't have a safe place to play outside. / People don't know their neighbors very well. / The local park has broken swings and dirty benches.<br><b>Solutions:</b> a. Organize a “Meet Your Neighbors” day with games and food. b. Start a community cleanup day and put more trash bins. c. Ask the city to fix the equipment and clean the park regularly. d. Build a new community center or a safe playground."
+                },
+                {
+                  "t": "reveal",
+                  "q": "There is a lot of trash and plastic on the streets.",
+                  "a": "b. Start a community cleanup day and put more trash bins. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Many children don't have a safe place to play outside.",
+                  "a": "d. Build a new community center or a safe playground. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "People don't know their neighbors very well.",
+                  "a": "a. Organize a “Meet Your Neighbors” day with games and food. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "The local park has broken swings and dirty benches.",
+                  "a": "c. Ask the city to fix the equipment and clean the park regularly. (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص99",
+          "steps": [
+            {
+              "title": "Unit 3: Community Builders — I can",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>I can</b> (I need help / I'm not sure / I got it)<br>• Describe jobs that help my community.<br>• Describe jobs that help my community.<br>• Read and understand texts about helping the community.<br>• Understand conversations about community jobs and helping.<br>• Talk or write about how to solve problems in my community.<br>• Read a short biography about a famous Egyptian person.<br>• Write a short biography about a famous person.<br>• Talk about permission using can and can't.<br>• Read a story and find the characters and the moral lesson.<br>• Recognize two-and three- syllable words with long sounds."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Unit 4: Resources Around Us",
+      "description": "الوحدة الرابعة: الموارد من حولنا. مصر في الماضي والحاضر (المواد التي استخدمها المصريون القدماء)، واستخدام الطاقة بحكمة، والأفعال الناقصة must / mustn't / should / shouldn't، وكنوز من باطن الأرض (المعادن)، ونطق الصوتين /uː/ و /ʊ/، والموارد الصناعية وخطوات البحث، وملف حقائق عن السد العالي. كل النصوص منقولة من كتاب الوزارة 2026/27 ص54-68، مع نص الاستماع من Audio Script ص104-105.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u4.pdf",
+      "sections": [
+        {
+          "title": "⚒️ الوحدة الرابعة: Resources Around Us",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes — ص54",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 4: Resources Around Us</b><br><b>Learning Outcomes</b><br><br><b>Listening</b><br>• Identify key facts in short texts about materials and energy<br>• Follow conversations about real life topics<br>• Identify specific information using context clues and key vocabulary<br>• Identify long and short /ʊ/ and /uː/<br><br><b>Speaking</b><br>• Talk about materials used in Egypt<br>• Share ideas with a partner about how to save energy<br>• Express opinions and give advice using modal verbs<br><br><b>Reading</b><br>• Differentiate between natural and man-made resources in an informational text<br>• Identify facts, details, and main ideas in a short passage<br>• Answer WH-questions and complete tasks based on reading<br><br><b>Writing</b><br>• Write a fact file<br>• Use modal verbs correctly (must, mustn't, should, shouldn't) in writing<br>• Plan and organize a research using clear steps"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏺 Lesson 1: Egypt: Past and Present",
+          "steps": [
+            {
+              "title": "1) Think, listen and match — ص55-56",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b><br>Do you think ancient materials are still useful today? Why or why not?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/01-vocabulary.mp3",
+                  "label": "🎧 Listen, look, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and repeat.</b><br>• <b>granite</b><br>• <b>colored stones</b><br>• <b>gold</b><br>• <b>clay</b><br>• <b>papyrus</b><br>• <b>bricks</b><br>• <b>temple</b><br>• <b>amulet</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "granite",
+                    "colored stones",
+                    "gold",
+                    "clay",
+                    "papyrus",
+                    "bricks",
+                    "temple",
+                    "amulet"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and match.</b><br>1. material<br>2. survive<br>3. ancient<br>4. decorate<br>5. wrapped<br>6. modern<br><br>a. very old; from a long time ago<br>b. from recent times; not old<br>c. something used to make things<br>d. covered something by putting material or cloth around it<br>e. to make something look nice or beautiful<br>f. to continue to exist for a long time"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. material",
+                  "a": "c: something used to make things ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. survive",
+                  "a": "f: to continue to exist for a long time ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. ancient",
+                  "a": "a: very old; from a long time ago ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. decorate",
+                  "a": "e: to make something look nice or beautiful ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. wrapped",
+                  "a": "d: covered something by putting material or cloth around it ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. modern",
+                  "a": "b: from recent times; not old ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Listen and answer — ص56",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/02-dialog-ancient-materials.mp3",
+                  "label": "🎧 Listen: Nour and Omar"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen to the conversation and answer the questions.</b> (Audio Script, pp.104-105)<br><br><b>Nour:</b> Hey Omar! Are you working on the history project?<br><b>Omar:</b> Yes! I'm reading about materials the ancient Egyptians used. It's so cool. They used stone, clay, papyrus, linen, wood, and even gold!<br><b>Nour:</b> That's amazing! I saw a picture of a papyrus scroll in a museum. It's unbelievable how long that material could survive.<br><b>Omar:</b> I know! And some materials are still used today. Stone is used in modern buildings–just like they used it for pyramids and temples.<br><b>Nour:</b> And statues! I love how they carved huge statues from granite. We still use stone today for sculptures and buildings.<br><b>Omar:</b> And linen! It's made from flax. Ancient Egyptians wore it every day–and even wrapped mummies in it.<br><b>Nour:</b> My grandma has a linen dress. It's soft, cool, and simple.<br><b>Omar:</b> Clay is another interesting one. They made pots, jars, bricks–and small statues and amulets too!<br><b>Nour:</b> Amulets? You mean, like small objects people believed could protect them?<br><b>Omar:</b> Exactly! Some were shaped like animals. They used gold and small colorful stones to make jewelry.<br><b>Nour:</b> These materials are natural, strong, and useful. That's why they lasted thousands of years. Ancient Egyptian culture is really fascinating."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Questions</b><br>1. What materials did the Ancient Egyptians use?<br>2. Where did Nour see a picture of a papyrus scroll?<br>3. Why did the Ancient Egyptians use linen in hot weather?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What materials did the Ancient Egyptians use?",
+                  "a": "Stone, clay, papyrus, linen, wood, and gold. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Where did Nour see a picture of a papyrus scroll?",
+                  "a": "In a museum. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why did the Ancient Egyptians use linen in hot weather?",
+                  "a": "Because linen is soft and cool (derived from the conversation; the book gives no key). ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer.</b><br>4. What is Omar working on? a) A science project b) A math test c) A history project d) A reading assignment<br>5. Which material did the Ancient Egyptians use for writing? a) Linen b) Papyrus c) Clay d) Stone<br>6. What is papyrus described as? a) A kind of cloth b) A golden ornament c) A writing material that lasts long d) A type of stone<br>7. What material is still used today in buildings? a) Clay b) Linen c) Stone d) Papyrus<br>8. What did Ancient Egyptians carve statues from? a) Clay b) Granite c) Gold d) Wood<br>9. What is linen made from? a) Cotton b) Wool c) Flax d) Papyrus"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What is Omar working on?",
+                  "a": "c) A history project ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Which material did the Ancient Egyptians use for writing?",
+                  "a": "b) Papyrus (derived from the script and p.57) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. What is papyrus described as?",
+                  "a": "c) A writing material that lasts long (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7. What material is still used today in buildings?",
+                  "a": "c) Stone ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8. What did Ancient Egyptians carve statues from?",
+                  "a": "b) Granite ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9. What is linen made from?",
+                  "a": "c) Flax ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Vocabulary practice — ص57",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and choose.</b><br>1. Decorate/Ancient means to make something look nice or beautiful.<br>2. To wrap/survive is to continue to exist for a long time.<br>3. Material/Modern is something used to make things."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Decorate/Ancient means to make something look nice or beautiful.",
+                  "a": "Decorate ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. To wrap/survive is to continue to exist for a long time.",
+                  "a": "survive ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Material/Modern is something used to make things.",
+                  "a": "Material ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete using the words in the box.</b><br>linen - stones - temples - papyrus - granite<br>1. Ancient Egyptians used ____ to wrap mummies.<br>2. We use colored ____ to make beautiful jewelry.<br>3. Ancient Egyptians carved huge statues from ____ .<br>4. In Egypt, we have many ____ that we can visit.<br>5. The Ancient Egyptians used ____ to write on."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Ancient Egyptians used ____ to wrap mummies.",
+                  "a": "linen ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. We use colored ____ to make beautiful jewelry.",
+                  "a": "stones ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Ancient Egyptians carved huge statues from ____ .",
+                  "a": "granite ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. In Egypt, we have many ____ that we can visit.",
+                  "a": "temples ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. The Ancient Egyptians used ____ to write on.",
+                  "a": "papyrus ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work with your partner. Read the example. Describe the pictures.</b><br>“In Picture (1), it is clay. It is a soft material which contains tiny particles of grain. Ancient Egyptians used it to make pots.”<br>(Pictures: 1 clay pot, 2 gold, 3 colored stones.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "💡 Lesson 2: Let's Use Energy Wisely!",
+          "steps": [
+            {
+              "title": "1) Before you read — ص58",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Before you read, answer the following question.</b><br>Why is it important to save energy at home, school, and in the streets?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/03-text-use-energy-wisely.mp3",
+                  "label": "🎧 Listen: Let's Use Energy Wisely!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text. What are some ways we can save electricity at home?</b><br><br>Energy is something we all need every day–to light our homes, cook, watch TV, and charge our phones. In Egypt, we use electricity, gas, and <b>solar power</b>. But energy is not endless, so we must use it wisely. Some energy comes from nature, like the sun and wind, which are clean and don't <b>pollute</b>. Egypt has lots of sunshine, so using more <b>solar panels</b> saves money and helps the planet.<br><br>Other energy types, like oil and gas, can <b>harm</b> the Earth. We should save energy by turning off lights and devices when not in use, closing the fridge door quickly, and using the right size pot for cooking. Cars and buses use fuel which pollutes the air. Walking or biking short distances also saves energy and keeps us healthy.<br><br>Wasting energy causes <b>climate</b> change, which affects animals and their homes. Small daily actions can make a big difference. Together, we can <b>protect</b> our country and planet–we should all be Energy Heroes!"
+                }
+              ]
+            },
+            {
+              "title": "2) Vocabulary and questions — ص59",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read the words in bold and write.</b><br>1. To make something dirty or unsafe, especially the air, water, or land ( ... )<br>2. Caring for something so you don't make mistakes or cause harm ( ... )<br>3. The usual weather in a place over a long time ( ... )"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. To make something dirty or unsafe, especially the air, water, or land",
+                  "a": "pollute ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Caring for something so you don't make mistakes or cause harm",
+                  "a": "protect (derived from the bold words of the text) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. The usual weather in a place over a long time",
+                  "a": "climate ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. We use ____ to get energy from the sun. a) wind turbines b) greenhouses c) fridges d) solar panels<br>2. Gases from cars and buses can ____ the air. a) pollute b) clean c) charge d) protect<br>3. Don't ____ water when you brush your teeth. a) use b) harm c) waste d) close<br>4. We must ____ the Earth from pollution. a) forget b) protect c) use d) leave"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. We use ____ to get energy from the sun.",
+                  "a": "d) solar panels ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Gases from cars and buses can ____ the air.",
+                  "a": "a) pollute ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Don't ____ water when you brush your teeth.",
+                  "a": "c) waste ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. We must ____ the Earth from pollution.",
+                  "a": "b) protect ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. What types of energy do people use in Egypt?<br>2. Why should we turn off lights and fans when we don't need them?<br>3. How can walking or riding a bike help save energy?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What types of energy do people use in Egypt?",
+                  "a": "Electricity, gas, and solar power. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why should we turn off lights and fans when we don't need them?",
+                  "a": "To save energy, because energy is not endless (derived from the text). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How can walking or riding a bike help save energy?",
+                  "a": "Cars and buses use fuel which pollutes the air. Walking or biking short distances saves energy and keeps us healthy. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work in groups. Discuss and role-play.</b><br>What would you say to a friend who doesn't turn off the lights or TV? How can you help them save energy?"
+                }
+              ]
+            },
+            {
+              "title": "3) Language in Use: Modal Verbs — ص60",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Modal Verbs: Must / Mustn't / Should / Shouldn't</b><br><br><b>1. Must:</b> We use <b>must</b> followed by the infinitive form of the verb to say something is very important or a rule.<br><b>Example:</b> You must turn off the lights to save energy.<br><br><b>2. Mustn't:</b> We use must + not followed by the infinitive form of the verb to say something is not allowed.<br><b>Example:</b> You mustn't throw rubbish on the ground.<br><br><b>3. Should:</b> We use should + followed by the infinitive form of the verb to give advice or a good idea.<br><b>Example:</b> You should walk to school if it's close.<br><br><b>4. Shouldn't:</b> We use should + not followed by the infinitive form of the verb to say something is not a good idea.<br><b>Example:</b> You shouldn't waste water when washing your hands."
+                },
+                {
+                  "t": "reveal",
+                  "q": "When do we use “must”?",
+                  "a": "To say something is very important or a rule. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "When do we use “mustn't”?",
+                  "a": "To say something is not allowed. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "When do we use “should”?",
+                  "a": "To give advice or a good idea. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "When do we use “shouldn't”?",
+                  "a": "To say something is not a good idea. ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) Practice — ص61",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the following sentences with (must/mustn't).</b><br>1. You ____ cross the street when the light is red.<br>2. We ____ wear a uniform at school.<br>3. You ____ touch electrical wires.<br>4. You ____ listen to the teacher carefully."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. You ____ cross the street when the light is red.",
+                  "a": "mustn't (derived from the meaning) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. We ____ wear a uniform at school.",
+                  "a": "must (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. You ____ touch electrical wires.",
+                  "a": "mustn't (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. You ____ listen to the teacher carefully.",
+                  "a": "must (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write two sentences using “must” and two sentences using “mustn't” about your classroom.</b><br>Example: We must keep our classroom clean."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the situation and write advice using should or shouldn't.</b><br>1. Your friend is feeling sad. → You ...<br>2. Your brother leaves the lights on all night. → He ...<br>3. Your friend has a lot of homework. → She ..."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "⛏️ Lesson 3: Gifts from under the Ground",
+          "steps": [
+            {
+              "title": "1) Look and read — ص62",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and read.</b> gold • iron • rock"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/04-text-gifts-from-under-the-ground.mp3",
+                  "label": "🎧 Listen: Gifts from under the Ground"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text. What things come from under the ground?</b><br><br>Egypt has many valuable things under the ground. We call these things <b>minerals</b>. They are very important for our country.<br><br>Egypt has a lot of oil, <b>rocks</b>, and metals. We find oil deep under the ground, especially in the Western Desert and Sinai. <b>Oil</b> is a black liquid. Egypt sells oil to other countries. This brings money to Egypt. Egypt also has a lot of <b>natural gas</b> that we can use for cooking, heating, and making electricity for lights and TVs.<br><br><b>Gold</b> is a beautiful, yellow, shiny metal. Long ago, Ancient Egyptians used gold to make beautiful <b>jewelry</b> for kings and queens. Today, Egypt still finds gold in the Eastern Desert. Also, Egypt has <b>iron</b> in the Eastern Desert. Iron is a strong metal. We use iron to make steel. We use it to build big buildings and cars.<br><br>The soil in Egypt contains different kinds of minerals which help plants grow big and strong.<br><br>These <b>natural resources</b> help Egypt grow and develop. By using these minerals wisely, Egypt can build a strong future for everyone."
+                }
+              ]
+            },
+            {
+              "title": "2) Questions — ص63",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write T (True) or F (False).</b><br>1. Oil is found in the air.<br>2. Egypt sells oil to other countries.<br>3. Natural gas helps heat food.<br>4. The Ancient Egyptians made jewelry from natural gas.<br>5. Natural resources helps plants grow better.<br>6. Steel is used for cars and buildings."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Oil is found in the air.",
+                  "a": "F (deep under the ground) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Egypt sells oil to other countries.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Natural gas helps heat food.",
+                  "a": "T (it is used for cooking and heating) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The Ancient Egyptians made jewelry from natural gas.",
+                  "a": "F (from gold) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Natural resources helps plants grow better.",
+                  "a": "T (derived: minerals in the soil help plants grow) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. Steel is used for cars and buildings.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Answer the following questions.</b><br>1. What do we call the valuable things under the ground in Egypt?<br>2. Where do we find oil in Egypt?<br>3. How is the soil in Egypt?<br>4. Why are natural resources important for Egypt?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What do we call the valuable things under the ground in Egypt?",
+                  "a": "Minerals. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Where do we find oil in Egypt?",
+                  "a": "Deep under the ground, especially in the Western Desert and Sinai. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How is the soil in Egypt?",
+                  "a": "It contains different kinds of minerals which help plants grow big and strong. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Why are natural resources important for Egypt?",
+                  "a": "They help Egypt grow and develop, and by using minerals wisely Egypt can build a strong future for everyone. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Vocabulary Focus: Match the mineral with what it is used for.</b><br>1. Oil<br>2. Natural gas<br>3. Gold<br>4. Iron<br><br>a. making jewelry<br>b. making steel for buildings<br>c. cooking and heating homes<br>e. making cars go"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Oil",
+                  "a": "e. making cars go (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Natural gas",
+                  "a": "c. cooking and heating homes ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Gold",
+                  "a": "a. making jewelry ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Iron",
+                  "a": "b. making steel for buildings ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Talk About It! Work in pairs, ask and answer the questions.</b><br>1. Which mineral from the text do you think is the most important for daily life? Why?<br>2. Imagine you are an Ancient Egyptian. What would you do with gold?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write About It!</b> Choose one mineral from the text. Write 3-4 sentences about it: what it is, where it comes from, and what people use it for."
+                }
+              ]
+            },
+            {
+              "title": "3) Pronunciation: /uː/ and /ʊ/ — ص64",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/05-pronunciation-oo-sounds.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>/uː/ — Long “oo” sound</b> (in spoon, moon, school, ...)<br><b>/ʊ/ — Short “oo” sound</b> (in wood, book, look, good)"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "spoon",
+                    "moon",
+                    "school",
+                    "wood",
+                    "book",
+                    "look",
+                    "good"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and sort.</b><br>spoon - moon - good - foot - book - look<br>Long /uː/ | Short oo /ʊ/"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Long /uː/",
+                  "a": "spoon, moon ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Short oo /ʊ/",
+                  "a": "good, foot, book, look (derived from the examples on p.64) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and circle.</b><br>/ʊ/: 1. zoo / good / boot  2. wood / group / moon  3. moon / tooth / foot<br>/uː/: 1. foot / food / good  2. good / spoon / look  3. hook / school / book"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/ʊ/ 1. zoo / good / boot",
+                  "a": "good (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/ʊ/ 2. wood / group / moon",
+                  "a": "wood (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/ʊ/ 3. moon / tooth / foot",
+                  "a": "foot (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/uː/ 1. foot / food / good",
+                  "a": "food (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/uː/ 2. good / spoon / look",
+                  "a": "spoon (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "/uː/ 3. hook / school / book",
+                  "a": "school (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🧱 Lesson 4: Man-Made Resources",
+          "steps": [
+            {
+              "title": "1) Read — ص65",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and answer.</b><br>What do you think man-made resources are?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/06-text-man-made-resources.mp3",
+                  "label": "🎧 Listen: Omar's research project"
+                },
+                {
+                  "t": "teach",
+                  "html": "Hi! I'm Omar, and I'm doing a research project about man-made resources for my English class. I started by reading a book and searching the internet with my dad. I wrote facts in my notebook and printed pictures to help explain.<br><br>Man-made resources are things people create using natural materials. For example, plastic is made from oil and used for bottles, toys, and school supplies. Glass is made from sand and used in windows, mirrors, and cups. One interesting resource I learned about is bricks, made by mixing clay and water, then dried or baked. They are used to build houses, schools, and walls.<br><br>Paper is made from trees and processed in factories for writing and reading. People also recycle paper to make notebooks and newspapers.<br><br>To complete my project, I drew pictures of each resource and shared helpful tips, such as recycling plastic, reusing paper, and using cloth bags instead of plastic ones. Doing research was an important part of my work because it helped me understand new ideas, find accurate information, and learn more about the world around me."
+                }
+              ]
+            },
+            {
+              "title": "2) Read and answer — ص66",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and answer.</b><br>1. What project did Omar work on?<br>2. Where did Omar find information for his research?<br>3. Which man-made material did Omar include in his project?<br>4. Why is research important?<br>5. Which piece of information from the text is new to you?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What project did Omar work on?",
+                  "a": "A research project about man-made resources for his English class. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Where did Omar find information for his research?",
+                  "a": "By reading a book and searching the internet with his dad. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Which man-made material did Omar include in his project?",
+                  "a": "Plastic, glass, bricks and paper (any one; all are in the text). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Why is research important?",
+                  "a": "It helped Omar understand new ideas, find accurate information, and learn more about the world around him. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip: Here are some tips for doing research:</b><br>• Choose your topic.<br>• Ask simple questions, What is it? Where does it come from? etc.<br>• Use different sources like: school book, search safe websites, or ask an adult.<br>• Write short notes in your own words.<br>• Organize your ideas.<br>• Add pictures or drawings.<br>• Check spelling, grammar, and punctuation mistakes."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read each item on the checklist carefully. Then, tick (√) the box next to the step that should be included in your research.</b><br>Copy notes from internet. / Use only one resource. / Ask simple questions. / Check spelling mistakes. / Write long notes. / Add pictures or drawings. / Write in your own words. / Use unfriendly style. / Organize your ideas. / Choose your topic."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Steps to tick",
+                  "a": "Ask simple questions; Check spelling mistakes; Add pictures or drawings; Write in your own words; Organize your ideas; Choose your topic (derived from the Tip). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Steps NOT to tick",
+                  "a": "Copy notes from internet; Use only one resource; Write long notes; Use unfriendly style (derived from the Tip). ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌊 Lesson 5: Think and Create",
+          "steps": [
+            {
+              "title": "1) The High Dam — ص67",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g6/pri_g6_t1_english/u4/07-text-the-high-dam.mp3",
+                  "label": "🎧 Listen: The High Dam"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Look and read then make a fact file</b><br><br><b>The High Dam</b><br><br><b>What is the High Dam?</b><br>The High Dam is a <b>huge</b> wall that crosses the Nile River in Aswan, Egypt. It holds a large lake called Lake Nasser. The dam stops the river from <b>flooding</b> and keeps water for people to use during the year.<br><br><b>Why did Egyptians build it?</b><br>They built the High Dam to solve problems with flooding and drought. They also wanted to give people clean electricity and help farmers grow more <b>crops</b> with regular water.<br><br><b>When did Egyptians build it?</b><br>Egyptians built the High Dam in Aswan between <b>1960</b> and <b>1970</b>. It was officially completed and opened in <b>1970</b>. It took around ten years to build. Now, it helps Egypt with water and electricity every day.<br><br><b>“How does The High Dam help people?”</b><br>The High Dam helps people in many ways. Farmers use the water for <b>irrigation</b>, to grow vegetables, fruits, and grains all year. The dam also sends <b>electricity</b> to houses, schools, hospitals, and factories across Egypt. It protects cities from dangerous floods, and it makes sure people have water even when the river is low."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work with your partner. Make a fact file and follow steps:</b><br>1. Ask and answer questions.<br>2. Find key facts.<br>3. Write short sentences.<br>4. Add a title and sub-headings.<br>5. Include pictures.<br>6. Check spelling and grammar."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the High Dam?",
+                  "a": "In Aswan, on the Nile River. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "What is the lake behind it called?",
+                  "a": "Lake Nasser. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "When was it built?",
+                  "a": "Between 1960 and 1970; it opened officially in 1970. ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Quick Review — ص68",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Look and write.</b> (six pictures)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 1",
+                  "a": "clay ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 2",
+                  "a": "gold ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 3",
+                  "a": "granite ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 4",
+                  "a": "papyrus ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 5",
+                  "a": "colored stones ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 6",
+                  "a": "amulet ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Read and complete the sentences using (must, mustn't, should, or shouldn't).</b><br>1. You ____ turn off the lights when you leave the room.<br>2. We ____ waste water when brushing our teeth.<br>3. People ____ recycle plastic bottles to protect the environment.<br>4. You ____ throw rubbish in the street.<br>5. Students ____ study for their exams.<br>6. We ____ be quiet in the library.<br>7. You ____ eat too much junk food.<br>8. We ____ help keep our school clean."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1",
+                  "a": "must (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2",
+                  "a": "mustn't (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3",
+                  "a": "should (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4",
+                  "a": "mustn't (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5",
+                  "a": "should (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6",
+                  "a": "must (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7",
+                  "a": "shouldn't (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8",
+                  "a": "should (derived; must also fits) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص99",
+          "steps": [
+            {
+              "title": "Unit 4: Resources Around Us — I can",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>I can</b> (I need help / I'm not sure / I got it)<br>• Talk about materials used in Egypt (past and present).<br>• Find key facts in short texts about materials and energy.<br>• Share ideas about saving energy.<br>• Add prefixes and suffixes to words, and recognize the difference in pronunciation.<br>• Find specific information using clues and key words.<br>• Understand texts about natural and man-made resources.<br>• Find facts, details, and main ideas in a passage.<br>• Write a fact file about a material or resource.<br>• Use modal verbs correctly in my speaking and writing."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
