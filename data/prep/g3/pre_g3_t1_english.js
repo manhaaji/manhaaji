@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى: Personal Identity",
    "description": "في هذه الوحدة: نص القراءة «Who I Am Beyond My Looks»، واستماع «Self-discovery» وقصة د. مجدي يعقوب، ونص «The Mirror Moment»، وقصة «The School Garden Project» (الفصل الأول)، وحوار «Respecting Personal Identity»، وقواعد المضارع التام (مبني للمعلوم والمجهول)، وكتابة فقرة وصفية «What I Stand For»، وركن التقييم.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=1V0KiDI2ctwykD6EGBMr-HbmQ7AsaNkU4&export=download",
    "sections": [
     {
      "title": "🎯 Unit 1 Learning Outcomes",
@@ -795,7 +795,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية: Communication with Family and Friends",
    "description": "في هذه الوحدة: نص «Stay Connected»، واستماع مقابلة مريم، ونص «The Silent Dinner»، وقصة «The School Garden Project» (الفصل الثاني)، وحوار «Proper Communication Skills»، والشرط الثالث (Third Conditional)، وكتابة فقرة رأي «Staying Close»، وركن التقييم.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=1IEsGor9v3WogIbDoeKVL7BMiRkttbaUs&export=download",
    "sections": [
     {
      "title": "🎯 Unit 2 Learning Outcomes",
@@ -1581,7 +1581,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",
    "description": "في هذه الوحدة: نص «Robots and AI»، واستماع آدم ولينا و«The future of technology»، ونص «A Robot Teacher»، وقصة «The School Garden Project» (الفصل الثالث)، وحوار «Talking About AI»، والمستقبل البسيط للمبني للمجهول، وكتابة بريد إلكتروني «Smart Robots»، وركن التقييم، وReview 1 (الوحدات 1-3).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=17ZsN6WiJmMJVqhJxL8weJa6bUWelVQrs&export=download",
    "sections": [
     {
      "title": "🎯 Unit 3 Learning Outcomes",
@@ -2532,7 +2532,7 @@ window.richLessonData = {
    "title": "الوحدة الرابعة: Screen Time",
    "description": "في هذه الوحدة: نص «Screen Time»، واستماع «Smart Habits for Egypt's Smart Future»، ونص «Balancing Screen Time»، وقصة «The School Garden Project» (الفصل الرابع)، وحوار «Talking About Screen Time»، والأفعال الناقصة (must / can / mustn't / should) وأدوات الربط، وكتابة تدوينة «Small Change»، وركن التقييم.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u4.pdf",
+   "pdf": "https://drive.google.com/uc?id=188sKuvaLGaefBx4imaoOe6nSMdREhmdv&export=download",
    "sections": [
     {
      "title": "🎯 Unit 4 Learning Outcomes",
@@ -3254,7 +3254,7 @@ window.richLessonData = {
    "title": "الوحدة الخامسة: Design Thinking",
    "description": "في هذه الوحدة: نص «Think Like a Designer»، واستماع مدونة سارة «Design Sprint»، ونص «See Through Their Eyes»، وقصة «The School Garden Project» (الفصل الخامس)، وحوار «Learning About Design Thinking»، وظروف الترتيب (First, Next, Then, Finally) وفعل الأمر، وكتابة مراجعة «Try, Learn, and Improve»، وركن التقييم.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u5.pdf",
+   "pdf": "https://drive.google.com/uc?id=1QITE1Z0LCmvgMu6Bh-tHCzk8raRsC8-w&export=download",
    "sections": [
     {
      "title": "🎯 Unit 5 Learning Outcomes",
@@ -3961,7 +3961,7 @@ window.richLessonData = {
    "title": "الوحدة السادسة: Why Do We Like Stories? (مع Review 2)",
    "description": "في هذه الوحدة: نص «The Power of Stories»، واستماع علي وعمر «The Story That Helped Me»، وقصة «The Clever Fox» وعناصر القصة، وقصة «The School Garden Project» (الفصل السادس)، وحوار «The Power of Stories»، والكلام المنقول (Reported Speech)، وكتابة قصة «My Own Story»، وركن التقييم، وReview 2 (الوحدات 4-6).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g3/english/u6.pdf",
+   "pdf": "https://drive.google.com/uc?id=1KguSfQGx2JLYkuHc_shFD7hDw8Q4pp7z&export=download",
    "sections": [
     {
      "title": "🎯 Unit 6 Learning Outcomes",

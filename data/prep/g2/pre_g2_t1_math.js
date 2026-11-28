@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعرّف الأعداد الحقيقية وغير النسبية، والفترات والعمليات عليها، ثم العمليات على الأعداد الحقيقية وقوانين الجذور التربيعية والتكعيبية وقوانين الأسس.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/math/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1MncNoXTbthqDpijEKaG-U24DKKJx7B1Z&export=download",
       "sections": [
         {
           "title": "مقدمة الوحدة الأولى: الأعداد والعمليات عليها",
@@ -1521,7 +1521,7 @@ window.richLessonData = {
       "title": "الوحدة الثانية: الجبر",
       "description": "نتعلم التحليل بإخراج العامل المشترك الأكبر، وتحليل ثلاثية الحدود، وتحليل الحالات الخاصة، والتحليل بالتقسيم، ونستخدمه في حل المعادلات.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/math/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1NYfUDPNNom1TAr5IRJeQ0MNVNImR0ZrV&export=download",
       "sections": [
         {
           "title": "مقدمة الوحدة الثانية: الجبر",
@@ -3280,7 +3280,7 @@ window.richLessonData = {
       "title": "الوحدة الرابعة: الإحصاء",
       "description": "نكوّن الجدول التكراري المتجمع الصاعد ونرسم المنحنى التكراري المتجمع الصاعد، ثم نقدّر الوسط الحسابي والوسيط والمنوال للجدول التكراري ذي المجموعات.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/math/u4.pdf",
+      "pdf": "https://drive.google.com/uc?id=1xCnXM9AKPO8F3OEANuEwLFEL2ihPIzV9&export=download",
       "sections": [
         {
           "title": "🎧 تمهيد: ماذا سنتعلم في هذه الوحدة؟",

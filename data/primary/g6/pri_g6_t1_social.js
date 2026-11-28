@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
    "description": "يتعرف التلميذ على موقع الوطن العربي وأهميته، وتضاريسه ومناخه ونباته الطبيعي، والتحديات البيئية التي تواجهه.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/social/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=1XZ0utKVBwJpICwfiHMYy1hIFsq0_Fo0g&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: وطننا العربي (الموقع - الأهمية)",
@@ -1620,7 +1620,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
    "description": "النشأة والهجرة، الخلفاء الراشدون، الأمويون والعباسيون",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/social/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=1yBUXw3JfJ5eV9OuhRTmzT4iamR0fJJUY&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: شبه الجزيرة العربية (قبل وبعد ظهور الإسلام)",
@@ -3222,7 +3222,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
    "description": "الزراعة والثروة الحيوانية والسمكية والمعادن والطاقة والسياحة",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/social/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=1EsxX9FbA1dwKkS19SZdkEYX9V9UoemhB&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: النشاط الزراعي في وطننا العربي",

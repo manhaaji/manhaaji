@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعلم في هذه الوحدة: الدرس 1-1 «قُوَى القُوَى» (قانون قوة القوة، وقوة حاصل ضرب قوتين، وقوة خارج قسمة قوتين)، والدرس 1-2 «المعادلات الأسية» (حل المعادلات الأسية باستخدام قوانين الأسس وخاصية تساوي القوى)، مع تقييم كل درس وتقييم الوحدة والنشاط.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g3/math/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1uzlO9ZJjXioJVSAgogjoslXWWFALu77C&export=download",
       "sections": [
         {
           "title": "📘 الدرس 1-1: قُوَى القُوَى (Powers of Powers)",
@@ -1040,7 +1040,7 @@ window.richLessonData = {
       "title": "الوحدة الثانية: الجبر",
       "description": "ندرس الدالة التربيعية وصيغتيها القياسية وصيغة الرأس وتمثيلها بيانياً، ونوجد أصفار كثيرات الحدود، ثم نتعامل مع دوال الكسور الجبرية النسبية: المجال والتبسيط والأصفار والمجال المشترك وتساوي الدوال والعمليات عليها.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g3/math/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1c-r_mfphAstSWTe8KdVCpdL0LtklY-64&export=download",
       "sections": [
         {
           "title": "🎧 تمهيد: ماذا سنتعلم في هذه الوحدة؟",

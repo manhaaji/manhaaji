@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "Unit 1: Let's Learn Together!",
       "description": "الوحدة الأولى: لنتعلم معاً. التحيات والتعارف، قواعد الفصل، الحرفان wh، وصف الأشخاص مع الفعل to be، الروتين اليومي مع المضارع البسيط. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1L7oyyzngawxjxkG4PM3ewYlg7Wd1FVic&export=download",
       "sections": [
         {
           "title": "🎯 أهداف الوحدة — ص5",
@@ -966,7 +966,7 @@ window.richLessonData = {
       "title": "Unit 2: My Family and I",
       "description": "الوحدة الثانية: أنا وأسرتي. أفراد الأسرة، الضمائر الملكية my/his/her، احتفالات الأسرة، الحرف x بصوت /gz/، كيف تساعدنا أسرتنا، الوظائف، والحرفان ph. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1HUPgGE0pGGvPdVLW31nWqJcZ42TRqC1P&export=download",
       "sections": [
         {
           "title": "🎯 أهداف الوحدة — ص27",
@@ -1451,7 +1451,7 @@ window.richLessonData = {
       "title": "Unit 3: New Adventures",
       "description": "الوحدة الثالثة: مغامرات جديدة. الأماكن من حولي، معالم مصر، حروف الصوت المضاعف ck والحروف الساكنة المزدوجة، علامات الترقيم، حروف الجر للمكان، الماضي البسيط، ومراجعة الوحدات 1 و2 و3. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=1KcIeOfeEFaM6IS45m9CMZsGH1BFbZh5A&export=download",
       "sections": [
         {
           "title": "🎯 أهداف الوحدة — ص43",
@@ -2418,7 +2418,7 @@ window.richLessonData = {
       "title": "Unit 4: Let’s Tell Stories!",
       "description": "الوحدة الرابعة: لنحكي القصص. المشاعر، كلمات الربط، الماضي البسيط (الأفعال المنتظمة وغير المنتظمة)، نطق حرف c الصلب /k/ والناعم /s/، وقصص قصيرة. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u4.pdf",
+      "pdf": "https://drive.google.com/uc?id=1CSk5eI1qDo5ufJT7KoZ5LcKMpBNVGi3m&export=download",
       "sections": [
         {
           "title": "🎯 أهداف الوحدة — ص67",
@@ -3023,7 +3023,7 @@ window.richLessonData = {
       "title": "Unit 5: Together Is Better",
       "description": "الوحدة الخامسة: معًا أفضل. العمل الجماعي والمهام المنزلية، أفعال الحركة، نطق حرف g الصلب /g/ والناعم /dʒ/، علامات الترقيم، وحوارات عن خدمة المجتمع. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u5.pdf",
+      "pdf": "https://drive.google.com/uc?id=1tOE82TGgwjst6x1RA-0BjR6b2wyAv8le&export=download",
       "sections": [
         {
           "title": "🎯 أهداف الوحدة — ص82",
@@ -3671,7 +3671,7 @@ window.richLessonData = {
       "title": "Unit 6: Dare to Dream",
       "description": "الوحدة السادسة: أجرؤ على الحلم. الأهداف والنجاح، المضارع المستمر، علامات الترقيم، نطق الحروف الساكنة الثلاثية المتجمعة، ثم مراجعة الوحدات 4 و5 و6. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u6.pdf",
+      "pdf": "https://drive.google.com/uc?id=1php3nyAXWyUZF4q-ri-91ThF9i2r1HBF&export=download",
       "sections": [
         {
           "title": "🎯 أهداف الوحدة — ص99",

@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "Unit 1: Amazing Places in Egypt",
       "description": "الوحدة الأولى: أماكن مذهلة في مصر. A day in Egypt (buy souvenirs, make furniture, play music, visit ancient sites, take photos)، ومحمية رأس محمد (coral reefs, snorkel, landscape)، والمضارع البسيط Present Simple، وقرى مصر (Around Egypt)، ونطق صوت /er/، وبريد إلكتروني غير رسمي عن يوم دراسي، وملصق عن الحياة اليومية في محافظة، ومراجعة سريعة. كل النصوص منقولة من كتاب الوزارة 2026/27 ص7-19، مع نصوص الاستماع من Audio Script ص101-102.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1D0HXmUEGQWDUSs9fpCVtnjCi4Jy4Ojga&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة الأولى: Amazing Places in Egypt",
@@ -763,7 +763,7 @@ window.richLessonData = {
       "title": "Unit 2: Our Nature",
       "description": "الوحدة الثانية: طبيعتنا. العناية بالنباتات (natural fertilizer, weeds, hibiscus, basil)، والطقس في المدن المصرية، والمضارع المستمر Present Continuous، ونهر النيل، ونطق الصوتين /e/ و /ɪ/، ورحلة إلى وادي الريان، وكتابة قصة عن رحلة، وبطاقة معلومات عن حيوان أو نبات. كل النصوص منقولة من كتاب الوزارة 2026/27 ص20-35، مع نص الاستماع من Audio Script ص102-103.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1s8jqNhAf9UHL9qR5SvqCsdo_0mQzWYDQ&export=download",
       "sections": [
         {
           "title": "🌿 الوحدة الثانية: Our Nature",
@@ -1476,7 +1476,7 @@ window.richLessonData = {
       "title": "Unit 3: Community Builders",
       "description": "الوحدة الثالثة: بُناة المجتمع. الوظائف التي تخدم المجتمع، والتحدث عن القدرة والإذن باستخدام can / can't / able to، وقصة The Proud Rose وعبرتها، وسيرة ذاتية للعالم المصري د. مصطفى السيد، ونطق الكلمات ذات المقطعين والثلاثة وموضع النبر، وحل مشكلة في المجتمع (Food Waste)، مع المراجعة Review 1. كل النصوص منقولة من كتاب الوزارة 2026/27 ص36-53، مع نصوص الاستماع من Audio Script ص103-104.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=1kZJWYMviojTsKyWZ-UVSLv1KJynoZnH9&export=download",
       "sections": [
         {
           "title": "🏗️ الوحدة الثالثة: Community Builders",
@@ -2409,7 +2409,7 @@ window.richLessonData = {
       "title": "Unit 4: Resources Around Us",
       "description": "الوحدة الرابعة: الموارد من حولنا. مصر في الماضي والحاضر (المواد التي استخدمها المصريون القدماء)، واستخدام الطاقة بحكمة، والأفعال الناقصة must / mustn't / should / shouldn't، وكنوز من باطن الأرض (المعادن)، ونطق الصوتين /uː/ و /ʊ/، والموارد الصناعية وخطوات البحث، وملف حقائق عن السد العالي. كل النصوص منقولة من كتاب الوزارة 2026/27 ص54-68، مع نص الاستماع من Audio Script ص104-105.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u4.pdf",
+      "pdf": "https://drive.google.com/uc?id=1Y3XLPex8tJ78Ly7QJPKeEcMoxtEjtq1D&export=download",
       "sections": [
         {
           "title": "⚒️ الوحدة الرابعة: Resources Around Us",
@@ -3183,7 +3183,7 @@ window.richLessonData = {
       "title": "Unit 5: Made in Egypt",
       "description": "الوحدة الخامسة: صُنع في مصر. رحلة عبر الزمن (المتحف المصري الكبير)، ومدينة الجلالة، والماضي البسيط Past Simple، وقصة حزمة العصي، ونطق نهايات -ed، والطاقة النظيفة وكتابة الرأي (بنبان)، ولوحة عرض عن قطعة من المتحف، ومراجعة سريعة. كل النصوص منقولة من كتاب الوزارة 2026/27 ص69-82، مع نصوص الاستماع من Audio Script ص105-106.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u5.pdf",
+      "pdf": "https://drive.google.com/uc?id=1_hEAWmPzzG4c22b39K93V7e1ymkenM9q&export=download",
       "sections": [
         {
           "title": "🇪🇬 الوحدة الخامسة: Made in Egypt",
@@ -4140,7 +4140,7 @@ window.richLessonData = {
       "title": "Unit 6: The Water Savers",
       "description": "الوحدة السادسة: حماة المياه. قصة The Water Savers عن ثلاثة أصدقاء (نور وأحمد وفريدة) يحافظون على المياه في مدرستهم: المفردات، التعريفات، الشخصيات، القصة كاملة، أسئلة الفهم، ترتيب الأحداث، ملخص القصة، ثم Review 2 والمسرد Glossary. كل النصوص منقولة من كتاب الوزارة 2026/27 ص84-97 وص107.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g6/english/u6.pdf",
+      "pdf": "https://drive.google.com/uc?id=1gTayZuYGtbQ93GI2XsU3oV9Of9q0401U&export=download",
       "sections": [
         {
           "title": "💧 الوحدة السادسة: The Water Savers",

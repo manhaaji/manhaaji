@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: الملامح الطبيعية لقارتي آسيا وأوروبا",
       "description": "نتعلم في هذه الوحدة: موقع ومساحة قارتي آسيا وأوروبا وأهميته الإستراتيجية والاقتصادية والحضارية، ومظاهر السطح (الجبال والهضاب والسهول)، والمعادن (الحديد والمنجنيز والكروم والنيكل والنحاس والبوكسيت والتيتانيوم واليورانيوم)، ومصادر الطاقة الأحفورية والمتجددة، ومشكلات التعدين وطرق مواجهتها، وتقييم الوحدة وأنشطتها.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/social/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=17VG2xbkZP1n82yI6ovjn5GGwMihOfTxe&export=download",
       "sections": [
         {
           "title": "🌍 مدخل الوحدة الأولى",
@@ -747,7 +747,7 @@ window.richLessonData = {
       "title": "الوحدة الثانية: الحضارات القديمة في قارة آسيا وعلاقتها بمصر",
       "description": "نتعلم في هذه الوحدة: نماذج من حضارات آسيا القديمة: حضارات بلاد العراق وفينيقيا، وحضارات بلاد اليمن القديم، وحضارتا الهند والصين، والحضارة الإسلامية، وعلاقاتها بالحضارة المصرية القديمة، وتقييم الوحدة وأنشطتها.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/social/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1OsFrgTkHcu5Vl2LjY84BgTQ8Pf9ZGh0Y&export=download",
       "sections": [
         {
           "title": "🌏 مدخل الوحدة الثانية",
@@ -1653,7 +1653,7 @@ window.richLessonData = {
       "title": "الوحدة الثالثة: النُّظُم البيئية في قارتي آسيا وأوروبا",
       "description": "نتعلم في هذه الوحدة: نُظُم الغابات في قارتي آسيا وأوروبا، ونُظُم الحشائش والصحاري، والنُّظُم البيئية المائية (العذبة والمالحة)، والأخطار التي تتعرض لها وجهود حمايتها، وتقييم الوحدة وأنشطتها.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/social/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=1BREgNxJyLLlL8B-T--UdRunCCbiHG4O3&export=download",
       "sections": [
         {
           "title": "🌳 الوحدة الثالثة: النُّظُم البيئية في قارتي آسيا وأوروبا",
@@ -2251,7 +2251,7 @@ window.richLessonData = {
       "title": "الوحدة الرابعة: الحضارات القديمة في قارة أوروبا وعلاقتها بمصر",
       "description": "نتعلم في هذه الوحدة: الحضارة اليونانية (كريت وإسبرطة وأثينا) ومصر تحت حكم الإسكندر الأكبر والبطالمة، والحضارة الرومانية ومصر في ظل الرومان والحقبة القبطية، وتقييم الوحدة وأنشطتها.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/social/u4.pdf",
+      "pdf": "https://drive.google.com/uc?id=1OOsF-5uK9sANS3rUGSGgXRsIYznaU9DH&export=download",
       "sections": [
         {
           "title": "🏛️ الوحدة الرابعة: الحضارات القديمة في قارة أوروبا وعلاقتها بمصر",

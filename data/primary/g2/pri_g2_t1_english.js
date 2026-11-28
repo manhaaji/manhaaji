@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "Unit 1: Let's Get Started!",
       "description": "الوحدة الأولى: التحيات والتعريف بالنفس (Hello, I'm Ali. What's your name? Good morning, Ms. Amira. May I sit down? Goodbye)، وأدوات الفصل (teacher, chair, desk, eraser, book, ruler, bag, window, door, board, pencil case)، وتركيب This is a… / That is a… / He is a…، والأصوات القصيرة للحروف a و e و i (cat, hat, cap — pen, ten, hen — zip, fig, bin).",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1DQehjHtJQ9WRAkT8kVegKqusttuONmiY&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة الأولى: Let's Get Started!",
@@ -689,7 +689,7 @@ window.richLessonData = {
       "title": "Unit 2: Colors, Shapes, and Numbers",
       "description": "الوحدة الثانية: الألوان والأشكال والأعداد. الألوان (red, blue, green, yellow, orange) والأشكال (circle, square, triangle) وتركيب This is a red circle. / What color is this? / What shape is this?، والأعداد من 1 إلى 10 والعد بالعشرات حتى 100 (How many …? I have …)، والمفرد والجمع (book / books)، والأصوات القصيرة o و u والمد الطويل a (dog, box, fox — sun, cup, bun — cake, lake, snake).",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1PJSDDFqJXeoQ0xh5GGiKFPcG3MMZKcKQ&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة الثانية: Colors, Shapes, and Numbers",
@@ -1410,7 +1410,7 @@ window.richLessonData = {
       "title": "Unit 3: Classroom Actions & Routines",
       "description": "الوحدة الثالثة: أفعال الصف والروتين اليومي. أفعال الحركة (read, write, clean, draw, sit, stand, play, color, sing) وتعليمات الصف (stand up, sit down, open your book, close your book, raise your hand, write your name, draw a circle, clap)، والزمن المضارع البسيط مع I (I read my book.)، والأصوات الساكنة في أول الكلمة (initial consonant sounds).",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=1mKfmJzp7ZqGDjKbwDFBOVM_ldbhzyMVX&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة الثالثة: Classroom Actions & Routines",
@@ -2218,7 +2218,7 @@ window.richLessonData = {
       "title": "Unit 4: Everyday Life",
       "description": "الوحدة الرابعة: الحياة اليومية. أفراد العائلة (father, mother, sister, brother, grandmother, grandfather)، وضمائر الملكية my / your و 's، والمضارع البسيط مع الروتين اليومي (wake up, eat, play, sleep, brush, read, wash, walk) وتعابير الوقت (in the morning, at night, after school)، وصوتا o و u الطويلان (nose, rose, cube, glue) وصوت th (thin, thick, thumb, thunder, math, teeth).",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u4.pdf",
+      "pdf": "https://drive.google.com/uc?id=1iTd8vZLinDOP2r_qiBcuwq-aKayJUVNk&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة الرابعة: Everyday Life",
@@ -2794,7 +2794,7 @@ window.richLessonData = {
       "title": "Unit 5: My Home",
       "description": "الوحدة الخامسة: بيتي. أثاث البيت وغرفه (table, chair, bed, door, window, lamp, cup, plate, kitchen, bedroom, bathroom, living room)، وحروف الجر للمكان on / under / next to / in، وعبارتا there is / there are، وأفعال البيت بالمضارع البسيط (cook, clean, eat, sleep, watch, read, wash, sit, help)، وصوتا th (mother, father, brother, this, that) و sh (sheep, ship, shop, fish, dish, brush).",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u5.pdf",
+      "pdf": "https://drive.google.com/uc?id=1vQPtZVIzsBtGP3KOBFo58VOITWt_0dkd&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة الخامسة: My Home",
@@ -3470,7 +3470,7 @@ window.richLessonData = {
       "title": "Unit 6: Rooms at Home",
       "description": "الوحدة السادسة: غرف البيت. أسماء الغرف (kitchen, living room, bedroom, bathroom, dining room, garden, hall, balcony)، وماذا نفعل في كل غرفة، والسؤال والجواب عن المكان (Where do you eat? / Where is the table?)، وعبارتا there is / there are مع in / on / next to، وصوت ch (cheese, chicken, chin, lunch, beach).",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u6.pdf",
+      "pdf": "https://drive.google.com/uc?id=1zjECVKfBcprtVQ7DRBCgxvD94n8Dt4H9&export=download",
       "sections": [
         {
           "title": "🌟 الوحدة السادسة: Rooms at Home",

@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الفصل الأول: شروط الاحتراق",
    "description": "نتعلم في هذا الفصل: الهواء واحتراق الأشياء، ودور الأكسجين، والهواء بعد الاحتراق، وهيا نتوسَّع: أدوات فحص الغازات، وركن إثرائي الفصل ١: الاحتراق وطاقة المستقبل.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=1dE08_LXB4kwtEwsIkgoCcLVAH3w41LUA&export=download",
    "sections": [
     {
      "title": "📖 الدرس ١-١: الهواء واحتراق الأشياء",
@@ -450,7 +450,7 @@ window.richLessonData = {
    "title": "الفصل الثاني: التنفس",
    "description": "نتعلم في هذا الفصل: كيف يحدث التنفس؟، وكيف تعمل الرئتان؟.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=16-XgOfjfa30sBoej6n2u7HVARrYfUROV&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٢-١: كيف يحدث التنفس؟",
@@ -681,7 +681,7 @@ window.richLessonData = {
    "title": "الفصل الثالث: الهضم",
    "description": "نتعلم في هذا الفصل: أين يذهب الطعام؟، ووظيفة اللُّعاب، وكيف يتم الامتصاص؟، وهيا نتوسَّع: وظائف الكبد.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=1T-klZoi_1tK5tYk_QFLiDV4c_ZzRWR1Q&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٣-١: أين يذهب الطعام؟",
@@ -1093,7 +1093,7 @@ window.richLessonData = {
    "title": "الفصل الرابع: الدورة الدموية والإخراج",
    "description": "نتعلم في هذا الفصل: القلب والدم، وكيف تعمل الكليتان؟، وأعضاء مختلفة، وركن إثرائي الفصل ٤: لُغز جسم الإنسان - الحكمة القديمة والعلم الحديث.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u4.pdf",
+   "pdf": "https://drive.google.com/uc?id=1WA64UdBUmH3gMnVHz4uiMAFATV2sAGpE&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٤-١: القلب والدم",
@@ -1538,7 +1538,7 @@ window.richLessonData = {
    "title": "الفصل الخامس: البناء الضوئي",
    "description": "نتعلم في هذا الفصل: ضوء الشمس والنشا، وتبادل الغازات.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u5.pdf",
+   "pdf": "https://drive.google.com/uc?id=10ISsWncrB_EyvLxwM-eGfveQvzcQamBI&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٥-١: ضوء الشمس والنشا",
@@ -1784,7 +1784,7 @@ window.richLessonData = {
    "title": "الفصل السادس: انتقال الماء في النبات",
    "description": "نتعلم في هذا الفصل: النتح، ومسار الماء، وركن إثرائي الفصل ٦: خيرات النيل - إستراتيجيات بقاء النباتات.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u6.pdf",
+   "pdf": "https://drive.google.com/uc?id=1XSfAi9--PrltRPX9HcZm9uT3dcEK9Ou7&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٦-١: النتح",
@@ -2050,7 +2050,7 @@ window.richLessonData = {
    "title": "الفصل السابع: السلسلة الغذائية",
    "description": "نتعلم في هذا الفصل: السلسلة الغذائية، والكائنات الحية والماء والهواء.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u7.pdf",
+   "pdf": "https://drive.google.com/uc?id=1CvUX8CvDh6A3z7KITes3pwUWTSrEzwMR&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٧-١: السلسلة الغذائية",
@@ -2283,7 +2283,7 @@ window.richLessonData = {
    "title": "الفصل الثامن: السلاسل الغذائية في مصر",
    "description": "نتعلم في هذا الفصل: السلاسل الغذائية في الصحراء ونهر النيل، وهيا نتوسع، وركن إثرائي الفصل ٨: دائمًا تبدأ بـ «النباتات».",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u8.pdf",
+   "pdf": "https://drive.google.com/uc?id=13Vnxt4lb-OH3x_eZamEE5b9I_t4rVYsE&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٨-١: السلاسل الغذائية في الصحراء ونهر النيل",
@@ -2501,7 +2501,7 @@ window.richLessonData = {
    "title": "الفصل التاسع: خصائص المحاليل",
    "description": "نتعلم في هذا الفصل: تصنيف المحاليل، وما الذي يذوب في المحاليل؟، وركن إثرائي الفصل ٩: «العين الكيميائية» التي ترى القوى غير المرئية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u9.pdf",
+   "pdf": "https://drive.google.com/uc?id=1HMU-Mm4CeF1YLwm7bmyGXndOKxS4jKvt&export=download",
    "sections": [
     {
      "title": "📖 الدرس ٩-١: تصنيف المحاليل",
@@ -2806,7 +2806,7 @@ window.richLessonData = {
    "title": "الفصل العاشر: تفاعل المحاليل مع الفلزات",
    "description": "نتعلم في هذا الفصل: المحاليل المائية والفلزات، وماذا يتبقى بعد التبخير؟، ومراجعة وتدريب الفصل ١٠، وركن إثرائي الفصل ١٠: علم التغيُّر - كيف تُبعث المعادن من جديد؟، وسلامة المُختبَر والأدوات المهنية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g6/science/u10.pdf",
+   "pdf": "https://drive.google.com/uc?id=1Bcg5mIgAPDjc72pISGpDfw-tS6n0Ukfc&export=download",
    "sections": [
     {
      "title": "📖 الدرس ١٠-١: المحاليل المائية والفلزات",

@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "Unit 1: Gen Alpha",
       "description": "In this unit we learn: the reading text «Gen Alpha: The Young Digital Natives», the interview «Gen Alpha's Digital Life», the text «The Gen Z-Alpha Bridge», the story «The Little Inventor» (Chapter One: The Creative Fair), the dialog «Finding Balance», the present continuous tense, writing a blog, and the Assessment Corner.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1rb4Vg71KIVprjF1hYSOngZ8apxKFEzol&export=download",
       "sections": [
         {
           "title": "📖 Lesson 1: Meet Gen Alpha",
@@ -729,7 +729,7 @@ window.richLessonData = {
       "title": "Unit 2: My Digital Footprint",
       "description": "In this unit we learn: the text «Protecting Your Privacy in the Digital Age», the podcast «Web Guardians», the text «Social Media and Your Digital Footprint», the story «The Little Inventor» (part 2: Never Stop Trying), the dialog «Staying Safe Online», the present simple and modal passive, writing tips to stay safe online, and the Assessment Corner.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1dpcsTr_zKn0aFasNcmZyHTLknuVneJyA&export=download",
       "sections": [
         {
           "title": "📖 Lesson 1: Protecting Your Privacy in the Digital Age",
@@ -1422,7 +1422,7 @@ window.richLessonData = {
       "title": "Unit 3: Facing Challenges (with Review 1)",
       "description": "In this unit we learn: the text about Soha, Laila's story «Advice for Facing Challenges», the text «Traffic Problems in Cairo and Their Solutions», the story «The Little Inventor» (Chapter Three: Inspiring Success), the dialog «When Things Get Hard», the past simple and past continuous, writing a paragraph, the Assessment Corner, and Review 1.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=1t8JzL5pqsQ9mpSP4-Qg5VyLUySJwct5g&export=download",
       "sections": [
         {
           "title": "📖 Lesson 1: Overcoming Challenges",
@@ -2261,7 +2261,7 @@ window.richLessonData = {
       "title": "Unit 4: Art and Expression",
       "description": "In this unit we learn: the text «A World of Imagination!», the interview with the artist Youssef, the article «Mahmoud Mokhtar», the story «The Adventure of the Hidden Island» (Chapter One: Different, but connected), the museum dialog, the connectors because, so, but and although, writing an email about art, and the Assessment Corner.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u4.pdf",
+      "pdf": "https://drive.google.com/uc?id=1PWsO1kGsN-SdoVDYLKQ7UIhXHQzahIku&export=download",
       "sections": [
         {
           "title": "📖 Lesson 1: A Journey Through Art!",
@@ -2955,7 +2955,7 @@ window.richLessonData = {
       "title": "Unit 5: Around the World",
       "description": "In this unit we learn: the blog «A Blogger's Journey (Japan and Morocco)», the audio «A Tour around Cairo», the text «Around the World in Four Amazing Places», the story «The Adventure of the Hidden Island» (Chapter Two: Freedom and Friendship), the dialog «Around the World», comparatives and superlatives, writing a social media post, and the Assessment Corner.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u5.pdf",
+      "pdf": "https://drive.google.com/uc?id=16iXgEhKfytAsvYNxYgMFV9qH3Z-5CEsr&export=download",
       "sections": [
         {
           "title": "📖 Lesson 1: Have You Ever Explored the World?",
@@ -3675,7 +3675,7 @@ window.richLessonData = {
       "title": "Unit 6: Young Innovators (with Review 2)",
       "description": "In this unit we learn: the text «Making your Ideas Happen», the talk about Ahmed Zewail, the article about Hany Azer, the story «The Adventure of the Hidden Island» (Chapter Three: Teamwork), the dialog «Young Innovators», the first and second conditionals, writing a biography (Ahmed Idris), the Assessment Corner, and Review 2.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u6.pdf",
+      "pdf": "https://drive.google.com/uc?id=1m46MPcdDzqXTK_9fm6vi1553OdNIbgGJ&export=download",
       "sections": [
         {
           "title": "📖 Lesson 1: Making Your Ideas Happen",

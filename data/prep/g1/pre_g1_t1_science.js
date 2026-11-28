@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (المادة) - الدرس الأول: تركيب الذرة",
    "description": "نتعلم في هذا الفصل: تركيب الذرة.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=13P-apov_rNQp0f-tBuPgmgw0fro2WGB5&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: تركيب الذرة",
@@ -497,7 +497,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (المادة) - الدرس الثاني: الجدول الدوري لتصنيف العناصر",
    "description": "نتعلم في هذا الفصل: الجدول الدوري لتصنيف العناصر.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=1K7_u7_YTtugGbiP-zB5KOPMVvNy2ruI0&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثاني: الجدول الدوري لتصنيف العناصر",
@@ -904,7 +904,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (المادة) - الدرس الثالث: المادة وخصائصها",
    "description": "نتعلم في هذا الفصل: المادة وخصائصها.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=1T3Qy_PZDleXrC2SoSRigc0C5T0irTijd&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثالث: المادة وخصائصها",
@@ -1273,7 +1273,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (المادة) - الدرس الرابع: الروابط الكيميائية",
    "description": "نتعلم في هذا الفصل: الروابط الكيميائية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u4.pdf",
+   "pdf": "https://drive.google.com/uc?id=1Fiyp4AJm2NvdOhdZoIDHTUNvOPHvGGJ3&export=download",
    "sections": [
     {
      "title": "📖 الدرس الرابع: الروابط الكيميائية",
@@ -1617,7 +1617,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية (مجالات القوى) - الدرس الأول: القوى الكهربية",
    "description": "نتعلم في هذا الفصل: القوى الكهربية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u5.pdf",
+   "pdf": "https://drive.google.com/uc?id=12KJTTh-bQNuV-39RqiL3TCu8P_2DmiJA&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: القوى الكهربية",
@@ -2014,7 +2014,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية (مجالات القوى) - الدرس الثاني: القوى المغناطيسية",
    "description": "نتعلم في هذا الفصل: القوى المغناطيسية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u6.pdf",
+   "pdf": "https://drive.google.com/uc?id=16YE0ktCyoXLKpzYg4oXxL90V0xOW0HDp&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثاني: القوى المغناطيسية",
@@ -2304,7 +2304,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية (مجالات القوى) - الدرس الثالث: قوى الجاذبية",
    "description": "نتعلم في هذا الفصل: قوى الجاذبية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u7.pdf",
+   "pdf": "https://drive.google.com/uc?id=19aJjr4VH1N1gbuv1bnC9rd71R4jglhtK&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثالث: قوى الجاذبية",
@@ -2671,7 +2671,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة (الكائنات الحية) - الدرس الأول: الخلايا والحياة",
    "description": "نتعلم في هذا الفصل: الخلايا والحياة.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u8.pdf",
+   "pdf": "https://drive.google.com/uc?id=1RQYDKbnIJEiwSDr6ZVz9COvdFyz2LHsU&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: الخلايا والحياة",
@@ -3013,7 +3013,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة (الكائنات الحية) - الدرس الثانى: الصفات العامة للكائنات الحية",
    "description": "نتعلم في هذا الفصل: الصفات العامة للكائنات الحية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u9.pdf",
+   "pdf": "https://drive.google.com/uc?id=1A3uUovvkhYm5lqKKwhxiPalKgP-z_oHd&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثانى: الصفات العامة للكائنات الحية",
@@ -3337,7 +3337,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة (الكائنات الحية) - الدرس الثالث: الميكروبات",
    "description": "نتعلم في هذا الفصل: الميكروبات.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u10.pdf",
+   "pdf": "https://drive.google.com/uc?id=1Yp7DuVDdWiKQbtUx-n5xAPZLtIReAHkG&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثالث: الميكروبات",
@@ -3653,7 +3653,7 @@ window.richLessonData = {
    "title": "الوحدة الرابعة (نظام الأرض - الشمس - القمر) - الدرس الأول: الأرض والنظام الشمسى",
    "description": "نتعلم في هذا الفصل: الأرض والنظام الشمسى.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u11.pdf",
+   "pdf": "https://drive.google.com/uc?id=1q2xqLdaUzbU9xDXNmLFawAMo0PD7lAK4&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: الأرض والنظام الشمسى",
@@ -3957,7 +3957,7 @@ window.richLessonData = {
    "title": "الوحدة الرابعة (نظام الأرض - الشمس - القمر) - الدرس الثانى: خسوف القمر",
    "description": "نتعلم في هذا الفصل: خسوف القمر.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/science/u12.pdf",
+   "pdf": "https://drive.google.com/uc?id=1WLuVT5a_441_LsxnZf4dedRT8TsTX_og&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثانى: خسوف القمر",

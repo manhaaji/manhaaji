@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى: مصر موقع متميز وطبيعة متنوعة",
    "description": "الموقع الفلكي، مظاهر السطح، المناخ، النباتات الطبيعية والحيوانات البرية",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/social/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=1q9hhpBvH2de8E9sxOs8a7e7rsfwlmwoR&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: موقع مصر الفلكي",
@@ -1692,7 +1692,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية: الحضارة المصرية القديمة",
    "description": "يتناول الوحدة الثانية من كتاب الدراسات الاجتماعية للصف الخامس الابتدائي: الحضارة المصرية القديمة من عصور ما قبل التاريخ حتى الفتح الإسلامي.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/social/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=1zdnauM-UkYHINoM55S_uBlk-ezJamAyu&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: عوامل قيام الحضارة المصرية القديمة",
@@ -3143,7 +3143,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة: كنوز مصر",
    "description": "الثروة المعدنية ومصادر الطاقة، موارد المياه، المشروعات القومية، مع تقييم الوحدة والمراجعة العامة على الفصل الدراسي الأول",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/social/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=1f91wAHjSRrFJmQcctvC1uKvAYrT-6rIn&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: الثروة المعدنية ومصادر الطاقة",

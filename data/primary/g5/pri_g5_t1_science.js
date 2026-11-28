@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الفصل الأول: العظام والعضلات",
    "description": "نتعلم في هذا الفصل: انقباض وانبساط العضلات، وتركيب العظام، والهيكل العظمي الكامل للجسم، وأجسام الحيوانات، وركن إثرائي: الميكانيكا الحيوية (كيف يتحرك الجسم) لعدّاء الصحراء (الجمل).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=1RkPXr2t47S7M0UazsSY1gw6-vCS5lmu7&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: انقباض وانبساط العضلات",
@@ -711,7 +711,7 @@ window.richLessonData = {
    "title": "الفصل الثاني: التغيرات في الفصول",
    "description": "نتعلم في هذا الفصل: التغيرات خلال السنة، والحيوانات ودرجة الحرارة، وركن إثرائي: حكمة الصحراء (ثعلب الفنك والملابس التقليدية).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=1W5X0fneFjRa1JplbiLWt2M-CXxSEjVof&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: التغيرات خلال السنة",
@@ -1099,7 +1099,7 @@ window.richLessonData = {
    "title": "الفصل الثالث: شروط الإنبات",
    "description": "نتعلم في هذا الفصل: تركيب البذرة وعناصرها الغذائية، والماء والإنبات، والهواء والإنبات، ودرجة الحرارة والإنبات، وملخص الإنبات، وركن إثرائي: ما أشكال وألوان بذور النباتات المألوفة؟.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=1WfyZIH9-tHMqVPDAJ4R6uEi9cXkljB6A&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: تركيب البذرة وعناصرها الغذائية",
@@ -1918,7 +1918,7 @@ window.richLessonData = {
    "title": "الفصل الرابع: شروط النمو",
    "description": "نتعلم في هذا الفصل: ضوء الشمس والنمو، والسماد والنمو، وركن إثرائي (الفصلان ٣ و٤): البذور السحرية التي تسافر عبر آلاف السنين.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u4.pdf",
+   "pdf": "https://drive.google.com/uc?id=1pZ7EUDln9T5xiV7I10DBXH4CTGGMiR8t&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: ضوء الشمس والنمو",
@@ -2388,7 +2388,7 @@ window.richLessonData = {
    "title": "الفصل الخامس: من الزهرة إلى الثمرة",
    "description": "نتعلم في هذا الفصل: تركيب زهرة نبات اللوف، وكيف نستخدم المجهر؟، والتلقيح وكيف تنمو الثمار.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u5.pdf",
+   "pdf": "https://drive.google.com/uc?id=1d0VpJBgXMMdxpBdxEs5nRTZNcAsKbFg5&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: تركيب زهرة نبات اللوف",
@@ -2936,7 +2936,7 @@ window.richLessonData = {
    "title": "الفصل السادس: نمو الإنسان والتكاثر",
    "description": "نتعلم في هذا الفصل: مراحل نمو الإنسان، وأوجه التشابه بين الأبناء والآباء، وشروط النمو الصحي.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u6.pdf",
+   "pdf": "https://drive.google.com/uc?id=1AGeqwUOz4H44og-8zM-rp-WT-8mk5tOz&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: مراحل نمو الإنسان",
@@ -3363,7 +3363,7 @@ window.richLessonData = {
    "title": "الفصل السابع: نمو الحيوانات وتكاثرها",
    "description": "نتعلم في هذا الفصل: حيوانات تلد صغارًا، وحيوانات تضع البيض، ومقارنة الحيوانات والحفاظ على النوع.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u7.pdf",
+   "pdf": "https://drive.google.com/uc?id=15KLV-saaE03zXYDyMm7UwcZ-aV3De7lm&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: حيوانات تلد صغارًا",
@@ -3780,7 +3780,7 @@ window.richLessonData = {
    "title": "الفصل الثامن: تغيرات الطقس",
    "description": "نتعلم في هذا الفصل: السحب والطقس، وحركة السحب، والتنبؤ بالطقس، وهيّا نتوسّع: كيف نلاحظ تغيرات الطقس؟.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u8.pdf",
+   "pdf": "https://drive.google.com/uc?id=1SozEYNFXXkFsv5L9BM35o-ZK0jW_8r_8&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: السحب والطقس",
@@ -4232,7 +4232,7 @@ window.richLessonData = {
    "title": "الفصل التاسع: دورة الماء",
    "description": "نتعلم في هذا الفصل: تبخّر الماء، وبخار الماء في الهواء، وإلى أين يذهب الماء؟ (دورة الماء)، وركن إثرائي الفصل ٨: قراءة سماء الصحراء: سحب مصر وطقسها، وركن إثرائي الفصل ٩: الماء الذي يختفي ويعود: دورة ماء النيل، ومهارات العلم: صفحات نهاية الكتاب.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/primary/g5/science/u9.pdf",
+   "pdf": "https://drive.google.com/uc?id=1MMCfsbmYIPN2wWVYJ9gD8_HCtjdVYqvy&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: تبخّر الماء",

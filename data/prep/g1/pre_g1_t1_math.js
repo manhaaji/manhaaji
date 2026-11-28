@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعلّم التناسب وتطبيقات النسبة والتناسب (مقياس الرسم والتقسيم التناسبي والنسبة المئوية)، ثم المجموعات والعمليات عليها، والعمليات على الأعداد الصحيحة والأعداد النسبية.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/math/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=13xp-5BOtP2O6OuSl3Le_SQ-FhLdp7X4k&export=download",
       "sections": [
         {
           "title": "🎧 تمهيد: ماذا سنتعلم في هذه الوحدة؟",
@@ -1846,7 +1846,7 @@ window.richLessonData = {
      "title": "الوحدة الثانية: الجبر",
      "description": "نتعلّم استخدام الرموز لتمثيل الأعداد المجهولة، والتعبيرات والصيغ الرياضية، والحدود الجبرية وتبسيط المقادير الجبرية، ثم تكوين المعادلات الخطية وحلها.",
      "vid": "",
-     "pdf": "https://manhaaji.com/data/pdfs/prep/g1/math/u2.pdf",
+     "pdf": "https://drive.google.com/uc?id=1hqDQaZfR9sWn24LUunxAhqJt7-3r3Slq&export=download",
      "sections": [
       {
        "title": "مقدمة الوحدة الثانية: الجبر",
@@ -2635,7 +2635,7 @@ window.richLessonData = {
       "title": "الوحدة الثالثة: الإحصاء",
       "description": "نتعلم تنظيم البيانات في جداول تكرارية ومدرجات ومخططات الساق والأوراق والمخطط الصندوقي، ونميز المخططات المضللة، ونحسب الوسط الحسابي للبيانات والجداول التكرارية، ونمثل البيانات بالقطاعات الدائرية.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/math/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=18tF3L3uPHFOGmD8chwzfaOeZJZr-HNCx&export=download",
       "sections": [
         {
           "title": "🎧 تمهيد: ماذا سنتعلم في هذه الوحدة؟",
@@ -3620,7 +3620,7 @@ window.richLessonData = {
  "title": "الوحدة الرابعة: الهندسة والقياس",
  "description": "نتعرف أنواع الزوايا والعلاقات بينها، والتوازي والزوايا الناتجة من قطع مستقيم لمستقيمين متوازيين، وزوايا المثلث ومتباينته، والأشكال الرباعية الخاصة، والمضلعات ومحاور تماثلها، والإحداثيات ومسقط النقطة ومنتصف القطعة.",
  "vid": "",
- "pdf": "https://manhaaji.com/data/pdfs/prep/g1/math/u4.pdf",
+ "pdf": "https://drive.google.com/uc?id=18EnoE8DP2Lr5GTAl4QKgBgU0pI4v-O6H&export=download",
  "sections": [
   {
    "title": "🎧 تمهيد: ماذا سنتعلم في هذه الوحدة؟",

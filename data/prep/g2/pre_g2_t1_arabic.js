@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: انتمائي قوتي",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «سيدة المقاومة المصرية (آمنة دهشان)»، ونص القراءة «العبور إلى المستقبل»، والمعرب والمبني من الأسماء والأفعال، والألف اللينة في الأسماء والأفعال، ونص «من صقور الوطنية»، وقصيدة «مصر التي في خاطري»، والمعنى المباشر والضمني.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/arabic/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1uDGKMiXQXkkOOUxNvEU-m5USlX6rPchz&export=download",
       "sections": [
         {
           "title": "📖 الدرس الأول: الاستماع",
@@ -1022,7 +1022,7 @@ window.richLessonData = {
       "title": "الوحدة الثانية: بيتي مسئوليتي",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «أقدم وديعة في يد المصري»، ونص قراءة «من أجل غد» عن التنمية المستدامة والمبادرات الوطنية، وأدوات الربط، والقواعد النحوية (الضمائر - أسلوب الشرط)، والإملاء (الألف اللينة)، والخطبة الإقناعية، ونص قراءة «واحة مصرية صديقة للبيئة: مدينة الخارجة»، والنص الشعري «ريفنا المضيء» لمحمود غنيم، والتجانس اللفظي، وتقييم الوحدة.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/arabic/u2.pdf",
+      "pdf": "https://drive.google.com/uc?id=1lIcRJHcL_VO0Bo_01WylsMXKrYTG5LOT&export=download",
       "sections": [
         {
           "title": "🎧 الدرس الأول: الاستماع",
@@ -2247,7 +2247,7 @@ window.richLessonData = {
       "title": "الوحدة الثالثة: علم وقيم",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «إنسان أم ظل إنسان؟»، ونص «الخوارزمي»، والشرط الجازم وغير الجازم، ونص «من حضارة العرب»، وقصيدة «الكد سبيل المعالي» للإمام الشافعي، والتعبير والإملاء والخط.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/arabic/u3.pdf",
+      "pdf": "https://drive.google.com/uc?id=1FTx_55x6Paf2YavUiAgPttHQUsqZjwN9&export=download",
       "sections": [
         {
           "title": "🎧 الدَّرْسُ الْأَوَّلُ: إِنْسَانٌ أَمْ ظِلُّ إِنْسَانٍ؟ (نَصُّ اسْتِمَاعٍ)",

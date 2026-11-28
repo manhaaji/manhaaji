@@ -6,7 +6,7 @@ window.richLessonData = {
       "title": "الوحدة الأولى: الملامح الطبيعية والحضارية لقارات العالم الجديد",
       "description": "نتعلم في هذه الوحدة: موقع ومظاهر سطح قارات العالم الجديد، والحضارات القديمة في الأمريكتين (المايا والإنكا)، والكشوف الجغرافية لقارات العالم الجديد ودوافعها ونتائجها، والتقييم الختامي وأنشطة الوحدة.",
       "vid": "",
-      "pdf": "https://manhaaji.com/data/pdfs/prep/g3/social/u1.pdf",
+      "pdf": "https://drive.google.com/uc?id=1xxmPZrtTsvI9IIStjVTbgbsEIe4Q2Xwm&export=download",
       "sections": [
         {
           "title": "🌍 مقدمة الوحدة الأولى",
