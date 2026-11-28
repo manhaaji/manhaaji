@@ -3669,5 +3669,835 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+{
+      "id": 6,
+      "title": "Unit 6: Young Innovators (with Review 2)",
+      "description": "In this unit we learn: the text «Making your Ideas Happen», the talk about Ahmed Zewail, the article about Hany Azer, the story «The Adventure of the Hidden Island» (Chapter Three: Teamwork), the dialog «Young Innovators», the first and second conditionals, writing a biography (Ahmed Idris), the Assessment Corner, and Review 2.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g2/english/u6.pdf",
+      "sections": [
+        {
+          "title": "📖 Lesson 1: Making Your Ideas Happen",
+          "steps": [
+            {
+              "title": "Reading: Making your Ideas Happen",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u6/01-reading1.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. Why do you think people make new inventions? 2. What makes a new idea useful for people?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💡",
+                  "text": "Making your Ideas Happen\nHave you ever had a great idea and wondered how to make it real? Many inventions start with a simple thought. To turn that thought into something real and useful takes some work and a few easy steps. First, you need to find a problem. Inventors look at the world and ask, \"What could be better?\" Once they find a problem, they start thinking of ways to solve it.\nNext, you need to make a plan. This means you might draw pictures, list the things you need, and decide how your invention will work. Then, you build a model of your idea using simple stuff.\nAfter you build your model, you have to test it. You ask questions like, \"Does it do what I want it to? Is it safe? Can I make it better?\" If it doesn't work, you change it, and test it again.\nFinally, when your invention works well, you might show it to other people, build a real version, or even try to sell it.\nInventions don't have to be big or complex. What's important is the impact - how your invention helps people or solves a problem. With some imagination, patience, and effort, anyone can turn a simple idea into something that makes a difference."
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "complex",
+                    "impact",
+                    "step",
+                    "thought",
+                    "version",
+                    "model"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The first step in turning an idea into an invention is ____.",
+                  "a": "c. finding a problem ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. A \"model\" of an idea is used for ____.",
+                  "a": "b. testing if the idea works ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. The final step mentioned in the text is ____.",
+                  "a": "d. showing or selling the invention ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. According to the text, the most important thing about an invention is ____.",
+                  "a": "d. the impact it has on people ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. How do inventors start to think of ways to solve a problem?",
+                  "a": "They look at the world, ask \"What could be better?\", find a problem and then think of ways to solve it. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why is it important to test your model and make changes if it doesn't work well?",
+                  "a": "To check that it works, is safe and can be better; if it doesn't work, you change it and test it again. ✓  (إجابة مقترحة)"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Match: complex → ?",
+                  "a": "something that has many parts and may be difficult to understand ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: impact → ?",
+                  "a": "a strong effect that something has on someone or something ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: step → ?",
+                  "a": "an action in a series that is part of a process or procedure ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: thought → ?",
+                  "a": "an idea, opinion, or something that comes to your mind ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match: version → ?",
+                  "a": "a particular form of something that is different from others of the same type ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Use the words in sentences of your own.</b> Example from the book: Her speech made a strong impact on the audience."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: The biggest problem in my daily life. Think: What is the biggest problem in your daily life? Ask your partner: How did you solve it? How did you feel before and after solving the problem? Share what you think about your biggest problem. Model: My biggest problem is managing time."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: Inspiring Innovators",
+          "steps": [
+            {
+              "title": "Listening: Ahmed Zewail (Audioscripts, Lesson 2 page 90 Exercise 2)",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u6/02-listen-zewail.mp3",
+                  "label": "🎧 Listen to the talk"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: 1. Do you think hard work is important? 2. Why do you think Zewail is considered a role model?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listening Tip:</b> Infer the speaker's tone, attitude or emotion. This includes recognizing how someone feels or what their attitude is, based on the way they speak and not just the words they say. The speaker might feel happy, bored, excited, cheerful, hopeful, etc."
+                },
+                {
+                  "t": "story",
+                  "emoji": "🔬",
+                  "text": "Ahmed Zewail was one of the most important Egyptian scientists in modern history. He was born in Damanhur in 1946 and grew up in Alexandria. From a young age, he loved learning and showed great interest in science. He studied at Alexandria University.\nZewail worked very hard and became a professor of chemistry at the California Institute of Technology. His most famous discovery was the femtosecond. With this new science discovery, he was able to study chemical reactions in an extremely short time, measured in femtoseconds (a femtosecond is one millionth of a billionth of a second!). This invention changed the world of chemistry and opened the door for new scientific research.\nBecause of this great achievement, Ahmed Zewail won the Nobel Prize in Chemistry in 1999. He was the first Egyptian and Arab scientist to receive the Nobel Prize in this field. This made all Egyptians proud.\nAhmed Zewail was not only a scientist but also a teacher and role model. He believed in the power of education and always advised young people to work hard, read more, and never give up. He wanted Egyptian youth to trust themselves and to know that they can be successful like him.\nZewail inspired a lot of young scientists and inventors. If students work hard like Zewail, they will achieve great success. If he were alive today, he would be proud a lot of young inventors.",
+                  "note": "Typed as printed: \"he would be proud a lot of young inventors\" (the book may be missing \"of\"). Proofread needed."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Ahmed Zewail was born in ____.",
+                  "a": "c. Damanhur ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Zewail became a professor of chemistry at ____.",
+                  "a": "d. California Institute of Technology ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. The Nobel Prize Zewail received was in ____.",
+                  "a": "c. Chemistry ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 1. Zewail's most famous discovery was in astronomy.",
+                  "a": "False ✗ (the femtosecond, in chemistry)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 2. He studied first at Alexandria University.",
+                  "a": "True ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 3. Zewail was the second Arab scientist to receive the Nobel Prize in Chemistry.",
+                  "a": "False ✗ (the first)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. In which year did Zewail win the Nobel Prize?",
+                  "a": "In 1999. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. If Zewail were alive, what would he do?",
+                  "a": "He would be proud of a lot of young inventors. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What did Zewail always believe in?",
+                  "a": "The power of education. He always advised young people to work hard, read more and never give up. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill 1. Zewail's ____ discovery opened the door for new research.",
+                  "a": "scientific ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. He always advised young people to ____.",
+                  "a": "work hard ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. If students work hard like Zewail, they will achieve great ____.",
+                  "a": "success ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Zewail inspired a lot of young scientists and ____.",
+                  "a": "inventors ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: If I had a time machine. Think: What would you do if you had a time machine? Ask your partner: Who would you help? Why would you do that? Share your answers with the class."
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: first and second conditionals",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>First conditional:</b> If + present simple, will + infinitive. If it rains, we will stay home. Used for real or possible situations in the future.<br><b>Second conditional:</b> If + past simple, would + infinitive. If I had wings, I would fly. Used for unreal or imaginary situations in the present or future."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. If it rained tomorrow, we (stay) at home.",
+                  "a": "would stay ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. If I (have) a plane, I would fly around the world.",
+                  "a": "had ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. If you study, you (pass) the test.",
+                  "a": "will pass ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. If I (get) up early, I would not be late.",
+                  "a": "got ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. If you help me, I (finish) faster.",
+                  "a": "will finish ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. If I finish my homework, I (play) video games.",
+                  "a": "will play ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7. If I (am) a bird, I would fly to school.",
+                  "a": "were ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mistake 1. If it will rain tomorrow, we will cancel the picnic.",
+                  "a": "If it rains tomorrow, we will cancel the picnic. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mistake 2. If I had a car, I will drive to school.",
+                  "a": "If I had a car, I would drive to school. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mistake 3. If she study hard, she'll pass the exam.",
+                  "a": "If she studies hard, she'll pass the exam. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Mistake 4. If I wins the race, I will be happy.",
+                  "a": "If I win the race, I will be happy. ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📕 Lesson 3: A Man of Impact",
+          "steps": [
+            {
+              "title": "Reading: Hany Azer",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u6/03-reading2.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you start: Have you heard of Hany Azer before? What is he famous for?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏗️",
+                  "text": "Hany Azer is a famous Egyptian engineer who made a great impact in the world of civil engineering. He was born in Tanta, Egypt, and later moved to Germany. He worked as the chief engineer for the Berlin Main Station, one of the largest train stations in Europe. Hany Azer has a relative who works as a biomedical engineer. Together, they believe in using science and technology to help people live better lives.\n\nBiomedical engineers use special tools like sensors to help patients. These sensors can help people with problems such as poor hearing or movement difficulties. Technology like this can change lives and support those in need.\n\nHany Azer is not only known for his buildings, but also for his support of science and young inventors. He is a role model for many students in Egypt and around the world."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip - Context Clues:</b> You can understand or guess the meaning of unknown words or phrases by reading the sentences before and after them."
+                },
+                {
+                  "t": "chips",
+                  "html": "",
+                  "items": [
+                    "chief",
+                    "biomedical",
+                    "engineer",
+                    "sensors",
+                    "inventors"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Who is the text about?",
+                  "a": "Hany Azer, a famous Egyptian engineer. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What big project did Hany Azer work on in Germany?",
+                  "a": "He was the chief engineer for the Berlin Main Station. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What do Hany Azer and his relative believe in?",
+                  "a": "Using science and technology to help people live better lives. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why is Hany Azer considered a role model?",
+                  "a": "He supports science and young inventors, and he is a role model for many students. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Hany Azer is a famous Egyptian ____.",
+                  "a": "engineer ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. He worked as the ____ engineer for the Berlin Main Station.",
+                  "a": "chief ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. His relative is a ____ engineer.",
+                  "a": "biomedical ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Biomedical engineers use tools like ____ to help patients.",
+                  "a": "sensors ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Hany Azer is a role model because he supports young ____.",
+                  "a": "inventors ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter Three: Teamwork)",
+          "steps": [
+            {
+              "title": "Reading: Teamwork",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u6/04-story.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you read: 1. Did you work in a team before? What did you do? 2. What made the teamwork successful?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "⛵",
+                  "text": "As the sun set, the children gathered to leave the island. They agreed that their friendship grew stronger. Hany said, \"Leadership isn't about being the loudest, it's about caring for others and helping them shine.\"\n\nMalik added, \"And creativity makes every adventure more fun!\"\n\nThey sailed back home under the pink sky, their hearts full of joy and appreciation for the world and for each other.\n\nBack in the village, they shared their story, inspiring other children to explore, create, and lead with kindness, respect, and teamwork.\n\nFrom that day, the four friends became known as \"The Island Explorers,\" always reminding others to appreciate freedom, show respect, and let their creativity lead the way."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. The children agreed that their ____ grew stronger.",
+                  "a": "c. friendship ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Hany said that leadership is about caring for others and helping them ____.",
+                  "a": "b. shine ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. They sailed back home under the ____ sky.",
+                  "a": "d. pink ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The four friends became known as \"The Island ____\".",
+                  "a": "c. Explorers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. What did the children agree on as they prepared to leave the island?",
+                  "a": "That their friendship grew stronger. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Who said, \"Creativity makes every adventure more fun!\"?",
+                  "a": "Malik. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. How did the friends inspire other children back in the village?",
+                  "a": "They shared their story, inspiring them to explore, create, and lead with kindness, respect, and teamwork. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What important lesson did the friends share?",
+                  "a": "Leadership is caring for others and helping them shine; appreciate freedom and show respect. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 1. Why is helping others important in leadership?",
+                  "a": "Because a leader cares for others and helps them shine. ✓ (إجابة مقترحة: open answer)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 2. Why do group names make people kinder?",
+                  "a": "They make people feel they belong to a team. ✓ (إجابة مقترحة: open answer)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Critical thinking 3. What message would you share with the village?",
+                  "a": "Open answer. Model: Work together and respect everyone's ideas. ✓ (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "💬 Lesson 5: Let's Talk",
+          "steps": [
+            {
+              "title": "Dialog: Young Innovators",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u6/05-dialog.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "think",
+                  "html": "Before you read, ask a classmate: What does it mean to be an innovator?"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🧪",
+                  "text": "Zeina: Did you hear about that student competition for young inventors?\nLina: Yes! Our teacher said that if we brainstormed together, we might come up with a great idea.\nZeina: That's true. Last year, a student created a water-saving device. Her innovation made a big impact on her town.\nLina: Impressive! If I had more time, I would design a solar-powered backpack.\nZeina: That's a great idea. If we built a simple model, we could test how it works.\nLina: If we get honest feedback, we will know how to improve it.\nZeina: Exactly. Innovations don't have to be perfect at first—they just need to solve a real problem.\nLina: Right. If we keep trying, we might make something useful for lots of people."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Conversation Tip:</b> Use \"if\" sentences to share ideas clearly. They help you explore creative thoughts without sounding too direct. Examples: If we had more time, we could test more ideas. If we got good feedback, we might win the competition."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Why does Lina say it's important to brainstorm?",
+                  "a": "Because if they brainstormed together, they might come up with a great idea. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. What kind of innovation helped a town in the past?",
+                  "a": "A water-saving device. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Why is feedback important when testing a model?",
+                  "a": "Because with honest feedback they will know how to improve it. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What kind of impact do you think young people can have if they innovate?",
+                  "a": "Open answer. Model: They can solve real problems and help their communities. ✓ (إجابة مقترحة)"
+                }
+              ]
+            },
+            {
+              "title": "Role-Play + Target Vocabulary",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Role-Play:</b> Student A: If we brainstorm before the deadline, we might finish in time. Student B: Great! If your model works, we could show it at school. Student A: Yes, and if people give us helpful feedback, we'll improve it. Student B: Imagine the impact it could have if others used this idea. Student A: That's the power of innovation—small ideas can make a big difference!"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1) I'm designing a ____ water pump for farms in dry areas.",
+                  "a": "solar-powered ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2) If you ____ a good design, it can really help poor communities.",
+                  "a": "come up with ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3) I want to ____ by saving both water and energy.",
+                  "a": "make a difference ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4) Did you test the ____ system?",
+                  "a": "water saving ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5) I still need to get some ____ from my science teacher.",
+                  "a": "feedback ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6) you may miss the ____.",
+                  "a": "deadline ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 6: A biography about Ahmed Idris (Writing)",
+          "steps": [
+            {
+              "title": "Writing: a biography",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary:</b> victory, enemy, honored, army, secretly, smart (use at least 6 in your biography).<br><b>Tip:</b> A biography tells who they are, what they did, and why they are important."
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎖️",
+                  "text": "Ahmed Idris was a brave Nubian soldier in the Egyptian (1) ____. He served in the Border Guard during the 1970s. In 1973, before the October War, he suggested using the Nubian language as a secret code for the army. His idea was very (2) ____ because the Nubian language was not written and was only known by Nubian people. The (3) ____ could not understand it. Thanks to his idea, the Egyptian army sent messages safely and (4) ____. In 2017, President Abdel Fattah El-Sisi officially (5) ____ Idris with the Order of the Sinai Star, for his great role in the (6) ____."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Biography gap (1)",
+                  "a": "army ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "smart ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "enemy ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(4)",
+                  "a": "secretly ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(5)",
+                  "a": "honored ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(6)",
+                  "a": "victory ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "Your task: Write a biography of (90-100) words about your role model. Use the vocabulary and grammar you learned in Unit 6."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "A. Vocabulary  B. Language  C. Writing",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "A.1 We need to ____ the model before making the final product.",
+                  "a": "b. test ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 An ____ is someone who creates new ideas, products, or ways of doing things.",
+                  "a": "a. innovator ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3 To ____ something means to make it better or more effective.",
+                  "a": "a. improve ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.4 The ____ of Yasmine's invention was that it cleaned water and produced biofuel at the same time.",
+                  "a": "c. impact ✓ (low confidence: \"solution\" also fits)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.1 If we (wins) the championship, we will take part in the FIFA World Cup.",
+                  "a": "win ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2 If Hala studied more carefully, she (make) fewer mistakes.",
+                  "a": "would make ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.3 If they (have) more time, they would finish the project.",
+                  "a": "had ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.4 If you combine effort with creativity, you (make) something amazing.",
+                  "a": "will make ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "C. Write a biography of (90 - 100) words about a famous inventor."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Self-Reflection (I can...):</b> infer the writer's attitude toward innovation; find specific details in a text; identify the main idea in the profile of an Egyptian inventor; use key words (innovation, impact, prototype, challenge, invention, brainstorm); infer a young inventor's tone in a listening text; share my opinions about innovations; use the first and second conditional \"if\" correctly; write a biography about a famous inventor. <b>Life Skills & Values:</b> think of problems around me and find creative solutions; make a prototype as an important step in making an idea real; identify my social responsibility."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔁 Review 2 (book pages 100-102)",
+          "steps": [
+            {
+              "title": "Review 2: listening, language, reading",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g2/pre_g2_t1_english/u6/06-review-listen.mp3",
+                  "label": "🎧 Review 2: listen to the audio"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Dina was always full of imagination. She dreamed of becoming a sculptor and making special artwork. Last year, she participated in a local art competition. Although her first model was not perfect, she received positive feedback. Her teacher encouraged her to keep going. Dina worked hard, and her final piece, an amazing statue of a bird flying was displayed in the city gallery. It was so original that it became a symbol of hope for many young artists. Dina believes that with passion and innovation, anyone can achieve their dreams.",
+                  "note": "Audioscript: Review 2 Lesson 1 page 100."
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1 What did Dina dream of becoming?",
+                  "a": "b. A sculptor ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 Where was Dina's final artwork displayed?",
+                  "a": "c. In the city gallery ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3 What did Dina's final piece become a symbol of?",
+                  "a": "c. Hope ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B. Dina was always full of ____.",
+                  "a": "imagination ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B. Her first ____ was not perfect.",
+                  "a": "model ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B. She believes that with passion and ____, anyone can achieve their dreams.",
+                  "a": "innovation ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "My brother's artwork is ____ than mine.",
+                  "a": "b. better ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "She decided to study biomedical engineering ____ she wanted to help people with new technology.",
+                  "a": "d. because ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "The ancient Egyptians developed new methods for ____ in the fertile Nile Valley.",
+                  "a": "b. agriculture ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "The Great Pyramids are an ____ example of ancient architecture.",
+                  "a": "c. impressive ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🗻",
+                  "text": "Father, Mother, Amir, and Adam - were so excited! They were going on an adventure to see Mount Fuji, the famous volcano they had seen in pictures. Father had a special phone with a map that showed them exactly where to go. It was one of those latest innovations that made travel easy. Mother had a small band on her wrist, a piece of biomedical technology, that told her if she was walking too much and needed to rest.\nWhen they arrived in the big city of Tokyo, Amir felt a little tired. Father showed him pictures of the amazing Mt. Fuji on his phone, and suddenly Amir had lots of energy! Mother's wristband reminded her to drink water, keeping her feeling good in the city. Even though they were far from home, their special devices helped them stay safe and happy. They felt like real explorers, thanks to all the new things that made their trip so much fun!"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1 What did mother use to check if she was walking too much?",
+                  "a": "c. A wristband ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 What helped Amir get more energy when he was tired?",
+                  "a": "b. Seeing pictures of Mt. Fuji ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What did Father use to find his way to Mt. Fuji?",
+                  "a": "A special phone with a map. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What kind of technology was Mother's wristband?",
+                  "a": "Biomedical technology. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. How did the special devices help the family on their trip?",
+                  "a": "They helped them stay safe and happy and made travel easy. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. Why did the family feel like \"real explorers\"?",
+                  "a": "Because of all the new things that made their trip so much fun. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "Write a paragraph of (90 - 100) words on \"The Importance of Innovation in Modern Life\"."
+                }
+              ]
+            },
+            {
+              "title": "Review 2: vocabulary, dialog, rewriting, story",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Ancient Egypt is famous for its rich culture. Many pharaohs built tombs full of amazing (1) ____. But their secrets often remain (2) ____. Today, efforts are made to (3) ____ understanding of this ancient civilization.",
+                  "a": "(1) treasures (2) mysterious (3) promote ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Dialog (1) The ____ was truly amazing.",
+                  "a": "artwork / exhibition ✓ (open gap, low confidence)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Dialog (2) What was the most ____ piece you saw?",
+                  "a": "impressive ✓ (low confidence)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Dialog (3) a sculpture by a famous ____.",
+                  "a": "sculptor ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 1. If she works harder, she will pass the exam. (lazily)",
+                  "a": "She will pass the exam if she doesn't work lazily. ✓ (low confidence)  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 2. Ahmed's project is more impressive than Yara's. (less)",
+                  "a": "Yara's project is less impressive than Ahmed's. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 3. I missed the bus because I woke up late. (so)",
+                  "a": "I woke up late, so I missed the bus. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 4. I love the beach, but it gets very crowded in summer. (although)",
+                  "a": "Although I love the beach, it gets very crowded in summer. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 5. Give me enough time and I will finish the report. (If)",
+                  "a": "If you give me enough time, I will finish the report. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 6. Although it was raining, we went to the park. (but)",
+                  "a": "It was raining, but we went to the park. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "think",
+                  "html": "Write a short email about (90 - 100) words to a friend telling them about a recent visit to a museum or art exhibition. Mention something you found impressive or mysterious, and how it relates to culture or tradition."
+                },
+                {
+                  "t": "reveal",
+                  "q": "The Story A.1 They packed food, water, notebooks and a ____.",
+                  "a": "compass ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.2 Malik drew maps for the ____.",
+                  "a": "island ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.3 Hany thought that ____ means caring for others and helping them shine.",
+                  "a": "leadership ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.1 How did the Island Explorers' adventure affect the village children?",
+                  "a": "It inspired them to explore, create, and lead with kindness, respect and teamwork. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2 What did they find on the Hidden Island?",
+                  "a": "Strange plants, colorful birds, mysterious caves, shells, shiny stones and a waterfall. ✓  (إجابة مقترحة)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }]
 };

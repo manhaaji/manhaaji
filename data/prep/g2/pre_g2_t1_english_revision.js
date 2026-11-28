@@ -20,7 +20,7 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Gen Alpha",
-    "2": "Unit 2: My Digital Footprint",    "3": "Unit 3: Facing Challenges (with Review 1)",    "4": "Unit 4: Art and Expression",    "5": "Unit 5: Around the World"
+    "2": "Unit 2: My Digital Footprint",    "3": "Unit 3: Facing Challenges (with Review 1)",    "4": "Unit 4: Art and Expression",    "5": "Unit 5: Around the World",    "6": "Unit 6: Young Innovators (with Review 2)"
   },
   "chapters": [
     null,
@@ -4501,6 +4501,904 @@ window.revisionData = {
             "د": "٥"
           },
           "exp": "Unit 5 texts."
+        }
+      ]
+    },
+{
+      "mcq": [
+        {
+          "q_ar": "The first step in making an invention is to find a ____.",
+          "options": [
+            "problem",
+            "model",
+            "prize"
+          ],
+          "a_ar": "problem",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "A model of an idea is used for ____.",
+          "options": [
+            "testing if the idea works",
+            "selling",
+            "drawing"
+          ],
+          "a_ar": "testing if the idea works",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "If your model doesn't work, you ____ it and test it again.",
+          "options": [
+            "change",
+            "break",
+            "forget"
+          ],
+          "a_ar": "change",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "The most important thing about an invention is its ____.",
+          "options": [
+            "impact",
+            "size",
+            "price"
+          ],
+          "a_ar": "impact",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "\"Complex\" means having many ____ and difficult to understand.",
+          "options": [
+            "parts",
+            "colors",
+            "friends"
+          ],
+          "a_ar": "parts",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "A \"step\" is an action in a ____.",
+          "options": [
+            "series or process",
+            "circle",
+            "list of foods"
+          ],
+          "a_ar": "series or process",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "A \"thought\" is an ____ that comes to your mind.",
+          "options": [
+            "idea",
+            "object",
+            "animal"
+          ],
+          "a_ar": "idea",
+          "exp": "Vocabulary."
+        },
+        {
+          "q_ar": "Ahmed Zewail was born in ____.",
+          "options": [
+            "Damanhur",
+            "Cairo",
+            "Giza"
+          ],
+          "a_ar": "Damanhur",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Zewail became a professor of chemistry at ____.",
+          "options": [
+            "the California Institute of Technology",
+            "Harvard",
+            "Oxford"
+          ],
+          "a_ar": "the California Institute of Technology",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Zewail's most famous discovery was the ____.",
+          "options": [
+            "femtosecond",
+            "computer",
+            "telescope"
+          ],
+          "a_ar": "femtosecond",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Zewail won the Nobel Prize in ____.",
+          "options": [
+            "1999",
+            "1946",
+            "2017"
+          ],
+          "a_ar": "1999",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Zewail believed in the power of ____.",
+          "options": [
+            "education",
+            "luck",
+            "money"
+          ],
+          "a_ar": "education",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "If it rains, we ____ stay home.",
+          "options": [
+            "will",
+            "would",
+            "are"
+          ],
+          "a_ar": "will",
+          "exp": "First conditional."
+        },
+        {
+          "q_ar": "If I had wings, I ____ fly.",
+          "options": [
+            "would",
+            "will",
+            "can"
+          ],
+          "a_ar": "would",
+          "exp": "Second conditional."
+        },
+        {
+          "q_ar": "The first conditional uses if + ____.",
+          "options": [
+            "present simple",
+            "past simple",
+            "past perfect"
+          ],
+          "a_ar": "present simple",
+          "exp": "Conditionals."
+        },
+        {
+          "q_ar": "The second conditional is for ____ situations.",
+          "options": [
+            "unreal or imaginary",
+            "real future",
+            "past"
+          ],
+          "a_ar": "unreal or imaginary",
+          "exp": "Conditionals."
+        },
+        {
+          "q_ar": "If you study, you ____ pass the test.",
+          "options": [
+            "will",
+            "would",
+            "did"
+          ],
+          "a_ar": "will",
+          "exp": "Conditionals."
+        },
+        {
+          "q_ar": "If I ____ a bird, I would fly to school.",
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "a_ar": "were",
+          "exp": "Conditionals."
+        },
+        {
+          "q_ar": "Hany Azer was born in ____.",
+          "options": [
+            "Tanta",
+            "Cairo",
+            "Berlin"
+          ],
+          "a_ar": "Tanta",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Hany Azer was chief engineer for the ____ Main Station.",
+          "options": [
+            "Berlin",
+            "Cairo",
+            "Paris"
+          ],
+          "a_ar": "Berlin",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Biomedical engineers use special tools like ____ to help patients.",
+          "options": [
+            "sensors",
+            "hammers",
+            "maps"
+          ],
+          "a_ar": "sensors",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Hany Azer supports science and young ____.",
+          "options": [
+            "inventors",
+            "drivers",
+            "players"
+          ],
+          "a_ar": "inventors",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "The four friends became known as \"The Island ____\".",
+          "options": [
+            "Explorers",
+            "Builders",
+            "Teachers"
+          ],
+          "a_ar": "Explorers",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Hany said leadership is about caring for others and helping them ____.",
+          "options": [
+            "shine",
+            "hide",
+            "leave"
+          ],
+          "a_ar": "shine",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "The friends sailed home under the ____ sky.",
+          "options": [
+            "pink",
+            "gray",
+            "dark"
+          ],
+          "a_ar": "pink",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Lina would design a ____ backpack if she had more time.",
+          "options": [
+            "solar-powered",
+            "heavy",
+            "paper"
+          ],
+          "a_ar": "solar-powered",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "The student created a ____ device that helped her town.",
+          "options": [
+            "water-saving",
+            "gas",
+            "music"
+          ],
+          "a_ar": "water-saving",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "If we get honest feedback, we will know how to ____ it.",
+          "options": [
+            "improve",
+            "break",
+            "sell"
+          ],
+          "a_ar": "improve",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Ahmed Idris suggested using the ____ language as a secret code.",
+          "options": [
+            "Nubian",
+            "French",
+            "Latin"
+          ],
+          "a_ar": "Nubian",
+          "exp": "Lesson 6."
+        },
+        {
+          "q_ar": "Ahmed Idris was honored with the Order of the ____.",
+          "options": [
+            "Sinai Star",
+            "Nile Star",
+            "Sun"
+          ],
+          "a_ar": "Sinai Star",
+          "exp": "Lesson 6."
+        },
+        {
+          "q_ar": "An ____ is someone who creates new ideas, products, or ways of doing things.",
+          "options": [
+            "innovator",
+            "teacher",
+            "doctor"
+          ],
+          "a_ar": "innovator",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "To ____ something means to make it better.",
+          "options": [
+            "improve",
+            "explain",
+            "break"
+          ],
+          "a_ar": "improve",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "We need to ____ the model before making the final product.",
+          "options": [
+            "test",
+            "think",
+            "present"
+          ],
+          "a_ar": "test",
+          "exp": "Assessment."
+        },
+        {
+          "q_ar": "Dina dreamed of becoming a ____.",
+          "options": [
+            "sculptor",
+            "writer",
+            "painter"
+          ],
+          "a_ar": "sculptor",
+          "exp": "Review 2."
+        },
+        {
+          "q_ar": "Dina's final artwork was displayed in the city ____.",
+          "options": [
+            "gallery",
+            "school",
+            "home"
+          ],
+          "a_ar": "gallery",
+          "exp": "Review 2."
+        },
+        {
+          "q_ar": "Dina's final piece became a symbol of ____.",
+          "options": [
+            "hope",
+            "nature",
+            "building"
+          ],
+          "a_ar": "hope",
+          "exp": "Review 2."
+        },
+        {
+          "q_ar": "Mother's wristband is a piece of ____ technology.",
+          "options": [
+            "biomedical",
+            "ancient",
+            "sports"
+          ],
+          "a_ar": "biomedical",
+          "exp": "Review 2."
+        },
+        {
+          "q_ar": "My brother's artwork is ____ than mine.",
+          "options": [
+            "better",
+            "best",
+            "well"
+          ],
+          "a_ar": "better",
+          "exp": "Review 2."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Many inventions start with a simple thought.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Inventors never test their models.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They test them."
+        },
+        {
+          "q_ar": "Inventions have to be big and complex.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They don't have to be."
+        },
+        {
+          "q_ar": "Zewail's most famous discovery was in astronomy.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The femtosecond."
+        },
+        {
+          "q_ar": "Zewail studied at Alexandria University.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Zewail was the first Egyptian and Arab scientist to receive the Nobel Prize in Chemistry.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Zewail advised young people to give up easily.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Never give up."
+        },
+        {
+          "q_ar": "The first conditional is used for real or possible situations in the future.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "The second conditional is used for unreal or imaginary situations.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Grammar."
+        },
+        {
+          "q_ar": "\"If it will rain tomorrow, we will cancel the picnic\" is correct.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "If it rains tomorrow..."
+        },
+        {
+          "q_ar": "\"If I had a car, I would drive to school\" is correct.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Second conditional."
+        },
+        {
+          "q_ar": "\"If I wins the race, I will be happy\" is correct.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "If I win..."
+        },
+        {
+          "q_ar": "Hany Azer was born in Tanta.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Hany Azer worked on the Berlin Main Station.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Biomedical engineers use sensors to help patients.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "The Island Explorers' friendship grew stronger.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Hany said leadership is about being the loudest.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It's about caring for others."
+        },
+        {
+          "q_ar": "Malik said creativity makes every adventure more fun.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Lina and Zeina talk about a competition for young inventors.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Innovations must be perfect at first.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They just need to solve a real problem."
+        },
+        {
+          "q_ar": "Ahmed Idris used the Nubian language as a secret code.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Lesson 6."
+        },
+        {
+          "q_ar": "Dina's first model was perfect.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Review 2."
+        },
+        {
+          "q_ar": "Father used a special phone with a map to find his way.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Review 2."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: The first step in making an invention is to find a ____.",
+          "a_ar": "problem",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: You build a ____ of your idea and test it.",
+          "a_ar": "model",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: What's important about an invention is the ____ it has on people.",
+          "a_ar": "impact",
+          "exp": "Lesson 1."
+        },
+        {
+          "q_ar": "Complete: Zewail's ____ discovery opened the door for new research.",
+          "a_ar": "scientific",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Complete: If students work hard like Zewail, they will achieve great ____.",
+          "a_ar": "success",
+          "exp": "Listening."
+        },
+        {
+          "q_ar": "Complete: If you study, you ____ (pass) the test.",
+          "a_ar": "will pass",
+          "exp": "First conditional."
+        },
+        {
+          "q_ar": "Complete: If I ____ (have) a plane, I would fly around the world.",
+          "a_ar": "had",
+          "exp": "Second conditional."
+        },
+        {
+          "q_ar": "Complete: If I ____ (get) up early, I would not be late.",
+          "a_ar": "got",
+          "exp": "Second conditional."
+        },
+        {
+          "q_ar": "Complete: If I ____ (am) a bird, I would fly to school.",
+          "a_ar": "were",
+          "exp": "Second conditional."
+        },
+        {
+          "q_ar": "Complete: If she ____ (study) hard, she'll pass the exam.",
+          "a_ar": "studies",
+          "exp": "First conditional."
+        },
+        {
+          "q_ar": "Complete: Hany Azer is a famous Egyptian ____.",
+          "a_ar": "engineer",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: Biomedical engineers use ____ to help patients.",
+          "a_ar": "sensors",
+          "exp": "Lesson 3."
+        },
+        {
+          "q_ar": "Complete: They packed food, water, notebooks and a ____.",
+          "a_ar": "compass",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Complete: Hany thought that ____ means caring for others.",
+          "a_ar": "leadership",
+          "exp": "Story."
+        },
+        {
+          "q_ar": "Complete: Asmaa is designing a ____ water pump.",
+          "a_ar": "solar-powered",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Complete: If you don't manage your time carefully, you may miss the ____.",
+          "a_ar": "deadline",
+          "exp": "Dialog."
+        },
+        {
+          "q_ar": "Complete: The Egyptian army sent messages safely and ____.",
+          "a_ar": "secretly",
+          "exp": "Lesson 6."
+        },
+        {
+          "q_ar": "Complete: Dina was always full of ____.",
+          "a_ar": "imagination",
+          "exp": "Review 2."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "complex"
+            },
+            {
+              "id": "ب",
+              "text": "impact"
+            },
+            {
+              "id": "ج",
+              "text": "step"
+            },
+            {
+              "id": "د",
+              "text": "thought"
+            },
+            {
+              "id": "هـ",
+              "text": "version"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "an idea or opinion that comes to your mind"
+            },
+            {
+              "id": "٢",
+              "text": "something with many parts, difficult to understand"
+            },
+            {
+              "id": "٣",
+              "text": "a particular form that is different from others"
+            },
+            {
+              "id": "٤",
+              "text": "an action in a series in a process"
+            },
+            {
+              "id": "٥",
+              "text": "a strong effect on someone or something"
+            }
+          ],
+          "answer": {
+            "د": "١",
+            "أ": "٢",
+            "هـ": "٣",
+            "ج": "٤",
+            "ب": "٥"
+          },
+          "exp": "Lesson 1."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "innovator"
+            },
+            {
+              "id": "ب",
+              "text": "improve"
+            },
+            {
+              "id": "ج",
+              "text": "brainstorm"
+            },
+            {
+              "id": "د",
+              "text": "deadline"
+            },
+            {
+              "id": "هـ",
+              "text": "feedback"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to make something better"
+            },
+            {
+              "id": "٢",
+              "text": "comments about how to make something better"
+            },
+            {
+              "id": "٣",
+              "text": "someone who creates new ideas or products"
+            },
+            {
+              "id": "٤",
+              "text": "to come up with many ideas together"
+            },
+            {
+              "id": "٥",
+              "text": "the last time to finish something"
+            }
+          ],
+          "answer": {
+            "ب": "١",
+            "هـ": "٢",
+            "أ": "٣",
+            "ج": "٤",
+            "د": "٥"
+          },
+          "exp": "Unit 6 (definitions derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the condition with its result:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "If it rains,"
+            },
+            {
+              "id": "ب",
+              "text": "If I had wings,"
+            },
+            {
+              "id": "ج",
+              "text": "If you study,"
+            },
+            {
+              "id": "د",
+              "text": "If I got up early,"
+            },
+            {
+              "id": "هـ",
+              "text": "If you help me,"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "I would not be late."
+            },
+            {
+              "id": "٢",
+              "text": "I would fly."
+            },
+            {
+              "id": "٣",
+              "text": "we will stay home."
+            },
+            {
+              "id": "٤",
+              "text": "you will pass the test."
+            },
+            {
+              "id": "٥",
+              "text": "I will finish faster."
+            }
+          ],
+          "answer": {
+            "د": "١",
+            "ب": "٢",
+            "أ": "٣",
+            "ج": "٤",
+            "هـ": "٥"
+          },
+          "exp": "Conditionals."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the person with the text:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Ahmed Zewail"
+            },
+            {
+              "id": "ب",
+              "text": "Hany Azer"
+            },
+            {
+              "id": "ج",
+              "text": "Ahmed Idris"
+            },
+            {
+              "id": "د",
+              "text": "Dina"
+            },
+            {
+              "id": "هـ",
+              "text": "The Island Explorers"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "chief engineer for the Berlin Main Station"
+            },
+            {
+              "id": "٢",
+              "text": "four friends who sailed to the Hidden Island"
+            },
+            {
+              "id": "٣",
+              "text": "dreamed of becoming a sculptor"
+            },
+            {
+              "id": "٤",
+              "text": "used the Nubian language as a secret code"
+            },
+            {
+              "id": "٥",
+              "text": "won the Nobel Prize in Chemistry"
+            }
+          ],
+          "answer": {
+            "ب": "١",
+            "هـ": "٢",
+            "د": "٣",
+            "ج": "٤",
+            "أ": "٥"
+          },
+          "exp": "Unit 6 texts."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "sensors"
+            },
+            {
+              "id": "ب",
+              "text": "chief"
+            },
+            {
+              "id": "ج",
+              "text": "solar-powered"
+            },
+            {
+              "id": "د",
+              "text": "water saving"
+            },
+            {
+              "id": "هـ",
+              "text": "make a difference"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "using less water"
+            },
+            {
+              "id": "٢",
+              "text": "tools that detect changes"
+            },
+            {
+              "id": "٣",
+              "text": "have a good effect"
+            },
+            {
+              "id": "٤",
+              "text": "working with energy from the sun"
+            },
+            {
+              "id": "٥",
+              "text": "main or most important"
+            }
+          ],
+          "answer": {
+            "د": "١",
+            "أ": "٢",
+            "هـ": "٣",
+            "ج": "٤",
+            "ب": "٥"
+          },
+          "exp": "Lesson 3 and 5 (definitions derived)."
         }
       ]
     }]
