@@ -5,7 +5,7 @@ window.richLessonData = {
    "id": 1,
    "title": "الفصل الأول: العظام والعضلات",
    "description": "نتعلم في هذا الفصل: انقباض وانبساط العضلات، وتركيب العظام، والهيكل العظمي الكامل للجسم، وأجسام الحيوانات، وركن إثرائي: الميكانيكا الحيوية (كيف يتحرك الجسم) لعدّاء الصحراء (الجمل).",
-   "vid": "https://www.youtube.com/watch?v=HVkejcqhHgQ",
+   "vid": "https://www.youtube.com/watch?v=aDD8Myash0U",
    "pdf": "https://drive.google.com/uc?id=1RkPXr2t47S7M0UazsSY1gw6-vCS5lmu7&export=download",
    "sections": [
     {
@@ -710,7 +710,7 @@ window.richLessonData = {
    "id": 2,
    "title": "الفصل الثاني: التغيرات في الفصول",
    "description": "نتعلم في هذا الفصل: التغيرات خلال السنة، والحيوانات ودرجة الحرارة، وركن إثرائي: حكمة الصحراء (ثعلب الفنك والملابس التقليدية).",
-   "vid": "https://www.youtube.com/watch?v=00631mIiL04",
+   "vid": "https://www.youtube.com/watch?v=7aSGpODUUlw",
    "pdf": "https://drive.google.com/uc?id=1W5X0fneFjRa1JplbiLWt2M-CXxSEjVof&export=download",
    "sections": [
     {

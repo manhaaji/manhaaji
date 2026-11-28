@@ -1619,7 +1619,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
       "description": "النشأة والهجرة، الخلفاء الراشدون، الأمويون والعباسيون",
-      "vid": "https://www.youtube.com/watch?v=ahyEm-JgmoM",
+      "vid": "https://www.youtube.com/watch?v=mLGaDWi7Bzo",
       "pdf": "https://drive.google.com/uc?id=1yBUXw3JfJ5eV9OuhRTmzT4iamR0fJJUY&export=download",
       "sections": [
         {

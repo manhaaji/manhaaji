@@ -1409,7 +1409,7 @@ window.richLessonData = {
       "id": 3,
       "title": "Unit 3: Classroom Actions & Routines",
       "description": "الوحدة الثالثة: أفعال الصف والروتين اليومي. أفعال الحركة (read, write, clean, draw, sit, stand, play, color, sing) وتعليمات الصف (stand up, sit down, open your book, close your book, raise your hand, write your name, draw a circle, clap)، والزمن المضارع البسيط مع I (I read my book.)، والأصوات الساكنة في أول الكلمة (initial consonant sounds).",
-      "vid": "https://www.youtube.com/watch?v=6FDlK2u_hjQ",
+      "vid": "https://www.youtube.com/watch?v=2Kdqjy7kncs",
       "pdf": "https://drive.google.com/uc?id=1mKfmJzp7ZqGDjKbwDFBOVM_ldbhzyMVX&export=download",
       "sections": [
         {

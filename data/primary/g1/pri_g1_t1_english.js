@@ -2009,7 +2009,7 @@ window.richLessonData = {
       "id": 5,
       "title": "Unit 5: On the Farm",
       "description": "الوحدة الخامسة: حيوانات المزرعة (cow, duck, horse, chicken) ووصف الحجم (big / small)، والأرقام من 6 إلى 10، وحروف Mm و Gg و Oo و Ff وكلماتها.",
-      "vid": "https://www.youtube.com/watch?v=dixEpPXsmH0",
+      "vid": "https://www.youtube.com/watch?v=YTrcgVie41Y",
       "pdf": "https://drive.google.com/uc?id=1JU0SgTKnyTrm_1tenhd-ZlhUWn-D5Lk3&export=download",
       "sections": [
         {
@@ -2566,7 +2566,7 @@ window.richLessonData = {
       "id": 6,
       "title": "Unit 6: Animals Around Me",
       "description": "الوحدة السادسة: حيوانات الغابة (lion, tiger, monkey, elephant, giraffe, snake)، والحيوانات الأليفة (cat, dog, bird, turtle)، وحروف Bb و Ll و Uu و Jj، وحروف الجر in / on / under.",
-      "vid": "https://www.youtube.com/watch?v=7Bem8_5pUtc",
+      "vid": "https://www.youtube.com/watch?v=7VvQs1TNqXY",
       "pdf": "https://drive.google.com/uc?id=1KwDj-2XJuGUYFyWdJbfs3x-6s4UgTaGy&export=download",
       "sections": [
         {

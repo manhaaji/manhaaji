@@ -5,7 +5,7 @@ window.richLessonData = {
    "id": 1,
    "title": "الفصل الأول: شروط الاحتراق",
    "description": "نتعلم في هذا الفصل: الهواء واحتراق الأشياء، ودور الأكسجين، والهواء بعد الاحتراق، وهيا نتوسَّع: أدوات فحص الغازات، وركن إثرائي الفصل ١: الاحتراق وطاقة المستقبل.",
-   "vid": "https://www.youtube.com/watch?v=DxvLdLDvLs0",
+   "vid": "https://www.youtube.com/watch?v=HM_JEP9GDrA",
    "pdf": "https://drive.google.com/uc?id=1dE08_LXB4kwtEwsIkgoCcLVAH3w41LUA&export=download",
    "sections": [
     {
@@ -449,7 +449,7 @@ window.richLessonData = {
    "id": 2,
    "title": "الفصل الثاني: التنفس",
    "description": "نتعلم في هذا الفصل: كيف يحدث التنفس؟، وكيف تعمل الرئتان؟.",
-   "vid": "https://www.youtube.com/watch?v=VvMnGwu-g58",
+   "vid": "https://www.youtube.com/watch?v=zNpGC885qAg",
    "pdf": "https://drive.google.com/uc?id=16-XgOfjfa30sBoej6n2u7HVARrYfUROV&export=download",
    "sections": [
     {
@@ -680,7 +680,7 @@ window.richLessonData = {
    "id": 3,
    "title": "الفصل الثالث: الهضم",
    "description": "نتعلم في هذا الفصل: أين يذهب الطعام؟، ووظيفة اللُّعاب، وكيف يتم الامتصاص؟، وهيا نتوسَّع: وظائف الكبد.",
-   "vid": "https://www.youtube.com/watch?v=jJB1s2mElH0",
+   "vid": "https://www.youtube.com/watch?v=kX4OSWOE0BQ",
    "pdf": "https://drive.google.com/uc?id=1T-klZoi_1tK5tYk_QFLiDV4c_ZzRWR1Q&export=download",
    "sections": [
     {
@@ -1092,7 +1092,7 @@ window.richLessonData = {
    "id": 4,
    "title": "الفصل الرابع: الدورة الدموية والإخراج",
    "description": "نتعلم في هذا الفصل: القلب والدم، وكيف تعمل الكليتان؟، وأعضاء مختلفة، وركن إثرائي الفصل ٤: لُغز جسم الإنسان - الحكمة القديمة والعلم الحديث.",
-   "vid": "https://www.youtube.com/watch?v=mgDkWrKYfLU",
+   "vid": "https://www.youtube.com/watch?v=7KHwiCiKPRs",
    "pdf": "https://drive.google.com/uc?id=1WA64UdBUmH3gMnVHz4uiMAFATV2sAGpE&export=download",
    "sections": [
     {
@@ -1537,7 +1537,7 @@ window.richLessonData = {
    "id": 5,
    "title": "الفصل الخامس: البناء الضوئي",
    "description": "نتعلم في هذا الفصل: ضوء الشمس والنشا، وتبادل الغازات.",
-   "vid": "https://www.youtube.com/watch?v=Uj-rIMV4ar8",
+   "vid": "https://www.youtube.com/watch?v=hKzuIKYmQkE",
    "pdf": "https://drive.google.com/uc?id=10ISsWncrB_EyvLxwM-eGfveQvzcQamBI&export=download",
    "sections": [
     {
@@ -1783,7 +1783,7 @@ window.richLessonData = {
    "id": 6,
    "title": "الفصل السادس: انتقال الماء في النبات",
    "description": "نتعلم في هذا الفصل: النتح، ومسار الماء، وركن إثرائي الفصل ٦: خيرات النيل - إستراتيجيات بقاء النباتات.",
-   "vid": "https://www.youtube.com/watch?v=UyM3l_R2WrM",
+   "vid": "https://www.youtube.com/watch?v=WRa7WDzDjak",
    "pdf": "https://drive.google.com/uc?id=1XSfAi9--PrltRPX9HcZm9uT3dcEK9Ou7&export=download",
    "sections": [
     {
@@ -2049,7 +2049,7 @@ window.richLessonData = {
    "id": 7,
    "title": "الفصل السابع: السلسلة الغذائية",
    "description": "نتعلم في هذا الفصل: السلسلة الغذائية، والكائنات الحية والماء والهواء.",
-   "vid": "https://www.youtube.com/watch?v=4lehfKJlltI",
+   "vid": "https://www.youtube.com/watch?v=cx82qBlgrBU",
    "pdf": "https://drive.google.com/uc?id=1CvUX8CvDh6A3z7KITes3pwUWTSrEzwMR&export=download",
    "sections": [
     {

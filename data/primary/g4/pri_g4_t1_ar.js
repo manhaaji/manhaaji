@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: أنا وحلمي",
       "description": "نتعلم في هذه الوحدة: نص استماع «كلٌّ منا له حلم»، وقصتَي قراءة «صندوق الأحلام» و«من أنا؟» (أبلة فضيلة)، والنص الشعري «اسلمي يا مصر» للرافعي، وأنواع الكلمة وعلامات الاسم، والمفرد والمثنى والجمع، ودخول حروف (ف-ب-ك-ل) على المعرفة بـ(ال)، وكتابة الرسالة الشخصية، وقصة توعية «تصرفاتنا مع الآخرين»، وقصة الأسرة «جسر الأمل».",
-      "vid": "https://www.youtube.com/watch?v=1HJtgT2vdGE",
+      "vid": "https://www.youtube.com/watch?v=1dXyTX2VXmk",
       "pdf": "https://drive.google.com/uc?id=1tU9aMpql5RR031cXqUC_rhtiqacJ5KJ3&export=download",
       "sections": [
         {

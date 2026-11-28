@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: مصر موقع متميز وطبيعة متنوعة",
       "description": "الموقع الفلكي، مظاهر السطح، المناخ، النباتات الطبيعية والحيوانات البرية",
-      "vid": "https://www.youtube.com/watch?v=cLHUxhWU2JA",
+      "vid": "https://www.youtube.com/watch?v=qK1JWcGTomc",
       "pdf": "https://drive.google.com/uc?id=1q9hhpBvH2de8E9sxOs8a7e7rsfwlmwoR&export=download",
       "sections": [
         {
@@ -1691,7 +1691,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الحضارة المصرية القديمة",
       "description": "يتناول الوحدة الثانية من كتاب الدراسات الاجتماعية للصف الخامس الابتدائي: الحضارة المصرية القديمة من عصور ما قبل التاريخ حتى الفتح الإسلامي.",
-      "vid": "https://www.youtube.com/watch?v=bddpQvjd-Kk",
+      "vid": "https://www.youtube.com/watch?v=zsU_RBA_skg",
       "pdf": "https://drive.google.com/uc?id=1zdnauM-UkYHINoM55S_uBlk-ezJamAyu&export=download",
       "sections": [
         {

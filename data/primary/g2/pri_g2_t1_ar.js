@@ -1111,7 +1111,7 @@ window.richLessonData = {
         "id": 3,
         "title": "الوحدة الثالثة: الرياضة والتكنولوجيا",
         "description": "نتعلم في هذه الوحدة: قصة استماع «الرياضة لنا جميعا»، وقصتَي قراءة «حسام والكمبيوتر» و«في النادي»، ونشيد «رياضتي»، وأسلوب الأمر وأسلوب النهي، والأسماء الموصولة (الذي – التي)، والحروف المتشابهة في النطق، ومراجعة اللام الشمسية والقمرية، ومراجعة البطاقة التعريفية، وقصة «هيا نلعب».",
-        "vid": "https://www.youtube.com/watch?v=Z7V113fY3l8",
+        "vid": "https://www.youtube.com/watch?v=-i2qDUmtmyg",
         "pdf": "https://drive.google.com/uc?id=1sdedsEfaBw9aLZ_9EBpGxnLk6G3F6zbc&export=download",
         "sections": [
             {

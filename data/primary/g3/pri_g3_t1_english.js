@@ -965,7 +965,7 @@ window.richLessonData = {
       "id": 2,
       "title": "Unit 2: My Family and I",
       "description": "الوحدة الثانية: أنا وأسرتي. أفراد الأسرة، الضمائر الملكية my/his/her، احتفالات الأسرة، الحرف x بصوت /gz/، كيف تساعدنا أسرتنا، الوظائف، والحرفان ph. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
-      "vid": "https://www.youtube.com/watch?v=QxnTszbcZhU",
+      "vid": "https://www.youtube.com/watch?v=mohTILLM5IM",
       "pdf": "https://drive.google.com/uc?id=1HUPgGE0pGGvPdVLW31nWqJcZ42TRqC1P&export=download",
       "sections": [
         {
@@ -3670,7 +3670,7 @@ window.richLessonData = {
       "id": 6,
       "title": "Unit 6: Dare to Dream",
       "description": "الوحدة السادسة: أجرؤ على الحلم. الأهداف والنجاح، المضارع المستمر، علامات الترقيم، نطق الحروف الساكنة الثلاثية المتجمعة، ثم مراجعة الوحدات 4 و5 و6. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
-      "vid": "https://www.youtube.com/watch?v=V0KZOZlz3gc",
+      "vid": "https://www.youtube.com/watch?v=jxse9aJLLPM",
       "pdf": "https://drive.google.com/uc?id=1php3nyAXWyUZF4q-ri-91ThF9i2r1HBF&export=download",
       "sections": [
         {
