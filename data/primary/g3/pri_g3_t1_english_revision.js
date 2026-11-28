@@ -20,7 +20,8 @@ window.revisionData = {
   ],
   "chaptersTitles": {
     "1": "Unit 1: Let's Learn Together!",
-    "2": "Unit 2: My Family and I"
+    "2": "Unit 2: My Family and I",
+    "3": "Unit 3: New Adventures"
   },
   "chapters": [
     null,
@@ -1932,6 +1933,956 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.30."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Where do you buy food?",
+          "options": [
+            "supermarket",
+            "library",
+            "park",
+            "museum"
+          ],
+          "a_ar": "supermarket",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Where do you read books?",
+          "options": [
+            "supermarket",
+            "library",
+            "park",
+            "house"
+          ],
+          "a_ar": "library",
+          "exp": "p.46 (derived)."
+        },
+        {
+          "q_ar": "Where do you play with friends?",
+          "options": [
+            "train station",
+            "house",
+            "park",
+            "library"
+          ],
+          "a_ar": "park",
+          "exp": "p.46 (derived)."
+        },
+        {
+          "q_ar": "Where do you live?",
+          "options": [
+            "museum",
+            "library",
+            "park",
+            "house"
+          ],
+          "a_ar": "house",
+          "exp": "p.46 (derived)."
+        },
+        {
+          "q_ar": "Where did Youssef go first?",
+          "options": [
+            "library",
+            "park",
+            "museum",
+            "supermarket"
+          ],
+          "a_ar": "library",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "Who did Youssef go to the supermarket with?",
+          "options": [
+            "his sister",
+            "his mom",
+            "his teacher",
+            "his friend"
+          ],
+          "a_ar": "his mom",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "What did Youssef see at the train station?",
+          "options": [
+            "a boat",
+            "a plane",
+            "a train",
+            "a bus"
+          ],
+          "a_ar": "a train",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "Where did Youssef go after lunch?",
+          "options": [
+            "park",
+            "supermarket",
+            "library",
+            "museum"
+          ],
+          "a_ar": "museum",
+          "exp": "p.48."
+        },
+        {
+          "q_ar": "Where did Youssef play in the afternoon?",
+          "options": [
+            "park",
+            "museum",
+            "library",
+            "train station"
+          ],
+          "a_ar": "park",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "Which word has a double consonant ending?",
+          "options": [
+            "big",
+            "buzz",
+            "bus",
+            "bag"
+          ],
+          "a_ar": "buzz",
+          "exp": "p.49 (derived)."
+        },
+        {
+          "q_ar": "Complete: bu__ (double consonant)",
+          "options": [
+            "ll",
+            "ff",
+            "zz",
+            "ss"
+          ],
+          "a_ar": "zz",
+          "exp": "p.49 (derived)."
+        },
+        {
+          "q_ar": "Complete: mi__ (double consonant)",
+          "options": [
+            "zz",
+            "ll",
+            "ff",
+            "ss"
+          ],
+          "a_ar": "ss",
+          "exp": "p.49 (derived)."
+        },
+        {
+          "q_ar": "Complete: te__ (double consonant)",
+          "options": [
+            "ll",
+            "zz",
+            "ss",
+            "ff"
+          ],
+          "a_ar": "ll",
+          "exp": "p.49 (derived)."
+        },
+        {
+          "q_ar": "Which is a landmark in Egypt?",
+          "options": [
+            "park",
+            "Cairo Tower",
+            "house",
+            "supermarket"
+          ],
+          "a_ar": "Cairo Tower",
+          "exp": "p.50."
+        },
+        {
+          "q_ar": "Which landmark is in Alexandria?",
+          "options": [
+            "The Pyramids of Giza",
+            "train station",
+            "Alexandria Library",
+            "Cairo Tower"
+          ],
+          "a_ar": "Alexandria Library",
+          "exp": "p.50-51."
+        },
+        {
+          "q_ar": "Where did Laila go first?",
+          "options": [
+            "Alexandria Library",
+            "The Pyramids",
+            "the zoo",
+            "Cairo Tower"
+          ],
+          "a_ar": "Cairo Tower",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "Who did Laila go with?",
+          "options": [
+            "her family",
+            "her teacher",
+            "her friends",
+            "her cousin"
+          ],
+          "a_ar": "her family",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "What did Laila see at the Pyramids?",
+          "options": [
+            "lions",
+            "camels",
+            "horses",
+            "cars"
+          ],
+          "a_ar": "camels",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "What did Laila do at the Alexandria Library?",
+          "options": [
+            "drew pictures",
+            "played",
+            "read books",
+            "wrote a story"
+          ],
+          "a_ar": "read books",
+          "exp": "p.52."
+        },
+        {
+          "q_ar": "Which word ends with the /k/ sound spelled ck?",
+          "options": [
+            "dog",
+            "drum",
+            "dish",
+            "duck"
+          ],
+          "a_ar": "duck",
+          "exp": "p.53."
+        },
+        {
+          "q_ar": "Complete: tru__ (ck)",
+          "options": [
+            "ck",
+            "sh",
+            "ch",
+            "th"
+          ],
+          "a_ar": "ck",
+          "exp": "p.53 (derived)."
+        },
+        {
+          "q_ar": "Reorder: kosc",
+          "options": [
+            "duck",
+            "sock",
+            "back",
+            "neck"
+          ],
+          "a_ar": "sock",
+          "exp": "p.53 (derived)."
+        },
+        {
+          "q_ar": "Which sentence is correct?",
+          "options": [
+            "Did you visit the Cairo Tower last year.",
+            "did you visit the cairo tower last year.",
+            "Did you visit the Cairo Tower last year?",
+            "did you visit the Cairo Tower last year"
+          ],
+          "a_ar": "Did you visit the Cairo Tower last year?",
+          "exp": "p.54 (derived)."
+        },
+        {
+          "q_ar": "We use a question mark at the end of a ____.",
+          "options": [
+            "name",
+            "number",
+            "word",
+            "question"
+          ],
+          "a_ar": "question",
+          "exp": "p.54."
+        },
+        {
+          "q_ar": "We use capital letters at the ____ of the sentence.",
+          "options": [
+            "beginning",
+            "end",
+            "middle",
+            "side"
+          ],
+          "a_ar": "beginning",
+          "exp": "p.54."
+        },
+        {
+          "q_ar": "Which preposition: the cat is sitting ___ the box (A, on top).",
+          "options": [
+            "between",
+            "on",
+            "under",
+            "behind"
+          ],
+          "a_ar": "on",
+          "exp": "p.55 (derived)."
+        },
+        {
+          "q_ar": "Which preposition: the dog is ___ the box (B).",
+          "options": [
+            "in",
+            "behind",
+            "under",
+            "on"
+          ],
+          "a_ar": "under",
+          "exp": "p.55."
+        },
+        {
+          "q_ar": "Which preposition: the cat is ___ the boxes (D, in the middle).",
+          "options": [
+            "on",
+            "under",
+            "in",
+            "between"
+          ],
+          "a_ar": "between",
+          "exp": "p.55."
+        },
+        {
+          "q_ar": "Where did Samy’s toy car roll?",
+          "options": [
+            "under the couch",
+            "behind the curtain",
+            "between the chairs",
+            "on the table"
+          ],
+          "a_ar": "under the couch",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "Who came to help Samy?",
+          "options": [
+            "his friend",
+            "his sister",
+            "his mother",
+            "his father"
+          ],
+          "a_ar": "his sister",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "Where did Samy put the toy car at the end?",
+          "options": [
+            "behind the curtain",
+            "in front of the TV",
+            "on the table",
+            "under the couch"
+          ],
+          "a_ar": "on the table",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "Where did the class go?",
+          "options": [
+            "the park",
+            "the museum",
+            "the library",
+            "the zoo"
+          ],
+          "a_ar": "the zoo",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "How did they go to the zoo?",
+          "options": [
+            "By bus",
+            "By car",
+            "By train",
+            "By plane"
+          ],
+          "a_ar": "By bus",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "How much was the ticket?",
+          "options": [
+            "5 pounds",
+            "20 pounds",
+            "10 pounds",
+            "50 pounds"
+          ],
+          "a_ar": "20 pounds",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "What animals did they see?",
+          "options": [
+            "Fish and birds",
+            "Horses and cows",
+            "Lions, monkeys, and elephants",
+            "Cats and dogs"
+          ],
+          "a_ar": "Lions, monkeys, and elephants",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "Past tense of play:",
+          "options": [
+            "plays",
+            "playing",
+            "plaied",
+            "played"
+          ],
+          "a_ar": "played",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Past tense of live:",
+          "options": [
+            "lived",
+            "lives",
+            "lifed",
+            "living"
+          ],
+          "a_ar": "lived",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Past tense of smile:",
+          "options": [
+            "smiling",
+            "smiled",
+            "smileed",
+            "smiles"
+          ],
+          "a_ar": "smiled",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "My cousin ___ in Aswan two years ago.",
+          "options": [
+            "live",
+            "living",
+            "lived",
+            "lives"
+          ],
+          "a_ar": "lived",
+          "exp": "p.61."
+        },
+        {
+          "q_ar": "My grandma ___ a cake.",
+          "options": [
+            "bakes",
+            "bake",
+            "baking",
+            "baked"
+          ],
+          "a_ar": "baked",
+          "exp": "p.61."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "The museum is one of the places in Lesson 1.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.45."
+        },
+        {
+          "q_ar": "Youssef left his house early in the morning.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "Youssef went to the park first.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He went to the library first (p.47)."
+        },
+        {
+          "q_ar": "Youssef and his mom visited the museum after lunch.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "Buzz, fuzz and jazz end with zz.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.49."
+        },
+        {
+          "q_ar": "Bell, pull and tell end with ss.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They end with ll (p.49)."
+        },
+        {
+          "q_ar": "Cairo Tower is a landmark in Egypt.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.50."
+        },
+        {
+          "q_ar": "Laila visited the Cairo Tower with her family.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "Laila loved the camels.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "Laila read fun books at the Pyramids of Giza.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She read at the Alexandria Library (p.51)."
+        },
+        {
+          "q_ar": "Duck, sock and truck have the letters ck.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.53."
+        },
+        {
+          "q_ar": "We use a period at the end of a question.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We use a question mark (p.54)."
+        },
+        {
+          "q_ar": "In picture B the dog is under the box.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.55."
+        },
+        {
+          "q_ar": "Samy’s toy car rolled under the couch.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "Samy’s sister used a stick to pull the car out.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "The class went to the zoo by train.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They went by bus (p.58)."
+        },
+        {
+          "q_ar": "The zoo ticket was 20 pounds.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.58."
+        },
+        {
+          "q_ar": "We add -ed to most verbs to make the past tense.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "For verbs ending in -e, we add -d.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Walked is the past tense of walk.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.60."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Where do you buy food?",
+          "a_ar": "supermarket",
+          "exp": "p.46."
+        },
+        {
+          "q_ar": "Where do you read books?",
+          "a_ar": "library",
+          "exp": "p.46 (derived)."
+        },
+        {
+          "q_ar": "Where did Youssef go first?",
+          "a_ar": "library",
+          "exp": "p.47."
+        },
+        {
+          "q_ar": "Was Youssef’s day busy or boring?",
+          "a_ar": "busy",
+          "exp": "p.48 (derived)."
+        },
+        {
+          "q_ar": "Complete: bu__ (zz, ss, ll)",
+          "a_ar": "zz",
+          "exp": "p.49 (derived)."
+        },
+        {
+          "q_ar": "Reorder: duck letters: uckd",
+          "a_ar": "duck",
+          "exp": "p.53 (derived)."
+        },
+        {
+          "q_ar": "Reorder: tkcur",
+          "a_ar": "truck",
+          "exp": "p.53 (derived)."
+        },
+        {
+          "q_ar": "Reorder: knec",
+          "a_ar": "neck",
+          "exp": "p.53 (derived)."
+        },
+        {
+          "q_ar": "Reorder: We / visited / the / Pyramids of Giza.",
+          "a_ar": "We visited the Pyramids of Giza.",
+          "exp": "p.50 (derived)."
+        },
+        {
+          "q_ar": "Reorder: They / visited / the / Cairo Tower / yesterday.",
+          "a_ar": "They visited the Cairo Tower yesterday.",
+          "exp": "p.50 (derived)."
+        },
+        {
+          "q_ar": "What did Laila see at the Pyramids?",
+          "a_ar": "camels",
+          "exp": "p.51."
+        },
+        {
+          "q_ar": "Rewrite with correct punctuation: cairo tower is very tall",
+          "a_ar": "Cairo Tower is very tall.",
+          "exp": "p.54 (derived)."
+        },
+        {
+          "q_ar": "Rewrite with correct punctuation: is the shopping mall open today",
+          "a_ar": "Is the shopping mall open today?",
+          "exp": "p.54 (derived)."
+        },
+        {
+          "q_ar": "Complete: Samy found the car but it was ____.",
+          "a_ar": "stuck",
+          "exp": "p.56."
+        },
+        {
+          "q_ar": "How did the class go to the zoo?",
+          "a_ar": "By bus",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "How much was the ticket?",
+          "a_ar": "20 pounds",
+          "exp": "p.59."
+        },
+        {
+          "q_ar": "Past tense of walk:",
+          "a_ar": "walked",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Past tense of dance:",
+          "a_ar": "danced",
+          "exp": "p.60."
+        },
+        {
+          "q_ar": "Complete: We ____ (clean) our hands before eating.",
+          "a_ar": "cleaned",
+          "exp": "p.61."
+        },
+        {
+          "q_ar": "Complete: A ____ flies the airplane. (Goodbye - cousin - farmer - museum - pilot)",
+          "a_ar": "pilot",
+          "exp": "p.63 (derived)."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the question with its place:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Where do you buy food?"
+            },
+            {
+              "id": "ب",
+              "text": "Where do you read books?"
+            },
+            {
+              "id": "ج",
+              "text": "Where do you play with friends?"
+            },
+            {
+              "id": "د",
+              "text": "Where do you live?"
+            },
+            {
+              "id": "ه",
+              "text": "Where do you see a big train?"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "park"
+            },
+            {
+              "id": "٢",
+              "text": "train station"
+            },
+            {
+              "id": "٣",
+              "text": "library"
+            },
+            {
+              "id": "٤",
+              "text": "house"
+            },
+            {
+              "id": "٥",
+              "text": "supermarket"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.46-47 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the picture label with the phrase:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "A"
+            },
+            {
+              "id": "ب",
+              "text": "B"
+            },
+            {
+              "id": "ج",
+              "text": "C"
+            },
+            {
+              "id": "د",
+              "text": "D"
+            },
+            {
+              "id": "ه",
+              "text": "F"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "behind the box"
+            },
+            {
+              "id": "٢",
+              "text": "in the box"
+            },
+            {
+              "id": "٣",
+              "text": "under the box"
+            },
+            {
+              "id": "٤",
+              "text": "between the boxes"
+            },
+            {
+              "id": "٥",
+              "text": "on the box"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.55."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the base verb with its past tense:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "jump"
+            },
+            {
+              "id": "ب",
+              "text": "climb"
+            },
+            {
+              "id": "ج",
+              "text": "smile"
+            },
+            {
+              "id": "د",
+              "text": "close"
+            },
+            {
+              "id": "ه",
+              "text": "dance"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "smiled"
+            },
+            {
+              "id": "٢",
+              "text": "danced"
+            },
+            {
+              "id": "٣",
+              "text": "climbed"
+            },
+            {
+              "id": "٤",
+              "text": "closed"
+            },
+            {
+              "id": "٥",
+              "text": "jumped"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.60."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its double consonant ending:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "buzz"
+            },
+            {
+              "id": "ب",
+              "text": "grass"
+            },
+            {
+              "id": "ج",
+              "text": "bell"
+            },
+            {
+              "id": "د",
+              "text": "cuff"
+            },
+            {
+              "id": "ه",
+              "text": "duck"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "ll"
+            },
+            {
+              "id": "٢",
+              "text": "ck"
+            },
+            {
+              "id": "٣",
+              "text": "ss"
+            },
+            {
+              "id": "٤",
+              "text": "ff"
+            },
+            {
+              "id": "٥",
+              "text": "zz"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.49, 53."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the landmark with its place in the story:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Cairo Tower"
+            },
+            {
+              "id": "ب",
+              "text": "The Pyramids of Giza"
+            },
+            {
+              "id": "ج",
+              "text": "Alexandria Library"
+            },
+            {
+              "id": "د",
+              "text": "train station"
+            },
+            {
+              "id": "ه",
+              "text": "zoo"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "Laila read fun books."
+            },
+            {
+              "id": "٢",
+              "text": "They saw lions, monkeys, and elephants."
+            },
+            {
+              "id": "٣",
+              "text": "Laila loved the camels."
+            },
+            {
+              "id": "٤",
+              "text": "Youssef saw a big train."
+            },
+            {
+              "id": "٥",
+              "text": "Laila saw the whole city."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.47, 51, 58 (derived)."
         }
       ]
     }

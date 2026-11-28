@@ -1445,6 +1445,877 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "Unit 3: New Adventures",
+      "description": "الوحدة الثالثة: مغامرات جديدة. الأماكن من حولي، معالم مصر، حروف الصوت المضاعف ck والحروف الساكنة المزدوجة، علامات الترقيم، حروف الجر للمكان، الماضي البسيط، ومراجعة الوحدات 1 و2 و3. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u3.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص43",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 3: New Adventures</b><br>(See the Learning Outcomes page of the book, p.43, in the PDF.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏙️ Lesson 1: Places Around Me — ص44-49",
+          "steps": [
+            {
+              "title": "Vocabulary — ص44-46",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/01-places-around-me.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, repeat, and practice</b><br>1. house<br>2. library<br>3. supermarket<br>4. park<br>5. train station<br>6. museum"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "house",
+                    "library",
+                    "supermarket",
+                    "park",
+                    "train station",
+                    "museum"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Look, read, and write</b><br>house • park • supermarket • library • train station • museum<br>1. Where do you buy food? <i>supermarket</i><br>2. Where do you read books?<br>3. Where do you play with friends?<br>4. Where do you live?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where do you buy food?",
+                  "a": "supermarket ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Where do you read books?",
+                  "a": "library (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Where do you play with friends?",
+                  "a": "park (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Where do you live?",
+                  "a": "house (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Youssef’s Busy Day — ص47-48",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/02-youssefs-busy-day.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Youssef’s Busy Day</b><br>Youssef left his house early in the morning. First, he went to the library to read a book. Then, he and his mom went shopping at the supermarket. They passed the train station and saw a big train. After lunch, they visited the museum. In the afternoon, they played at the park. What a fun and busy day!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text again, and answer the following questions</b><br>1. Where did Youssef go first? a) park b) library c) museum<br>2. Who did Youssef go to the supermarket with? a) his teacher b) his friend c) his mom<br>3. What did Youssef see at the train station? a) a bus b) a train c) a boat<br>4. Where did Youssef go after lunch? a) museum b) park c) supermarket<br>5. Was Youssef’s day busy or boring?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b) library ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "c) his mom ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "b) a train ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "a) museum ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "busy (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: Double Consonant Endings — ص49",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/03-phonics-double-consonants.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Double Consonant Endings</b><br>If a short word has a short vowel sound, and it ends with (F, L, S, or Z), we often write two of those letters (double consonants).<br>ff: cuff, off, staff<br>ll: bell, pull, tell<br>ss: grass, less, miss<br>zz: buzz, fuzz, jazz"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cuff",
+                    "off",
+                    "staff",
+                    "bell",
+                    "pull",
+                    "tell",
+                    "grass",
+                    "less",
+                    "miss",
+                    "buzz",
+                    "fuzz",
+                    "jazz"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Circle the double consonants</b> a. buzz • b. grass • c. off • d. well<br><b>Listen and fill in the missing letters</b> a. bu__ • b. te__ • c. mi__ • d. be__<br><b>Sort and write</b> buzz • less • tell • fuzz • class • well under zz, ss, ll"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a. buzz",
+                  "a": "zz (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b. grass",
+                  "a": "ss (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c. off",
+                  "a": "ff (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d. well",
+                  "a": "ll (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a. bu__",
+                  "a": "zz: buzz (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b. te__",
+                  "a": "ll: tell (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c. mi__",
+                  "a": "ss: miss (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d. be__",
+                  "a": "ll: bell (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "zz",
+                  "a": "buzz, fuzz (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ss",
+                  "a": "less, class (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ll",
+                  "a": "tell, well (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏛️ Lesson 2: Egypt’s Landmarks — ص50-54",
+          "steps": [
+            {
+              "title": "Listening and Speaking — ص50",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/04-egypts-landmarks.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, repeat, and practice</b><br>Cairo Tower<br>Alexandria Library<br>The Pyramids of Giza"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "Cairo Tower",
+                    "Alexandria Library",
+                    "The Pyramids of Giza"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Reorder and write the words to make sentences</b><br>1. the / visited / We / Pyramids of Giza.<br>2. books / read / Alexandria / at / Library. / the / I<br>3. Cairo / visited / the / They / Tower / yesterday."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "We visited the Pyramids of Giza. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "I read books at the Alexandria Library. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "They visited the Cairo Tower yesterday. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Laila’s Holiday Adventure — ص51-52",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/05-lailas-holiday-adventure.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Laila’s Holiday Adventure</b><br>Laila visited the Cairo Tower with her family. They took pictures and saw the whole city. Next, they explored the great Pyramids of Giza. Laila loved the camels! Then, they traveled to Alexandria. At the Alexandria Library, she read fun books. It was the best holiday she ever had!."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read again and answer the following questions</b><br>1. Where did Laila go first? a. Alexandria Library b. The Pyramids c. Cairo Tower<br>2. Who did Laila go with? a. her teacher b. her friends c. her family<br>3. What did Laila see at the Pyramids? a. horses b. camels c. cars<br>4. What did she do at the Alexandria Library? a. wrote a story b. drew pictures c. read books<br>5. How did Laila feel about her holiday?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "c. Cairo Tower ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "c. her family ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "b. camels ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "c. read books ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "It was the best holiday she ever had. (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: Digraph “ck” /k/ — ص53",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/06-phonics-ck.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Digraph “ck” = /k/ Sound</b><br>“ck” refers to a spelling rule for the /k/ sound, especially at the end of words. The letters “ck” together make one /k/ sound.<br>duck • sock • back • neck • truck"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "duck",
+                    "sock",
+                    "back",
+                    "neck",
+                    "truck"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Fill in the missing letters</b> a. du__ • b. so__ • c. ba__ • d. ne__ • e. tru__<br><b>Rearrange the letters</b> a. uckd • b. kosc • c. bkac • d. knec • e. tkcur"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a. du__",
+                  "a": "ck: duck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b. so__",
+                  "a": "ck: sock (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c. ba__",
+                  "a": "ck: back (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d. ne__",
+                  "a": "ck: neck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e. tru__",
+                  "a": "ck: truck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a. uckd",
+                  "a": "duck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b. kosc",
+                  "a": "sock (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c. bkac",
+                  "a": "back (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d. knec",
+                  "a": "neck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e. tkcur",
+                  "a": "truck (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Tips — ص54",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Punctuation Tips</b><br>• We use capital letters at the beginning of the sentence. Example: The Pyramids of Giza were built a long time ago in Egypt.<br>• We use periods at the end of sentences, and question marks at the end of questions. Examples: The Nile River is the longest river in the world. / When was the Grand Egyptian Museum built?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Add a period or question mark</b><br>a. Do you like going to the amusement park<br>b. We went to the supermarket yesterday<br>c. Where is the nearest hospital<br>d. I saw the Pyramids with my family<br>e. Did you visit the Cairo Tower last year"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": ". (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": ". (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "? (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Rewrite the sentences using the correct punctuation</b><br>a. we went to the amusement park<br>b. my house is next to the hospital<br>c. cairo tower is very tall<br>d. is the shopping mall open today<br>e. we walked to the supermarket after school"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "We went to the amusement park. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "My house is next to the hospital. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "Cairo Tower is very tall. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "Is the shopping mall open today? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "We walked to the supermarket after school. (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🗺️ Lesson 3: Map It Out — ص55-57",
+          "steps": [
+            {
+              "title": "Prepositions of Place — ص55",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/07-prepositions-of-place.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Prepositions of Place</b><br>They are words that tell you where something is found.<br>A. on the box<br>B. under the box<br>C. behind the box<br>D. between the boxes<br>E. in front of the box<br>F. in the box"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "on",
+                    "under",
+                    "behind",
+                    "between",
+                    "in front of",
+                    "in"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Samy and the Toy Car — ص56-57",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/08-samy-and-the-toy-car.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Samy and the Toy Car</b><br>One day, Samy was playing in his room when his toy car rolled under the couch. He looked for it behind the curtain and in front of the TV, but it was gone. Then, he checked between the two chairs. Samy found the car but it was stuck. His sister came to help. She used a stick to pull it out from under the couch. Samy was so happy! He put the toy car on the table and smiled."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read then circle the prepositions of place in the story</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Prepositions in the story",
+                  "a": "under, behind, in front of, between (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw a picture of a ball under a table and another picture of a ball on the table.</b> (Drawing exercise; teach-only.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🦁 Lesson 4: A School Trip to the Zoo — ص58-62",
+          "steps": [
+            {
+              "title": "Reading — ص58-59",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/09-school-trip-to-the-zoo.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>A School Trip to the Zoo</b><br>Last Monday, Grade Three students went on a trip to the zoo. They went by bus. At the zoo, they saw lions, monkeys, and elephants. The ticket was 20 pounds. For lunch, they ate sandwiches and chips. They drank juice and water. Everyone had a good day!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and answer the questions</b><br>1. Where did the class go? a. The park b. The zoo c. The museum<br>2. How did they go to the zoo? a. By car b. By train c. By bus<br>3. What animals did they see? a. Cats and dogs b. Lions, monkeys, and elephants c. Fish and birds<br>4. How much was the ticket? a. 10 pounds b. 20 pounds c. 50 pounds<br>5. What did they eat and drink?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. The zoo ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "c. By bus ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "b. Lions, monkeys, and elephants ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b. 20 pounds ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "They ate sandwiches and chips. They drank juice and water. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: Past Simple Tense — ص60-61",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u3/10-past-simple-verbs.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Past Simple Tense</b><br>We use the past tense to talk about something that happened.<br>• For most verbs, we just add -ed to the end of the verb. Examples: play → played, walk → walked<br>• For verbs ending in -e, we add -d. Examples: live → lived, prepare → prepared<br><br><b>Base Verb → Past Tense</b><br>jump → jumped<br>climb → climbed<br>walk → walked<br>play → played<br>smile → smiled<br>close → closed<br>dance → danced<br>like → liked"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write one sentence using a past tense action.</b> Example: I helped my friend. (Open writing; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and choose the correct verb in the past simple tense</b><br>a. We (cleaned - clean) our hands before eating.<br>b. I (walk - walked) to school yesterday.<br>c. I (play - played) with my friend after school.<br>d. My grandma (bakes - baked) a cake.<br>e. My cousin (lived - lives) in Aswan two years ago."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "cleaned ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "walked ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "played ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "baked ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "lived ✓"
+                }
+              ]
+            },
+            {
+              "title": "Self-Assessment — ص62",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> (Not yet / Sometimes / Always)<br>• I can name different local places.<br>• I can name and describe different landmarks.<br>• I can use prepositions (in, on, under) to describe where things are.<br>• I can talk about places I visited using the past tense.<br>• I can write sentences using correct punctuation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Review 1: Units 1, 2 and 3 — ص63-65",
+          "steps": [
+            {
+              "title": "Review 1 — ص63-64",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Complete the following sentences</b> (Goodbye - cousin - farmer - museum - pilot)<br>a. I like to play with my ______. He can run fast.<br>b. We went on a school trip to the ______.<br>c. A ______ flies the airplane.<br>d. ______, see you tomorrow!<br>e. The ______ grows vegetables."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "cousin (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "museum (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "pilot (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "Goodbye (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "farmer (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. Circle the odd one</b><br>a. Hello - Goodbye - Sister - Good morning<br>b. Mother - Brother - Uncle - Hospital<br>c. Pilot - House - Teacher - Baker<br>d. Thank you - Park - Supermarket - Library"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Sister (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "Hospital (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "House (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "Thank you (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Complete the sentences</b> (walked - is - eats - my - are - her - played - drives)<br>a. He ______ a pilot.<br>b. They ______ to the garden yesterday.<br>c. He ______ lunch at 1 o’clock every day.<br>d. I brush ______ teeth every morning.<br>e. The girl is playing with ______ doll.<br>f. You ______ a good friend.<br>g. Yesterday, we ______ football after school.<br>h. My father ______ the car."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "is (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "walked (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "eats (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "my (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "her (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "f.",
+                  "a": "are (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "g.",
+                  "a": "played (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "h.",
+                  "a": "drives (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Choose the correct sentence</b><br>1. a. My name is Salma. b. Name my is Salma.<br>2. a. Is supermarket house near my. b. The supermarket is near my house.<br>3. a. She kind is. b. She is kind.<br>4. a. I cousin with my play. b. I play with my cousin."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "a. My name is Salma. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "b. The supermarket is near my house. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "b. She is kind. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "b. I play with my cousin. (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Rearrange the letters to form a word</b><br>1-opne • 2-itex • 3-ocsk • 4-lebl • 5-itwhe • 6-hargp • 7-uzbz • 8-ehewl"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1-opne",
+                  "a": "open (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2-itex",
+                  "a": "exit (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3-ocsk",
+                  "a": "sock (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4-lebl",
+                  "a": "bell (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5-itwhe",
+                  "a": "white (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6-hargp",
+                  "a": "graph (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7-uzbz",
+                  "a": "buzz (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8-ehewl",
+                  "a": "wheel (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Fill in the missing letters</b> (wh - ph - x - ss - ck)<br>1- __oto • 2- __ale • 3- e__am • 4- tru__ • 5- al__abet • 6- mi__"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1- __oto",
+                  "a": "ph: photo (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2- __ale",
+                  "a": "wh: whale (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3- e__am",
+                  "a": "x: exam (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4- tru__",
+                  "a": "ck: truck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5- al__abet",
+                  "a": "ph: alphabet (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6- mi__",
+                  "a": "ss: miss (derived) ✓"
+                }
+              ]
+            },
+            {
+              "title": "Review 1 — ص65",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>7. Fill in the blanks</b> (duck - elephant - What - exam)<br>a. ______ is your name?<br>b. The ______ lives in a pond.<br>c. I have an ______ tomorrow at school.<br>d. We can see the ______ at the zoo."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "What (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "duck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "exam (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "elephant (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>8. Circle the correct preposition</b><br>1. The book is ( on - in ) the table.<br>2. The cat is (between - under) the chair.<br>3. The ball is ( in - between ) the box.<br>4. The bag is (next to - between) the desk."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "on (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "under (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "in (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "next to (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>9. Write 3-4 sentences about a landmark you visited in Egypt.</b> (Open writing; teach-only.)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
