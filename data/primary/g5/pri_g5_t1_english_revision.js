@@ -19,7 +19,8 @@ window.revisionData = {
     }
   ],
   "chaptersTitles": {
-    "1": "Unit 1: Food, Nature, and Culture"
+    "1": "Unit 1: Food, Nature, and Culture",
+    "2": "Unit 2: My Healthy Body"
   },
   "chapters": [
     null,
@@ -992,6 +993,967 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.16 (derived)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Mazen asks his mom why it is important to ____ .",
+          "options": [
+            "play sports",
+            "eat sweets",
+            "watch TV",
+            "sleep late"
+          ],
+          "a_ar": "play sports",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Football makes your ____ strong and helps your muscles grow.",
+          "options": [
+            "eyes",
+            "heart",
+            "lungs",
+            "hair"
+          ],
+          "a_ar": "heart",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Swimming makes your ____ strong.",
+          "options": [
+            "teeth",
+            "ears",
+            "lungs",
+            "heart"
+          ],
+          "a_ar": "lungs",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "What does Mom say to eat before you exercise?",
+          "options": [
+            "some chips",
+            "a burger",
+            "nothing",
+            "some fruit"
+          ],
+          "a_ar": "some fruit",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Exercise helps you lose weight and makes your ____ stronger.",
+          "options": [
+            "bones",
+            "eyes",
+            "hair",
+            "voice"
+          ],
+          "a_ar": "bones",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Exercising regularly helps you ____ and reduces stress.",
+          "options": [
+            "watch TV",
+            "sleep better",
+            "sleep less",
+            "eat more"
+          ],
+          "a_ar": "sleep better",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Mom invites Mazen to ____ together.",
+          "options": [
+            "swim",
+            "cook",
+            "go for a walk",
+            "play football"
+          ],
+          "a_ar": "go for a walk",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "“Fit” means ____ .",
+          "options": [
+            "how you feel and think",
+            "feeling unhappy or tired",
+            "the organs in your chest",
+            "being healthy and strong because you exercise"
+          ],
+          "a_ar": "being healthy and strong because you exercise",
+          "exp": "p.27."
+        },
+        {
+          "q_ar": "“Mental health” is ____ .",
+          "options": [
+            "how you feel and think",
+            "being healthy and strong",
+            "feeling tired",
+            "parts that help you move"
+          ],
+          "a_ar": "how you feel and think",
+          "exp": "p.27."
+        },
+        {
+          "q_ar": "“Stressed” means ____ .",
+          "options": [
+            "organs that help you breathe",
+            "feeling unhappy or tired",
+            "being healthy and strong",
+            "how you feel and think"
+          ],
+          "a_ar": "feeling unhappy or tired",
+          "exp": "p.27."
+        },
+        {
+          "q_ar": "“Lungs” are ____ .",
+          "options": [
+            "how you feel and think",
+            "feeling tired",
+            "the organs in your chest that help you breathe",
+            "parts that help you move"
+          ],
+          "a_ar": "the organs in your chest that help you breathe",
+          "exp": "p.27."
+        },
+        {
+          "q_ar": "“Muscles” are ____ .",
+          "options": [
+            "organs that help you breathe",
+            "feeling unhappy",
+            "how you think",
+            "the parts of your body that help you move"
+          ],
+          "a_ar": "the parts of your body that help you move",
+          "exp": "p.27."
+        },
+        {
+          "q_ar": "In the past, Adam woke up ____ on weekends.",
+          "options": [
+            "late",
+            "early",
+            "never",
+            "at noon only"
+          ],
+          "a_ar": "late",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Now Adam exercises every ____ .",
+          "options": [
+            "month",
+            "morning",
+            "night",
+            "week"
+          ],
+          "a_ar": "morning",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Adam plays football with friends every ____ .",
+          "options": [
+            "Friday",
+            "Monday",
+            "Saturday",
+            "Sunday"
+          ],
+          "a_ar": "Saturday",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Adam drinks water instead of ____ .",
+          "options": [
+            "milk",
+            "juice",
+            "tea",
+            "soda"
+          ],
+          "a_ar": "soda",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Fruits and vegetables give Adam important ____ .",
+          "options": [
+            "vitamins",
+            "chips",
+            "soda",
+            "sweets"
+          ],
+          "a_ar": "vitamins",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Adam's favorite snacks are apples, bananas, and ____ .",
+          "options": [
+            "sweets",
+            "carrots",
+            "chips",
+            "burgers"
+          ],
+          "a_ar": "carrots",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Adam's family now ____ food instead of frying.",
+          "options": [
+            "boils only",
+            "buys",
+            "grills or bakes",
+            "fries"
+          ],
+          "a_ar": "grills or bakes",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "We use “a” before a singular countable noun starting with a ____ sound.",
+          "options": [
+            "vowel",
+            "silent",
+            "long",
+            "consonant"
+          ],
+          "a_ar": "consonant",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "We use “an” before a singular countable noun starting with a ____ sound.",
+          "options": [
+            "vowel",
+            "consonant",
+            "silent",
+            "short"
+          ],
+          "a_ar": "vowel",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "We use “some” in ____ sentences.",
+          "options": [
+            "no",
+            "affirmative",
+            "negative",
+            "question only"
+          ],
+          "a_ar": "affirmative",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "We use “any” in negative sentences and ____ .",
+          "options": [
+            "commands",
+            "titles",
+            "questions",
+            "affirmative sentences"
+          ],
+          "a_ar": "questions",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Choose: She ate ____ apple yesterday.",
+          "options": [
+            "a",
+            "any",
+            "some",
+            "an"
+          ],
+          "a_ar": "an",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Choose: I don’t have ____ food at home.",
+          "options": [
+            "any",
+            "some",
+            "a",
+            "an"
+          ],
+          "a_ar": "any",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Choose: Is there ____ orange juice left in the fridge?",
+          "options": [
+            "some",
+            "any",
+            "a",
+            "an"
+          ],
+          "a_ar": "any",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "The heart is about the size of your ____ .",
+          "options": [
+            "foot",
+            "hand and arm",
+            "fist",
+            "head"
+          ],
+          "a_ar": "fist",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "The heart’s job is to ____ blood to all parts of the body.",
+          "options": [
+            "clean",
+            "drink",
+            "stop",
+            "pump"
+          ],
+          "a_ar": "pump",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "Blood carries oxygen and ____ to every cell.",
+          "options": [
+            "nutrients",
+            "sugar",
+            "plants",
+            "soda"
+          ],
+          "a_ar": "nutrients",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "Blood vessels are like small ____ .",
+          "options": [
+            "clocks",
+            "tubes",
+            "boxes",
+            "balls"
+          ],
+          "a_ar": "tubes",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "Too much ____ can hurt your heart.",
+          "options": [
+            "water",
+            "fruit",
+            "stress",
+            "sleep"
+          ],
+          "a_ar": "stress",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "A syllable is a word part with one ____ sound.",
+          "options": [
+            "consonant",
+            "silent",
+            "long",
+            "vowel"
+          ],
+          "a_ar": "vowel",
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "Which word has one syllable?",
+          "options": [
+            "bread",
+            "banana",
+            "basket",
+            "elephant"
+          ],
+          "a_ar": "bread",
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "Doctors use their knowledge and skills to ____ diseases.",
+          "options": [
+            "sell",
+            "diagnose",
+            "transport",
+            "cook"
+          ],
+          "a_ar": "diagnose",
+          "exp": "p.34."
+        },
+        {
+          "q_ar": "Pharmacists make sure patients receive the correct ____ .",
+          "options": [
+            "clothes",
+            "books",
+            "medicine",
+            "food"
+          ],
+          "a_ar": "medicine",
+          "exp": "p.34."
+        },
+        {
+          "q_ar": "Paramedics respond quickly in ____ .",
+          "options": [
+            "kitchens",
+            "schools",
+            "gardens",
+            "emergencies"
+          ],
+          "a_ar": "emergencies",
+          "exp": "p.34."
+        },
+        {
+          "q_ar": "“To work around the clock” means ____ .",
+          "options": [
+            "to work for long hours without much rest",
+            "to work in a room with a clock",
+            "to work while watching a clock",
+            "to wear a watch"
+          ],
+          "a_ar": "to work for long hours without much rest",
+          "exp": "p.35."
+        },
+        {
+          "q_ar": "“To give help on the spot” means ____ .",
+          "options": [
+            "to give advice on medicine",
+            "to help immediately",
+            "to help after a long time",
+            "to help only if asked"
+          ],
+          "a_ar": "to help immediately",
+          "exp": "p.35."
+        },
+        {
+          "q_ar": "“To diagnose” means ____ .",
+          "options": [
+            "to identify the emergency",
+            "to transport patients",
+            "to identify the cause of a problem or illness",
+            "to treat patients"
+          ],
+          "a_ar": "to identify the cause of a problem or illness",
+          "exp": "p.35."
+        },
+        {
+          "q_ar": "A good poster has a clear ____ to grab the attention.",
+          "options": [
+            "clock",
+            "price",
+            "story",
+            "title"
+          ],
+          "a_ar": "title",
+          "exp": "p.38."
+        },
+        {
+          "q_ar": "In the Quick Review, “To be fit means to be healthy and ____ .”",
+          "options": [
+            "active",
+            "tired",
+            "nervous",
+            "smart"
+          ],
+          "a_ar": "active",
+          "exp": "p.39 (derived)."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Sports help us stay healthy and make our bodies stronger.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Football makes your lungs strong.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Football makes your heart strong; swimming makes your lungs strong (p.26)."
+        },
+        {
+          "q_ar": "Mom says to eat some fruit before you exercise.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Exercising regularly helps you sleep better.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "Adam exercised a lot in the past.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He didn’t exercise much (p.28)."
+        },
+        {
+          "q_ar": "Adam eats more fruits and vegetables now.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "In the past, Adam woke up early on weekends.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He woke up late (p.28)."
+        },
+        {
+          "q_ar": "Adam's family now eats dinner early and goes for a walk.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "Adam drinks soda instead of water now.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "He drinks water instead of soda (p.28)."
+        },
+        {
+          "q_ar": "We use “a” before banana.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "We use “an” before watermelon.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We say a watermelon (p.30)."
+        },
+        {
+          "q_ar": "We use “any” in negative sentences and questions.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "The heart is about the size of your fist.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "Blood takes away waste like carbon dioxide.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "Too much stress is good for your heart.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Too much stress can hurt your heart (p.31)."
+        },
+        {
+          "q_ar": "The word bread has one syllable.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "The word banana has one syllable.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It has three (BA-NA-NA) (p.33)."
+        },
+        {
+          "q_ar": "Pharmacists give advice on how to use medicine safely.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.34."
+        },
+        {
+          "q_ar": "Paramedics take patients safely to hospitals.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.34."
+        },
+        {
+          "q_ar": "A non-fiction text should have details that are all true.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.36."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "How does football make you stronger?",
+          "a_ar": "It makes your heart strong and helps your muscles grow.",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "How does swimming help the body?",
+          "a_ar": "It makes your lungs strong and helps your whole body.",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "What should you try if you feel tired when you play sports?",
+          "a_ar": "Eat some fruit before you exercise",
+          "exp": "p.26."
+        },
+        {
+          "q_ar": "What is mental health?",
+          "a_ar": "how you feel and think",
+          "exp": "p.27."
+        },
+        {
+          "q_ar": "What do Adam and his friends do every Saturday?",
+          "a_ar": "play football",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "أكمل: Adam drinks a lot of water instead of ____ .",
+          "a_ar": "soda",
+          "exp": "p.29."
+        },
+        {
+          "q_ar": "أكمل: Fruits and vegetables give us important ____ .",
+          "a_ar": "vitamins",
+          "exp": "p.29."
+        },
+        {
+          "q_ar": "أكمل: Healthy habits are important for our ____ and minds.",
+          "a_ar": "bodies",
+          "exp": "p.29 (derived)."
+        },
+        {
+          "q_ar": "How did Adam's family cook their food in the past?",
+          "a_ar": "They fried food",
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "صحح: I have an watermelon.",
+          "a_ar": "I have a watermelon.",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "صحح: There is any milk in the fridge.",
+          "a_ar": "There is some milk in the fridge.",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "صحح: She ate a apple yesterday.",
+          "a_ar": "She ate an apple yesterday.",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "صحح: I don’t have some food at home.",
+          "a_ar": "I don’t have any food at home.",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "What is the heart’s job?",
+          "a_ar": "to pump blood to all parts of the body",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "What does blood carry to every cell?",
+          "a_ar": "oxygen and nutrients",
+          "exp": "p.31."
+        },
+        {
+          "q_ar": "أكمل: Words like bread and pot have one ____ because they only have one vowel sound.",
+          "a_ar": "syllable",
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "Who are the everyday heroes in the text? (4)",
+          "a_ar": "doctors, nurses, pharmacists, and paramedics",
+          "exp": "p.34."
+        },
+        {
+          "q_ar": "أكمل: Choose a/an/some/any: There isn't ____ cheese in the fridge.",
+          "a_ar": "any",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "أكمل: Choose a/an/some/any: They played with ____ orange ball.",
+          "a_ar": "an",
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "What are the elements of a good poster? Give one.",
+          "a_ar": "a clear title, organized steps, photos or drawings",
+          "exp": "p.38."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its definition:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "fit"
+            },
+            {
+              "id": "ب",
+              "text": "mental health"
+            },
+            {
+              "id": "ج",
+              "text": "stressed"
+            },
+            {
+              "id": "د",
+              "text": "lungs"
+            },
+            {
+              "id": "ه",
+              "text": "muscles"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "feeling unhappy or tired"
+            },
+            {
+              "id": "٢",
+              "text": "the parts of your body that help you move"
+            },
+            {
+              "id": "٣",
+              "text": "how you feel and think"
+            },
+            {
+              "id": "٤",
+              "text": "the organs in your chest that help you breathe"
+            },
+            {
+              "id": "٥",
+              "text": "being healthy and strong because you exercise"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.27."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the healthcare worker with his or her job:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Doctors"
+            },
+            {
+              "id": "ب",
+              "text": "Nurses"
+            },
+            {
+              "id": "ج",
+              "text": "Pharmacists"
+            },
+            {
+              "id": "د",
+              "text": "Paramedics"
+            },
+            {
+              "id": "ه",
+              "text": "Healthcare workers"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "make sure patients receive the correct medicine"
+            },
+            {
+              "id": "٢",
+              "text": "encourage us to eat healthy meals and stay active"
+            },
+            {
+              "id": "٣",
+              "text": "work around the clock to give support and care"
+            },
+            {
+              "id": "٤",
+              "text": "respond quickly in emergencies"
+            },
+            {
+              "id": "٥",
+              "text": "check patients, diagnose diseases, and provide treatments"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.34."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the sentence with the word that completes it:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "I eat ___ banana every day."
+            },
+            {
+              "id": "ب",
+              "text": "She eats ___ egg in the morning."
+            },
+            {
+              "id": "ج",
+              "text": "I have ___ apples."
+            },
+            {
+              "id": "د",
+              "text": "Do you have ___ water?"
+            },
+            {
+              "id": "ه",
+              "text": "There aren’t ___ apples left."
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "some"
+            },
+            {
+              "id": "٢",
+              "text": "any (negative)"
+            },
+            {
+              "id": "٣",
+              "text": "an"
+            },
+            {
+              "id": "٤",
+              "text": "any"
+            },
+            {
+              "id": "٥",
+              "text": "a"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.30."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the phrase with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "work around the clock"
+            },
+            {
+              "id": "ب",
+              "text": "give help on the spot"
+            },
+            {
+              "id": "ج",
+              "text": "diagnose"
+            },
+            {
+              "id": "د",
+              "text": "pump"
+            },
+            {
+              "id": "ه",
+              "text": "blood vessels"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "identify the cause of a problem or illness"
+            },
+            {
+              "id": "٢",
+              "text": "small tubes that carry blood"
+            },
+            {
+              "id": "٣",
+              "text": "help immediately"
+            },
+            {
+              "id": "٤",
+              "text": "push blood to all parts of the body"
+            },
+            {
+              "id": "٥",
+              "text": "work for long hours without much rest"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.31, 35."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the poster element with its job:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "A clear title"
+            },
+            {
+              "id": "ب",
+              "text": "Organized steps"
+            },
+            {
+              "id": "ج",
+              "text": "Photos or drawings"
+            },
+            {
+              "id": "د",
+              "text": "A closing sentence"
+            },
+            {
+              "id": "ه",
+              "text": "An introductory sentence"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to illustrate"
+            },
+            {
+              "id": "٢",
+              "text": "starts a non-fiction text"
+            },
+            {
+              "id": "٣",
+              "text": "to explain"
+            },
+            {
+              "id": "٤",
+              "text": "ends a non-fiction text"
+            },
+            {
+              "id": "٥",
+              "text": "to grab the attention"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.36, 38."
         }
       ]
     }
