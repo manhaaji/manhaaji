@@ -960,6 +960,491 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 2,
+      "title": "Unit 2: My Family and I",
+      "description": "الوحدة الثانية: أنا وأسرتي. أفراد الأسرة، الضمائر الملكية my/his/her، احتفالات الأسرة، الحرف x بصوت /gz/، كيف تساعدنا أسرتنا، الوظائف، والحرفان ph. كل النصوص منقولة من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بكلمة derived.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g3/english/u2.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص27",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 2: My Family and I</b><br>(See the Learning Outcomes page of the book, p.27, in the PDF.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "👨‍👩‍👧 Lesson 1: Meet My Family — ص28-31",
+          "steps": [
+            {
+              "title": "Vocabulary — ص28-29",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/01-meet-my-family.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Meet My Family</b><br>This is my family.<br>father<br>mother<br>sister<br>brother<br>grandmother<br>grandfather<br>uncle<br>aunt<br>cousin"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "father",
+                    "mother",
+                    "sister",
+                    "brother",
+                    "grandmother",
+                    "grandfather",
+                    "uncle",
+                    "aunt",
+                    "cousin"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.2 Match each word to the picture</b><br>grandmother • sister • father • mother • grandfather<br>(Picture exercise; teach-only, see the pictures in the book.)"
+                }
+              ]
+            },
+            {
+              "title": "Language in Use: my, his, her — ص30-31",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/02-my-his-her.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Possessive pronouns: my, her, his</b><br>• My mother is a teacher.<br>• His brother is a student.<br>• My bag is heavy.<br>• His T-shirt is blue.<br>• Her cat is friendly.<br>• Her baby sister is cute."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.4 Complete with My / His / Her</b><br>a. Amira has a kite. ___ kite is flying high.<br>b. I have a balloon. ___ balloon is yellow.<br>c. Nader has a book. ___ book is new.<br>d. I have a pet. ___ pet is a rabbit."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "Her ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "My ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "His ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "My (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.5 Complete with his / her / my</b><br>a. This is ___ bag. I take it to school.<br>b. That is Adam. ___ book is blue.<br>c. Sara loves drawing. ___ pictures are nice.<br>d. Dina has a cat. ___ cat is cute.<br>e. This is Laila. ___ dress is pink."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "my (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "His (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "Her (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "Her (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "Her (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.6 Reorder the words</b><br>a. name - Ahmed - His - is<br>b. is - sister - kind - My<br>c. uncle - is - My - a - police officer<br>d. car - His - black - is<br>e. cousin - tall - is - Her"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "His name is Ahmed. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "My sister is kind. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "My uncle is a police officer. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "His car is black. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e.",
+                  "a": "Her cousin is tall. (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.7 Fill in: father - grandfather - cousin - mother</b><br>a. My ___ is old.<br>b. My ___ and ___ cook dinner.<br>c. I love to play with my ___."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "grandfather (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "father and mother (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "cousin (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎉 Lesson 2: Family Traditions and Celebrations — ص32-35",
+          "steps": [
+            {
+              "title": "Celebrations — ص32-34",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/03-celebrations.mp3",
+                  "label": "🎧 Listen and discuss"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Talk about your favorite celebration</b><br>Eid Al-Fitr • Sham El-Nessim • Mother’s Day • 6th of October"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "Eid Al-Fitr",
+                    "Sham El-Nessim",
+                    "Mother’s Day",
+                    "6th of October"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen and discuss</b><br>• “My favorite celebration is 6th of October. It reminds us how brave the Egyptian soldiers are.”<br>• “I love Sham El-Nessim as we go to the garden all day, play, and eat salted fish.”"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw, write and present</b><br>Draw a celebration; write the name of each celebration under its picture; write about your own celebration. (Picture and open-writing exercises; teach-only.)"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: the letter x = /gz/ — ص35",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/04-phonics-x.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: the letter “x” : /gz/ sound</b><br>exam • exit • example • examine • exist"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "exam",
+                    "exit",
+                    "example",
+                    "examine",
+                    "exist"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Fill in the missing letter</b><br>e_am • e_ample • e_it<br><b>Reorder the letters</b><br>xeam • xiet"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e_am",
+                  "a": "x: exam (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e_ample",
+                  "a": "x: example (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e_it",
+                  "a": "x: exit (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "xeam",
+                  "a": "exam (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "xiet",
+                  "a": "exit (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Riddles</b><br>“I start with E and have an X, I’m where you leave - take a guess! What am I?”<br>“I ask you questions, big and small. You have to answer them all! What am I?”"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Riddle 1",
+                  "a": "exit (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Riddle 2",
+                  "a": "exam (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 3: My Family Helps Me Grow — ص36-38",
+          "steps": [
+            {
+              "title": "Vocabulary and reading — ص36-37",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/05-family-helps-me.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Talk about how your family helps you grow</b><br>• My father takes me to school.<br>• My mother cooks us food every day.<br>• My brother helps me do my homework.<br>• My grandmother reads me a story."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/06-reading-nour.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and answer the following questions</b><br>Hello I’m Nour. I love my family. My father and mother take me to school. They also cook me lunch. My brother plays with me. I love my family. They help me grow.<br><br>a. Nour’s ______ plays with her.<br>b. Nour’s ______ and ______ take her to school.<br>c. Nour loves her ______."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "brother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "father and mother ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "family (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write 3-4 sentences about how your family helps you, then present to your classmates.</b> (Open writing; teach-only.)"
+                }
+              ]
+            },
+            {
+              "title": "Phonics Focus: Digraph “ph” /f/ — ص38",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/07-phonics-ph.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Digraph “ph” : /f/ Sound</b><br>phone • photo • elephant • graph • alphabet"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "phone",
+                    "photo",
+                    "elephant",
+                    "graph",
+                    "alphabet"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Fill in the missing letters (ph)</b><br>1. __one • 2. __oto • 3. ele__ant • 4. gra__ • 5. al__abet<br><b>Reorder the letters</b><br>1. ophne • 2. hgapr • 3. hpoot • 4. ahelptne • 5. phhalebt"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. __one",
+                  "a": "ph: phone (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. __oto",
+                  "a": "ph: photo (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. ele__ant",
+                  "a": "ph: elephant (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. gra__",
+                  "a": "ph: graph (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. al__abet",
+                  "a": "ph: alphabet (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ophne",
+                  "a": "phone (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "hgapr",
+                  "a": "graph (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "hpoot",
+                  "a": "photo (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ahelptne",
+                  "a": "elephant (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "phhalebt",
+                  "a": "alphabet (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Riddles</b><br>“You press a button, I make a sound, A memory saved, forever found. What am I?”<br>“I help you call your friend today, Even if they’re far away. What am I?” (Answers are not printed; teach-only.)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "👩‍⚕️ Lesson 4: Jobs in My Family — ص39-42",
+          "steps": [
+            {
+              "title": "Vocabulary — ص39-40",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g3/pri_g3_t1_english/u2/08-jobs.mp3",
+                  "label": "🎧 Listen and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Jobs</b><br>farmer • doctor • teacher • baker • pilot"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "farmer",
+                    "doctor",
+                    "teacher",
+                    "baker",
+                    "pilot"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Discuss your family’s jobs with your friends</b><br>• My aunt works as a doctor. She helps patients.<br>• My father is a teacher. He works at a school.<br>• My uncle bakes delicious bread. He is a baker.<br>• My mother is a pilot. She travels around the world."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write 3-4 sentences about what you want to be when you grow up, then present them.</b> (Open writing; teach-only.)"
+                }
+              ]
+            },
+            {
+              "title": "Practice — ص41-42",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look, read, and match</b> doctor • teacher • baker • farmer • pilot to the pictures. <b>Listen, write, and say</b> I am a ___ / She is a ___ / He is a ___ under each picture. (Picture exercises; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the sentences</b><br>a. My mother is a ______.<br>b. My father is a ______.<br>c. My uncle is a ______.<br>d. My aunt is a ______.<br>(Answers depend on your family; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Reorder the words to form sentences</b><br>1. cousin - My - a - doctor - is<br>2. grandfather - His - farmer - is - a<br>3. She - teacher - is - a<br>4. wants - He - be - a - to - doctor"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "My cousin is a doctor. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "His grandfather is a farmer. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "She is a teacher. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "He wants to be a doctor. (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> (Not yet / Sometimes / Always)<br>• I can name different family members.<br>• I can describe how we celebrate special days.<br>• I can talk about how my family supports me.<br>• I can name different jobs.<br>• I can use possessive pronouns correctly in sentences."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

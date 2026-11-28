@@ -19,7 +19,8 @@ window.revisionData = {
     }
   ],
   "chaptersTitles": {
-    "1": "Unit 1: Let's Learn Together!"
+    "1": "Unit 1: Let's Learn Together!",
+    "2": "Unit 2: My Family and I"
   },
   "chapters": [
     null,
@@ -970,6 +971,967 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "p.12 (derived)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which word means the mother of your father?",
+          "options": [
+            "grandmother",
+            "aunt",
+            "sister",
+            "cousin"
+          ],
+          "a_ar": "grandmother",
+          "exp": "p.28 (derived)."
+        },
+        {
+          "q_ar": "Which word means the father of your mother?",
+          "options": [
+            "father",
+            "grandfather",
+            "uncle",
+            "brother"
+          ],
+          "a_ar": "grandfather",
+          "exp": "p.28 (derived)."
+        },
+        {
+          "q_ar": "Which word is NOT a family member in the vocabulary?",
+          "options": [
+            "aunt",
+            "cousin",
+            "teacher",
+            "uncle"
+          ],
+          "a_ar": "teacher",
+          "exp": "p.28 (derived)."
+        },
+        {
+          "q_ar": "Complete: ___ mother is a teacher.",
+          "options": [
+            "Is",
+            "Am",
+            "Are",
+            "My"
+          ],
+          "a_ar": "My",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Complete: ___ brother is a student.",
+          "options": [
+            "His",
+            "Is",
+            "Am",
+            "Are"
+          ],
+          "a_ar": "His",
+          "exp": "p.30 (derived)."
+        },
+        {
+          "q_ar": "Complete: ___ baby sister is cute.",
+          "options": [
+            "Are",
+            "Her",
+            "Is",
+            "Am"
+          ],
+          "a_ar": "Her",
+          "exp": "p.30 (derived)."
+        },
+        {
+          "q_ar": "Complete: Amira has a kite. ___ kite is flying high.",
+          "options": [
+            "His",
+            "Is",
+            "Her",
+            "My"
+          ],
+          "a_ar": "Her",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Complete: I have a balloon. ___ balloon is yellow.",
+          "options": [
+            "Her",
+            "His",
+            "Is",
+            "My"
+          ],
+          "a_ar": "My",
+          "exp": "p.30 (derived)."
+        },
+        {
+          "q_ar": "Complete: Nader has a book. ___ book is new.",
+          "options": [
+            "His",
+            "Her",
+            "My",
+            "Is"
+          ],
+          "a_ar": "His",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Complete: I have a pet. ___ pet is a rabbit.",
+          "options": [
+            "Is",
+            "My",
+            "Her",
+            "His"
+          ],
+          "a_ar": "My",
+          "exp": "p.30 (derived)."
+        },
+        {
+          "q_ar": "Complete: That is Adam. ___ book is blue.",
+          "options": [
+            "My",
+            "Is",
+            "His",
+            "Her"
+          ],
+          "a_ar": "His",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Complete: Sara loves drawing. ___ pictures are nice.",
+          "options": [
+            "His",
+            "My",
+            "Is",
+            "Her"
+          ],
+          "a_ar": "Her",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Complete: This is Laila. ___ dress is pink.",
+          "options": [
+            "Her",
+            "His",
+            "My",
+            "Is"
+          ],
+          "a_ar": "Her",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Complete: My ___ is old. (grandfather)",
+          "options": [
+            "dress",
+            "grandfather",
+            "cousin",
+            "mother"
+          ],
+          "a_ar": "grandfather",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Complete: I love to play with my ___.",
+          "options": [
+            "mother",
+            "father",
+            "cousin",
+            "grandfather"
+          ],
+          "a_ar": "cousin",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Which sentence is correct?",
+          "options": [
+            "Kind is sister my.",
+            "Is kind my sister.",
+            "Sister my kind is.",
+            "My sister is kind."
+          ],
+          "a_ar": "My sister is kind.",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Which sentence is correct?",
+          "options": [
+            "His name is Ahmed.",
+            "Name is Ahmed his.",
+            "Is his Ahmed name.",
+            "Ahmed is name his."
+          ],
+          "a_ar": "His name is Ahmed.",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Which is a celebration in Lesson 2?",
+          "options": [
+            "uncle",
+            "Sham El-Nessim",
+            "exam",
+            "elephant"
+          ],
+          "a_ar": "Sham El-Nessim",
+          "exp": "p.32."
+        },
+        {
+          "q_ar": "Which celebration reminds us how brave the Egyptian soldiers are?",
+          "options": [
+            "Eid Al-Fitr",
+            "Sham El-Nessim",
+            "6th of October",
+            "Mother’s Day"
+          ],
+          "a_ar": "6th of October",
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "On which celebration do we go to the garden all day, play and eat salted fish?",
+          "options": [
+            "6th of October",
+            "Mother’s Day",
+            "Eid Al-Fitr",
+            "Sham El-Nessim"
+          ],
+          "a_ar": "Sham El-Nessim",
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "Which letter makes the /gz/ sound in exam?",
+          "options": [
+            "x",
+            "e",
+            "a",
+            "m"
+          ],
+          "a_ar": "x",
+          "exp": "p.35."
+        },
+        {
+          "q_ar": "Which word has the /gz/ sound?",
+          "options": [
+            "sun",
+            "exit",
+            "map",
+            "book"
+          ],
+          "a_ar": "exit",
+          "exp": "p.35 (derived)."
+        },
+        {
+          "q_ar": "Complete: e_am",
+          "options": [
+            "t",
+            "k",
+            "x",
+            "p"
+          ],
+          "a_ar": "x",
+          "exp": "p.35 (derived)."
+        },
+        {
+          "q_ar": "Reorder: xeam",
+          "options": [
+            "exit",
+            "example",
+            "exist",
+            "exam"
+          ],
+          "a_ar": "exam",
+          "exp": "p.35 (derived)."
+        },
+        {
+          "q_ar": "Reorder: xiet",
+          "options": [
+            "exit",
+            "exam",
+            "exist",
+            "example"
+          ],
+          "a_ar": "exit",
+          "exp": "p.35 (derived)."
+        },
+        {
+          "q_ar": "My father ___ me to school.",
+          "options": [
+            "helps",
+            "takes",
+            "cooks",
+            "reads"
+          ],
+          "a_ar": "takes",
+          "exp": "p.36 (derived from the sentence printed)."
+        },
+        {
+          "q_ar": "My mother ___ us food every day.",
+          "options": [
+            "reads",
+            "helps",
+            "cooks",
+            "takes"
+          ],
+          "a_ar": "cooks",
+          "exp": "p.36."
+        },
+        {
+          "q_ar": "My brother ___ me do my homework.",
+          "options": [
+            "cooks",
+            "takes",
+            "reads",
+            "helps"
+          ],
+          "a_ar": "helps",
+          "exp": "p.36."
+        },
+        {
+          "q_ar": "My grandmother ___ me a story.",
+          "options": [
+            "reads",
+            "cooks",
+            "takes",
+            "helps"
+          ],
+          "a_ar": "reads",
+          "exp": "p.36."
+        },
+        {
+          "q_ar": "Who plays with Nour?",
+          "options": [
+            "her aunt",
+            "her brother",
+            "her uncle",
+            "her cousin"
+          ],
+          "a_ar": "her brother",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "Who takes Nour to school?",
+          "options": [
+            "her grandmother",
+            "her aunt",
+            "her father and mother",
+            "her brother"
+          ],
+          "a_ar": "her father and mother",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "Which word has the /f/ sound spelled ph?",
+          "options": [
+            "pan",
+            "pig",
+            "pen",
+            "phone"
+          ],
+          "a_ar": "phone",
+          "exp": "p.38."
+        },
+        {
+          "q_ar": "Complete: ___oto (ph)",
+          "options": [
+            "ph",
+            "sh",
+            "ch",
+            "th"
+          ],
+          "a_ar": "ph",
+          "exp": "p.38 (derived)."
+        },
+        {
+          "q_ar": "Reorder: hgapr",
+          "options": [
+            "alphabet",
+            "graph",
+            "phone",
+            "photo"
+          ],
+          "a_ar": "graph",
+          "exp": "p.38 (derived)."
+        },
+        {
+          "q_ar": "Reorder: phhalebt",
+          "options": [
+            "graph",
+            "photo",
+            "alphabet",
+            "elephant"
+          ],
+          "a_ar": "alphabet",
+          "exp": "p.38 (derived)."
+        },
+        {
+          "q_ar": "My aunt works as a ___. She helps patients.",
+          "options": [
+            "baker",
+            "pilot",
+            "farmer",
+            "doctor"
+          ],
+          "a_ar": "doctor",
+          "exp": "p.40."
+        },
+        {
+          "q_ar": "My father is a ___. He works at a school.",
+          "options": [
+            "teacher",
+            "doctor",
+            "pilot",
+            "baker"
+          ],
+          "a_ar": "teacher",
+          "exp": "p.40."
+        },
+        {
+          "q_ar": "My uncle bakes delicious bread. He is a ___.",
+          "options": [
+            "teacher",
+            "baker",
+            "pilot",
+            "farmer"
+          ],
+          "a_ar": "baker",
+          "exp": "p.40."
+        },
+        {
+          "q_ar": "My mother is a ___. She travels around the world.",
+          "options": [
+            "teacher",
+            "doctor",
+            "pilot",
+            "baker"
+          ],
+          "a_ar": "pilot",
+          "exp": "p.40."
+        },
+        {
+          "q_ar": "Reorder: She - teacher - is - a",
+          "options": [
+            "Teacher a is she.",
+            "Is she a teacher.",
+            "A she is teacher.",
+            "She is a teacher."
+          ],
+          "a_ar": "She is a teacher.",
+          "exp": "p.42 (derived)."
+        },
+        {
+          "q_ar": "Reorder: wants - He - be - a - to - doctor",
+          "options": [
+            "He wants to be a doctor.",
+            "He be wants a to doctor.",
+            "Wants he doctor a to be.",
+            "To be he wants doctor a."
+          ],
+          "a_ar": "He wants to be a doctor.",
+          "exp": "p.42 (derived)."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "The vocabulary of Lesson 1 includes aunt and cousin.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.28."
+        },
+        {
+          "q_ar": "\"Her cat is friendly\" uses a possessive pronoun.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "We say \"His\" for Nader’s book.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "We say \"Her\" for Amira’s kite.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "\"My\" is used when I talk about my own things.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.30-31 (derived)."
+        },
+        {
+          "q_ar": "Sham El-Nessim is a celebration in Egypt in the book.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.32-33."
+        },
+        {
+          "q_ar": "6th of October reminds us how brave the Egyptian soldiers are.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "On Sham El-Nessim we eat salted fish.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.33."
+        },
+        {
+          "q_ar": "In exam, the letter x sounds like /gz/.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.35."
+        },
+        {
+          "q_ar": "Exit is a /gz/ word.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.35."
+        },
+        {
+          "q_ar": "Nour’s grandmother plays with her.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Her brother plays with her (p.37)."
+        },
+        {
+          "q_ar": "Nour’s father and mother take her to school.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "Nour loves her family.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "In phone, ph sounds like /f/.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.38."
+        },
+        {
+          "q_ar": "Elephant and alphabet are ph words.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.38."
+        },
+        {
+          "q_ar": "The farmer is a job in Lesson 4.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.39."
+        },
+        {
+          "q_ar": "The aunt in the book works as a pilot.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "She works as a doctor (p.40)."
+        },
+        {
+          "q_ar": "The uncle in the book is a baker.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.40."
+        },
+        {
+          "q_ar": "The mother in the book is a pilot.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.40."
+        },
+        {
+          "q_ar": "A doctor helps patients.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.40."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: Amira has a kite. ___ kite is flying high.",
+          "a_ar": "Her",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Complete: Nader has a book. ___ book is new.",
+          "a_ar": "His",
+          "exp": "p.30."
+        },
+        {
+          "q_ar": "Complete: I have a balloon. ___ balloon is yellow.",
+          "a_ar": "My",
+          "exp": "p.30 (derived)."
+        },
+        {
+          "q_ar": "Complete: This is ___ bag. I take it to school.",
+          "a_ar": "my",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Complete: That is Adam. ___ book is blue.",
+          "a_ar": "His",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Complete: Dina has a cat. ___ cat is cute.",
+          "a_ar": "Her",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Reorder: name - Ahmed - His - is",
+          "a_ar": "His name is Ahmed.",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Reorder: is - sister - kind - My",
+          "a_ar": "My sister is kind.",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Reorder: car - His - black - is",
+          "a_ar": "His car is black.",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Reorder: cousin - tall - is - Her",
+          "a_ar": "Her cousin is tall.",
+          "exp": "p.31 (derived)."
+        },
+        {
+          "q_ar": "Reorder: xiet",
+          "a_ar": "exit",
+          "exp": "p.35 (derived)."
+        },
+        {
+          "q_ar": "Complete: e_ample (x)",
+          "a_ar": "example",
+          "exp": "p.35 (derived)."
+        },
+        {
+          "q_ar": "Nour’s ____ plays with her.",
+          "a_ar": "brother",
+          "exp": "p.37."
+        },
+        {
+          "q_ar": "Nour loves her ____.",
+          "a_ar": "family",
+          "exp": "p.37 (derived)."
+        },
+        {
+          "q_ar": "Reorder: hpoot",
+          "a_ar": "photo",
+          "exp": "p.38 (derived)."
+        },
+        {
+          "q_ar": "Reorder: ophne",
+          "a_ar": "phone",
+          "exp": "p.38 (derived)."
+        },
+        {
+          "q_ar": "Reorder: ahelptne",
+          "a_ar": "elephant",
+          "exp": "p.38 (derived)."
+        },
+        {
+          "q_ar": "Reorder: cousin - My - a - doctor - is",
+          "a_ar": "My cousin is a doctor.",
+          "exp": "p.42 (derived)."
+        },
+        {
+          "q_ar": "Reorder: grandfather - His - farmer - is - a",
+          "a_ar": "His grandfather is a farmer.",
+          "exp": "p.42 (derived)."
+        },
+        {
+          "q_ar": "My uncle bakes delicious bread. He is a ____.",
+          "a_ar": "baker",
+          "exp": "p.40."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the sentence start with its ending:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Amira has a kite."
+            },
+            {
+              "id": "ب",
+              "text": "Nader has a book."
+            },
+            {
+              "id": "ج",
+              "text": "I have a balloon."
+            },
+            {
+              "id": "د",
+              "text": "I have a pet."
+            },
+            {
+              "id": "ه",
+              "text": "Sara loves drawing."
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "My balloon is yellow."
+            },
+            {
+              "id": "٢",
+              "text": "Her pictures are nice."
+            },
+            {
+              "id": "٣",
+              "text": "His book is new."
+            },
+            {
+              "id": "٤",
+              "text": "My pet is a rabbit."
+            },
+            {
+              "id": "٥",
+              "text": "Her kite is flying high."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.30-31 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the family helper with what they do:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "My father"
+            },
+            {
+              "id": "ب",
+              "text": "My mother"
+            },
+            {
+              "id": "ج",
+              "text": "My brother"
+            },
+            {
+              "id": "د",
+              "text": "My grandmother"
+            },
+            {
+              "id": "ه",
+              "text": "Nour’s brother"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "helps me do my homework."
+            },
+            {
+              "id": "٢",
+              "text": "plays with her."
+            },
+            {
+              "id": "٣",
+              "text": "cooks us food every day."
+            },
+            {
+              "id": "٤",
+              "text": "reads me a story."
+            },
+            {
+              "id": "٥",
+              "text": "takes me to school."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.36-37."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the person with the job:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "My aunt"
+            },
+            {
+              "id": "ب",
+              "text": "My father"
+            },
+            {
+              "id": "ج",
+              "text": "My uncle"
+            },
+            {
+              "id": "د",
+              "text": "My mother"
+            },
+            {
+              "id": "ه",
+              "text": "My cousin"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "is a baker."
+            },
+            {
+              "id": "٢",
+              "text": "is a doctor."
+            },
+            {
+              "id": "٣",
+              "text": "is a teacher."
+            },
+            {
+              "id": "٤",
+              "text": "is a pilot."
+            },
+            {
+              "id": "٥",
+              "text": "works as a doctor."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.40 (first four printed; last derived from p.42 sentence 1)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with the missing letters completed:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "e_am"
+            },
+            {
+              "id": "ب",
+              "text": "e_it"
+            },
+            {
+              "id": "ج",
+              "text": "__one"
+            },
+            {
+              "id": "د",
+              "text": "gra__"
+            },
+            {
+              "id": "ه",
+              "text": "al__abet"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "phone"
+            },
+            {
+              "id": "٢",
+              "text": "alphabet"
+            },
+            {
+              "id": "٣",
+              "text": "exit"
+            },
+            {
+              "id": "٤",
+              "text": "graph"
+            },
+            {
+              "id": "٥",
+              "text": "exam"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "pp.35, 38 (derived)."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the pronoun with the sentence:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "My"
+            },
+            {
+              "id": "ب",
+              "text": "His"
+            },
+            {
+              "id": "ج",
+              "text": "Her"
+            },
+            {
+              "id": "د",
+              "text": "My "
+            },
+            {
+              "id": "ه",
+              "text": "His "
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "cat is friendly."
+            },
+            {
+              "id": "٢",
+              "text": "T-shirt is blue."
+            },
+            {
+              "id": "٣",
+              "text": "brother is a student."
+            },
+            {
+              "id": "٤",
+              "text": "bag is heavy."
+            },
+            {
+              "id": "٥",
+              "text": "mother is a teacher."
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.30."
         }
       ]
     }
