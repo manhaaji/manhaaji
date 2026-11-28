@@ -19,7 +19,9 @@ window.revisionData = {
     }
   ],
   "chaptersTitles": {
-    "1": "Unit 1: Let's Get Started!"
+    "1": "Unit 1: Let's Get Started!",
+    "2": "Unit 2: Colors, Shapes, and Numbers",
+    "3": "Unit 3: Classroom Actions & Routines"
   },
   "chapters": [
     null,
@@ -570,6 +572,1106 @@ window.revisionData = {
             "هـ": "٥"
           },
           "exp": "door → That is a door. / eraser → This is an eraser. / bag → This is a bag. / chair → This is a chair. / board → That is a board."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "What color is this? (صورة اللون الأحمر)",
+          "options": [
+            "red",
+            "blue",
+            "green"
+          ],
+          "a_ar": "red",
+          "exp": "red = أحمر."
+        },
+        {
+          "q_ar": "What color is this? (صورة اللون الأزرق)",
+          "options": [
+            "blue",
+            "yellow",
+            "red"
+          ],
+          "a_ar": "blue",
+          "exp": "blue = أزرق."
+        },
+        {
+          "q_ar": "What color is this? (صورة اللون الأخضر)",
+          "options": [
+            "green",
+            "orange",
+            "blue"
+          ],
+          "a_ar": "green",
+          "exp": "green = أخضر."
+        },
+        {
+          "q_ar": "What color is this? (صورة اللون الأصفر)",
+          "options": [
+            "yellow",
+            "green",
+            "red"
+          ],
+          "a_ar": "yellow",
+          "exp": "yellow = أصفر."
+        },
+        {
+          "q_ar": "What shape is this? (صورة دائرة)",
+          "options": [
+            "a circle",
+            "a square",
+            "a triangle"
+          ],
+          "a_ar": "a circle",
+          "exp": "circle = دائرة."
+        },
+        {
+          "q_ar": "What shape is this? (صورة مربع)",
+          "options": [
+            "a square",
+            "a circle",
+            "a triangle"
+          ],
+          "a_ar": "a square",
+          "exp": "square = مربع."
+        },
+        {
+          "q_ar": "What shape is this? (صورة مثلث)",
+          "options": [
+            "a triangle",
+            "a square",
+            "a circle"
+          ],
+          "a_ar": "a triangle",
+          "exp": "triangle = مثلث."
+        },
+        {
+          "q_ar": "Choose the correct sentence for a blue square:",
+          "options": [
+            "This is a blue square.",
+            "This is a square blue.",
+            "This a blue square is."
+          ],
+          "a_ar": "This is a blue square.",
+          "exp": "الترتيب: This is a + اللون + الشكل."
+        },
+        {
+          "q_ar": "\"This is ___ orange triangle.\"",
+          "options": [
+            "an",
+            "a",
+            "the"
+          ],
+          "a_ar": "an",
+          "exp": "orange تبدأ بصوت متحرك فنستخدم an."
+        },
+        {
+          "q_ar": "How many? (صورة ثلاثة أقلام)",
+          "options": [
+            "three",
+            "two",
+            "five"
+          ],
+          "a_ar": "three",
+          "exp": "three = 3."
+        },
+        {
+          "q_ar": "How many? (صورة سبع حقائب)",
+          "options": [
+            "seven",
+            "six",
+            "nine"
+          ],
+          "a_ar": "seven",
+          "exp": "seven = 7."
+        },
+        {
+          "q_ar": "How many? (صورة أربع نوافذ)",
+          "options": [
+            "four",
+            "five",
+            "ten"
+          ],
+          "a_ar": "four",
+          "exp": "four = 4."
+        },
+        {
+          "q_ar": "Which word is the number 9?",
+          "options": [
+            "nine",
+            "five",
+            "ninety"
+          ],
+          "a_ar": "nine",
+          "exp": "nine = 9، و ninety = 90."
+        },
+        {
+          "q_ar": "Which word is the number 8?",
+          "options": [
+            "eight",
+            "eighteen",
+            "eighty"
+          ],
+          "a_ar": "eight",
+          "exp": "eight = 8."
+        },
+        {
+          "q_ar": "Count by 10s: 10, 20, 30, ___",
+          "options": [
+            "40",
+            "35",
+            "50"
+          ],
+          "a_ar": "40",
+          "exp": "العد بالعشرات: 40 بعد 30."
+        },
+        {
+          "q_ar": "Count by 10s: 60, 70, ___, 90",
+          "options": [
+            "80",
+            "75",
+            "100"
+          ],
+          "a_ar": "80",
+          "exp": "بعد 70 يأتي 80."
+        },
+        {
+          "q_ar": "What comes after 90 when counting by 10s?",
+          "options": [
+            "100",
+            "95",
+            "91"
+          ],
+          "a_ar": "100",
+          "exp": "one hundred = 100."
+        },
+        {
+          "q_ar": "Which word has the short \"o\" sound (like dog)?",
+          "options": [
+            "box",
+            "sun",
+            "cake"
+          ],
+          "a_ar": "box",
+          "exp": "box فيها صوت o القصير /ɒ/."
+        },
+        {
+          "q_ar": "Which word has the short \"u\" sound (like sun)?",
+          "options": [
+            "cup",
+            "dog",
+            "gate"
+          ],
+          "a_ar": "cup",
+          "exp": "cup فيها صوت u القصير /ʌ/."
+        },
+        {
+          "q_ar": "Which word has the long \"a\" sound?",
+          "options": [
+            "cake",
+            "cat",
+            "cup"
+          ],
+          "a_ar": "cake",
+          "exp": "cake فيها صوت a الطويل /eɪ/."
+        },
+        {
+          "q_ar": "\"dog, box, fox\" all have the:",
+          "options": [
+            "short \"o\" sound",
+            "short \"u\" sound",
+            "long \"a\" sound"
+          ],
+          "a_ar": "short \"o\" sound",
+          "exp": "كلها فيها صوت o القصير."
+        },
+        {
+          "q_ar": "\"sun, cup, bun\" all have the:",
+          "options": [
+            "short \"u\" sound",
+            "short \"o\" sound",
+            "long \"a\" sound"
+          ],
+          "a_ar": "short \"u\" sound",
+          "exp": "كلها فيها صوت u القصير."
+        },
+        {
+          "q_ar": "\"cake, lake, snake\" all have the:",
+          "options": [
+            "long \"a\" sound",
+            "short \"a\" sound",
+            "short \"e\" sound"
+          ],
+          "a_ar": "long \"a\" sound",
+          "exp": "كلها فيها صوت a الطويل /eɪ/."
+        },
+        {
+          "q_ar": "Choose the plural:",
+          "options": [
+            "books",
+            "book",
+            "a book"
+          ],
+          "a_ar": "books",
+          "exp": "الجمع نضيف له s: books."
+        },
+        {
+          "q_ar": "\"I have two ___.\"",
+          "options": [
+            "chairs",
+            "chair",
+            "a chair"
+          ],
+          "a_ar": "chairs",
+          "exp": "مع العدد two نستخدم الجمع chairs."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "A circle is a shape.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "circle من الأشكال."
+        },
+        {
+          "q_ar": "\"red\" is a shape.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "red لون وليس شكلًا."
+        },
+        {
+          "q_ar": "We say \"This is a blue square.\"",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة صحيحة لوصف الشكل واللون."
+        },
+        {
+          "q_ar": "\"dog\" has the short \"o\" sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "dog فيها صوت o القصير."
+        },
+        {
+          "q_ar": "\"sun\" has the long \"a\" sound.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "sun فيها صوت u القصير /ʌ/."
+        },
+        {
+          "q_ar": "\"cake\" has the long \"a\" sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "cake فيها صوت a الطويل /eɪ/."
+        },
+        {
+          "q_ar": "\"books\" is plural.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "books جمع، والمفرد book."
+        },
+        {
+          "q_ar": "\"two\" is a color.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "two عدد = 2."
+        },
+        {
+          "q_ar": "We count by 10s: 10, 20, 30, 40.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "هذا هو العد بالعشرات."
+        },
+        {
+          "q_ar": "\"grapes\" has the long \"a\" sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "grapes فيها صوت a الطويل /eɪ/."
+        },
+        {
+          "q_ar": "We say \"a orange\" not \"an orange\".",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "الصحيح an orange لأنها تبدأ بصوت متحرك."
+        },
+        {
+          "q_ar": "A triangle has three sides.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "المثلث له ثلاثة أضلاع."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: This is a red ___. (الشكل المستدير)",
+          "a_ar": "circle",
+          "exp": "red circle = دائرة حمراء."
+        },
+        {
+          "q_ar": "أكمل: This is a green ___. (الشكل ذو الأربعة أضلاع المتساوية)",
+          "a_ar": "square",
+          "exp": "green square = مربع أخضر."
+        },
+        {
+          "q_ar": "أكمل: This is a blue ___. (الشكل ذو الثلاثة أضلاع)",
+          "a_ar": "triangle",
+          "exp": "blue triangle = مثلث أزرق."
+        },
+        {
+          "q_ar": "أكمل: What ___ is this? — It is blue.",
+          "a_ar": "color",
+          "exp": "السؤال عن اللون: What color is this?"
+        },
+        {
+          "q_ar": "أكمل: What ___ is this? — It is a circle.",
+          "a_ar": "shape",
+          "exp": "السؤال عن الشكل: What shape is this?"
+        },
+        {
+          "q_ar": "أكمل: How ___ pencils do you have? — I have five pens.",
+          "a_ar": "many",
+          "exp": "How many …? للسؤال عن العدد."
+        },
+        {
+          "q_ar": "اكتب العدد بالحروف: 3",
+          "a_ar": "three",
+          "exp": "three = 3."
+        },
+        {
+          "q_ar": "اكتب العدد بالحروف: 7",
+          "a_ar": "seven",
+          "exp": "seven = 7."
+        },
+        {
+          "q_ar": "اكتب العدد بالحروف: 10",
+          "a_ar": "ten",
+          "exp": "ten = 10."
+        },
+        {
+          "q_ar": "اكتب جمع الكلمة: two ___ (book)",
+          "a_ar": "books",
+          "exp": "نضيف s للجمع: books."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "red"
+            },
+            {
+              "id": "ب",
+              "text": "blue"
+            },
+            {
+              "id": "ج",
+              "text": "circle"
+            },
+            {
+              "id": "د",
+              "text": "square"
+            },
+            {
+              "id": "هـ",
+              "text": "triangle"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "مربع"
+            },
+            {
+              "id": "٢",
+              "text": "أحمر"
+            },
+            {
+              "id": "٣",
+              "text": "مثلث"
+            },
+            {
+              "id": "٤",
+              "text": "أزرق"
+            },
+            {
+              "id": "٥",
+              "text": "دائرة"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "١",
+            "هـ": "٣"
+          },
+          "exp": "red=أحمر، blue=أزرق، circle=دائرة، square=مربع، triangle=مثلث."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بالعدد:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "four"
+            },
+            {
+              "id": "ب",
+              "text": "seven"
+            },
+            {
+              "id": "ج",
+              "text": "nine"
+            },
+            {
+              "id": "د",
+              "text": "ten"
+            },
+            {
+              "id": "هـ",
+              "text": "one"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "7"
+            },
+            {
+              "id": "٢",
+              "text": "1"
+            },
+            {
+              "id": "٣",
+              "text": "10"
+            },
+            {
+              "id": "٤",
+              "text": "4"
+            },
+            {
+              "id": "٥",
+              "text": "9"
+            }
+          ],
+          "answer": {
+            "أ": "٤",
+            "ب": "١",
+            "ج": "٥",
+            "د": "٣",
+            "هـ": "٢"
+          },
+          "exp": "four=4، seven=7، nine=9، ten=10، one=1."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بصوتها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "dog"
+            },
+            {
+              "id": "ب",
+              "text": "sun"
+            },
+            {
+              "id": "ج",
+              "text": "cake"
+            },
+            {
+              "id": "د",
+              "text": "box"
+            },
+            {
+              "id": "هـ",
+              "text": "cup"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "short \"u\""
+            },
+            {
+              "id": "٢",
+              "text": "short \"o\""
+            },
+            {
+              "id": "٣",
+              "text": "long \"a\""
+            },
+            {
+              "id": "٤",
+              "text": "short \"o\""
+            },
+            {
+              "id": "٥",
+              "text": "short \"u\""
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "١",
+            "ج": "٣",
+            "د": "٤",
+            "هـ": "٥"
+          },
+          "exp": "dog/box صوت o، sun/cup صوت u، cake صوت a الطويل."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "I ____ on the chair.",
+          "options": [
+            "sit",
+            "read",
+            "draw"
+          ],
+          "a_ar": "sit",
+          "exp": "sit = أجلس، والجملة I sit on the chair."
+        },
+        {
+          "q_ar": "I ____ a book.",
+          "options": [
+            "read",
+            "clean",
+            "stand"
+          ],
+          "a_ar": "read",
+          "exp": "read = أقرأ."
+        },
+        {
+          "q_ar": "I ____ a picture.",
+          "options": [
+            "draw",
+            "play",
+            "sit"
+          ],
+          "a_ar": "draw",
+          "exp": "draw = أرسم."
+        },
+        {
+          "q_ar": "I ____ my desk.",
+          "options": [
+            "clean",
+            "read",
+            "clap"
+          ],
+          "a_ar": "clean",
+          "exp": "clean = أنظّف."
+        },
+        {
+          "q_ar": "I ____ in my notebook.",
+          "options": [
+            "write",
+            "play",
+            "sit"
+          ],
+          "a_ar": "write",
+          "exp": "write = أكتب."
+        },
+        {
+          "q_ar": "I ____ up.",
+          "options": [
+            "stand",
+            "sit",
+            "read"
+          ],
+          "a_ar": "stand",
+          "exp": "stand up = أقف."
+        },
+        {
+          "q_ar": "I ____ with my friends.",
+          "options": [
+            "play",
+            "clean",
+            "write"
+          ],
+          "a_ar": "play",
+          "exp": "play with my friends = ألعب مع أصدقائي."
+        },
+        {
+          "q_ar": "Which word means «أنظّف»?",
+          "options": [
+            "clean",
+            "color",
+            "clap"
+          ],
+          "a_ar": "clean",
+          "exp": "clean = أنظّف."
+        },
+        {
+          "q_ar": "Which word means «أرسم»?",
+          "options": [
+            "draw",
+            "read",
+            "stand"
+          ],
+          "a_ar": "draw",
+          "exp": "draw = أرسم."
+        },
+        {
+          "q_ar": "Which word means «أقف»?",
+          "options": [
+            "stand",
+            "sit",
+            "sing"
+          ],
+          "a_ar": "stand",
+          "exp": "stand = أقف."
+        },
+        {
+          "q_ar": "( ____ ) when the teacher enters the classroom.",
+          "options": [
+            "Stand up",
+            "Sit down",
+            "Play"
+          ],
+          "a_ar": "Stand up",
+          "exp": "نقف احترامًا عندما تدخل المعلمة."
+        },
+        {
+          "q_ar": "( ____ ) your name on the board.",
+          "options": [
+            "Write",
+            "Draw",
+            "Read"
+          ],
+          "a_ar": "Write",
+          "exp": "write your name = اكتب اسمك."
+        },
+        {
+          "q_ar": "( ____ ) your book after reading.",
+          "options": [
+            "Close",
+            "Open",
+            "Raise"
+          ],
+          "a_ar": "Close",
+          "exp": "close your book = أغلق كتابك بعد القراءة."
+        },
+        {
+          "q_ar": "( ____ ) your hand to speak.",
+          "options": [
+            "Raise",
+            "Sit",
+            "Clean"
+          ],
+          "a_ar": "Raise",
+          "exp": "raise your hand = ارفع يدك."
+        },
+        {
+          "q_ar": "( ____ ) with your friends.",
+          "options": [
+            "Play",
+            "Raise",
+            "Close"
+          ],
+          "a_ar": "Play",
+          "exp": "play with your friends = العب مع أصدقائك."
+        },
+        {
+          "q_ar": "What do you do in the classroom?",
+          "options": [
+            "I read.",
+            "I chair.",
+            "I door."
+          ],
+          "a_ar": "I read.",
+          "exp": "الإجابة بفعل: I read."
+        },
+        {
+          "q_ar": "Circle the word with the same first sound as «read»:",
+          "options": [
+            "ruler",
+            "teacher",
+            "window"
+          ],
+          "a_ar": "ruler",
+          "exp": "read و ruler تبدأ بصوت /r/."
+        },
+        {
+          "q_ar": "Circle the word with the same first sound as «clap»:",
+          "options": [
+            "classmate",
+            "window",
+            "sandwich"
+          ],
+          "a_ar": "classmate",
+          "exp": "clap و classmate تبدأ بصوت /k/."
+        },
+        {
+          "q_ar": "Circle the word with the same first sound as «clean»:",
+          "options": [
+            "classroom",
+            "rainbow",
+            "scissors"
+          ],
+          "a_ar": "classroom",
+          "exp": "clean و classroom تبدأ بصوت /k/."
+        },
+        {
+          "q_ar": "Circle the word with the same first sound as «draw»:",
+          "options": [
+            "door",
+            "sun",
+            "crayons"
+          ],
+          "a_ar": "door",
+          "exp": "draw و door تبدأ بصوت /d/."
+        },
+        {
+          "q_ar": "I ____ a story.",
+          "options": [
+            "read",
+            "play",
+            "clean"
+          ],
+          "a_ar": "read",
+          "exp": "read a story = أقرأ قصة."
+        },
+        {
+          "q_ar": "I ____ my name.",
+          "options": [
+            "write",
+            "play",
+            "sit"
+          ],
+          "a_ar": "write",
+          "exp": "write my name = أكتب اسمي."
+        },
+        {
+          "q_ar": "Choose the correct sentence:",
+          "options": [
+            "I read my book.",
+            "I my book read.",
+            "Read I my book."
+          ],
+          "a_ar": "I read my book.",
+          "exp": "ترتيب الجملة: I + الفعل + المفعول."
+        },
+        {
+          "q_ar": "Which one is a classroom instruction?",
+          "options": [
+            "Raise your hand.",
+            "I have three pencils.",
+            "This is a red circle."
+          ],
+          "a_ar": "Raise your hand.",
+          "exp": "Raise your hand تعليمة صفية."
+        },
+        {
+          "q_ar": "According to the reading text, what does the speaker clean?",
+          "options": [
+            "the desk",
+            "the door",
+            "the board"
+          ],
+          "a_ar": "the desk",
+          "exp": "النص: I clean my desk."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "«Stand up, please.» is a classroom instruction.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "تعليمة صفية مؤدبة."
+        },
+        {
+          "q_ar": "We say «Sit down, please.» when we want someone to sit.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "sit down = اجلس."
+        },
+        {
+          "q_ar": "«clean» means «ألعب».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "clean = أنظّف، و play = ألعب."
+        },
+        {
+          "q_ar": "«I read my book.» is a correct sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة صحيحة الترتيب."
+        },
+        {
+          "q_ar": "«draw» and «door» start with the same sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "كلتاهما تبدأ بصوت /d/."
+        },
+        {
+          "q_ar": "«clap» and «classmate» start with the same sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "كلتاهما تبدأ بصوت /k/."
+        },
+        {
+          "q_ar": "«read» and «sun» start with the same sound.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "read تبدأ بـ /r/ و sun بـ /s/."
+        },
+        {
+          "q_ar": "We raise our hand to speak in class.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "من آداب الفصل رفع اليد قبل الكلام."
+        },
+        {
+          "q_ar": "«Open your book» means «أغلق كتابك».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Open your book = افتح كتابك."
+        },
+        {
+          "q_ar": "«sing» means «أغنّي».",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "sing = أغنّي."
+        },
+        {
+          "q_ar": "The text says: «I clean my desk.»",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "وردت في نص ص39."
+        },
+        {
+          "q_ar": "«I play with my friends.» talks about the classroom.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "من جمل الصف في الوحدة."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: I ____ on the chair. (فعل الجلوس)",
+          "a_ar": "sit",
+          "exp": "I sit on the chair."
+        },
+        {
+          "q_ar": "أكمل: I ____ in my notebook. (فعل الكتابة)",
+          "a_ar": "write",
+          "exp": "I write in my notebook."
+        },
+        {
+          "q_ar": "أكمل: I ____ my desk. (فعل التنظيف)",
+          "a_ar": "clean",
+          "exp": "I clean my desk."
+        },
+        {
+          "q_ar": "أكمل: ____ up, please. (فعل الوقوف)",
+          "a_ar": "Stand",
+          "exp": "Stand up, please."
+        },
+        {
+          "q_ar": "أكمل: ____ your hand to speak.",
+          "a_ar": "Raise",
+          "exp": "Raise your hand."
+        },
+        {
+          "q_ar": "أكمل: ____ your book. (افتح)",
+          "a_ar": "Open",
+          "exp": "Open your book."
+        },
+        {
+          "q_ar": "أكمل: ____ your book after reading. (أغلق)",
+          "a_ar": "Close",
+          "exp": "Close your book after reading."
+        },
+        {
+          "q_ar": "رتّب: sit / on / I / chair. / the",
+          "a_ar": "I sit on the chair.",
+          "exp": "I + sit + on the chair."
+        },
+        {
+          "q_ar": "رتّب: my / with / I / play / friends.",
+          "a_ar": "I play with my friends.",
+          "exp": "I + play + with my friends."
+        },
+        {
+          "q_ar": "رتّب: down, / Sit / please.",
+          "a_ar": "Sit down, please.",
+          "exp": "طلب مؤدب للجلوس."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الفعل بمعناه:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "read"
+            },
+            {
+              "id": "ب",
+              "text": "write"
+            },
+            {
+              "id": "ج",
+              "text": "draw"
+            },
+            {
+              "id": "د",
+              "text": "clean"
+            },
+            {
+              "id": "هـ",
+              "text": "play"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "ألعب"
+            },
+            {
+              "id": "٢",
+              "text": "أقرأ"
+            },
+            {
+              "id": "٣",
+              "text": "أنظّف"
+            },
+            {
+              "id": "٤",
+              "text": "أكتب"
+            },
+            {
+              "id": "٥",
+              "text": "أرسم"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "٣",
+            "هـ": "١"
+          },
+          "exp": "read=أقرأ، write=أكتب، draw=أرسم، clean=أنظّف، play=ألعب."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل التعليمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "stand up"
+            },
+            {
+              "id": "ب",
+              "text": "sit down"
+            },
+            {
+              "id": "ج",
+              "text": "open your book"
+            },
+            {
+              "id": "د",
+              "text": "close your book"
+            },
+            {
+              "id": "هـ",
+              "text": "raise your hand"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "ارفع يدك"
+            },
+            {
+              "id": "٢",
+              "text": "أغلق كتابك"
+            },
+            {
+              "id": "٣",
+              "text": "أجلس"
+            },
+            {
+              "id": "٤",
+              "text": "أقف"
+            },
+            {
+              "id": "٥",
+              "text": "افتح كتابك"
+            }
+          ],
+          "answer": {
+            "أ": "٤",
+            "ب": "٣",
+            "ج": "٥",
+            "د": "٢",
+            "هـ": "١"
+          },
+          "exp": "stand up=أقف، sit down=أجلس، open=افتح، close=أغلق، raise your hand=ارفع يدك."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الفعل بالكلمة التي تبدأ بالصوت نفسه:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "sit"
+            },
+            {
+              "id": "ب",
+              "text": "read"
+            },
+            {
+              "id": "ج",
+              "text": "clap"
+            },
+            {
+              "id": "د",
+              "text": "clean"
+            },
+            {
+              "id": "هـ",
+              "text": "draw"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "door"
+            },
+            {
+              "id": "٢",
+              "text": "sun"
+            },
+            {
+              "id": "٣",
+              "text": "ruler"
+            },
+            {
+              "id": "٤",
+              "text": "classroom"
+            },
+            {
+              "id": "٥",
+              "text": "classmate"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٣",
+            "ج": "٥",
+            "د": "٤",
+            "هـ": "١"
+          },
+          "exp": "sit/sun = /s/، read/ruler = /r/، clap/classmate = /k/، clean/classroom = /k/، draw/door = /d/."
         }
       ]
     }

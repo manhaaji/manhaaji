@@ -683,6 +683,1320 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 2,
+      "title": "Unit 2: Colors, Shapes, and Numbers",
+      "description": "الوحدة الثانية: الألوان والأشكال والأعداد. الألوان (red, blue, green, yellow, orange) والأشكال (circle, square, triangle) وتركيب This is a red circle. / What color is this? / What shape is this?، والأعداد من 1 إلى 10 والعد بالعشرات حتى 100 (How many …? I have …)، والمفرد والجمع (book / books)، والأصوات القصيرة o و u والمد الطويل a (dog, box, fox — sun, cup, bun — cake, lake, snake).",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u2.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الثانية: Colors, Shapes, and Numbers",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 2: Colors, Shapes, and Numbers</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Name and describe colors, numbers, and shapes using simple sentences.<br>• Ask and answer questions about colors, numbers, and shapes.<br>• Recognize and repeat phonics sounds for short \"o\", short \"u\", and long \"a\".<br><br><b>Listening</b><br>• Identify color, number, and shape names when heard in simple instructions or descriptions.<br>• Respond to simple questions appropriately.<br>• Identify numbers from 1 to 10 and count by tens.<br><br><b>Reading</b><br>• Differentiate between singular and plural nouns.<br>• Match written words to corresponding colored shapes.<br><br><b>Writing</b><br>• Write color, number, and shape words accurately.<br>• Reorder words to form correct sentences.<br>• Develop basic spelling skills by reordering letters to make words.<br>• Label drawings using accurate color and shape words."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "red",
+                    "blue",
+                    "green",
+                    "yellow",
+                    "circle",
+                    "square",
+                    "triangle",
+                    "one",
+                    "five",
+                    "ten"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "انظر إلى الأشياء حولك: ما شكل السبورة؟ وما لونها؟ وكم بابًا في فصلك؟"
+                }
+              ]
+            },
+            {
+              "title": "مفردات الوحدة من كتاب الطالب (Scope and Sequence)",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 2 vocabulary:</b> red, blue, green, yellow, circle, square, triangle, 1–20 and numbers in 10s.<br><b>Language in Use:</b> This is a red circle. / What color is this? / How many pencils do you have?<br><b>Phonics Skills:</b> Short /ɒ/ dog, box, fox — Short /ʌ/ sun, cup, bun — Long /eɪ/ cake, lake, snake.<br><b>Life Skills and Values:</b> Numerical literacy — Taking turns and sharing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎨 Lesson 1: Colors and Shapes",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/01-vocabulary-colors-shapes.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Colors and Shapes</b><br><b>What is this? This is a red circle.</b><br><br><b>Shapes:</b><br>• <b>circle</b> = دائرة<br>• <b>square</b> = مربع<br>• <b>triangle</b> = مثلث<br><br><b>Colors:</b><br>• <b>red</b> = أحمر<br>• <b>blue</b> = أزرق<br>• <b>orange</b> = برتقالي<br>• <b>green</b> = أخضر<br>• <b>yellow</b> = أصفر"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "circle",
+                    "square",
+                    "triangle",
+                    "red",
+                    "blue",
+                    "orange",
+                    "green",
+                    "yellow"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص18",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — الشكل الأزرق المربع: a) This is a blue square.  b) This is a green square.  c) This is a blue triangle.",
+                  "a": "a) This is a blue square. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — المثلث الأخضر: a) I see a blue triangle.  b) I see a green triangle.  c) I see a red triangle.",
+                  "a": "b) I see a green triangle. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — الدائرة الحمراء فوق المكتب: a) The red square is on the desk.  b) The green square is on the desk.  c) The red circle is on the desk.",
+                  "a": "c) The red circle is on the desk. ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص19",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — This is an orange ____. (صورة المثلث البرتقالي)",
+                  "a": "triangle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — This is a ____ square. (صورة المربع الأخضر)",
+                  "a": "green ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — This is a ____ circle. (صورة الدائرة الزرقاء)",
+                  "a": "blue ✓"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/02-dialog-colors-shapes.mp3",
+                  "label": "🎧 Say and Write: What color is this?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Say and Write</b><br>• What color is this? <b>It is blue.</b><br>• What color is this? <b>It is red.</b><br>• What color is this? <b>It is green.</b><br><br>ونقول عن الشكل واللون: <b>This is a red triangle.</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Say and Write 1: صورة الدائرة الخضراء — This is a ____ ____.",
+                  "a": "green circle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Say and Write 2: صورة المربع الأزرق — This is a ____ ____.",
+                  "a": "blue square ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer 1: What color is this? (صورة اللون الأزرق) a) red  b) green  c) blue",
+                  "a": "c) blue ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer 2: What shape is this? (صورة المثلث) a) a circle  b) a triangle  c) a square",
+                  "a": "b) a triangle ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص20",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words 1: circle. / red / is / a / This",
+                  "a": "This is a red circle. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words 2: This / square. / a / blue / is",
+                  "a": "This is a blue square. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words 3: is / What / this ?",
+                  "a": "What is this? ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Color and say</b>: Color the ball red. / Color the book blue. / Color the triangle yellow.<br>لوّن في كتابك ثم قل: <b>This is a red ball.</b> / <b>This is a blue book.</b> / <b>This is a yellow triangle.</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the shapes and complete the sentences — This is a/an ____ circle. (لوّنتها بالأزرق)",
+                  "a": "This is a blue circle. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the shapes and complete the sentences — This is a/an ____ square. (لوّنته بالأخضر)",
+                  "a": "This is a green square. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the shapes and complete the sentences — This is a/an ____ triangle. (لوّنته بالبرتقالي)",
+                  "a": "This is an orange triangle. ✓ (نستخدم an قبل orange)"
+                },
+                {
+                  "t": "think",
+                  "html": "ارسم شكلًا واحدًا فقط (دائرة أو مربعًا أو مثلثًا)، لوّنه، ثم قل لزميلك: «This is a … …». وليحاول هو رسم ما تصفه."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 2: Shapes and Colors Around Us",
+          "steps": [
+            {
+              "title": "1) تدريب ص21 — Reorder the letters",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "eulb",
+                  "a": "blue ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ganltrei",
+                  "a": "triangle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "erneg",
+                  "a": "green ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "noaegr",
+                  "a": "orange ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "icrelc",
+                  "a": "circle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "sreuaq",
+                  "a": "square ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Phonics Focus: Short \"o\" and \"u\" sounds",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/03-phonics-short-o-u.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Short \"o\" and \"u\" sounds</b><br>• <b>dog</b> = كلب — <b>box</b> = صندوق — <b>fox</b> = ثعلب (صوت o القصير /ɒ/)<br>• <b>sun</b> = شمس — <b>cup</b> = كوب — <b>bun</b> = خبز صغير (صوت u القصير /ʌ/)"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "dog",
+                    "box",
+                    "fox",
+                    "sun",
+                    "cup",
+                    "bun"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and fill 1: d _ _",
+                  "a": "dog ✓ (o)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and fill 2: b _ _",
+                  "a": "box ✓ (o)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and fill 3: f _ _",
+                  "a": "fox ✓ (o)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and fill 4: s _ _",
+                  "a": "sun ✓ (u)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and fill 5: c _ _",
+                  "a": "cup ✓ (u)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and fill 6: b _ _",
+                  "a": "bun ✓ (u)"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص22",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words</b>: dog – box – fox – sun – cup – bun. تتبّع الكلمات في كتابك."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill using (o) or (u) 1: d_g",
+                  "a": "o — dog ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill using (o) or (u) 2: b_x",
+                  "a": "o — box ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill using (o) or (u) 3: f_x",
+                  "a": "o — fox ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill using (o) or (u) 4: s_n",
+                  "a": "u — sun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill using (o) or (u) 5: c_p",
+                  "a": "u — cup ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill using (o) or (u) 6: b_n",
+                  "a": "u — bun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters 1: gdo",
+                  "a": "dog ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters 2: xob",
+                  "a": "box ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters 3: xfo",
+                  "a": "fox ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters 4: nus",
+                  "a": "sun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters 5: puc",
+                  "a": "cup ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rearrange the letters 6: nub",
+                  "a": "bun ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص23",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures from the word box — صورة الشمس",
+                  "a": "sun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures from the word box — صورة الكلب",
+                  "a": "dog ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures from the word box — صورة الكوب الأخضر",
+                  "a": "cup ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw, color, and write.</b> Example: كرة زرقاء — <b>This is a blue ball.</b><br>ارسم أربعة أشياء في المربعات، لوّنها، واكتب تحت كل رسم جملة مثل: <b>This is a … …</b>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔢 Lesson 3: Numbers and Counting",
+          "steps": [
+            {
+              "title": "1) الأعداد من 1 إلى 10",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/04-vocabulary-numbers.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Numbers and Counting</b><br><b>How many pencils do you have? I have ____ pencils.</b><br><br>• <b>one</b> = 1<br>• <b>two</b> = 2<br>• <b>three</b> = 3<br>• <b>four</b> = 4<br>• <b>five</b> = 5<br>• <b>six</b> = 6<br>• <b>seven</b> = 7<br>• <b>eight</b> = 8<br>• <b>nine</b> = 9<br>• <b>ten</b> = 10"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "one",
+                    "two",
+                    "three",
+                    "four",
+                    "five",
+                    "six",
+                    "seven",
+                    "eight",
+                    "nine",
+                    "ten"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص24",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen, match, and write 1: I have ____ ruler. (صورة مسطرة واحدة)",
+                  "a": "one ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, match, and write 2: There is ____ bag. (صورة حقيبة واحدة)",
+                  "a": "one ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, match, and write 3: I have ____ pencils. (صورة قلمين)",
+                  "a": "two ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, match, and write 4: I have ____ notebooks. (صورة ثلاثة كشاكيل)",
+                  "a": "three ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Listening and Speaking — ص25",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/05-dialog-how-many.mp3",
+                  "label": "🎧 Practice Classroom Phrases"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Practice Classroom Phrases</b><br>• How many desks are there? <b>I see four desks.</b><br>• <b>There are ten students.</b><br>• <b>Let's count the books.</b><br><br><b>How many…?</b><br>Student A: How many pens do you have?<br>Student B: I have five pens.<br>Switch roles and repeat."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the red balloons then circle the right number: six / ten / five / three / four",
+                  "a": "three ✓ (ثلاثة بالونات حمراء)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the correct number: seven",
+                  "a": "7 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the correct number: four",
+                  "a": "4 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the correct number: nine",
+                  "a": "9 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the correct number: two",
+                  "a": "2 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the correct number: one",
+                  "a": "1 ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) Language in Use — Singular and Plural",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Singular and Plural</b><br>• \"I have <b>one book</b>.\"<br>• \"I have <b>two chairs</b>.\"<br>• \"I have <b>three chairs</b>.\"<br><br><b>Singular</b> ← One — Example: 1 pencil<br><b>Plural</b> ← More than one (<b>add -s</b>) — Example: 2 pencils, 3 books, 5 pens<br>We say \"book\" for one and \"books\" for more than one."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write: How many pencils are there? (صورة قلمين) There are ____ pencils.",
+                  "a": "two ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write: How many books are there? (صورة أربعة كتب) There are ____ books.",
+                  "a": "four ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — How many rulers? (ثماني مساطر) a) Three rulers  b) Eight rulers  c) Two rulers",
+                  "a": "b) Eight rulers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — How many chairs? (ستة كراسي) a) Four chairs  b) Six chairs  c) Ten chairs",
+                  "a": "b) Six chairs ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✏️ Lesson 4: Let's Count Together",
+          "steps": [
+            {
+              "title": "1) تدريبات الكتاب ص27",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Read and complete 1: There are ____ chairs. (صورة كرسيين أحمرين)",
+                  "a": "two ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete 2: There are ____ pens. (صورة ثلاثة أقلام)",
+                  "a": "three ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — How many bags? (سبع حقائب) a) Seven bags  b) Three bags  c) Nine bags",
+                  "a": "a) Seven bags ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — How many windows? (أربع نوافذ) a) One window  b) Ten windows  c) Four windows",
+                  "a": "c) Four windows ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words 1: pens / How / many / there? / are",
+                  "a": "How many pens are there? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words 2: books. / eight / are / There",
+                  "a": "There are eight books. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder to make a word: o / t / w",
+                  "a": "two ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder to make a word: n / e / n / i",
+                  "a": "nine ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Phonics Focus: Long \"a\" sound",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/06-phonics-long-a.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Long \"a\" sound</b> /eɪ/<br>• <b>cake</b> = كعكة<br>• <b>lake</b> = بحيرة<br>• <b>gate</b> = بوابة<br>• <b>cave</b> = كهف<br>• <b>snake</b> = ثعبان<br>• <b>grapes</b> = عنب"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cake",
+                    "lake",
+                    "gate",
+                    "cave",
+                    "snake",
+                    "grapes"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — صورة العنب",
+                  "a": "grapes ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — صورة الكهف",
+                  "a": "cave ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — صورة الكعكة",
+                  "a": "cake ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — صورة البحيرة",
+                  "a": "lake ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the long a 1: cake / cat",
+                  "a": "cake ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the long a 2: gate / get",
+                  "a": "gate ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the long a 3: cab / cave",
+                  "a": "cave ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the long a 4: snake / snack",
+                  "a": "snake ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the long a 5: grapes / grip",
+                  "a": "grapes ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the long a 6: name / nap",
+                  "a": "name ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص29 — العد بالعشرات",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words</b>: cake – lake – gate – snake – cave – grapes."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u2/07-count-by-tens.mp3",
+                  "label": "🎧 Listen, read, and say"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, read, and say</b><br>10 ten — 20 twenty — 30 thirty — 40 forty — 50 fifty<br>60 sixty — 70 seventy — 80 eighty — 90 ninety — 100 one hundred"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the missing numbers: 10 __ 30 __ 50 __ 70 __ 90 __",
+                  "a": "20 — 40 — 60 — 80 — 100 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the numbers counting by 10s (10 إلى 105)",
+                  "a": "10 — 20 — 30 — 40 — 50 — 60 — 70 — 80 — 90 — 100 ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) Self-Assessment — قيّم نفسك",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can say color and shape words.<br>• I can talk about things using colors and shapes.<br>• I can draw a picture using shapes.<br>• I can write sentences about my picture.<br>• I can count and write numbers from 1–10.<br>• I can count by 10s to 100."
+                }
+              ]
+            },
+            {
+              "title": "5) مراجعة شفهية للوحدة",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "ما أسماء الأشكال الثلاثة في الوحدة؟",
+                  "a": "circle – square – triangle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ما الألوان الخمسة في الوحدة؟",
+                  "a": "red – blue – green – yellow – orange ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تسأل عن لون شيء؟",
+                  "a": "What color is this? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تسأل عن شكل شيء؟",
+                  "a": "What shape is this? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تسأل عن عدد الأقلام؟",
+                  "a": "How many pencils are you have? → How many pencils do you have? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ما الفرق بين book و books؟",
+                  "a": "book = واحد (مفرد)، books = أكثر من واحد (جمع نضيف له s) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "عُدّ بالعشرات من 10 إلى 100.",
+                  "a": "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred ✓"
+                },
+                {
+                  "t": "think",
+                  "html": "ارسم صورة صغيرة من الأشكال الثلاثة (دائرة ومربع ومثلث)، لوّنها، ثم اكتب جملتين عنها مثل: «This is a green circle. I see three triangles.»"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Unit 3: Classroom Actions & Routines",
+      "description": "الوحدة الثالثة: أفعال الصف والروتين اليومي. أفعال الحركة (read, write, clean, draw, sit, stand, play, color, sing) وتعليمات الصف (stand up, sit down, open your book, close your book, raise your hand, write your name, draw a circle, clap)، والزمن المضارع البسيط مع I (I read my book.)، والأصوات الساكنة في أول الكلمة (initial consonant sounds).",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u3.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة الثالثة: Classroom Actions & Routines",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 3: Classroom Actions &amp; Routines</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple present tense to talk about classroom activities.<br>• Ask and answer basic questions about classroom routines.<br>• Use action verbs correctly in short pair or group dialog.<br>• Recognize and repeat initial consonant sounds in classroom action words.<br><br><b>Listening</b><br>• Identify related classroom vocabulary in short spoken sentences.<br>• Follow simple classroom instructions given by the teacher.<br><br><b>Reading</b><br>• Recognize classroom action words.<br>• Read simple sentences describing routines.<br>• Recognize short classroom instructions in written form.<br><br><b>Writing</b><br>• Label pictures showing classroom actions and routines.<br>• Write simple descriptive sentences about their own classroom routines.<br>• Reorder words to form correct instructions or statements."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "read",
+                    "write",
+                    "clean",
+                    "draw",
+                    "sit",
+                    "stand",
+                    "play",
+                    "clap"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "ماذا تفعل في أول خمس دقائق من الحصة؟ اذكر ثلاثة أفعال بالإنجليزية."
+                }
+              ]
+            },
+            {
+              "title": "مفردات الوحدة من كتاب الطالب",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Action words:</b> read, write, clean, draw, sit, stand, play, color, sing.<br><b>Classroom routines:</b> stand up, sit down, open your book, close your book, raise your hand, write your name, draw a circle, clap.<br><b>Language in Use:</b> I + فعل + … (I read my book. I sit on my chair.)<br><b>Phonics:</b> Initial consonant sounds (first sound of a word).<br><b>Life Skills and Values:</b> Following instructions — Respect and cooperation in class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎬 Lesson 1: Classroom Actions",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u3/01-vocabulary-actions.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Classroom Actions</b><br>• <b>read</b> = أقرأ<br>• <b>write</b> = أكتب<br>• <b>clean</b> = أنظّف<br>• <b>draw</b> = أرسم<br>• <b>sit</b> = أجلس<br>• <b>stand</b> = أقف<br>• <b>play</b> = ألعب<br>• <b>color</b> = ألوّن"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "read",
+                    "write",
+                    "clean",
+                    "draw",
+                    "sit",
+                    "stand",
+                    "play",
+                    "color"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص33",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ on the chair.",
+                  "a": "sit ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ a book.",
+                  "a": "read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ a picture.",
+                  "a": "draw ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ my desk.",
+                  "a": "clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ in my notebook.",
+                  "a": "write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ up.",
+                  "a": "stand ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete using the correct word: I ____ with my friends.",
+                  "a": "play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match each word to the correct picture — صورة الطفل يغني بالميكروفون",
+                  "a": "sing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match each word to the correct picture — صورة البنت تفتح الباب",
+                  "a": "open door ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match each word to the correct picture — صورة البنت ترفع يدها",
+                  "a": "raise hand ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match each word to the correct picture — صورة الولد يغلق النافذة",
+                  "a": "close window ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص34",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the right order: sit / on / I / chair. / the",
+                  "a": "I sit on the chair. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the right order: my / with / I / play / friends.",
+                  "a": "I play with my friends. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the right order: draw / I / picture. / a",
+                  "a": "I draw a picture. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the right order: my / I / read / book.",
+                  "a": "I read my book. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — The boy is ____. (صورة الولد يقرأ كتابًا) a) reading  b) running  c) sitting",
+                  "a": "a) reading ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — The children are ____. (صورة الأطفال يلعبون بالمكعبات) a) playing  b) writing  c) cleaning",
+                  "a": "a) playing ✓"
+                },
+                {
+                  "t": "think",
+                  "html": "انظر إلى صورة المدرسة في كتابك ص34 واسأل زميلك: «What is the girl doing?» وأجب بفعل مناسب من أفعال الدرس."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔁 Lesson 2: Let's Talk about Class Routines",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u3/02-vocabulary-routines.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Class Routines</b><br>• <b>stand up</b> = أقف<br>• <b>sit down</b> = أجلس<br>• <b>open your book</b> = افتح كتابك<br>• <b>close your book</b> = أغلق كتابك<br>• <b>raise your hand</b> = ارفع يدك<br>• <b>write your name</b> = اكتب اسمك<br>• <b>draw a circle</b> = ارسم دائرة<br>• <b>clap</b> = صفّق"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "stand up",
+                    "sit down",
+                    "open your book",
+                    "close your book",
+                    "raise your hand",
+                    "write your name",
+                    "draw a circle",
+                    "clap"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) Listening and Speaking — ص36",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u3/03-dialog-classroom.mp3",
+                  "label": "🎧 In pairs, ask and answer"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>In pairs, ask and answer</b><br>A. What do you do in the classroom?<br>B. I read. / I write. / I play. / I draw."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: Stand / please. / up,",
+                  "a": "Stand up, please. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: Open / book. / your",
+                  "a": "Open your book. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: down, / Sit / please.",
+                  "a": "Sit down, please. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: hand. / your / Raise",
+                  "a": "Raise your hand. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words</b>: clap – down – stand – write – close – draw."
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص37",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 1: (Stand up / Sit down) when the teacher enters the classroom.",
+                  "a": "Stand up ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 2: (Draw / Write) your name on the board.",
+                  "a": "Write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 3: (Open / Close) your book after reading.",
+                  "a": "Close ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 4: (Raise / Sit) your hand to speak.",
+                  "a": "Raise ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 5: (Play / Raise) with your friends.",
+                  "a": "Play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — صورة الأطفال جالسين على السجادة أمام السبورة",
+                  "a": "sit down ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — صورة الولد يرسم دائرة حمراء",
+                  "a": "draw a circle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — صورة الأطفال يرفعون أيديهم",
+                  "a": "raise your hand ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — صورة الأطفال على المقاعد وكتابهم مفتوح",
+                  "a": "open your book ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) Phonics Focus: Initial Consonant Sounds — ص38",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u3/05-phonics-initial-sounds.mp3",
+                  "label": "🎧 Find and Circle: first sounds"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Initial Consonant Sounds</b><br><b>Tip!</b><br>• Listen carefully to the first sound of each word.<br>• Say it out loud and feel how your mouth moves — this will help you find matching sounds easily!<br><br><b>Example:</b> Action word: <b>sit</b> → <b>sun</b> (كلتاهما تبدأ بصوت /s/)."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Action word: read — teacher / window / ruler",
+                  "a": "ruler ✓ (كلتاهما تبدأ بصوت /r/)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Action word: clap — window / classmate / sandwich",
+                  "a": "classmate ✓ (/k/)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Action word: clean — classroom / rainbow / scissors",
+                  "a": "classroom ✓ (/k/)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Action word: draw — door / sun / crayons",
+                  "a": "door ✓ (/d/)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Let's match the first sound</b> — نشاط زوجي:<br>1. Say an action word (e.g., read, sit, clean, draw).<br>2. Ask your peer to say new words starting with the same sound.<br>3. Take turns."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📖 Lesson 3: All About Our Classroom",
+          "steps": [
+            {
+              "title": "1) Reading — نص الكتاب ص39",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u3/04-reading-my-classroom.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>All About Our Classroom</b><br>\"Hello! In class, I sit on my chair. I read my book. I write in my notebook. I draw a picture. I play with my friends. I clean my desk.\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "According to the text, where does the speaker sit?",
+                  "a": "On a chair. ✓ (I sit on my chair.)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "According to the text, what does the speaker write in?",
+                  "a": "In a notebook. ✓ (I write in my notebook.)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "According to the text, what does the speaker draw?",
+                  "a": "A picture. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "According to the text, what does the speaker clean?",
+                  "a": "The desk. ✓ (I clean my desk.)"
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص39-40",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures — صورة الولد يقرأ كتابًا في الحديقة",
+                  "a": "read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures — صورة البنت تلوّن على الطاولة",
+                  "a": "color ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures — صورة الأطفال يلعبون بالمكعبات",
+                  "a": "play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures — صورة المدرسة ترفع يدها مع الأطفال",
+                  "a": "raise ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures — صورة الولد يكتب على الطاولة",
+                  "a": "write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Label the pictures — صورة البنت تغني بالميكروفون",
+                  "a": "sing ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the sentences with the correct pictures — a) I read my book. (صورة الولد يقرأ)",
+                  "a": "a ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the sentences with the correct pictures — b) I draw a picture. (صورة البنت ترسم على الحامل)",
+                  "a": "b ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the sentences with the correct pictures — c) I play with my friends. (صورة الأطفال بالمكعبات)",
+                  "a": "c ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the sentences with the correct pictures — e) I write in my notebook. (صورة الولد يكتب)",
+                  "a": "e ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 1: I ____ my book. a) read  b) play",
+                  "a": "a) read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 2: I ____ my desk. a) clean  b) draw",
+                  "a": "a) clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 3: I ____ on my chair. a) sit  b) draw",
+                  "a": "a) sit ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 4: I ____ in my notebook. a) clean  b) write",
+                  "a": "b) write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the correct word 5: I ____ with my friends. a) play  b) write",
+                  "a": "a) play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and choose 1: I ____ a story. a) read  b) play",
+                  "a": "a) read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and choose 2: I ____ a picture. a) clean  b) draw",
+                  "a": "b) draw ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and choose 3: I ____ my name. a) write  b) play",
+                  "a": "a) write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the correct order: I / book. / read / my",
+                  "a": "I read my book. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the correct order: my / write / I / name.",
+                  "a": "I write my name. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Put the words in the correct order: with / play / I / friends. / my",
+                  "a": "I play with my friends. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 4: Writing About Our Class",
+          "steps": [
+            {
+              "title": "1) تدريبات الكتاب ص41-42",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words</b>: stand – sit – read – write – play – draw – clean – sing – stand."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the sentences 1: I ____ my book.",
+                  "a": "read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the sentences 2: I ____ a picture.",
+                  "a": "draw ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the sentences 3: I ____ with my friends.",
+                  "a": "play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the sentences 4: I ____ in my notebook.",
+                  "a": "write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the sentences 5: I ____ my desk.",
+                  "a": "clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: in / write / I / notebook. / my",
+                  "a": "I write in my notebook. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: my / play / friends. / with / I",
+                  "a": "I play with my friends. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: draw / picture. / I / a",
+                  "a": "I draw a picture. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: my / I / clean / desk.",
+                  "a": "I clean my desk. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw a picture of yourself doing something in class. Write 2 sentences below it.</b><br>Example:<br>• I write in my notebook.<br>• I sit on my chair.<br>• I read my book.<br>• I draw a picture."
+                }
+              ]
+            },
+            {
+              "title": "2) Self-Assessment — قيّم نفسك",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can write about what I do in my classroom.<br>• I can say and write action words.<br>• I can read classroom instructions and routines.<br>• I can understand and follow instructions.<br>• I can hear and find the first sound in words."
+                }
+              ]
+            },
+            {
+              "title": "3) مراجعة شفهية للوحدة",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "اذكر خمسة أفعال تفعلها في الفصل.",
+                  "a": "read, write, draw, play, clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تطلب من زميلك أن يقف بأدب؟",
+                  "a": "Stand up, please. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تطلب منه أن يجلس بأدب؟",
+                  "a": "Sit down, please. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ماذا نقول عندما نريد أن نتكلم في الفصل؟",
+                  "a": "Raise your hand. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تسأل زميلك عما يفعله في الفصل؟",
+                  "a": "What do you do in the classroom? ✓"
+                },
+                {
+                  "t": "think",
+                  "html": "اكتب ثلاث جمل عن نفسك في الفصل تبدأ بـ «I …» مثل: «I read my book. I clean my desk. I play with my friends.»"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
