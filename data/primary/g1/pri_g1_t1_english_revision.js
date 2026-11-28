@@ -23,7 +23,8 @@ window.revisionData = {
     "2": "Unit 2: The Garden of Colors and Shapes",
     "3": "Unit 3: I Love My Family",
     "4": "Unit 4: My Body and Senses",
-    "5": "Unit 5: On the Farm"
+    "5": "Unit 5: On the Farm",
+    "6": "Unit 6: Animals Around Me"
   },
   "chapters": [
     null,
@@ -2770,6 +2771,552 @@ window.revisionData = {
             "هـ": "١"
           },
           "exp": "6=six، 7=seven، 8=eight، 9=nine، 10=ten."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which animal lives in the jungle?",
+          "options": [
+            "lion",
+            "cow",
+            "chicken"
+          ],
+          "a_ar": "lion",
+          "exp": "الأسد يعيش في الغابة (jungle)."
+        },
+        {
+          "q_ar": "Which animal is a pet?",
+          "options": [
+            "cat",
+            "tiger",
+            "elephant"
+          ],
+          "a_ar": "cat",
+          "exp": "القطة حيوان أليف (pet)."
+        },
+        {
+          "q_ar": "Which word means زرافة؟",
+          "options": [
+            "giraffe",
+            "elephant",
+            "snake"
+          ],
+          "a_ar": "giraffe",
+          "exp": "giraffe = زرافة."
+        },
+        {
+          "q_ar": "Which word means ثعبان؟",
+          "options": [
+            "snake",
+            "monkey",
+            "turtle"
+          ],
+          "a_ar": "snake",
+          "exp": "snake = ثعبان."
+        },
+        {
+          "q_ar": "Which word means سلحفاة؟",
+          "options": [
+            "turtle",
+            "bird",
+            "tiger"
+          ],
+          "a_ar": "turtle",
+          "exp": "turtle = سلحفاة."
+        },
+        {
+          "q_ar": "In the dialog, how many lions can Leila see?",
+          "options": [
+            "2",
+            "4",
+            "6"
+          ],
+          "a_ar": "2",
+          "exp": "Leila: I can see 2 lions!"
+        },
+        {
+          "q_ar": "In the dialog, how many legs does a tiger have?",
+          "options": [
+            "4",
+            "2",
+            "6"
+          ],
+          "a_ar": "4",
+          "exp": "Leila: A tiger has 4 legs."
+        },
+        {
+          "q_ar": "In the dialog, where is the monkey?",
+          "options": [
+            "in the tree",
+            "on the ground",
+            "under the table"
+          ],
+          "a_ar": "in the tree",
+          "exp": "Leila: The monkey is in the tree!"
+        },
+        {
+          "q_ar": "In the dialog, where is the snake?",
+          "options": [
+            "on the ground",
+            "in the tree",
+            "in the cage"
+          ],
+          "a_ar": "on the ground",
+          "exp": "Leila: There is a snake on the ground!"
+        },
+        {
+          "q_ar": "In the pets dialog, where is the dog?",
+          "options": [
+            "on the couch",
+            "under the table",
+            "in the cage"
+          ],
+          "a_ar": "on the couch",
+          "exp": "Ali: The dog is on the couch."
+        },
+        {
+          "q_ar": "In the pets dialog, where is the bird?",
+          "options": [
+            "in the cage",
+            "on the leg",
+            "under the chair"
+          ],
+          "a_ar": "in the cage",
+          "exp": "Ali: The bird is in the cage."
+        },
+        {
+          "q_ar": "In the pets dialog, where is the turtle?",
+          "options": [
+            "under the table",
+            "on the couch",
+            "in the box"
+          ],
+          "a_ar": "under the table",
+          "exp": "Ali: The turtle is under the table!"
+        },
+        {
+          "q_ar": "The ball is ___ the box. (الكرة داخل الصندوق)",
+          "options": [
+            "in",
+            "on",
+            "under"
+          ],
+          "a_ar": "in",
+          "exp": "in = داخل."
+        },
+        {
+          "q_ar": "The cat is ___ the chair. (القطة تحت الكرسي)",
+          "options": [
+            "under",
+            "on",
+            "in"
+          ],
+          "a_ar": "under",
+          "exp": "under = تحت."
+        },
+        {
+          "q_ar": "Which word begins with Bb?",
+          "options": [
+            "ball",
+            "lamp",
+            "jar"
+          ],
+          "a_ar": "ball",
+          "exp": "ball تبدأ بحرف Bb."
+        },
+        {
+          "q_ar": "Which word begins with Ll?",
+          "options": [
+            "lemon",
+            "banana",
+            "jeans"
+          ],
+          "a_ar": "lemon",
+          "exp": "lemon تبدأ بحرف Ll."
+        },
+        {
+          "q_ar": "Which word begins with Uu?",
+          "options": [
+            "umbrella",
+            "jacket",
+            "bird"
+          ],
+          "a_ar": "umbrella",
+          "exp": "umbrella تبدأ بحرف Uu."
+        },
+        {
+          "q_ar": "Which word begins with Jj?",
+          "options": [
+            "jellyfish",
+            "turtle",
+            "lunch"
+          ],
+          "a_ar": "jellyfish",
+          "exp": "jellyfish تبدأ بحرف Jj."
+        },
+        {
+          "q_ar": "Which word means برطمان؟",
+          "options": [
+            "jar",
+            "jam",
+            "jeans"
+          ],
+          "a_ar": "jar",
+          "exp": "jar = برطمان."
+        },
+        {
+          "q_ar": "Which word means مظلة؟",
+          "options": [
+            "umbrella",
+            "unlock",
+            "up"
+          ],
+          "a_ar": "umbrella",
+          "exp": "umbrella = مظلة."
+        },
+        {
+          "q_ar": "Which two words begin with the same letter?",
+          "options": [
+            "monkey and moon",
+            "lion and tiger",
+            "cat and dog"
+          ],
+          "a_ar": "monkey and moon",
+          "exp": "monkey و moon تبدأان بحرف Mm."
+        },
+        {
+          "q_ar": "How many legs does a bird have?",
+          "options": [
+            "2",
+            "4",
+            "6"
+          ],
+          "a_ar": "2",
+          "exp": "الطائر له رجلان، أما الحيوانات ذات الأربع أرجل مثل الأسد والفيل فلها 4."
+        },
+        {
+          "q_ar": "Which animal has 4 legs?",
+          "options": [
+            "elephant",
+            "snake",
+            "duck"
+          ],
+          "a_ar": "elephant",
+          "exp": "الفيل له 4 أرجل."
+        },
+        {
+          "q_ar": "Which animal does NOT have 4 legs?",
+          "options": [
+            "snake",
+            "horse",
+            "monkey"
+          ],
+          "a_ar": "snake",
+          "exp": "الثعبان ليس له أرجل."
+        },
+        {
+          "q_ar": "Which animal belongs to the pet category?",
+          "options": [
+            "bird",
+            "giraffe",
+            "elephant"
+          ],
+          "a_ar": "bird",
+          "exp": "الطائر حيوان أليف."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "A lion lives in the jungle.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "الأسد من حيوانات الغابة."
+        },
+        {
+          "q_ar": "A cow is a jungle animal.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "البقرة من حيوانات المزرعة."
+        },
+        {
+          "q_ar": "A tiger has 4 legs.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Leila: A tiger has 4 legs."
+        },
+        {
+          "q_ar": "The monkey is on the ground in the dialog.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The monkey is in the tree!"
+        },
+        {
+          "q_ar": "The turtle is under the table.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Ali: The turtle is under the table!"
+        },
+        {
+          "q_ar": "The bird is in the cage.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "Ali: The bird is in the cage."
+        },
+        {
+          "q_ar": "\"under\" means على.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "under = تحت، و on = على."
+        },
+        {
+          "q_ar": "\"banana\" begins with the letter Bb.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "banana تبدأ بحرف Bb."
+        },
+        {
+          "q_ar": "\"lamp\" begins with the letter Bb.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "lamp تبدأ بحرف Ll."
+        },
+        {
+          "q_ar": "\"jeans\" begins with the letter Jj.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "jeans تبدأ بحرف Jj."
+        },
+        {
+          "q_ar": "\"umbrella\" begins with the letter Uu.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "umbrella تبدأ بحرف Uu."
+        },
+        {
+          "q_ar": "A cat is a pet.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "القطة حيوان أليف."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: The monkey is ___ the tree.",
+          "a_ar": "in",
+          "exp": "The monkey is in the tree."
+        },
+        {
+          "q_ar": "أكمل: The snake is ___ the ground.",
+          "a_ar": "on",
+          "exp": "There is a snake on the ground!"
+        },
+        {
+          "q_ar": "أكمل: The turtle is ___ the table.",
+          "a_ar": "under",
+          "exp": "The turtle is under the table!"
+        },
+        {
+          "q_ar": "أكمل: The bird is ___ the cage.",
+          "a_ar": "in",
+          "exp": "The bird is in the cage."
+        },
+        {
+          "q_ar": "اكتب اسم الحيوان: ملك الغابة = ___",
+          "a_ar": "lion",
+          "exp": "lion = أسد."
+        },
+        {
+          "q_ar": "اكتب اسم الحيوان: أطول حيوان في الصورة برقبة طويلة = ___",
+          "a_ar": "giraffe",
+          "exp": "giraffe = زرافة."
+        },
+        {
+          "q_ar": "اكتب اسم الحيوان: حيوان له خرطوم = ___",
+          "a_ar": "elephant",
+          "exp": "elephant = فيل."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___all (كرة)",
+          "a_ar": "b",
+          "exp": "ball تبدأ بحرف b."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___emon (ليمون)",
+          "a_ar": "l",
+          "exp": "lemon تبدأ بحرف l."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___ar (برطمان)",
+          "a_ar": "j",
+          "exp": "jar تبدأ بحرف j."
+        },
+        {
+          "q_ar": "اكتب الحرف الأول: ___nder (تحت)",
+          "a_ar": "u",
+          "exp": "under تبدأ بحرف u."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الحيوان بالمكان الذي ورد في الحوار:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "monkey"
+            },
+            {
+              "id": "ب",
+              "text": "snake"
+            },
+            {
+              "id": "ج",
+              "text": "bird"
+            },
+            {
+              "id": "د",
+              "text": "turtle"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "in the cage"
+            },
+            {
+              "id": "٢",
+              "text": "under the table"
+            },
+            {
+              "id": "٣",
+              "text": "in the tree"
+            },
+            {
+              "id": "٤",
+              "text": "on the ground"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٤",
+            "ج": "١",
+            "د": "٢"
+          },
+          "exp": "monkey in the tree، snake on the ground، bird in the cage، turtle under the table."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بالحرف الذي تبدأ به:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "ball"
+            },
+            {
+              "id": "ب",
+              "text": "lamp"
+            },
+            {
+              "id": "ج",
+              "text": "umbrella"
+            },
+            {
+              "id": "د",
+              "text": "jeans"
+            },
+            {
+              "id": "هـ",
+              "text": "lion"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "Jj"
+            },
+            {
+              "id": "٢",
+              "text": "Bb"
+            },
+            {
+              "id": "٣",
+              "text": "Ll"
+            },
+            {
+              "id": "٤",
+              "text": "Uu"
+            },
+            {
+              "id": "٥",
+              "text": "Ll"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٣",
+            "ج": "٤",
+            "د": "١",
+            "هـ": "٥"
+          },
+          "exp": "ball=Bb، lamp=Ll، umbrella=Uu، jeans=Jj، lion=Ll."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "lion"
+            },
+            {
+              "id": "ب",
+              "text": "tiger"
+            },
+            {
+              "id": "ج",
+              "text": "elephant"
+            },
+            {
+              "id": "د",
+              "text": "giraffe"
+            },
+            {
+              "id": "هـ",
+              "text": "snake"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "زرافة"
+            },
+            {
+              "id": "٢",
+              "text": "أسد"
+            },
+            {
+              "id": "٣",
+              "text": "ثعبان"
+            },
+            {
+              "id": "٤",
+              "text": "نمر"
+            },
+            {
+              "id": "٥",
+              "text": "فيل"
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٤",
+            "ج": "٥",
+            "د": "١",
+            "هـ": "٣"
+          },
+          "exp": "lion=أسد، tiger=نمر، elephant=فيل، giraffe=زرافة، snake=ثعبان."
         }
       ]
     }

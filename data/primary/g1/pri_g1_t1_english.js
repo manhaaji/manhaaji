@@ -2561,6 +2561,592 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 6,
+      "title": "Unit 6: Animals Around Me",
+      "description": "الوحدة السادسة: حيوانات الغابة (lion, tiger, monkey, elephant, giraffe, snake)، والحيوانات الأليفة (cat, dog, bird, turtle)، وحروف Bb و Ll و Uu و Jj، وحروف الجر in / on / under.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g1/english/u6.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة السادسة: Animals Around Me",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 6: Animals Around Me</b><br>في نهاية الوحدة يستطيع التلميذ أن:<br>• Identify animal names and habitats of pets and jungle animals.<br>• Describe jungle animals using counting-related sentences.<br>• Identify the formation, sound, and words that begin with the letters Bb, Ll, Uu, and Jj.<br>• Follow simple instructions using prepositions.<br>• Understand simple positional sentences.<br>• Trace and write letters Bb, Ll, Uu, and Jj in their uppercase and lowercase forms."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "lion",
+                    "tiger",
+                    "monkey",
+                    "elephant",
+                    "giraffe",
+                    "snake",
+                    "cat",
+                    "dog",
+                    "bird",
+                    "turtle",
+                    "in",
+                    "on",
+                    "under"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "ما الحيوانات التي تعيش في الغابة؟ وما الحيوان الذي تعتني به في البيت؟"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🦁 Lesson 1: Welcome to the Jungle",
+          "steps": [
+            {
+              "title": "1) الحوار: Welcome to the Jungle",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u6/02-dialog-jungle.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🦁",
+                  "text": "Omar: Look! What's this?\nLeila: It's a lion!\nOmar: How many lions can you see?\nLeila: I can see 2 lions!\nOmar: How many legs does a tiger have?\nLeila: A tiger has 4 legs.\nOmar: Where is the monkey?\nLeila: The monkey is in the tree!\nOmar: I see an elephant and a giraffe too!\nLeila: And look! There is a snake on the ground!\nBoth: We love the jungle!",
+                  "note": "حوار بين عمر وليلى في الغابة؛ مثّلاه مع زميلك، ثم أشر إلى كل حيوان يُذكر في الصورة."
+                },
+                {
+                  "t": "teach",
+                  "html": "في الحوار يسأل عمر عن العدد وعن المكان:<br>• How many lions can you see? — I can see 2 lions!<br>• How many legs does a tiger have? — A tiger has 4 legs.<br>• Where is the monkey? — The monkey is in the tree!"
+                }
+              ]
+            },
+            {
+              "title": "2) حيوانات الغابة Vocabulary",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u6/01-vocabulary-jungle.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Jungle Animals</b><br>• <b>lion</b> = أسد<br>• <b>tiger</b> = نمر<br>• <b>monkey</b> = قرد<br>• <b>elephant</b> = فيل<br>• <b>giraffe</b> = زرافة<br>• <b>snake</b> = ثعبان<br><br><b>jungle</b> = غابة &nbsp; <b>tree</b> = شجرة &nbsp; <b>ground</b> = الأرض"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "lion",
+                    "tiger",
+                    "monkey",
+                    "elephant",
+                    "giraffe",
+                    "snake",
+                    "jungle",
+                    "tree"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Circle the animals that belong in the jungle: (فيل – زرافة – بقرة – بطة – أسد – قرد – دجاجة – نمر)",
+                  "a": "نحيط: الفيل ✓ – الزرافة ✓ – الأسد ✓ – القرد ✓ – النمر ✓ (ولا نحيط: البقرة – البطة – الدجاجة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — lion: (صورة أسد / صورة حمار)",
+                  "a": "نحيط صورة الأسد ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — elephant: (صورة فيل / صورة بطة)",
+                  "a": "نحيط صورة الفيل ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — monkey: (صورة قرد / صورة دجاجة)",
+                  "a": "نحيط صورة القرد ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and circle — giraffe: (صورة زرافة / صورة بقرة)",
+                  "a": "نحيط صورة الزرافة ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — صورة عنزة والكلمة (snake)",
+                  "a": "✘"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — صورة نمر والكلمة (tiger)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — صورة زرافة والكلمة (giraffe)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — صورة بقرة والكلمة (elephant)",
+                  "a": "✘"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures of the animals that have 4 legs: (بقرة – أسد – ثعبان – نمر – فيل – بطة – حصان – دجاجة – قرد)",
+                  "a": "نحيط: البقرة ✓ – الأسد ✓ – النمر ✓ – الفيل ✓ – الحصان ✓ – الدجاجة ✓ – القرد ✓ (ولا نحيط: الثعبان – البطة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the pictures with the correct word — صورة أسد / نمر / فيل / زرافة / قرد مع الكلمات (tiger – giraffe – elephant – monkey – lion):",
+                  "a": "الأسد → lion ✓ – النمر → tiger ✓ – الفيل → elephant ✓ – الزرافة → giraffe ✓ – القرد → monkey ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 2: Phonics (Bb – Ll)",
+          "steps": [
+            {
+              "title": "1) صوت الحرفين Bb و Ll وكلماتهما",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u6/03-phonics-bb-ll.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Bb</b> — صوت /b/<br>• <b>bird</b> = طائر<br>• <b>boy</b> = ولد<br>• <b>ball</b> = كرة<br>• <b>banana</b> = موزة<br>• <b>bike</b> = دراجة<br><br><b>Letter Ll</b> — صوت /l/<br>• <b>lamp</b> = مصباح<br>• <b>lemon</b> = ليمون<br>• <b>lion</b> = أسد<br>• <b>leaf</b> = ورقة شجر<br>• <b>lunch</b> = غداء"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "bird",
+                    "boy",
+                    "ball",
+                    "banana",
+                    "bike",
+                    "lamp",
+                    "lemon",
+                    "lion",
+                    "leaf",
+                    "lunch"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Bb:",
+                  "a": "bird – boy – ball – banana – bike ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Bb) in its uppercase and lowercase forms:",
+                  "a": "B b ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Bb): (طفل – دمية / طائر / دراجة / كرة / موزة / تفاحة / بطة / حلزون)",
+                  "a": "نحيط: الطفل ✓ – الطائر ✓ – الدراجة ✓ – الكرة ✓ – الموزة ✓ (ولا نحيط: الدمية – التفاحة – البطة – الحلزون)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Ll:",
+                  "a": "lamp – lemon – lion – leaf – lunch ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Ll) in its uppercase and lowercase forms:",
+                  "a": "L l ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Ll): (ورقة – مصباح – أسد – ليمون / سمكة – نمر)",
+                  "a": "نحيط: الورقة ✓ – المصباح ✓ – الأسد ✓ – الليمون ✓ (ولا نحيط: السمكة – النمر)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Bb): (موزة – دراجة – ولد – كرة / بيتزا – بطة – زيتونة – مروحة – كرة طائرة – قلم – جزرة – شوكة)",
+                  "a": "نحيط: الموزة ✓ – الدراجة ✓ – الولد ✓ – الكرة ✓ (ولا نحيط: البيتزا – البطة – الزيتونة – المروحة – الكرة الطائرة – القلم – الجزرة – الشوكة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace the beginning letter — bike / boy / banana / ball:",
+                  "a": "b ✓ (bike – boy – banana – ball كلها تبدأ بحرف b)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter — (l)ion / (l)eaf / (l)amp / (l)emon / (l)unch:",
+                  "a": "l ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🐾 Lesson 3: My Pets",
+          "steps": [
+            {
+              "title": "1) الحوار: My Pets",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u6/04-dialog-pets.mp3",
+                  "label": "🎧 Listen to the dialog"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🐶",
+                  "text": "Ali: Look! The cat is on my leg!\nHana: Where is the dog?\nAli: The dog is on the couch.\nHana: What about the bird?\nAli: The bird is in the cage.\nHana: And the turtle?\nAli: Hmm... The turtle is under the table!\nHana: I love pets!\nAli: Me too!",
+                  "note": "حوار بين علي وهناء عن حيواناتهم الأليفة؛ لاحظ حروف الجر in / on / under."
+                },
+                {
+                  "t": "teach",
+                  "html": "في الحوار يحدد علي مكان كل حيوان:<br>• The cat is on my leg!<br>• The dog is on the couch.<br>• The bird is in the cage.<br>• The turtle is under the table!"
+                }
+              ]
+            },
+            {
+              "title": "2) الحيوانات الأليفة وحروف الجر Pets & Prepositions",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u6/05-prepositions.mp3",
+                  "label": "🎧 Listen, point, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Pets</b><br>• <b>cat</b> = قطة<br>• <b>dog</b> = كلب<br>• <b>turtle</b> = سلحفاة<br>• <b>bird</b> = طائر<br><br><b>Prepositions</b><br>• <b>in</b> = داخل — The ball is in the box.<br>• <b>on</b> = على — The ball is on the box.<br>• <b>under</b> = تحت — The ball is under the box.<br><br>• Where is the dog? — The dog is on the couch.<br>• Where is the cat? — The cat is under the chair.<br>• Where is the bird? — The bird is in the cage."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cat",
+                    "dog",
+                    "turtle",
+                    "bird",
+                    "in",
+                    "on",
+                    "under",
+                    "couch",
+                    "cage",
+                    "chair"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and put ✔ — cat: (صورة قطة / صورة قبعة)",
+                  "a": "✔ على صورة القطة"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and put ✔ — dog: (صورة ضفدع / صورة كلب)",
+                  "a": "✔ على صورة الكلب"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and put ✔ — bird: (صورة طائر / صورة نحلة)",
+                  "a": "✔ على صورة الطائر"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen, point, and put ✔ — in: (الكرة داخل الصندوق / الكرة على الصندوق)",
+                  "a": "✔ على صورة الكرة داخل الصندوق"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — صورة سلحفاة والكلمة (turtle)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — الكرة داخل الصندوق والكلمة (on)",
+                  "a": "✘ (الكرة in وليست on)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — القطة على الكرسي والكلمة (under)",
+                  "a": "✘ (القطة on وليست under)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — القطة تحت الكرسي والجملة (The cat is under the chair.)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — الكلب على الأريكة والجملة (The dog is on the couch.)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write ✔ if the word matches the picture and ✘ if it doesn't — الطائر داخل القفص والجملة (The bird is in the cage.)",
+                  "a": "✔"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the pictures to the correct words — صورة كلب / كرة داخل صندوق / كرة تحت صندوق / سلحفاة / طائر / قطة مع الكلمات (cat – dog – bird – in – turtle – under):",
+                  "a": "الكلب → dog ✓ – الكرة داخل الصندوق → in ✓ – الكرة تحت الصندوق → under ✓ – السلحفاة → turtle ✓ – الطائر → bird ✓ – القطة → cat ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the pictures that belong to the pet category: (فيل – زرافة – سلحفاة – قطة – كلب – طائر)",
+                  "a": "نحيط: السلحفاة ✓ – القطة ✓ – الكلب ✓ – الطائر ✓ (ولا نحيط: الفيل – الزرافة)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔤 Lesson 4: Phonics (Uu – Jj)",
+          "steps": [
+            {
+              "title": "1) صوت الحرفين Uu و Jj وكلماتهما",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g1/pri_g1_t1_english/u6/06-phonics-uu-jj.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Letter Uu</b> — صوت /u/<br>• <b>up</b> = أعلى / لأعلى<br>• <b>unlock</b> = يفتح (القفل)<br>• <b>umbrella</b> = مظلة<br>• <b>under</b> = تحت<br><br><b>Letter Jj</b> — صوت /j/<br>• <b>jam</b> = مربى<br>• <b>jacket</b> = جاكيت<br>• <b>jar</b> = برطمان<br>• <b>jellyfish</b> = قنديل بحر<br>• <b>jeans</b> = بنطلون جينز"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "up",
+                    "unlock",
+                    "umbrella",
+                    "under",
+                    "jam",
+                    "jacket",
+                    "jar",
+                    "jellyfish",
+                    "jeans"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Uu) in its uppercase and lowercase forms:",
+                  "a": "U u ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the objects that start with the letter (Uu): (بطة / كرة / قفل مفتوح / مظلة / سهم لأعلى / نجمة)",
+                  "a": "نطابق: القفل المفتوح (unlock) ✓ – المظلة (umbrella) ✓ – السهم لأعلى (up) ✓ (ولا نطابق: البطة – الكرة – النجمة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen to your teacher and repeat — كلمات حرف Jj:",
+                  "a": "jam – jacket – jar – jellyfish – jeans ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Trace and write the letter (Jj) in its uppercase and lowercase forms:",
+                  "a": "J j ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle the objects that start with the letter (Jj): (جاكيت – بنطلون جينز – برطمان / قفل – زيتون – ضفدع)",
+                  "a": "نحيط: الجاكيت ✓ – بنطلون الجينز ✓ – البرطمان ✓ (ولا نحيط: القفل – الزيتون – الضفدع)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the pictures, and trace the beginning letter — مظلة / برطمان:",
+                  "a": "U u للمظلة ✓ – J j للبرطمان ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the missing letter — (j)ar / (u)p / (j)am / (u)nlock / (j)acket / (u)nder / (j)eans / (u)mbrella / (j)ellyfish:",
+                  "a": "j – u – j – u – j – u – j – u – j ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look, say, and trace the beginning letter — up / unlock / umbrella / under:",
+                  "a": "u ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Review 2",
+          "steps": [
+            {
+              "title": "1) مراجعة الحروف والأصوات",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Check ✔ the correct beginning letter — صورة سويتر أحمر (jumper): (Ff / Jj)",
+                  "a": "Jj ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Check ✔ the correct beginning letter — صورة مظلة (umbrella): (Uu / Bb)",
+                  "a": "Uu ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Check ✔ the correct beginning letter — صورة ليمون (lemon): (Ll / Oo)",
+                  "a": "Ll ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Check ✔ the correct beginning letter — صورة دراجة (bike): (Ll / Bb)",
+                  "a": "Bb ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Check ✔ the correct beginning letter — صورة ضفدع (frog): (Ff / Uu)",
+                  "a": "Ff ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Check ✔ the correct beginning letter — صورة نعامة (ostrich): (Jj / Oo)",
+                  "a": "Oo ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, name it, then write its beginning letter — زيتون / ولد / سمكة:",
+                  "a": "o (olives) – b (boy) – f (fish) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look at the picture, name it, then write its beginning letter — مكتب / مصباح / قنديل بحر:",
+                  "a": "t (table) أو d (desk) – l (lamp) – j (jellyfish)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the picture to its beginning letter — نملة / روبوت / مانجو / جزرة / قفازان / كنغر:",
+                  "a": "النملة → Aa ✓ – الروبوت → Rr ✓ – المانجو → Mm ✓ – الجزرة → Cc ✓ – القفازان → Gg ✓ – الكنغر → Kk ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Write the beginning letter — عنزة / قمر / تورتة / ملك / بيضة / صاروخ:",
+                  "a": "g (goat) – m (moon) – c (cake) – k (king) – e (egg) – r (rocket) ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) مراجعة الحيوانات والحواس والعدد",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Match each sense to its body part — زهرة / آيس كريم / جرس / شمس / دبدوب مع (اللسان – الأنف – اليد – العينان – الأذن):",
+                  "a": "الزهرة → الأنف (smell) ✓ – الآيس كريم → اللسان (taste) ✓ – الجرس → الأذن (hear) ✓ – الشمس → العينان (see) ✓ – الدبدوب → اليد (touch) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Color the squares red if it's a jungle animal and green if it's a pet — سلحفاة / أسد / كلب / فيل / قطة / زرافة:",
+                  "a": "السلحفاة أخضر ✓ – الأسد أحمر ✓ – الكلب أخضر ✓ – الفيل أحمر ✓ – القطة أخضر ✓ – الزرافة أحمر ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle what we get from these farm animals — الدجاجة (بيضة – لبن – جبن – لحم):",
+                  "a": "نحيط البيضة ✓ (الدجاجة تعطينا البيض)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Circle what we get from these farm animals — البقرة (بيضة – لبن – جبن – لحم):",
+                  "a": "نحيط اللبن ✓ (ويمكن الجبن واللحم)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count the fruits and match them to the correct number — تفاح / موز / برتقال مع (8 – 6 – 10):",
+                  "a": "التفاح 6 → 6 ✓ – الموز 8 → 8 ✓ – البرتقال 10 → 10 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and circle the correct number — أوراق شجر (4 – 9):",
+                  "a": "9 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and circle the correct number — أرانب (5 – 7):",
+                  "a": "5 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and circle the correct number — بنات (1 – 3):",
+                  "a": "3 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and circle the correct number — مظلات (7 – 6):",
+                  "a": "7 ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Count and circle the correct number — ضفادع (8 – 2):",
+                  "a": "2 ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📖 Glossary: كلمات الوحدة",
+          "steps": [
+            {
+              "title": "1) كلمات من قاموس الكتاب (ص 126-127)",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Nature &amp; Animals</b><br>• <b>jungle animals</b> — Animals that live in the jungle like monkeys.<br>• <b>tiger</b> — A big wild cat with stripes.<br>• <b>tree</b> — A tall plant with a trunk, branches, and leaves.<br>• <b>farm animals</b> — Animals that live on a farm like cows.<br>• <b>flower</b> — A colorful part of a plant that smells nice."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Things</b><br>• <b>umbrella</b> — A tool you hold to stay dry in the rain.<br><br><b>Shapes</b><br>• <b>circle</b> — A round shape with no corners.<br>• <b>square</b> — A shape with 4 equal sides and 4 corners.<br>• <b>triangle</b> — A shape with 3 sides and 3 corners.<br>• <b>rectangle</b> — A shape with 4 sides and 4 right angles."
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "jungle animals",
+                    "tiger",
+                    "tree",
+                    "farm animals",
+                    "flower",
+                    "umbrella",
+                    "circle",
+                    "square",
+                    "triangle",
+                    "rectangle"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
