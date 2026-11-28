@@ -22,7 +22,8 @@ window.revisionData = {
     "1": "Unit 1: Food, Nature, and Culture",
     "2": "Unit 2: My Healthy Body",
     "3": "Unit 3: When Nature Changes",
-    "4": "Unit 4: My Community"
+    "4": "Unit 4: My Community",
+    "5": "Unit 5: Our World, Our Resources"
   },
   "chapters": [
     null,
@@ -3867,6 +3868,967 @@ window.revisionData = {
             "ه": "٢"
           },
           "exp": "pp.63, 65, 70 (derived)."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Natural resources are ____ .",
+          "options": [
+            "things from nature that help us live",
+            "a soft, white plant",
+            "crystals only",
+            "the energy used in homes"
+          ],
+          "a_ar": "things from nature that help us live",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "“Fertile” describes ____ .",
+          "options": [
+            "a big ship",
+            "a land with rich soil to grow food",
+            "a hot desert",
+            "a shiny metal"
+          ],
+          "a_ar": "a land with rich soil to grow food",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "“Minerals” are ____ .",
+          "options": [
+            "a kind of food",
+            "a kind of machine",
+            "crystals and metals, like gold and copper",
+            "things that grow on trees"
+          ],
+          "a_ar": "crystals and metals, like gold and copper",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Electricity is ____ .",
+          "options": [
+            "a soft plant",
+            "a rich land",
+            "a crystal",
+            "the energy used to power homes and machines"
+          ],
+          "a_ar": "the energy used to power homes and machines",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Cotton is ____ .",
+          "options": [
+            "a soft, white plant that is used to make fabric",
+            "a kind of metal",
+            "a kind of fuel",
+            "a kind of ship"
+          ],
+          "a_ar": "a soft, white plant that is used to make fabric",
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "In the dialog, who is the teacher?",
+          "options": [
+            "Mr. Ali",
+            "Mr. Hani",
+            "Ali",
+            "Mona"
+          ],
+          "a_ar": "Mr. Hani",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "The Nile provides water for drinking and ____ .",
+          "options": [
+            "sleeping",
+            "building",
+            "farming",
+            "selling"
+          ],
+          "a_ar": "farming",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Ali’s uncle works for an ____ company.",
+          "options": [
+            "gold",
+            "cotton",
+            "water",
+            "oil"
+          ],
+          "a_ar": "oil",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Oil and natural gas are used to make fuel and ____ .",
+          "options": [
+            "electricity",
+            "cotton",
+            "gold",
+            "bread"
+          ],
+          "a_ar": "electricity",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "In Egypt we grow cotton, wheat, and many kinds of ____ .",
+          "options": [
+            "gold",
+            "fruit",
+            "oil",
+            "iron"
+          ],
+          "a_ar": "fruit",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Egypt’s deserts contain gold, iron, and other ____ .",
+          "options": [
+            "rivers",
+            "animals",
+            "minerals",
+            "crops"
+          ],
+          "a_ar": "minerals",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "The Nile is the most important ____ resource in Egypt.",
+          "options": [
+            "wind",
+            "oil",
+            "gold",
+            "water"
+          ],
+          "a_ar": "water",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Gold is soft, shiny, and easy to ____ .",
+          "options": [
+            "shape",
+            "break",
+            "eat",
+            "hide"
+          ],
+          "a_ar": "shape",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "People use gold for coins and ____ .",
+          "options": [
+            "bridges",
+            "jewelry",
+            "wires",
+            "cars"
+          ],
+          "a_ar": "jewelry",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Diamond is a ____ mineral.",
+          "options": [
+            "soft",
+            "cheap",
+            "rare",
+            "common"
+          ],
+          "a_ar": "rare",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Copper is used for electrical wires, pipes, and ____ .",
+          "options": [
+            "coins",
+            "rings",
+            "crowns",
+            "tools"
+          ],
+          "a_ar": "tools",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Egypt gets most of its copper and gold from the ____ Desert.",
+          "options": [
+            "Eastern",
+            "Western",
+            "Northern",
+            "Sinai"
+          ],
+          "a_ar": "Eastern",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Iron helps make cars, ships, airplanes, and ____ .",
+          "options": [
+            "wires",
+            "bridges",
+            "rings",
+            "coins"
+          ],
+          "a_ar": "bridges",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Minerals are non-renewable, which means they take ____ to form.",
+          "options": [
+            "a few months",
+            "one year",
+            "millions of years",
+            "a few days"
+          ],
+          "a_ar": "millions of years",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "To get minerals, miners ____ .",
+          "options": [
+            "fish in rivers",
+            "grow plants",
+            "build ships",
+            "dig deep into the ground"
+          ],
+          "a_ar": "dig deep into the ground",
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "For short adjectives, we add ____ + than.",
+          "options": [
+            "-er",
+            "more",
+            "less",
+            "-est"
+          ],
+          "a_ar": "-er",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "Gold is ____ than diamond.",
+          "options": [
+            "cheap",
+            "cheaper",
+            "more cheap",
+            "cheapest"
+          ],
+          "a_ar": "cheaper",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "Diamond is ____ than gold.",
+          "options": [
+            "most valuable",
+            "less valuable",
+            "more valuable",
+            "valuabler"
+          ],
+          "a_ar": "more valuable",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "The comparative of “good” is ____ .",
+          "options": [
+            "gooder",
+            "more good",
+            "best",
+            "better"
+          ],
+          "a_ar": "better",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "The comparative of “bad” is ____ .",
+          "options": [
+            "worse",
+            "badder",
+            "more bad",
+            "worst"
+          ],
+          "a_ar": "worse",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "Amira is ____ than Mohamed.",
+          "options": [
+            "happiest",
+            "happier",
+            "more happy",
+            "happyer"
+          ],
+          "a_ar": "happier",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "In “Just Watch!”, who tells the story?",
+          "options": [
+            "a farmer",
+            "a miner",
+            "the little digger",
+            "the big ship"
+          ],
+          "a_ar": "the little digger",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "The big ship got stuck in the thick, heavy ____ .",
+          "options": [
+            "sand",
+            "snow",
+            "water",
+            "mud"
+          ],
+          "a_ar": "mud",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "When the digger offered to help, the big machines ____ .",
+          "options": [
+            "laughed",
+            "cried",
+            "slept",
+            "left"
+          ],
+          "a_ar": "laughed",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "The digger said, “Size doesn't ____ .”",
+          "options": [
+            "change",
+            "matter",
+            "help",
+            "grow"
+          ],
+          "a_ar": "matter",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "“Cargo” means ____ .",
+          "options": [
+            "a machine for digging",
+            "to stop trying",
+            "goods which are carried by a large ship",
+            "a route for traveling"
+          ],
+          "a_ar": "goods which are carried by a large ship",
+          "exp": "p.85."
+        },
+        {
+          "q_ar": "“Give up” means ____ .",
+          "options": [
+            "to put things onto ships",
+            "something not thin",
+            "a route",
+            "to stop trying"
+          ],
+          "a_ar": "to stop trying",
+          "exp": "p.85."
+        },
+        {
+          "q_ar": "“Path” means ____ .",
+          "options": [
+            "a route or way for traveling",
+            "goods on a ship",
+            "to stop trying",
+            "something thick"
+          ],
+          "a_ar": "a route or way for traveling",
+          "exp": "p.85."
+        },
+        {
+          "q_ar": "The prefix “dis-” means ____ .",
+          "options": [
+            "again",
+            "not",
+            "two",
+            "wrongly"
+          ],
+          "a_ar": "not",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "The prefix “bi-” means ____ .",
+          "options": [
+            "wrongly",
+            "before",
+            "two",
+            "not"
+          ],
+          "a_ar": "two",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "The prefix “mis-” means ____ .",
+          "options": [
+            "not",
+            "two",
+            "after",
+            "wrongly"
+          ],
+          "a_ar": "wrongly",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "If the base word has one syllable, the stress is on the ____ .",
+          "options": [
+            "base word",
+            "prefix",
+            "suffix",
+            "last letter"
+          ],
+          "a_ar": "base word",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "Complete: I ____ my book. Now, I can't find it.",
+          "options": [
+            "bicycle",
+            "misplace",
+            "misspell",
+            "dislike"
+          ],
+          "a_ar": "misplace",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "In “I Am Water”, water says: “I have no shape, but I can ____ the world.”",
+          "options": [
+            "cross",
+            "hide",
+            "shape",
+            "drink"
+          ],
+          "a_ar": "shape",
+          "exp": "p.87."
+        },
+        {
+          "q_ar": "In “I Am Gold”, gold sits in the crowns of kings and the ____ of queens.",
+          "options": [
+            "wires",
+            "coins",
+            "bridges",
+            "rings"
+          ],
+          "a_ar": "rings",
+          "exp": "p.88."
+        },
+        {
+          "q_ar": "This test is ____ than the last one.",
+          "options": [
+            "better",
+            "well",
+            "more good",
+            "good"
+          ],
+          "a_ar": "better",
+          "exp": "p.90."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Natural resources are things from nature that help us live.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.78."
+        },
+        {
+          "q_ar": "Ali says natural resources are things we find in nature.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Mona says we grow cotton, wheat, and fruit.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Egypt’s deserts contain gold and iron.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Iron is weak and breaks easily.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Iron is super strong (p.81)."
+        },
+        {
+          "q_ar": "We find metals and minerals underground.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Minerals take a few months to develop.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "They take millions of years (p.81)."
+        },
+        {
+          "q_ar": "Copper is cheaper than gold.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Diamond is a rare mineral even more valuable than gold.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Minerals are non-renewable, so we must use them wisely.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.81."
+        },
+        {
+          "q_ar": "Gold is cheaper than diamond.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "The comparative of “bad” is “worse”.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "The digger was bigger than the ship.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The digger was small (p.84)."
+        },
+        {
+          "q_ar": "The big ship did not get stuck in the mud.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "It got stuck (p.84)."
+        },
+        {
+          "q_ar": "Other big machines pulled the ship out of the mud.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "None of them could (p.84)."
+        },
+        {
+          "q_ar": "The little digger helped the big ship.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "The big ship thanked the little digger.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "The prefix “mis-” means wrongly.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "If the base word has one syllable, the stress is on the prefix.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "The stress is on the base word (p.86)."
+        },
+        {
+          "q_ar": "In “I Am Water”, water says it can help and it can destroy.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "p.87."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "What are natural resources? (Ali’s answer)",
+          "a_ar": "things we find in nature, like water and trees",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Where can we find gold in Egypt?",
+          "a_ar": "in Egypt’s deserts",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "What do we grow in Egypt? (3)",
+          "a_ar": "cotton, wheat, and many kinds of fruit",
+          "exp": "p.79."
+        },
+        {
+          "q_ar": "Who said: “The Nile is the most important water resource in Egypt”?",
+          "a_ar": "Mr. Hani",
+          "exp": "p.80."
+        },
+        {
+          "q_ar": "Who said: “Minerals are used to make jewelry and make new buildings”?",
+          "a_ar": "Mona",
+          "exp": "p.80."
+        },
+        {
+          "q_ar": "أكمل: Egypt’s land along the Nile is ____ , so we can grow food.",
+          "a_ar": "fertile",
+          "exp": "p.80."
+        },
+        {
+          "q_ar": "What do we use to make electrical wires?",
+          "a_ar": "copper",
+          "exp": "p.82."
+        },
+        {
+          "q_ar": "How do we get mineral resources?",
+          "a_ar": "Miners dig deep into the ground.",
+          "exp": "p.82."
+        },
+        {
+          "q_ar": "أكمل: Gold, diamond, copper, and iron are all ____ .",
+          "a_ar": "mineral resources",
+          "exp": "p.82."
+        },
+        {
+          "q_ar": "أكمل: Metals and minerals are ____ , so we must use them wisely.",
+          "a_ar": "non-renewable",
+          "exp": "p.82."
+        },
+        {
+          "q_ar": "أكمل: The orange tree is ____ (tall) than the apple tree.",
+          "a_ar": "taller",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "أكمل: Diamond is ____ (valuable) than gold.",
+          "a_ar": "more valuable",
+          "exp": "p.83."
+        },
+        {
+          "q_ar": "Why did the big ship get stuck?",
+          "a_ar": "It got too close to shore and got stuck in the thick, heavy mud.",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "Who tried to help the big ship but failed?",
+          "a_ar": "Other big machines",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "What do we learn from the story?",
+          "a_ar": "Size doesn't matter. What matters is using your strength to help others.",
+          "exp": "p.84."
+        },
+        {
+          "q_ar": "أكمل: My old ____ was red. (bicycle/misplace/dislikes/misspell)",
+          "a_ar": "bicycle",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "أكمل: She ____ traveling by plane. (dislikes)",
+          "a_ar": "dislikes",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "أكمل: Check your homework so you don’t ____ any words.",
+          "a_ar": "misspell",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "What does the prefix “bi-” mean?",
+          "a_ar": "two",
+          "exp": "p.86."
+        },
+        {
+          "q_ar": "أكمل: This test is ____ than the last one. (good)",
+          "a_ar": "better",
+          "exp": "p.90."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its definition:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "natural resources"
+            },
+            {
+              "id": "ب",
+              "text": "fertile"
+            },
+            {
+              "id": "ج",
+              "text": "minerals"
+            },
+            {
+              "id": "د",
+              "text": "electricity"
+            },
+            {
+              "id": "ه",
+              "text": "cotton"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "crystals and metals, like gold and copper"
+            },
+            {
+              "id": "٢",
+              "text": "a soft, white plant that is used to make fabric"
+            },
+            {
+              "id": "٣",
+              "text": "a land with rich soil to grow food"
+            },
+            {
+              "id": "٤",
+              "text": "the energy used to power homes and machines"
+            },
+            {
+              "id": "٥",
+              "text": "things from nature that help us live"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.78."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the mineral with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Gold"
+            },
+            {
+              "id": "ب",
+              "text": "Copper"
+            },
+            {
+              "id": "ج",
+              "text": "Iron"
+            },
+            {
+              "id": "د",
+              "text": "Diamond"
+            },
+            {
+              "id": "ه",
+              "text": "Miners"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "cars, ships, airplanes, and bridges"
+            },
+            {
+              "id": "٢",
+              "text": "dig deep into the ground"
+            },
+            {
+              "id": "٣",
+              "text": "electrical wires, pipes, and tools"
+            },
+            {
+              "id": "٤",
+              "text": "a rare mineral even more valuable than gold"
+            },
+            {
+              "id": "٥",
+              "text": "coins and jewelry"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.81."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the adjective with its comparative:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "good"
+            },
+            {
+              "id": "ب",
+              "text": "bad"
+            },
+            {
+              "id": "ج",
+              "text": "little"
+            },
+            {
+              "id": "د",
+              "text": "many/much"
+            },
+            {
+              "id": "ه",
+              "text": "cheap"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "less than"
+            },
+            {
+              "id": "٢",
+              "text": "cheaper than"
+            },
+            {
+              "id": "٣",
+              "text": "worse than"
+            },
+            {
+              "id": "٤",
+              "text": "more than"
+            },
+            {
+              "id": "٥",
+              "text": "better than"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.83."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its definition (Just Watch!):",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "cargo"
+            },
+            {
+              "id": "ب",
+              "text": "digger"
+            },
+            {
+              "id": "ج",
+              "text": "give up"
+            },
+            {
+              "id": "د",
+              "text": "path"
+            },
+            {
+              "id": "ه",
+              "text": "load"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to stop trying"
+            },
+            {
+              "id": "٢",
+              "text": "to put things onto ships"
+            },
+            {
+              "id": "٣",
+              "text": "a machine or tool used for digging"
+            },
+            {
+              "id": "٤",
+              "text": "a route or way for traveling"
+            },
+            {
+              "id": "٥",
+              "text": "goods which are carried by a large ship"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.85."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the prefix with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "dis-"
+            },
+            {
+              "id": "ب",
+              "text": "bi-"
+            },
+            {
+              "id": "ج",
+              "text": "mis-"
+            },
+            {
+              "id": "د",
+              "text": "dislike"
+            },
+            {
+              "id": "ه",
+              "text": "bicycle"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "wrongly"
+            },
+            {
+              "id": "٢",
+              "text": "a bike with two wheels"
+            },
+            {
+              "id": "٣",
+              "text": "two"
+            },
+            {
+              "id": "٤",
+              "text": "not like"
+            },
+            {
+              "id": "٥",
+              "text": "not"
+            }
+          ],
+          "answer": {
+            "أ": "٥",
+            "ب": "٣",
+            "ج": "١",
+            "د": "٤",
+            "ه": "٢"
+          },
+          "exp": "p.86 (last two derived)."
         }
       ]
     }

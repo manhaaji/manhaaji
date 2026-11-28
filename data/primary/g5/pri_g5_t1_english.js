@@ -2595,6 +2595,626 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 5,
+      "title": "Unit 5: Our World, Our Resources",
+      "description": "الوحدة الخامسة: عالمنا ومواردنا. الموارد الطبيعية في مصر، حوار Treasures of Egypt، المعادن Hidden Treasures، صيغة المقارنة Comparative Adjectives، قصة Just Watch! للحفار الصغير، البادئات prefixes (dis-, bi-, mis-)، كتابة I Am Water وبوستر My Gold. كل النصوص منقولة من كتاب الوزارة 2026/27 ص77-91.",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g5/english/u5.pdf",
+      "sections": [
+        {
+          "title": "🎯 أهداف الوحدة — ص77",
+          "steps": [
+            {
+              "title": "Learning Outcomes",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 5: Our World, Our Resources</b><br><br><b>Speaking</b><br>• Ask and answer questions about natural resources in Egypt<br>• Discuss the importance of natural resources<br>• Identify the stressed syllable in words with prefixes<br><br><b>Listening</b><br>• Listen to a dialog and answer comprehension questions<br>• Identify vocabulary related to natural resources<br><br><b>Reading</b><br>• Demonstrate understanding by answering comprehension questions on a text about natural resources<br>• Identify and understand vocabulary related to natural resources<br><br><b>Writing</b><br>• Complete sentences using comparative adjectives<br>• Write a descriptive paragraph about natural resources and ways to conserve them"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "💧 Lesson 1: The Gifts of Nature — ص78-80",
+          "steps": [
+            {
+              "title": "Vocabulary — ص78",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look at the picture and answer.</b> Which natural resource can you see? Why is it important?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/01-vocabulary.mp3",
+                  "label": "🎧 Listen, look, and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, look, and repeat.</b><br>• <b>sunlight</b><br>• <b>fossil fuel</b><br>• <b>soil</b><br>• <b>minerals</b><br>• <b>water</b><br>• <b>wind</b>"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "sunlight",
+                    "fossil fuel",
+                    "soil",
+                    "minerals",
+                    "water",
+                    "wind"
+                  ]
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Match the words to their definitions.</b><br>1. natural resources 2. fertile 3. minerals 4. electricity 5. cotton<br>a. a soft, white plant that is used to make fabric<br>b. the energy used to power homes and machines<br>c. crystals and metals, like gold and copper<br>d. a land with rich soil to grow food<br>e. things from nature that help us live"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. natural resources",
+                  "a": "e. things from nature that help us live ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. fertile",
+                  "a": "d. a land with rich soil to grow food ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. minerals",
+                  "a": "c. crystals and metals, like gold and copper ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. electricity",
+                  "a": "b. the energy used to power homes and machines ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. cotton",
+                  "a": "a. a soft, white plant that is used to make fabric ✓"
+                }
+              ]
+            },
+            {
+              "title": "Treasures of Egypt — ص79",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/02-dialog-treasures-of-egypt.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Treasures of Egypt</b><br>Mr. Hani and his students are discussing natural resources.<br><br><b>Mr. Hani:</b> Good morning, class! Today, we will talk about natural resources. Do you know what natural resources are?<br><b>Ali:</b> Yes! They are things we find in nature, like water and trees.<br><b>Mr. Hani:</b> Very good! Natural resources help us in our daily lives. Can you name a natural resource we can find in Egypt?<br><b>Mona:</b> The Nile River! It provides water for drinking and farming.<br><b>Mr. Hani:</b> Excellent! The Nile is the most important water resource in Egypt. What other treasures does Egypt have?<br><b>Ali:</b> We have oil and natural gas. My uncle works for an oil company.<br><b>Mr. Hani:</b> That’s right! Oil and natural gas are used to make fuel and electricity. What about farming?<br><b>Mona:</b> We grow cotton, wheat, and many kinds of fruit.<br><b>Mr. Hani:</b> Well done! The fertile land along the Nile and in the Delta region helps us grow food.<br><b>Ali:</b> I read that Egypt has minerals, too, like gold!<br><b>Mr. Hani:</b> That's right! Egypt’s deserts contain gold, iron, and other minerals, as well.<br><b>Mona:</b> They're used to make jewelry, make buildings, and help our country grow.<br><b>Mr. Hani:</b> Well done, class."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen again and answer the questions.</b><br>1. What are natural resources?<br>2. Where can we find gold in Egypt?<br>3. What do we grow in Egypt?<br><br><b>Think:</b> Why must we use natural resources wisely?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Things we find in nature, like water and trees. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "In Egypt’s deserts. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Cotton, wheat, and many kinds of fruit. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Practice — ص80",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and write using the words in the box.</b> sunlight – fossil fuel – minerals – soil (picture exercise)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c, or d.</b><br>1. The Nile River is the most important ____ resource in Egypt. a. wind b. water c. sand d. oil<br>2. Egypt’s land along the Nile is ____ , so we can grow food. a. fertile b. poor c. dry d. wise<br>3. Natural resources like minerals help our country ____ . a. sleep b. play c. write d. grow<br>4. Egypt’s deserts contain many ____ , such as gold and iron. a. companies b. crops c. minerals d. secrets"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. water ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "a. fertile ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "d. grow ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "c. minerals ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the text again. Who said these sentences?</b> Mr. Hani - Ali - Mona<br>1. Minerals are used to make jewelry and make new buildings ...<br>2. The Nile is the most important water resource in Egypt ...<br>3. Natural resources are things found in nature ..."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Mona ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Mr. Hani ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Ali ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw and discuss.</b> Draw a picture of one natural resource in Egypt. a. How is it used? b. Why is it important?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "💎 Lesson 2: Metals and Minerals in Our World — ص81-83",
+          "steps": [
+            {
+              "title": "Hidden Treasures — ص81",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Look and answer.</b> Have you ever seen a real crystal or mineral?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/03-text-hidden-treasures.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Hidden Treasures</b><br><br>Under the earth, we find precious mineral resources like gold, diamond, copper, and iron. These are used every day to make important things.<br><br>Gold is soft, shiny, and easy to shape. People use it for coins and jewelry. I love gold rings!<br><br>Diamond is a rare mineral—even more valuable than gold!<br><br>Copper is a strong metal which we use for electrical wires, pipes, and tools. It's cheaper than gold. Egypt gets most of its copper and gold from the Eastern Desert.<br><br>Iron is super strong. It helps make cars, ships, airplanes, and bridges. It's found in many places in Egypt.<br><br>To get minerals, miners dig deep into the ground. But minerals are non-renewable—they take millions of years to form! So we must use them wisely and never waste them.<br><br><b>Think:</b> What minerals or metals would you like to work with?"
+                }
+              ]
+            },
+            {
+              "title": "Comprehension — ص82",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Answer with T (True) or F (False).</b><br>1. We find metals and minerals underground.<br>2. Iron is weak and breaks easily.<br>3. Jewelry is made of gold.<br>4. Minerals take a few months to develop."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "F (iron is super strong) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "F (they take millions of years to form) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete the text using the words in the box.</b> Copper – mineral resources – non-renewable<br>Minerals are precious materials that we find underground. Gold, diamond, copper, and iron are all (1)____ . Each one is special. Gold is soft and shiny, perfect for jewelry. (2)____ is great for wires. Iron is strong and used to make cars and ships. Metals and minerals are (3)____ , so we must use them wisely."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "mineral resources ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "Copper ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "non-renewable ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read, think, and answer.</b><br>1. Why does real jewelry cost so much money?<br>2. What do we use to make electrical wires?<br>3. How do we get mineral resources?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "(derived) Because gold and diamond are precious, valuable minerals that take millions of years to form. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Copper. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Miners dig deep into the ground. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Work in pairs. Discuss and role-play.</b><br>– How can we save non-renewable resources?<br>– We can switch off unused lights, fans, and chargers to save energy."
+                }
+              ]
+            },
+            {
+              "title": "Language in use: Comparative Adjectives — ص83",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Comparative Adjectives</b><br>Comparative adjectives are used to compare two people, things, animals, etc.<br>1. With short adjectives (1 syllable), add –er + \"than\". Example: Gold is cheaper than diamond.<br>2. Adjectives ending in -y, change -y to -i and add -er + \"than\". Example: Amira is happier than Mohamed.<br>3. With most long adjectives (2+ syllables), use \"more\" or \"less\" before the adjective and \"than\" after. Example: Diamond is more valuable than gold.<br>Some adjectives have irregular comparative forms.<br>good → better than<br>bad → worse than<br>little → less than<br>many/much → more than<br>Example: This test is better than the last one."
+                },
+                {
+                  "t": "reveal",
+                  "q": "good",
+                  "a": "better than ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "bad",
+                  "a": "worse than ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "little",
+                  "a": "less than ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "many/much",
+                  "a": "more than ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write the correct form of the word(s) between brackets.</b><br>1. The orange tree is ____ (tall) than the apple tree.<br>2. Copper is ____ (valuable) than diamond.<br>3. Books are ____ (good) than movies."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "taller ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "less valuable (derived: the text says diamond is more valuable than gold; copper is cheaper than gold) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "better (opinion item; the comparative form is better) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Make sentences using the correct comparative form of the adjectives between brackets.</b><br>Example: Ali - Omar (tall) → Ali is taller than Omar.<br>1. winter - summer (cold)<br>2. your new tablet - your old tablet (good)<br>3. copper - gold (useful)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "Winter is colder than summer. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Your new tablet is better than your old tablet. (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Copper is more useful than gold. (derived) ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🚢 Lesson 3: Story Time — \"Just Watch!\" — ص84-86",
+          "steps": [
+            {
+              "title": "Just Watch! — ص84",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/04-story-just-watch.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>\"Just Watch!\" — a Story by the Little Digger</b><br><br>Everyone admired the big ship. It was huge, and proud as it sailed across the ocean. I was just a little digger on the shore—not big, not popular—but always ready to help.<br><br>One morning, I watched the big ship come close to shore to load some cargo. But then, something went wrong. It got too close and got stuck in the thick, heavy mud. The ship tried and tried to move, but it couldn't. Other big machines rushed to help, but none of them could pull it out. Then I saw everyone starting to give up. \"I can help!\" I said.<br><br>The big machines stared at me and laughed. \"You? You're so small!\" But I didn't let that bother me. I smiled and said, \"Just watch!\"<br><br>I got to work right away, digging carefully around the ship and clearing the mud. It took a long time, but I didn't stop. Finally, the path was clear, and the big ship floated free!<br><br>The ship looked at me, amazed. \"Thank you, little digger! I didn't think someone so small could help me.\" I smiled again and said, \"Size doesn't matter. What matters is using your strength to help others.\"<br><br><b>Think:</b> What makes someone really strong?"
+                }
+              ]
+            },
+            {
+              "title": "After reading — ص85",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Match the words in bold to their definitions.</b><br>1. cargo 2. digger 3. give up 4. path 5. thick 6. load<br>a. to stop trying<br>b. something that is not thin<br>c. a route or way for traveling<br>d. goods which are carried by a large ship<br>e. to put things onto ships<br>f. a machine or tool used for digging"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. cargo",
+                  "a": "d. goods which are carried by a large ship ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. digger",
+                  "a": "f. a machine or tool used for digging ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. give up",
+                  "a": "a. to stop trying ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. path",
+                  "a": "c. a route or way for traveling ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. thick",
+                  "a": "b. something that is not thin ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. load",
+                  "a": "e. to put things onto ships ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and write T (True) or F (False).</b><br>1. The digger was bigger than the ship.<br>2. The big ship did not get stuck in the mud.<br>3. Other big machines pulled the ship out of the mud.<br>4. The little digger helped the big ship.<br>5. The big ship was grateful and thanked the little digger.<br>6. The little digger said that size matters."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "F ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "F ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "F (none of them could pull it out) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "T ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.",
+                  "a": "F (“Size doesn't matter”) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Answer the following questions.</b><br>1. Why did the big ship get stuck?<br>2. Who tried to help the big ship but failed?<br>3. Why did the big machines laugh when the little digger offered to help?<br>4. Why did the big ship and the little digger become best friends?<br>5. What do we learn from the story?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "It got too close to shore and got stuck in the thick, heavy mud. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "Other big machines. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "Because the digger was so small. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "(derived) Because the little digger helped the ship and the ship thanked him. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.",
+                  "a": "Size doesn't matter. What matters is using your strength to help others. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Pronunciation: prefixes — ص86",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/05-pronunciation-prefixes.mp3",
+                  "label": "🎧 Listen"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read and learn.</b><br>A prefix is a group of letters that is added before a word to change its meaning.<br>• The prefix “dis-” means “not”.<br>• The prefix “bi-” means “two”.<br>• The prefix “mis-” means “wrongly”.<br>• If the base word has one syllable, the stress is on the base word.<br>• If the base word has two syllables, the stress is often on the prefix."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, repeat, and underline the stressed syllable in the words in bold.</b><br>1. I always misspell the word \"necessary\".<br>2. I often misplace my glasses.<br>3. I rode my bicycle to the park yesterday.<br>4. He dislikes playing football."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Complete the sentences using the words in Exercise 2.</b><br>1. My old ____ was red.<br>2. I ____ my book. Now, I can't find it.<br>3. She ____ traveling by plane. she is scared of heights.<br>4. Check your homework so you don't ____ any words."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "bicycle ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "misplace ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "dislikes ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "misspell ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "dis-",
+                  "a": "not ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "bi-",
+                  "a": "two ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "mis-",
+                  "a": "wrongly ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 4: Writing — Who Am I? — ص87-88",
+          "steps": [
+            {
+              "title": "I Am Water — ص87",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think about the following question.</b> If you were water, what would you say?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g5/pri_g5_t1_english/u5/06-text-i-am-water.mp3",
+                  "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>I Am Water</b><br><br>I am water. You might see me in a glass, a river, a cloud, or a tear. I can be quiet and still, or wild and crashing. I sleep in lakes and dance in the rain.<br><br>People drink me when they're thirsty, bathe in me when they're dirty and cry me when they're hurt. Plants need me, animals search for me, and without me—life would stop.<br><br>Sometimes, I help. I clean. I cool. I grow things. Sometimes, I destroy. I flood. I freeze. I fall too hard.<br><br>But I never stop moving. I am always part of something greater—clouds, oceans, even sweat. I am water. I have no shape, but I can shape the world.<br><br><b>Think:</b> What percentage of our bodies is made up of water?"
+                }
+              ]
+            },
+            {
+              "title": "Object-Perspective Narratives — ص88",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learn! Writing Object-Perspective Narratives</b><br>1. First Person: Use \"I\", \"me\", \"my\" with number 2.<br>2. Non-living thing: What are you? (Water? Copper? Oil?)<br>3. Description: Use the 5 senses and other adjectives.<br>4. Ending: Why are you important?<br>This type of writing where non-human things like objects, animals, or natural resources \"speak\" improves your creativity, and improves your descriptive writing skills.<br><br><b>Example: I Am Gold</b><br>I sleep deep under the earth, hidden and quiet. People search for me, dream about me, and admire me. I sit in the crowns of kings and the rings of queens. I am soft and beautiful. I am treasured because I am valuable. I am gold."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose another natural resource. Write your own Object-Perspective Narrative about it, write (40-60) words.</b>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🖼️ Lesson 5: Think and Create — A Poster — ص89",
+          "steps": [
+            {
+              "title": "My Gold",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Art Time!</b> Gold is a valuable resource. What do you consider valuable in your life? Family? Friends? Pets? Teachers?<br>Create a poster titled \"My Gold\" and draw/glue pictures of the people and things that are valuable to you."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Quick Review — ص90",
+          "steps": [
+            {
+              "title": "Quick Review",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read, look, and number.</b> minerals • wind • sunlight • fossil fuel • water • soil (picture exercise)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. This test is ____ than the last one. a. well b. better c. more good d. good<br>2. She has ____ books than her brother. a. many b. more c. much d. most<br>3. The movie was ____ than I expected. a. more exciting b. excited c. exciting d. most exciting<br>4. He is ____ at math than his sister. a. worse b. bad c. more bad d. the worst"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "b. better ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "b. more ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "a. more exciting ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "a. worse ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write three ways to keep our natural resources safe.</b>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Self-Assessment — ص91",
+          "steps": [
+            {
+              "title": "Unit 5",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Now I can ...</b> (I got it / I’m not sure / I need help)<br>• Identify vocabulary about natural resources.<br>• Say these prefixes: the prefix “dis-” dislike; the prefix “bi-” bicycle; the prefix “mis-” mistake<br>• Compare two people, things, or animals. Examples: Gold is cheaper than diamond. Diamond is more valuable than gold. This test is worse than the last one."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
