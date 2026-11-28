@@ -21,7 +21,7 @@ window.revisionData = {
   "chaptersTitles": {
     "1": "الوحدة الأولى: Life in a Digital World",
     "2": "الوحدة الثانية: Learning to Learn",
-      "3": "الوحدة الثالثة: Role Models",    "4": "الوحدة الرابعة: Smart Choices",    "5": "الوحدة الخامسة: Future Dreams"
+      "3": "الوحدة الثالثة: Role Models",    "4": "الوحدة الرابعة: Smart Choices",    "5": "الوحدة الخامسة: Future Dreams",    "6": "الوحدة السادسة: Global Citizens"
   },
   "chapters": [
     null,
@@ -4742,6 +4742,960 @@ window.revisionData = {
             "د": "٥"
           },
           "exp": "Apostrophe (contractions)."
+        }
+      ]
+    },
+{
+      "mcq": [
+        {
+          "q_ar": "What is the title of Unit 6?",
+          "options": [
+            "Global Citizens",
+            "Future Dreams",
+            "Smart Choices"
+          ],
+          "a_ar": "Global Citizens",
+          "exp": ""
+        },
+        {
+          "q_ar": "According to the handbook, every student is a ____.",
+          "options": [
+            "citizen of the world",
+            "teacher",
+            "visitor"
+          ],
+          "a_ar": "citizen of the world",
+          "exp": ""
+        },
+        {
+          "q_ar": "The antonym of 'waste' is:",
+          "options": [
+            "save",
+            "protect",
+            "throw"
+          ],
+          "a_ar": "save",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Encourage' means:",
+          "options": [
+            "to give support to do something",
+            "to make them feel bad",
+            "to ask politely"
+          ],
+          "a_ar": "to give support to do something",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Unfair' means:",
+          "options": [
+            "not to treat people in an equal way",
+            "very kind",
+            "safe"
+          ],
+          "a_ar": "not to treat people in an equal way",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Protect' means:",
+          "options": [
+            "to look after or save",
+            "to waste",
+            "to forget"
+          ],
+          "a_ar": "to look after or save",
+          "exp": ""
+        },
+        {
+          "q_ar": "What are Mariam and Zaid planning to do?",
+          "options": [
+            "clean the park and plant flowers",
+            "visit a museum",
+            "paint a classroom"
+          ],
+          "a_ar": "clean the park and plant flowers",
+          "exp": ""
+        },
+        {
+          "q_ar": "Why is the project important?",
+          "options": [
+            "It teaches them about global citizenship.",
+            "It helps them win a prize.",
+            "It is a new school rule."
+          ],
+          "a_ar": "It teaches them about global citizenship.",
+          "exp": ""
+        },
+        {
+          "q_ar": "What must Zaid not forget?",
+          "options": [
+            "his gloves",
+            "his book",
+            "his phone"
+          ],
+          "a_ar": "his gloves",
+          "exp": ""
+        },
+        {
+          "q_ar": "A 'volunteer' helps others:",
+          "options": [
+            "without being paid",
+            "for money",
+            "only at home"
+          ],
+          "a_ar": "without being paid",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Environment' means:",
+          "options": [
+            "the world around us, like land, air and water",
+            "a duty",
+            "a gift"
+          ],
+          "a_ar": "the world around us, like land, air and water",
+          "exp": ""
+        },
+        {
+          "q_ar": "What community project did Hani join?",
+          "options": [
+            "planting trees",
+            "painting walls",
+            "a bake sale"
+          ],
+          "a_ar": "planting trees",
+          "exp": ""
+        },
+        {
+          "q_ar": "What does Hani collect?",
+          "options": [
+            "clothes",
+            "books",
+            "toys"
+          ],
+          "a_ar": "clothes",
+          "exp": ""
+        },
+        {
+          "q_ar": "We use ____ to talk about things that are necessary.",
+          "options": [
+            "must",
+            "mustn't",
+            "can't"
+          ],
+          "a_ar": "must",
+          "exp": ""
+        },
+        {
+          "q_ar": "We use ____ for things you are not allowed to do.",
+          "options": [
+            "mustn't",
+            "must",
+            "should"
+          ],
+          "a_ar": "mustn't",
+          "exp": ""
+        },
+        {
+          "q_ar": "We ____ throw rubbish on the ground.",
+          "options": [
+            "mustn't",
+            "must",
+            "are going to"
+          ],
+          "a_ar": "mustn't",
+          "exp": ""
+        },
+        {
+          "q_ar": "We ____ respect different cultures.",
+          "options": [
+            "must",
+            "mustn't",
+            "won't"
+          ],
+          "a_ar": "must",
+          "exp": ""
+        },
+        {
+          "q_ar": "He always ____ to school by bus.",
+          "options": [
+            "goes",
+            "go",
+            "going"
+          ],
+          "a_ar": "goes",
+          "exp": ""
+        },
+        {
+          "q_ar": "Marwa ____ an interesting book at the moment.",
+          "options": [
+            "is reading",
+            "reads",
+            "read"
+          ],
+          "a_ar": "is reading",
+          "exp": ""
+        },
+        {
+          "q_ar": "Our oceans are 'in danger' means:",
+          "options": [
+            "not safe",
+            "very good",
+            "clean"
+          ],
+          "a_ar": "not safe",
+          "exp": ""
+        },
+        {
+          "q_ar": "The main purpose of 'A Global Responsibility' is:",
+          "options": [
+            "to convince readers to protect the oceans",
+            "to entertain",
+            "to describe a beach day"
+          ],
+          "a_ar": "to convince readers to protect the oceans",
+          "exp": ""
+        },
+        {
+          "q_ar": "The opposite of 'increase' is:",
+          "options": [
+            "reduce",
+            "participate",
+            "protect"
+          ],
+          "a_ar": "reduce",
+          "exp": ""
+        },
+        {
+          "q_ar": "I was tired, ____ I went to bed early.",
+          "options": [
+            "so",
+            "because",
+            "although"
+          ],
+          "a_ar": "so",
+          "exp": ""
+        },
+        {
+          "q_ar": "____ it was raining, we played football.",
+          "options": [
+            "Although",
+            "So",
+            "Because"
+          ],
+          "a_ar": "Although",
+          "exp": ""
+        },
+        {
+          "q_ar": "He stayed home ____ he had a fever.",
+          "options": [
+            "because",
+            "so",
+            "although"
+          ],
+          "a_ar": "because",
+          "exp": ""
+        },
+        {
+          "q_ar": "She studied hard, ____ she passed the exam.",
+          "options": [
+            "so",
+            "because",
+            "although"
+          ],
+          "a_ar": "so",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Because' shows:",
+          "options": [
+            "cause",
+            "result",
+            "contrast"
+          ],
+          "a_ar": "cause",
+          "exp": ""
+        },
+        {
+          "q_ar": "'Although' shows:",
+          "options": [
+            "contrast",
+            "cause",
+            "result"
+          ],
+          "a_ar": "contrast",
+          "exp": ""
+        },
+        {
+          "q_ar": "What did the school playground fill with on the Invention Fair day?",
+          "options": [
+            "colorful tents",
+            "flowers",
+            "boxes"
+          ],
+          "a_ar": "colorful tents",
+          "exp": ""
+        },
+        {
+          "q_ar": "Who impressed the judges?",
+          "options": [
+            "Sara and her team",
+            "another team only",
+            "the teacher"
+          ],
+          "a_ar": "Sara and her team",
+          "exp": ""
+        },
+        {
+          "q_ar": "A 'trophy' is:",
+          "options": [
+            "a prize awarded",
+            "a title",
+            "a machine"
+          ],
+          "a_ar": "a prize awarded",
+          "exp": ""
+        },
+        {
+          "q_ar": "The team became known as:",
+          "options": [
+            "The Dream Team",
+            "The Winning Team",
+            "The Smart Team"
+          ],
+          "a_ar": "The Dream Team",
+          "exp": ""
+        },
+        {
+          "q_ar": "The teacher said values are more important than any ____.",
+          "options": [
+            "trophy",
+            "machine",
+            "project"
+          ],
+          "a_ar": "trophy",
+          "exp": ""
+        },
+        {
+          "q_ar": "Which sentence is punctuated correctly?",
+          "options": [
+            "What a wonderful picture!",
+            "what a wonderful picture",
+            "What a wonderful picture."
+          ],
+          "a_ar": "What a wonderful picture!",
+          "exp": ""
+        },
+        {
+          "q_ar": "Which sentence is punctuated correctly?",
+          "options": [
+            "Do you have a pet?",
+            "do you have a pet",
+            "Do you have a pet."
+          ],
+          "a_ar": "Do you have a pet?",
+          "exp": ""
+        },
+        {
+          "q_ar": "A social media post should start with:",
+          "options": [
+            "a catchy intro",
+            "a long list",
+            "a complaint"
+          ],
+          "a_ar": "a catchy intro",
+          "exp": ""
+        },
+        {
+          "q_ar": "New Alamein is described as a:",
+          "options": [
+            "fourth-generation city",
+            "third-generation city",
+            "small village"
+          ],
+          "a_ar": "fourth-generation city",
+          "exp": ""
+        },
+        {
+          "q_ar": "Which is NOT part of New Alamein's facilities?",
+          "options": [
+            "a space station",
+            "sandy beaches",
+            "luxury resorts"
+          ],
+          "a_ar": "a space station",
+          "exp": ""
+        },
+        {
+          "q_ar": "It's important to think about the ____ of your actions before you choose.",
+          "options": [
+            "consequences",
+            "passion",
+            "injury"
+          ],
+          "a_ar": "consequences",
+          "exp": ""
+        },
+        {
+          "q_ar": "What was Sara's problem in Review 2?",
+          "options": [
+            "Cleaning the beach or relaxing at home",
+            "Shopping or reading",
+            "School or helping a friend"
+          ],
+          "a_ar": "Cleaning the beach or relaxing at home",
+          "exp": ""
+        },
+        {
+          "q_ar": "What influenced Sara's final choice?",
+          "options": [
+            "Her sense of responsibility",
+            "The weather",
+            "A school project"
+          ],
+          "a_ar": "Her sense of responsibility",
+          "exp": ""
+        },
+        {
+          "q_ar": "The first step in planning a career is:",
+          "options": [
+            "knowing your talents and interests",
+            "buying a laptop",
+            "moving abroad"
+          ],
+          "a_ar": "knowing your talents and interests",
+          "exp": ""
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "Our school handbook says students should be unkind to others.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Global citizens must follow each rule and law.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "We mustn't waste food or throw rubbish on the ground.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Mariam and Zaid plan to visit a museum.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Mariam says they can show respect by working together kindly.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Hani plants trees and collects clothes.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "We use 'mustn't' for things that are necessary to do.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We use 'must' for necessary things."
+        },
+        {
+          "q_ar": "'You mustn't shout in the hospital' is a rule.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Our oceans are in danger.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "The text says we must use plastic bottles and bags every day.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We mustn't."
+        },
+        {
+          "q_ar": "We can participate in beach clean-ups.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'So' shows result.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'Although' shows cause.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "'Because' shows cause; 'although' shows contrast."
+        },
+        {
+          "q_ar": "The Dream Team won first prize.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Another team won first prize."
+        },
+        {
+          "q_ar": "The teacher said values are more important than any trophy.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Sara and her friends felt sad after the fair.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "The Dream Team is a team with heart, purpose and unity.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "An emoji can add fun and feeling to a post, but you shouldn't use too many.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "A social media post should be long and use difficult sentences.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "Use clear and short sentences."
+        },
+        {
+          "q_ar": "New Alamein is on the North Coast of Egypt.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "New Alamein has no beaches.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": ""
+        },
+        {
+          "q_ar": "Sara chose to join the beach cleanup.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "Reducing plastic helps protect oceans and marine animals.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": ""
+        },
+        {
+          "q_ar": "'You must forget your passport if you want to travel' is correct.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "You mustn't forget your passport."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "Complete: We ______ be kind to each other every day. (necessary)",
+          "a_ar": "must",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: We ______ throw rubbish on the ground. (not allowed)",
+          "a_ar": "mustn't",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: A ______ helps others without being paid.",
+          "a_ar": "volunteer",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The world around us, like land, air and water, is the ______.",
+          "a_ar": "environment",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Hani plants ______ in his town.",
+          "a_ar": "trees",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Hani collects ______ to give to people in need.",
+          "a_ar": "clothes",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The opposite of 'waste' is ______.",
+          "a_ar": "save",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The opposite of 'increase' is ______.",
+          "a_ar": "reduce",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: We can use ______ items to help protect the oceans.",
+          "a_ar": "reusable",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: I was tired, ______ I went to bed early.",
+          "a_ar": "so",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: ______ I was tired, I kept working.",
+          "a_ar": "Although",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: We didn't go out ______ it was very cold.",
+          "a_ar": "because",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The team won no first prize, but the teacher called them the real ______.",
+          "a_ar": "winners",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: A ______ is a prize awarded for winning.",
+          "a_ar": "trophy",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The school playground was filled with colorful ______.",
+          "a_ar": "tents",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: Sara's team built a ______-Saving Machine.",
+          "a_ar": "Water",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: A short title or slogan can be: Kindness is ______!",
+          "a_ar": "global",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: New Alamein is one of the first fourth-______ cities in Egypt.",
+          "a_ar": "generation",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: We need to ______ the amount of waste we produce.",
+          "a_ar": "reduce",
+          "exp": ""
+        },
+        {
+          "q_ar": "Complete: The first step in planning a career is knowing your ______ and interests.",
+          "a_ar": "talents",
+          "exp": ""
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "volunteer"
+            },
+            {
+              "id": "ب",
+              "text": "respect"
+            },
+            {
+              "id": "ج",
+              "text": "rules"
+            },
+            {
+              "id": "د",
+              "text": "impact"
+            },
+            {
+              "id": "هـ",
+              "text": "responsibility"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "a set of instructions people must follow"
+            },
+            {
+              "id": "٢",
+              "text": "a duty or something you must do"
+            },
+            {
+              "id": "٣",
+              "text": "to show care or honor for someone or something"
+            },
+            {
+              "id": "٤",
+              "text": "to do something helpful without being paid"
+            },
+            {
+              "id": "٥",
+              "text": "the effect something has on others"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Assessment Corner."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "volunteer"
+            },
+            {
+              "id": "ب",
+              "text": "responsibility"
+            },
+            {
+              "id": "ج",
+              "text": "environment"
+            },
+            {
+              "id": "د",
+              "text": "protect"
+            },
+            {
+              "id": "هـ",
+              "text": "unfair"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "the world around us, like land, air and water"
+            },
+            {
+              "id": "٢",
+              "text": "not to treat people in an equal way"
+            },
+            {
+              "id": "٣",
+              "text": "to do your duty and take care of something"
+            },
+            {
+              "id": "٤",
+              "text": "to give your time to help others without being paid"
+            },
+            {
+              "id": "٥",
+              "text": "to look after or save"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lessons 1 and 2."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the connector with its use:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "because"
+            },
+            {
+              "id": "ب",
+              "text": "so"
+            },
+            {
+              "id": "ج",
+              "text": "although"
+            },
+            {
+              "id": "د",
+              "text": "must"
+            },
+            {
+              "id": "هـ",
+              "text": "mustn't"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to show contrast"
+            },
+            {
+              "id": "٢",
+              "text": "not allowed to do"
+            },
+            {
+              "id": "٣",
+              "text": "to show result"
+            },
+            {
+              "id": "٤",
+              "text": "to show cause"
+            },
+            {
+              "id": "٥",
+              "text": "necessary to do"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Word Tip and must / mustn't."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the sentence beginnings with the endings:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "Another team won"
+            },
+            {
+              "id": "ب",
+              "text": "The teacher called them"
+            },
+            {
+              "id": "ج",
+              "text": "The children promised"
+            },
+            {
+              "id": "د",
+              "text": "The team became known as"
+            },
+            {
+              "id": "هـ",
+              "text": "The judges were impressed by"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to carry the values into the future."
+            },
+            {
+              "id": "٢",
+              "text": "the teamwork and respect."
+            },
+            {
+              "id": "٣",
+              "text": "the real winners."
+            },
+            {
+              "id": "٤",
+              "text": "first prize."
+            },
+            {
+              "id": "٥",
+              "text": "The Dream Team."
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Lesson 4."
+        },
+        {
+          "type": "matching",
+          "q_ar": "Match the word with its meaning:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "consequences"
+            },
+            {
+              "id": "ب",
+              "text": "passion"
+            },
+            {
+              "id": "ج",
+              "text": "reduce"
+            },
+            {
+              "id": "د",
+              "text": "ignore"
+            },
+            {
+              "id": "هـ",
+              "text": "injury"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "to make less"
+            },
+            {
+              "id": "٢",
+              "text": "harm to the body"
+            },
+            {
+              "id": "٣",
+              "text": "a strong feeling of love for something"
+            },
+            {
+              "id": "٤",
+              "text": "results of your actions"
+            },
+            {
+              "id": "٥",
+              "text": "not to listen or pay attention"
+            }
+          ],
+          "answer": {
+            "ج": "١",
+            "هـ": "٢",
+            "ب": "٣",
+            "أ": "٤",
+            "د": "٥"
+          },
+          "exp": "Review 2. Meanings are derived (no key in the book)."
         }
       ]
     }]

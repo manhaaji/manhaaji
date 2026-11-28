@@ -3850,5 +3850,816 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+{
+      "id": 6,
+      "title": "الوحدة السادسة: Global Citizens",
+      "description": "Unit 6 (Global Citizens): the school handbook on being a global citizen, the talk between Mariam and Zaid and Hani's story, must / mustn't, review of tenses, the text «A Global Responsibility» about the oceans, connectors (because / so / although)، the story «The Dream Team» (Chapter Three: A Team of Tomorrow)، writing a social media post, the poster project, the Assessment Corner, and Review 2 (New Alamein, Sara's decision, career planning, dialog, biography).",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/prep/g1/english/u6.pdf",
+      "sections": [
+        {
+          "title": "🌍 Lesson 1: Being a Global Citizen",
+          "steps": [
+            {
+              "title": "Learning outcomes + Before you start",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Learning outcomes (Unit 6: Global Citizens)</b><br><b>Reading:</b> identify the main idea and specific details in texts about global citizenship and community rules; use context clues to understand new vocabulary related to global responsibility.<br><b>Listening:</b> identify the main idea and specific details in spoken texts about community or environmental topics; infer the meaning of key expressions from context.<br><b>Speaking:</b> describe good citizen behaviors using correct vocabulary and structures; explain community or school rules clearly.<br><b>Language:</b> use \"must\" and \"mustn't\" accurately to express rules and obligations.<br><b>Writing:</b> write a social media post on a list of rules for being a good citizen using target structures and vocabulary."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Is it good to respect how other people live and what they believe? Why?<br>2. What can you do to help your school and your community?<br>3. Do you think small actions can change the world?"
+                }
+              ]
+            },
+            {
+              "title": "Reading: School Handbook",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/01-reading-global-citizen-handbook.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🌍",
+                  "text": "School Handbook: Being a Global Citizen\n\nAt our school, we believe every student is part of a community and is a citizen of the world. As global citizens, we must follow each rule and law to keep everyone safe and happy. We mustn't be unkind or unfair to others. Instead, we should be kind and help each other every day.\n\nTo protect our planet, we must keep our school clean and save water and electricity. We mustn't waste food or throw rubbish on the ground. We also must encourage students to volunteer to help others in need and to protect animals and nature.\n\nBeing a good global citizen means showing respect to everyone, listening to others, and working together in peace. We believe it is fair to treat all people with care, no matter where they come from. It is important to respect different cultures, languages, and traditions.\n\nIn our school, we learn to solve problems together and think about how we can improve our world. We must remember that even small actions can make a big difference. We can plant trees, share with others, and help keep our community safe and clean.\n\nAt our school, you are not just a student; you are a young leader who can change the world by making good choices and caring for others.",
+                  "note": "Bold words in the book: global citizens, unfair, protect, encourage, improve. No appendix audioscript, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. How can you change the world?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. How can you change the world? (إجابة مقترحة)",
+                  "a": "By making good choices and caring for others, and remembering that even small actions make a big difference. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Think about this",
+                  "html": "3. Read again and answer the following questions.<br>1. What are two things you must do as a global citizen according to the text?<br>2. Find from the text the antonym of \"waste\".<br>3. What does the word \"encourage\" in the second paragraph mean? a. Make them feel bad b. Ask them politely c. Give them support to do something"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "Follow each rule and law; be kind and help each other (also: keep the school clean, save water and electricity). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2 Antonym of waste",
+                  "a": "save ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "c. Give them support to do something ✓"
+                }
+              ]
+            },
+            {
+              "title": "Vocabulary + Speaking",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Vocabulary",
+                  "html": "4. Match the words from column (A) with the suitable meanings from column (B).<br>A: 1. global citizen 2. encourage 3. protect 4. unfair<br>B: to look after or save / not to treat people in an equal way / being fair to people from different countries and cultures / to help people do good things"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Match A with B",
+                  "a": "1 global citizen = being fair to people from different countries and cultures<br>2 encourage = to help people do good things<br>3 protect = to look after or save<br>4 unfair = not to treat people in an equal way ✓",
+                  "exp": "Derived from the definitions. LOW confidence on item 1 (the book's definition is a loose fit)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "5. Ask and answer about the following topic.<br><b>Topic:</b> A good citizen<br>1. <b>Think:</b> What makes a good citizen?<br>2. <b>Pair:</b> What qualities should a good citizen have? What should good citizens do? What shouldn't good citizens do?<br>3. <b>Share:</b> Your opinions with the class."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🎧 Lesson 2: Global Citizen Talk",
+          "steps": [
+            {
+              "title": "Before you start + Listening",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Think and discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. What do you see in the photo?<br>2. Why do you think children are doing this?<br>3. Do you think this is a good thing to do? Why?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/02-listening-mariam-zaid.mp3",
+                  "label": "🎧 Listen to Mariam and Zaid"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Mariam: Hi Zaid! Are you ready for the new project?\nZaid: I think so. Is it the one about helping our community?\nMariam: Yes! We're planning to clean the park and plant flowers.\nZaid: That sounds fun! Why are we doing this?\nMariam: Because we are learning about global citizenship. It means we must help others and take care of the environment.\nZaid: I see. So we are volunteering.\nMariam: Exactly! It's our responsibility as students.\nZaid: I like it. We can also make posters about keeping places clean.\nMariam: Great idea! We can show respect by working together kindly.\nZaid: When are we doing it?\nMariam: On Saturday morning. Don't forget your gloves!\nZaid: I won't. Let's make a big impact!",
+                  "note": "Audioscript, Lesson 2 page 90 Exercise 2 (book appendix, p. 107). The script spells the boy's name Zaid; the exercise questions print Ziad."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "2. Listen to Mariam and Ziad talking about a school project and match the words with their meanings.<br>A: 1. volunteer 2. responsibility 3. environment<br>B: the world around us, like land, air, and water / to give your time to help others without being paid / to do your duty and take care of something"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Match A with B",
+                  "a": "1 volunteer = to give your time to help others without being paid<br>2 responsibility = to do your duty and take care of something<br>3 environment = the world around us, like land, air, and water ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "3. Listen again, then choose the correct answer.<br>1. What are Mariam and Ziad planning to do for their project? a. visit a museum b. clean the park and plant flowers c. collect old clothes d. paint a classroom<br>2. Why does Mariam say the project is important? a. It helps them win a prize. b. It's a new school rule. c. It teaches them about global citizenship. d. It's part of a science experiment."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "b. clean the park and plant flowers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "c. It teaches them about global citizenship. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "4. Listen again and answer the questions, then discuss them with a partner.<br>1. What is the main idea of the conversation between Mariam and Ziad?<br>2. What are the posters about?<br>3. What did Mariam ask Ziad not to forget?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1 (إجابة مقترحة)",
+                  "a": "They are planning a school project to help the community by cleaning the park and planting flowers, because global citizens must help others and care for the environment. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "Keeping places clean. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "His gloves. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Listening: Hani + Speaking",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/03-listening-hani-global-citizen.mp3",
+                  "label": "🎧 Listen to the text about Hani"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "My friend Hani is a great global citizen. He respects people from all cultures and loves learning about the world. Last week, he joined a community project to plant trees in our town. Hani says, \"Everyone can contribute to a better planet.\"\n\nHe also collects clothes to give to people in need. His actions show how to care for others and the environment. Hani inspires me to be a global citizen, too. I want to respect others and help my community, just like him, to make the world a better place.",
+                  "note": "Audioscript, Exercise 5 page 91 (book appendix, p. 107)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Listening",
+                  "html": "5. Listen to a text about Hani and answer the following questions.<br>1. What community project did Hani join?<br>2. What does Hani collect to help others?<br>3. Do you think Hani is a good citizen?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1",
+                  "a": "A project to plant trees in his town. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2",
+                  "a": "Clothes (to give to people in need). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3 (إجابة مقترحة)",
+                  "a": "Yes, because he respects people from all cultures and helps others and the environment. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Discussion",
+                  "html": "6. In groups, discuss the following: If you could start one project in your school or town, what would it be and why? How would it help your community?"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Speaking: Think-Pair-Share",
+                  "html": "7. Ask and answer about \"Class Rules\".<br><b>Topic:</b> Class Rules<br>1. <b>Think:</b> What are some important rules in our classroom or community?<br>2. <b>Pair:</b> Which rules do you think are the most helpful? Why? If you could create one new rule, what would it be?<br>3. <b>Share:</b> Your opinions with the class.<br><i>Speech bubbles: \"How do your responsibilities help others?\" / \"At home, I have to help my family. At school, I help my friends.\"</i>"
+                }
+              ]
+            },
+            {
+              "title": "Language in use: must / mustn't",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Tip 1: must / mustn't</b><br>• We use <b>must</b> to talk about things that are necessary to do.<br>• We use <b>mustn't</b> to talk about things that you are not allowed to do.<br><b>Tip 2: Review of tenses</b><br>- My uncle lives in the U.S.A.<br>- She is drawing a picture now.<br>- They traveled to Aswan last winter."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "8. Fill in the blank with must/mustn't.<br>1. We ........ be kind to each other every day.<br>2. We ........ respect different cultures.<br>3. We ........ waste water or electricity.<br>4. We ........ plant trees to help the environment.<br>5. We ........ throw rubbish on the ground."
+                },
+                {
+                  "t": "reveal",
+                  "q": "8",
+                  "a": "1 must 2 must 3 mustn't 4 must 5 mustn't ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Language in use",
+                  "html": "9. Read and complete the sentences with the correct form of the verbs in brackets.<br>1. He always ........ (go) to school by bus.<br>2. Yesterday, she ........ (be) at the cinema with her sister.<br>3. Marwa ........ (read) an interesting book at the moment.<br>4. They must ........ (playing) football in the street.<br>5. They ........ (travel) in a tour around the world. It's their plan.<br>6. He ........ (not go) to school yesterday.<br>7. We ........ (collect) information before we started the project."
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.1",
+                  "a": "goes ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.2",
+                  "a": "was ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.3",
+                  "a": "is reading ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.4 (إجابة مقترحة، ثقة منخفضة)",
+                  "a": "play (mustn't play, if the book's sentence is meant as a rule) ✓",
+                  "exp": "The book prints \"They must ........ (playing) football in the street?\" with a mismatching cue. LOW confidence."
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.5",
+                  "a": "are going to travel ✓",
+                  "exp": "Plan, so going to (are traveling also possible). LOW confidence."
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.6",
+                  "a": "didn't go ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9.7 (ثقة منخفضة)",
+                  "a": "collected ✓",
+                  "exp": "Past simple, or had collected. LOW confidence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🌊 Lesson 3: Ocean Circle",
+          "steps": [
+            {
+              "title": "Reading: A Global Responsibility",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you start",
+                  "html": "1. Answer the following questions.<br>1. Why is water important for people and animals?<br>2. What problems can happen when people throw rubbish into the sea?<br>3. Have you ever seen plastic pollution near the sea or rivers? What do you think of it?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/04-reading-global-responsibility-oceans.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🌊",
+                  "text": "A Global Responsibility\n\nOur oceans are in danger, and we must act now to protect them. It is our global responsibility to save the sea animals and plants that live in this beautiful environment.\n\nTo start off, we mustn't throw rubbish into the sea or leave plastic on the beach because they have a terrible impact on sea life and water quality. We must show respect for the oceans and for the rights of all people to have clean water and beaches. We mustn't use plastic bottles and bags every day. Instead, we can use reusable items to help protect the oceans.\n\nOceans connect people from many cultures and countries, showing the beauty of diversity around the world. We all share the sea, so it is our duty to keep it safe. We can participate in beach clean-ups, teach others about saving the oceans, and reduce waste at home and at school.\n\nAll in all, every small action makes a difference. If we all work together, we can protect the oceans for future generations and for every living creature that depends on the sea.",
+                  "note": "Bold words in the book: danger, protect, responsibility, environment, impact, reusable, diversity, participate, reduce, generations, creature. No appendix audioscript, so the manifest uses the printed text."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. Guess the meanings of the words in bold."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read again",
+                  "html": "3. Read again. Then, do the following tasks:<br><b>a) Answer the following questions.</b><br>1. What is the main problem the text talks about?<br>2. Name two things the text says we mustn't do to protect the oceans.<br>3. Find a word in the text that means the opposite of \"increase\".<br><b>b) Choose the correct answer.</b><br>4. In the first paragraph, the text says our oceans are \"in danger\". What does \"in danger\" mean? a. safe b. very good c. not safe d. clean<br>5. What is the main purpose of this text? a. To entertain the reader with facts about the ocean b. To teach people about different types of sea animals c. To convince readers to take action and protect the oceans d. To describe a day at the beach<br>6. What kind of text is \"A Global Responsibility\"? a. A funny story that makes you laugh b. A science book with lots of facts and diagrams c. A message that tries to convince you to protect the oceans d. A list of rules for swimming in the sea"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1 (إجابة مقترحة)",
+                  "a": "Our oceans are in danger because of rubbish and plastic, and we must act now to protect them. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2",
+                  "a": "We mustn't throw rubbish into the sea or leave plastic on the beach; we mustn't use plastic bottles and bags every day. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.3 Opposite of increase",
+                  "a": "reduce ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.4",
+                  "a": "c. not safe ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.5",
+                  "a": "c. To convince readers to take action and protect the oceans ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.6",
+                  "a": "c. A message that tries to convince you to protect the oceans ✓"
+                }
+              ]
+            },
+            {
+              "title": "Sentence-building skills",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Word Tip: Connectors</b><br><b>because</b> → to show cause: I didn't give up because I believed in myself.<br><b>so</b> → to show result: I worked hard, so I came first in the exam.<br><b>although</b> → to show contrast: Although I was sick, I went to school."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Sentence-building skills",
+                  "html": "4. Choose the correct answer from a, b, c or d.<br>1. I was tired, ........ I went to bed early. a. although b. because c. so d. but<br>2. ........ it was raining, we played football. a. Although b. So c. Because d. But<br>3. He stayed home ........ he had a fever. a. so b. although c. but d. because<br>4. She studied hard, ........ she passed the exam. a. because b. although c. so d. but"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.1",
+                  "a": "c. so ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.2",
+                  "a": "a. Although ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.3",
+                  "a": "d. because ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4",
+                  "a": "c. so ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Sentence-building skills",
+                  "html": "5. Read the sentences and complete with the suitable connector: so – But – Although – because<br>1. He was hungry, ........ he made a sandwich.<br>2. We didn't go out ........ it was very cold.<br>3. ........ I was tired, I kept working."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5",
+                  "a": "1 so 2 because 3 Although ✓",
+                  "exp": "The box has four connectors for three blanks; \"But\" is unused (the book has only three blanks)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📚 Lesson 4: Story Time - The Dream Team, Chapter Three",
+          "steps": [
+            {
+              "title": "A Team of Tomorrow",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Before you read, discuss in pairs",
+                  "html": "1. Answer the following questions.<br>1. Have you invented anything before?<br>2. Why do scientists invent new things?"
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/05-story-dream-team-ch3.mp3",
+                  "label": "🎧 Listen to the story"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏆",
+                  "text": "On the day of the Invention Fair, the school playground was filled with colorful tents and curious visitors. Teams presented their projects with excitement. Sara and her team explained their Water-Saving Machine clearly and confidently.\n\nThe judges smiled and asked, \"Why did you choose this project?\"\n\nSara answered, \"We wanted to create something with a purpose to help our village.\"\n\nThe judges nodded, impressed not only by the machine, but also by the teamwork and respect the group showed.\n\nThough another team won first prize, Sara and her friends didn't feel sad. Their teacher clapped proudly and said, \"You are the real winners. You showed honesty, cooperation, and teamwork. These values are more important than any trophy.\"\n\nThe children smiled and held hands.\n\nThey knew they had created something meaningful, not just for the competition, but for their community and for themselves. They promised to carry these values into the future and help others with kindness, respect, and courage.\n\nFrom that day, they became known as \"The Dream Team\" in their village, a team with heart, purpose, and unity.",
+                  "note": "Bold words in the book include trophy. No appendix audioscript, so the manifest uses the printed text (one narrator voice)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Reading",
+                  "html": "2. Read the following text. Why did the teacher clap proudly for the team?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Why did the teacher clap proudly?",
+                  "a": "Because the children showed honesty, cooperation and teamwork, which are more important than any trophy. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "3. Choose the correct answer from a, b, c or d.<br>1. The school playground was filled with colorful ........ . a. tents b. flowers c. boxes d. tools<br>2. Sara and her team explained their ........ clearly and confidently. a. drawings b. homework c. activities d. project<br>3. After the competition, the team became known as \"The ........ Team\". a. Winning b. Smart c. Dream d. Invention<br>4. The word \"trophy\" means \"........\". a. a title b. a prize awarded c. a competition d. a machine"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.1",
+                  "a": "a. tents ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.2",
+                  "a": "d. project ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.3",
+                  "a": "c. Dream ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.4",
+                  "a": "b. a prize awarded ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "4. Put the events in the correct order.<br>1. The children promised to carry the values into the future.<br>2. The teacher called them the \"real winners\".<br>3. Another team won first prize.<br>4. The team became known as \"The Dream Team\"."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Order",
+                  "a": "3. Another team won first prize. (1st)<br>2. The teacher called them the \"real winners\". (2nd)<br>1. The children promised to carry the values into the future. (3rd)<br>4. The team became known as \"The Dream Team\". (4th) ✓",
+                  "exp": "Numbers to write in the circles: sentence 1 = 3, sentence 2 = 2, sentence 3 = 1, sentence 4 = 4."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Read together again",
+                  "html": "5. Answer the following questions.<br>1. What was Sara and her team's project?<br>2. Who were impressed by Sara and her team's project?<br>3. Who are the Dream Team?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.1",
+                  "a": "A Water-Saving Machine. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.2",
+                  "a": "The judges. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5.3",
+                  "a": "Sara and her friends: a team with heart, purpose, and unity. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Critical Thinking",
+                  "html": "6. Critical Thinking: Answer the following questions.<br>1. Why do you think Sara and her team weren't sad when they lost?<br>2. Do you think values are more important than a trophy? Why?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.1 (إجابة مقترحة)",
+                  "a": "Because they had created something meaningful and learned about honesty, cooperation and teamwork. ✓",
+                  "exp": "Open question."
+                },
+                {
+                  "t": "reveal",
+                  "q": "6.2 (إجابة مقترحة)",
+                  "a": "Yes, because values stay with us and make us better people, while a trophy is only a prize. ✓",
+                  "exp": "Open question."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 5: Let's Make a Difference",
+          "steps": [
+            {
+              "title": "Before you write + Writing",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Target language</b><br>• A global citizen must show respect to others.<br>• Last month, my school started a project.<br>• I want to keep doing more to help the environment.<br><b>Target vocabulary</b> (include at least 8 words in your social media post): global citizen – world – project – proud – community – poster – share – planet – actions – difference – respect – responsibility – environment – care.<br><b>Tip - To write a Social Media Post:</b> 1. Start with a catchy intro (say something interesting, funny or exciting to catch attention). 2. Use clear and short sentences. 3. Use emojis and symbols (emojis can add fun and feeling, but don't use too many). 4. Be positive and kind (be respectful, think before you post). 5. Check your post (make sure your spelling and grammar are correct)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Writing",
+                  "html": "<b>Read and complete.</b> Are You a Global Citizen?<br>Being a global citizen means caring about others and helping the (1) ........ . Last month, my school started a \"Clean Up the Park\" project. Students and teachers picked up trash and planted flowers. I felt (2) ........ to help my community. We also made posters to teach people about recycling. I learned that we all (3) ........ one planet, and small (4) ........ can make a big difference. A global citizen must show (5) ........ , take responsibility, and help others. I want to keep doing more to help the environment and people in need. Let's build a world where everyone feels included."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the post (إجابة مقترحة)",
+                  "a": "(1) world (2) proud (3) share (4) actions (5) respect ✓",
+                  "exp": "Derived from the target vocabulary list. LOW confidence on (1) (world / planet / community)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Your task",
+                  "html": "<b>Your task:</b> Write a social media post of (80-100) words about being a global citizen."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your task: sample post (إجابة مقترحة)",
+                  "a": "Are You a Global Citizen? 🌍 A global citizen cares about the world and respects everyone. Last month, my class started a recycling project at school. We made posters and picked up rubbish in the playground. I felt proud because small actions make a big difference. We must protect the environment, we must be kind, and we mustn't waste water. Let's share this message and take responsibility for our planet. 💚 ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Punctuation Marks: Practice",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Practice",
+                  "html": "<b>Practice:</b> Use the correct punctuation marks in the following sentences:<br>1. do you have a pet<br>2. what a wonderful picture<br>3. i studied english arabic and history<br>4. let s build a better world for the future"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1",
+                  "a": "Do you have a pet? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2",
+                  "a": "What a wonderful picture! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3",
+                  "a": "I studied English, Arabic, and history. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4",
+                  "a": "Let's build a better world for the future. ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🤝 Lesson 6: Team-Project Roundtable",
+          "steps": [
+            {
+              "title": "Class performance",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Activity 1",
+                  "html": "<b>Activity 1 Circle Sharing:</b> Sit in groups, and let's look back at everything we learned in this unit!"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Activity 2",
+                  "html": "<b>Activity 2 Make the World Better! Poster.</b> In pairs or small groups, make a poster about the Do's and Don'ts of a Global Citizen. Plan your ideas and design it as a team.<br>Instructions: Choose a global problem (for example: pollution, kindness, saving animals). Think of a short, strong message for your poster (for example: \"Stop Pollution!\", \"Save the Ocean!\"). Decide what pictures and colors you will use. Write your message clearly. Draw and color your pictures.<br><b>Divide your poster into two parts:</b> You must / You mustn't. Add: at least three sentences for each side; drawings or pictures to make it colorful and interesting; a short title or slogan (for example: Kindness is global!).<br>Presentation: First, present your poster to your group, then share it with the whole class. Explain what your topic is, why you chose it, and how people can help."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Activity 2: sample poster text (إجابة مقترحة)",
+                  "a": "Slogan: Save the Ocean! You must: use reusable bags / pick up rubbish / respect nature. You mustn't: throw plastic in the sea / waste water / be unkind. ✓",
+                  "exp": "Open project."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Assessment Corner + My Self-Reflection",
+          "steps": [
+            {
+              "title": "Assessment Corner",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>A. Vocabulary</b> 1. Match the words from column A with the suitable meanings from column B.<br>A: 1. volunteer 2. respect 3. rules 4. impact 5. responsibility<br>B: a duty or something you must do / a set of instructions people must follow / to show care or honor for someone or something / to do something helpful without being paid / the effect something has on others"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A.1 Match A with B",
+                  "a": "1 volunteer = to do something helpful without being paid<br>2 respect = to show care or honor for someone or something<br>3 rules = a set of instructions people must follow<br>4 impact = the effect something has on others<br>5 responsibility = a duty or something you must do ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>B. Language</b> 2. Read and complete the sentences with (must / mustn't):<br>1. Students ........ be quiet in the library.<br>2. You ........ shout in the hospital.<br>3. Drivers ........ stop at red light.<br>4. We ........ wear gloves when we clean the park."
+                },
+                {
+                  "t": "reveal",
+                  "q": "B.2",
+                  "a": "1 must 2 mustn't 3 must 4 must ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Assessment",
+                  "html": "<b>C. Writing</b> 3. Write a social media post of (80 - 100) words about the importance of following rules."
+                }
+              ]
+            },
+            {
+              "title": "My Self-Reflection",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Listening:</b> I can find the main idea and at least two details in spoken texts about community or environmental topics. I can talk about at least three ideas to help my community after listening, and give simple suggestions.<br><b>Speaking:</b> I can explain community or school rules using \"must\", \"mustn't\". I can share my ideas clearly and answer questions in a group talk or debate.<br><b>Reading:</b> I can find the main idea and specific details in texts about global citizens and community rules. I can guess the meaning of new words about citizenship by using the text. I can answer questions in full sentences, using correct grammar and words.<br><b>Writing:</b> I can write a list of at least five rules for being a good citizen using \"must,\" \"mustn't,\". I can write a short paragraph about a community or school project using new words.<br><b>Vocabulary:</b> I can say and use new words correctly when I speak and write.<br><b>Language:</b> I can use \"must\" and \"mustn't\" to talk about rules. I can use tenses correctly.<br><b>Life Skills & Values:</b> I can show respect, fairness, teamwork, and kindness when I work with others. I can set a personal goal to help my community or protect the environment."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📝 Review 2",
+          "steps": [
+            {
+              "title": "Lesson 1 (Review 2): New Alamein, vocabulary, Sara's decision",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/06-review2-new-alamein.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏙️",
+                  "text": "New Alamein is a marvelous city on the North Coast of Egypt. It's one of the first fourth-generation cities in the country, designed with advanced technology and smart urban planning. The city has a strong impact on tourism and the economy because it attracts thousands of visitors every year. New Alamein has beautiful sandy beaches, luxury resorts, international restaurants, culture centers that show Egypt's rich history. It also includes modern residential areas, business centers, and universities, which combine tourism, education, and work in one amazing place with its modern services and unique location. New Alamein can compete with the most famous cities and tourist destinations in the world. Many people consider it a symbol of progress and a bright future for Egypt.",
+                  "note": "Audioscript, Review 2, Lesson 1 page 101 Exercise 1 (book appendix, p. 107)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 1",
+                  "html": "1. Listen and answer the following:<br><b>a. Choose the correct answer from a, b, c or d.</b><br>1. New Alamein City is described as ........ . a. third-generation city b. fourth-generation city c. historical town d. small coastal village<br>2. The city aims to ........ with the most famous tourist destinations. a. compete b. lose c. damage d. forget<br>3. Which of the following is NOT mentioned as part of the city's facilities? a. Sandy beaches b. Luxury resorts c. A space station d. International restaurants<br><b>b. Listen again and answer the following questions:</b><br>1. Why does New Alamein have a strong impact on tourism?<br>2. What do the culture centers show in New Alamein?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1a.1",
+                  "a": "b. fourth-generation city ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1a.2",
+                  "a": "a. compete ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1a.3",
+                  "a": "c. A space station ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1b.1",
+                  "a": "Because it attracts thousands of visitors every year. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1b.2",
+                  "a": "Egypt's rich history. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 1",
+                  "html": "2. Complete the sentences with words from the list below: ignore – impact – injury – opportunities – passion – reduce – consequences<br>1. It's important to think about the ........ of your actions before you choose.<br>2. She has a real ........ for art; she paints every day.<br>3. We need to ........ the amount of waste we produce.<br>4. His ........ on the local community was very positive.<br>5. Learning new skills can open up many ........ .<br>6. He received an ........ while playing football yesterday.<br>7. Don't ........ the advice of your parents; they know what's best."
+                },
+                {
+                  "t": "reveal",
+                  "q": "2",
+                  "a": "1 consequences 2 passion 3 reduce 4 impact 5 opportunities 6 injury 7 ignore ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 1",
+                  "html": "3. Read the following passage and answer the questions below.<br>Sara had to decide between joining a beach cleanup or staying home to relax. It was a hard decision. She knew her friends were going, and they were going to post pictures online. She also wanted to be responsible and do something positive. In the end, Sara chose to join. She felt proud and even made new friends. Her small action made a big impact.<br><b>a. Choose the correct answer from a, b, c or d.</b><br>1. What was Sara's problem? a. Going shopping or reading b. Cleaning the beach or relaxing at home c. Posting pictures or studying d. Going to school or helping her friend<br>2. What influenced Sara's final choice? a. The weather b. Her new friends c. Her sense of responsibility d. A school project<br>3. What was the result of Sara's choice? a. She felt sad b. She stayed home. c. She made no impact d. She felt proud and made friends<br><b>b. Answer the following questions.</b><br>4. Why was it difficult for Sara to make a decision?<br>5. What lesson can we learn from Sara's story?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3a.1",
+                  "a": "b. Cleaning the beach or relaxing at home ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3a.2",
+                  "a": "c. Her sense of responsibility ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3a.3",
+                  "a": "d. She felt proud and made friends ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3b.4",
+                  "a": "Because she had to choose between joining the beach cleanup and staying home to relax, and her friends were going and posting pictures online. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3b.5 (إجابة مقترحة)",
+                  "a": "A small action can make a big impact, so we should think carefully and act responsibly. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 1",
+                  "html": "4. Writing an Email: Write an email of (80-100) words to a friend about your dream job. You can include: What job you want, Why you chose it, What skills or training you'll need, Your future plans."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Sample email (إجابة مقترحة)",
+                  "a": "Hi Omar, How are you? I want to tell you about my dream job. I want to be an engineer because I love building things and solving problems. I will need good math skills and training at university. I am going to study hard and practice every day. In the future, I am going to design smart buildings that help the environment. What is your dream job? Write back soon! ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            },
+            {
+              "title": "Lesson 2 (Review 2): decisions, careers, dialog",
+              "blocks": [
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 2",
+                  "html": "1. Read and complete the text with words in the box: impact – smart – make – negative – skill<br>Making decisions is an important skill we all need. To make a (1) ........ choice, we need to study the available options carefully. Focusing on the positive or (2) ........ side only, will lead to an irresponsible decision. If you can't (3) ........ a decision on your own, ask an adult: your parents, teacher for help. Keep in mind that every smart choice you make has an (4) ........ on your life."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1",
+                  "a": "(1) smart (2) negative (3) make (4) impact ✓",
+                  "exp": "\"skill\" is unused (the book lists five words for four blanks)."
+                },
+                {
+                  "t": "audio",
+                  "src": "/audio/prep/g1/pre_g1_t1_english/u6/07-review2-planning-career.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎧",
+                  "text": "Planning your future career starts with knowing your talents and interests. It's okay to try different things and learn from failure. Education and training help you build the skills you need. Besides personal goals, it's also important to be a global citizen. This means thinking about how your actions affect the world. For example, reducing plastic helps protect oceans and marine animals. Being a global citizen also means respecting others, and helping with global problems like climate change. Making smart, responsible choices now can help create a better future for everyone.",
+                  "note": "Audioscript, Review 2, Lesson 2 page 102 Exercise 2 (book appendix, p. 107)."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 2",
+                  "html": "2. Listen and answer the questions below.<br>1. What is the first step in planning your future career?<br>2. What does it mean to be a global citizen?<br>3. How can reducing plastic help the environment?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.1",
+                  "a": "Knowing your talents and interests. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.2",
+                  "a": "Thinking about how your actions affect the world (respecting others and helping with global problems like climate change). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.3",
+                  "a": "It helps protect oceans and marine animals. ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 2",
+                  "html": "3. Complete the dialog between Maya and Samir.<br>Maya: I heard about the \"Let's Make a Difference\" project. Are you going to participate?<br>Samir: Yes, I am! I think it's a great opportunity to volunteer and help the community.<br>Maya: That's (1) ........ ! I'd love to be a part of it, too.<br>Samir: Absolutely! And it's important to protect endangered animals.<br>Maya: I agree. If we don't act now, the consequences will be negative.<br>Samir: You're right. We (2) ........ start now.<br>Maya: That's true. Every little action helps to improve the situation.<br>Samir: Exactly! We must all do our part."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3 Dialog (إجابة مقترحة، ثقة منخفضة)",
+                  "a": "(1) great (2) must ✓",
+                  "exp": "LOW confidence: the book gives no word list for these blanks. (1) could be wonderful / fantastic; (2) could be \"are going to\"."
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 2",
+                  "html": "4. Circle the correct answer.<br>1. If it rains tomorrow, we (will stay / stay) indoors.<br>2. You (must / mustn't) forget your passport if you want to travel.<br>3. They (are going to visit / visit) their grandparents next month.<br>4. You (must / mustn't) make noise in the library.<br>5. What (do you do / are you doing) right now?<br>6. If you (study / studies) hard, you will pass the exam."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4",
+                  "a": "1 will stay 2 mustn't 3 are going to visit 4 mustn't 5 are you doing 6 study ✓"
+                },
+                {
+                  "t": "bigex",
+                  "g": "Review 2 - Lesson 2",
+                  "html": "5. Writing a Short Biography: Choose a person who has made a significant positive impact on your life. Write a biography (80-100) words. You can use the following ideas: Their name and what they are known for. A brief description of their background and their passion. Their major achievements. How they encourage others or inspire change."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Sample biography (إجابة مقترحة)",
+                  "a": "Dr. Farouq El-Baz is a famous Egyptian scientist. He studied geology and chemistry at Ain-Shams University and got his PhD in the United States. He loves science and he worked with NASA during the Apollo missions. He helped astronauts select safe landing sites on the Moon and trained them to read maps. He encourages students to study hard and never give up. He inspires me to work hard and help my country. ✓",
+                  "exp": "Open task. Sample answer."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }]
 };
