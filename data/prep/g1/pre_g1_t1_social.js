@@ -6,7 +6,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة) - الدرس الأول: قارة إفريقيا (الموقع والكشوف الجغرافية)",
    "description": "نتعلم في هذا الفصل: قارة إفريقيا (الموقع والكشوف الجغرافية).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u1.pdf",
+   "pdf": "https://drive.google.com/uc?id=1FtX-53l5egNOrtJSOsw9gi6c7sk_UvVr&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: قارة إفريقيا (الموقع والكشوف الجغرافية)",
@@ -256,7 +256,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة) - الدرس الثانى: مظاهر سطح قارة إفريقيا",
    "description": "نتعلم في هذا الفصل: مظاهر سطح قارة إفريقيا.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u2.pdf",
+   "pdf": "https://drive.google.com/uc?id=1UjzHV5oKDpRyNAxyPsSTQslOEnrvsWAR&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثانى: مظاهر سطح قارة إفريقيا",
@@ -511,7 +511,7 @@ window.richLessonData = {
    "title": "الوحدة الأولى (الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة) - الدرس الثالث: نهر النيل والحضارات القديمة فى إفريقيا",
    "description": "نتعلم في هذا الفصل: نهر النيل والحضارات القديمة فى إفريقيا، وتقييم ختامى على الوحدة الأولى.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u3.pdf",
+   "pdf": "https://drive.google.com/uc?id=1EcegKTI3mcWKrpsWz_dsd2RDq69uRFlK&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثالث: نهر النيل والحضارات القديمة فى إفريقيا",
@@ -833,7 +833,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية (الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا) - الدرس الأول: عصر الدولة القديمة (عصر بناة الأهرام)",
    "description": "نتعلم في هذا الفصل: عصر الدولة القديمة (عصر بناة الأهرام).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u4.pdf",
+   "pdf": "https://drive.google.com/uc?id=1lVP5UlksqD8R9kUqeWLuPV1fbyOUQiZL&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: عصر الدولة القديمة (عصر بناة الأهرام)",
@@ -1101,7 +1101,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية (الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا) - الدرس الثانى: عصر الدولة الوسطى (عصر الرخاء الاقتصادى)",
    "description": "نتعلم في هذا الفصل: عصر الدولة الوسطى (عصر الرخاء الاقتصادى).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u5.pdf",
+   "pdf": "https://drive.google.com/uc?id=1XAEolynBOSHTHiO4QR2B-dCOnzBUQKAv&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثانى: عصر الدولة الوسطى (عصر الرخاء الاقتصادى)",
@@ -1369,7 +1369,7 @@ window.richLessonData = {
    "title": "الوحدة الثانية (الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا) - الدرس الثالث: عصر الدولة الحديثة (عصر المجد الحربى)",
    "description": "نتعلم في هذا الفصل: عصر الدولة الحديثة (عصر المجد الحربى)، وتقييم ختامى على الوحدة الثانية.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u6.pdf",
+   "pdf": "https://drive.google.com/uc?id=18-ep2JSSwQW7iZ_qxVPM7RTcXvs2Y9rs&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثالث: عصر الدولة الحديثة (عصر المجد الحربى)",
@@ -1697,7 +1697,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة (النظم البيئية فى قارة إفريقيا) - الدرس الأول: نظم الغابات فى إفريقيا (الغابات المدارية المطيرة وغابات البحر المتوسط)",
    "description": "نتعلم في هذا الفصل: نظم الغابات فى إفريقيا (الغابات المدارية المطيرة وغابات البحر المتوسط).",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u7.pdf",
+   "pdf": "https://drive.google.com/uc?id=19pHqOvZAofNAqUVihMgTSvR0jx9gNhzp&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: نظم الغابات فى إفريقيا (الغابات المدارية المطيرة وغابات البحر المتوسط)",
@@ -2011,7 +2011,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة (النظم البيئية فى قارة إفريقيا) - الدرس الثانى: نظم الحشائش (الحارة والمعتدلة) والصحارى الحارة فى إفريقيا",
    "description": "نتعلم في هذا الفصل: نظم الحشائش (الحارة والمعتدلة) والصحارى الحارة فى إفريقيا.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u8.pdf",
+   "pdf": "https://drive.google.com/uc?id=1lhER-UsZVrJ2OmpFH-Wo187pPhbD6BiO&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثانى: نظم الحشائش (الحارة والمعتدلة) والصحارى الحارة فى إفريقيا",
@@ -2323,7 +2323,7 @@ window.richLessonData = {
    "title": "الوحدة الثالثة (النظم البيئية فى قارة إفريقيا) - الدرس الثالث: النظم البيئية المائية فى إفريقيا",
    "description": "نتعلم في هذا الفصل: النظم البيئية المائية فى إفريقيا، وتقييم ختامى على الوحدة الثالثة.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u9.pdf",
+   "pdf": "https://drive.google.com/uc?id=1B_HDQgwAU09zUuj7n75zEC_iMLX2_dCx&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثالث: النظم البيئية المائية فى إفريقيا",
@@ -2716,7 +2716,7 @@ window.richLessonData = {
    "title": "انتشار الإسلام فى إفريقيا",
    "description": "نتعلم في هذا الفصل: انتشار الإسلام فى إفريقيا.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u10.pdf",
+   "pdf": "https://drive.google.com/uc?id=1n2kwcjPYxVVXM4z3W97juLzBcV9aESYb&export=download",
    "sections": [
     {
      "title": "📖 الدرس الأول: انتشار الإسلام فى إفريقيا",
@@ -3166,7 +3166,7 @@ window.richLessonData = {
    "title": "دور مصر الحضارى فى قارة إفريقيا",
    "description": "نتعلم في هذا الفصل: دور مصر الحضارى فى قارة إفريقيا، وتقييم ختامى على الوحدة الرابعة.",
    "vid": "",
-   "pdf": "https://manhaaji.com/data/pdfs/prep/g1/social/u11.pdf",
+   "pdf": "https://drive.google.com/uc?id=1CIc0E4r0ACpSgMh2Kf59cBZSFFALh9GQ&export=download",
    "sections": [
     {
      "title": "📖 الدرس الثانى: دور مصر الحضارى فى قارة إفريقيا",
