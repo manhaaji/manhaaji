@@ -1379,6 +1379,56 @@ window.revisionData = {
           ],
           "a_ar": "the desk",
           "exp": "النص: I clean my desk."
+        },
+        {
+          "q_ar": "This is a ____ desk. (one / big / three)",
+          "options": [
+            "big",
+            "one",
+            "three"
+          ],
+          "a_ar": "big",
+          "exp": "This is a big desk."
+        },
+        {
+          "q_ar": "I have ____ eraser.",
+          "options": [
+            "one",
+            "three",
+            "big"
+          ],
+          "a_ar": "one",
+          "exp": "one eraser."
+        },
+        {
+          "q_ar": "There are ____ triangles on the board.",
+          "options": [
+            "three",
+            "one",
+            "big"
+          ],
+          "a_ar": "three",
+          "exp": "triangles جمع."
+        },
+        {
+          "q_ar": "Which word means «ممحاة»?",
+          "options": [
+            "eraser",
+            "ruler",
+            "board"
+          ],
+          "a_ar": "eraser",
+          "exp": "eraser = ممحاة."
+        },
+        {
+          "q_ar": "How many chairs are there? — ____",
+          "options": [
+            "There are four chairs.",
+            "This is a red book.",
+            "I see a blue square."
+          ],
+          "a_ar": "There are four chairs.",
+          "exp": "الجواب بعدد."
         }
       ],
       "tf": [
@@ -1453,6 +1503,12 @@ window.revisionData = {
           "a_ar": "صح",
           "isCorrect": true,
           "exp": "من جمل الصف في الوحدة."
+        },
+        {
+          "q_ar": "«Stand up!» is a classroom phrase.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة أمر في الفصل."
         }
       ],
       "text": [
@@ -1505,6 +1561,21 @@ window.revisionData = {
           "q_ar": "رتّب: down, / Sit / please.",
           "a_ar": "Sit down, please.",
           "exp": "طلب مؤدب للجلوس."
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: x o b",
+          "a_ar": "box",
+          "exp": "box"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: o d g",
+          "a_ar": "dog",
+          "exp": "dog"
+        },
+        {
+          "q_ar": "رتّب: my / I / clean / desk.",
+          "a_ar": "I clean my desk.",
+          "exp": "I clean my desk."
         }
       ],
       "matching": [
@@ -2901,7 +2972,7 @@ window.revisionData = {
           "q_ar": "Where do you watch TV?",
           "options": [
             "I watch TV in the living room.",
-            "I watch TV in the bathroom.",
+            "I watch TV in the garden shower.",
             "I eat TV."
           ],
           "a_ar": "I watch TV in the living room.",
@@ -3056,6 +3127,56 @@ window.revisionData = {
           ],
           "a_ar": "kitchen",
           "exp": "cups in the kitchen."
+        },
+        {
+          "q_ar": "Who's this? (جدة)",
+          "options": [
+            "This is my grandmother.",
+            "This is my sister.",
+            "This is my father."
+          ],
+          "a_ar": "This is my grandmother.",
+          "exp": "grandmother = جدة."
+        },
+        {
+          "q_ar": "What do you do at night?",
+          "options": [
+            "I brush my teeth.",
+            "I wash the dishes.",
+            "I go to school."
+          ],
+          "a_ar": "I brush my teeth.",
+          "exp": "brush my teeth."
+        },
+        {
+          "q_ar": "What does your dad do in the evening? (أمام التلفاز)",
+          "options": [
+            "He watches TV.",
+            "He plays football.",
+            "He cooks dinner."
+          ],
+          "a_ar": "He watches TV.",
+          "exp": "watches TV."
+        },
+        {
+          "q_ar": "What is in the dining room?",
+          "options": [
+            "A table and chairs.",
+            "A bed and lamp.",
+            "A shower and sink."
+          ],
+          "a_ar": "A table and chairs.",
+          "exp": "dining room: table and chairs."
+        },
+        {
+          "q_ar": "What do you do after school? (كرة القدم)",
+          "options": [
+            "I play after school.",
+            "I sleep in class.",
+            "I wash the car."
+          ],
+          "a_ar": "I play after school.",
+          "exp": "play after school."
         }
       ],
       "tf": [
@@ -3130,6 +3251,12 @@ window.revisionData = {
           "a_ar": "خطأ",
           "isCorrect": false,
           "exp": "garden = حديقة، balcony = شرفة."
+        },
+        {
+          "q_ar": "«I wake up at 7 o'clock.» is a daily routine sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة روتين يومي."
         }
       ],
       "text": [
@@ -3182,6 +3309,16 @@ window.revisionData = {
           "q_ar": "أكمل: We eat in the ____ room.",
           "a_ar": "dining",
           "exp": "We eat in the dining room."
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: e p s e l",
+          "a_ar": "sleep",
+          "exp": "sleep"
+        },
+        {
+          "q_ar": "أكمل: I ____ a book. (read)",
+          "a_ar": "read",
+          "exp": "I read a book."
         }
       ],
       "matching": [

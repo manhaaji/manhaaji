@@ -1995,6 +1995,221 @@ window.richLessonData = {
               ]
             }
           ]
+        },
+        {
+          "title": "✅ Review: مراجعة الوحدات 1-3 — ص44-48",
+          "steps": [
+            {
+              "title": "1) Let's Review Units 1, 2, and 3 — ص44",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u3/06-review-listen-and-repeat.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Let's Review Units 1, 2, and 3</b><br><b>Greetings:</b> Hello, Goodbye. What's your name?<br><b>Classroom objects:</b> chair, desk, book, eraser, bag, ruler, door, window, board<br><b>Colors:</b> red, blue, green, yellow<br><b>Shapes:</b> circle, square, triangle<br><b>Numbers:</b> one, two, three, four, five, six, seven, eight, nine, ten<br><br><b>Language in use: a full sentence.</b> \"This is a red book.\" \"I have three pencils.\"<br><b>Question and answer practice:</b> \"How many chairs are there?\" \"There are four chairs.\"<br><b>Classroom phrases:</b> \"What is this?\" \"I have a ruler.\" \"I see a blue square.\""
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "chair",
+                    "desk",
+                    "book",
+                    "eraser",
+                    "bag",
+                    "ruler",
+                    "door",
+                    "window",
+                    "board"
+                  ]
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "red",
+                    "blue",
+                    "green",
+                    "yellow"
+                  ]
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "circle",
+                    "square",
+                    "triangle"
+                  ]
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "one",
+                    "two",
+                    "three",
+                    "four",
+                    "five",
+                    "six",
+                    "seven",
+                    "eight",
+                    "nine",
+                    "ten"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص45",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Find the big yellow pencil.</b> انظر إلى الصورة وأشر إلى القلم الأصفر الكبير."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the sentences (one / big / three) — 1. This is a ____ desk.",
+                  "a": "big ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete — 2. I have ____ eraser.",
+                  "a": "one ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete — 3. There are ____ triangles on the board.",
+                  "a": "three ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: t c a",
+                  "a": "cat ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: n e p",
+                  "a": "pen ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: d b e",
+                  "a": "bed ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: x o b",
+                  "a": "box ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: n u s",
+                  "a": "sun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the letters: o d g",
+                  "a": "dog ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) تدريبات الكتاب ص46-47",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> red – blue – green – yellow – ruler – bag – door – window – board."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Fill in the blanks (read, draw, play, clean, write) — a) I ____ in my notebook.",
+                  "a": "write ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b) I ____ a picture.",
+                  "a": "draw ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c) I ____ my desk.",
+                  "a": "clean ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d) I ____ a book.",
+                  "a": "read ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e) I ____ with my friends.",
+                  "a": "play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: read / I / book. / my",
+                  "a": "I read my book. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: up / Stand / !",
+                  "a": "Stand up! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Reorder the words: my / I / clean / desk.",
+                  "a": "I clean my desk. ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Draw and color objects and shapes. Write two sentences to describe your drawings.</b>"
+                }
+              ]
+            },
+            {
+              "title": "4) تدريبات الكتاب ص48",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Match the words to the pictures — المكتب",
+                  "a": "desk ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the words to the pictures — الكتاب الأحمر",
+                  "a": "book ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the words to the pictures — الكرسي الأخضر",
+                  "a": "chair ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the words to the pictures — الممحاة",
+                  "a": "eraser ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the words to the pictures — المسطرة",
+                  "a": "ruler ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the words to the pictures — الحقيبة البرتقالية",
+                  "a": "bag ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Color the shapes:</b> circle = red, square = blue, triangle = green.<br>Practice the name of each shape. Say: This is a blue square."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write 3 sentences from what you learned</b><br>Examples: I see four red books. / The chair is blue. / This is a big triangle."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3709,6 +3924,405 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "اكتب جملتين عن غرفتك المفضلة مثل: «The kitchen is big. There is a table in the kitchen.»"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✅ Review: مراجعة الوحدات 4-6 — ص93-101",
+          "steps": [
+            {
+              "title": "1) Let's Review Units 4, 5, and 6 — ص93",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Let's Review Units 4, 5, and 6</b><br><b>Family members:</b> father, mother, sister, brother, grandmother, grandfather<br><b>Daily routine:</b> cook, clean, eat, sleep, watch, read, wash, sit, help<br><b>Rooms in the house:</b> bathroom, kitchen, living room, bedroom, dining room, garden, hall, balcony<br><br><b>Grammar focus: there is / there are</b><br>\"There is a bed in the bedroom.\" \"There are four chairs at the table.\"<br><b>Daily routine</b><br>\"I wake up at 7 o'clock.\" \"My father cooks in the kitchen.\"<br><b>Classroom phrases</b><br>\"Where do you eat?\" \"Who washes the dishes?\" \"There is a lamp on the table.\""
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "father",
+                    "mother",
+                    "sister",
+                    "brother",
+                    "grandmother",
+                    "grandfather",
+                    "cook",
+                    "clean",
+                    "eat",
+                    "sleep",
+                    "watch",
+                    "read",
+                    "wash",
+                    "sit",
+                    "help"
+                  ]
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "bathroom",
+                    "kitchen",
+                    "living room",
+                    "bedroom",
+                    "dining room",
+                    "garden",
+                    "hall",
+                    "balcony"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) Listening and Speaking / Reading and Writing — ص94",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u6/07-review-describe-and-guess.mp3",
+                  "label": "🎧 Describe and Guess Game"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>\"Describe and Guess\" Game:</b> The teacher describes a room, an object, or a family member.<br>Example: This is where you sleep. → The bedroom!<br><b>Practice:</b> Students describe their home or family to a partner in full sentences. \"My sister is kind. We play in the garden.\" <b>Switch roles and repeat.</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the Room or Family Member — 1. This is where we cook.",
+                  "a": "المطبخ (kitchen) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match — 2. This is where we sleep.",
+                  "a": "غرفة النوم (bedroom) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match — 3. This is where we eat.",
+                  "a": "غرفة الطعام (dining room) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match — 4. This is my mother.",
+                  "a": "الأم (المرأة التي تحمل الطفل) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match — 5. This is my brother.",
+                  "a": "الأخ (الولدان) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match — 6. This is my grandmother.",
+                  "a": "الجدة ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Choose the correct answer — ص95-96",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "1. Who's this? (صورة الجدة)",
+                  "a": "a) This is my grandmother. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. Where is the bed? (غرفة النوم)",
+                  "a": "a) It's in the bedroom. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What do you do at night? (ولد يفرّش أسنانه)",
+                  "a": "b) I brush my teeth. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. What does your dad do in the evening? (الأب أمام التلفاز)",
+                  "a": "d) He watches TV. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. What is in the dining room?",
+                  "a": "b) A table and chairs. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. What do you do after school? (ولد يلعب كرة القدم)",
+                  "a": "c) I play after school. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. Choose the correct answer — الأم والبنت تقطعان الخضار",
+                  "a": "b) My mom cooks dinner. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — بنت تفرّش أسنانها",
+                  "a": "b) I brush my teeth. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — ولد يلعب الكرة",
+                  "a": "a) He plays football. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — صورة المطبخ",
+                  "a": "a) I eat in the kitchen. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — ولد يقرأ كتابًا في سريره",
+                  "a": "b) I read a book. ✓"
+                }
+              ]
+            },
+            {
+              "title": "4) Reorder the letters — ص97",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "h/t/b/a/o/o/m/r",
+                  "a": "bathroom ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "p/l/h/e",
+                  "a": "help ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "s/r/t/e/s/i",
+                  "a": "sister ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "k/o/o/c",
+                  "a": "cook ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "n/h/e/k/c/i/t",
+                  "a": "kitchen ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "o/o/r/m",
+                  "a": "room ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "h/s/b/r/u",
+                  "a": "brush ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "l/a/p/y",
+                  "a": "play ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "e/p/s/e/l",
+                  "a": "sleep ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Use the words to complete — 1. bed: This is my ____.",
+                  "a": "bed ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. kitchen: I eat in the ____.",
+                  "a": "kitchen ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. book: I read a ____.",
+                  "a": "book ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. TV: My father watches ____.",
+                  "a": "TV ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. room: I clean my ____.",
+                  "a": "room ✓"
+                }
+              ]
+            },
+            {
+              "title": "5) Reorder the letters (صور) — ص98-99",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "1 r/e/o/s (وردة)",
+                  "a": "rose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2 e/o/s/n (أنف)",
+                  "a": "nose ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3 b/u/c/e (مكعب)",
+                  "a": "cube ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4 e/g/u/l (صمغ)",
+                  "a": "glue ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5 n/u/s (شمس)",
+                  "a": "sun ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6 h/t/s/i",
+                  "a": "this ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7 h/a/t/t",
+                  "a": "that ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8 t/h/e/t/e",
+                  "a": "teeth ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9 h/m/a/t",
+                  "a": "math ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "10 m/h/b/u/t (إبهام)",
+                  "a": "thumb ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "11 h/i/a/c/r (كرسي)",
+                  "a": "chair ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "12 t/f/h/a/r/e",
+                  "a": "father ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "13 u/b/e/l (اللون الأزرق)",
+                  "a": "blue ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "14 h/s/i/p (سفينة)",
+                  "a": "ship ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "15 h/s/p/o (متجر)",
+                  "a": "shop ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "16 f/s/i/h (سمكة)",
+                  "a": "fish ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "17 s/c/e/h/e/e (جبن)",
+                  "a": "cheese ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "18 h/i/c/n/e/c/k (دجاجة)",
+                  "a": "chicken ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "19 h/c/l/u/n (غداء)",
+                  "a": "lunch ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "20 b/h/e/c/a (شاطئ)",
+                  "a": "beach ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "21 h/i/n/c (ذقن)",
+                  "a": "chin ✓"
+                }
+              ]
+            },
+            {
+              "title": "6) Fill in the missing letter — ص100-101",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "Word bank: thumb – that – fish – beach – math – rose – shop – nose – chicken – ship – cube – chin – lunch – this – glue – teeth – the – cheese"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. _ose",
+                  "a": "rose ✓ (r)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. cu_e",
+                  "a": "cube ✓ (b)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. n_se",
+                  "a": "nose ✓ (o)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. g_ue",
+                  "a": "glue ✓ (l)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. t_e",
+                  "a": "the ✓ (h)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. _his",
+                  "a": "this ✓ (t)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7. tha_",
+                  "a": "that ✓ (t)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8. t_eth",
+                  "a": "teeth ✓ (e)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "9. ma_h",
+                  "a": "math ✓ (t)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "10. th_mb",
+                  "a": "thumb ✓ (u)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Write 2 sentences describing your home and family.</b><br><b>Trace the words:</b> kitchen – living room – bedroom – bathroom – dining room – garden – hall – balcony."
                 }
               ]
             }
