@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معاينة: الصفحة الملونة | منصة منهجي</title>
+<link rel="icon" type="image/png" href="../images/logo.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root { --primary:#0056b3; --secondary:#00a8cc; --accent:#ff6b6b; --dark:#2c3e50; --light:#f4f7f6; --white:#fff; --success:#28a745; --gradient:linear-gradient(135deg,#0056b3,#00a8cc); }
+* { box-sizing:border-box; }
+body { font-family:'Cairo',sans-serif; background:linear-gradient(180deg,#eaf4ff,#f4f7f6 300px); margin:0; color:var(--dark); }
+header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,0,0,.05); display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000; }
+.logo-area { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.custom-logo { width:60px; height:60px; object-fit:contain; }
+.logo-text h1 { font-family:'Poppins'; font-size:1.4rem; color:var(--primary); margin:0; }
+.logo-text p { font-size:.72rem; color:#7f8c8d; font-weight:600; margin:0; }
+.header-btn { background:var(--light); color:var(--primary); border:1px solid var(--secondary); padding:8px 15px; border-radius:20px; font-weight:600; cursor:pointer; font-family:'Cairo'; font-size:.9rem; }
+.container { max-width:640px; margin:14px auto; padding:0 12px 40px; }
+.hero { background:var(--gradient); color:#fff; padding:22px 18px; border-radius:24px; text-align:center; margin-bottom:14px; box-shadow:0 10px 20px rgba(0,86,179,.25); position:relative; overflow:hidden; }
+.hero::after { content:"🔢"; position:absolute; font-size:5rem; opacity:.15; left:-10px; bottom:-18px; transform:rotate(-12deg); }
+.hero h2 { font-size:1.5rem; font-weight:900; margin:0 0 8px; }
+.hero p { font-size:.9rem; margin:6px auto 0; line-height:1.7; background:rgba(255,255,255,.18); border-radius:14px; padding:10px 14px; max-width:95%; }
+.hero .pt { font-size:.8rem; font-weight:800; background:#fff; color:var(--primary); padding:3px 16px; border-radius:20px; display:inline-block; margin-bottom:8px; }
+.video-frame { background:#fff; padding:10px; border-radius:22px; box-shadow:0 8px 18px rgba(0,0,0,.1); margin-bottom:14px; transform:rotate(-.4deg); }
+.video-frame iframe { width:100%; aspect-ratio:16/9; border:none; border-radius:14px; display:block; }
+.pdf-pill { width:100%; border:none; background:#fff; color:var(--success); font-family:'Cairo'; font-weight:900; font-size:1.05rem; border-radius:22px; padding:14px; box-shadow:0 8px 18px rgba(0,0,0,.08); cursor:pointer; display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:18px; }
+.pdf-holder { display:none; height:60vh; background:#fff; border-radius:22px; overflow:hidden; box-shadow:0 8px 18px rgba(0,0,0,.1); margin-bottom:18px; }
+.pdf-holder.open { display:block; }
+.pdf-holder iframe { width:100%; height:100%; border:none; }
+/* بطاقات ملونة مرحة */
+.fun-card { border-radius:22px; padding:18px; margin-bottom:16px; color:#fff; box-shadow:0 8px 16px rgba(0,0,0,.12); animation:pop .45s ease both; }
+@keyframes pop { from{opacity:0; transform:scale(.96);} to{opacity:1; transform:none;} }
+.c1 { background:linear-gradient(135deg,#0056b3,#00a8cc); }
+.c2 { background:linear-gradient(135deg,#ff6b6b,#ffa26b); }
+.c3 { background:linear-gradient(135deg,#28a745,#6fcf97); }
+.c4 { background:linear-gradient(135deg,#7b61ff,#b18cff); }
+.fun-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+.fun-emoji { font-size:1.8rem; background:rgba(255,255,255,.22); border-radius:14px; width:48px; height:48px; display:flex; align-items:center; justify-content:center; }
+.fun-title { font-weight:900; font-size:1.2rem; margin:0; }
+.fun-item { background:rgba(255,255,255,.16); border-radius:14px; padding:10px 14px; margin-top:8px; font-size:.95rem; line-height:1.7; }
+.fun-item b { background:#fff; color:#333; border-radius:10px; padding:1px 10px; margin-left:6px; font-weight:900; }
+.fun-item .eq { display:block; text-align:center; font-size:1.3rem; font-weight:900; background:rgba(255,255,255,.25); border-radius:12px; padding:8px; margin-top:6px; }
+.coll { background:#fff; border-radius:22px; box-shadow:0 6px 14px rgba(0,0,0,.08); margin-bottom:14px; overflow:hidden; }
+.coll-head { width:100%; border:none; background:#fff; padding:16px 18px; font-family:'Cairo'; font-weight:900; font-size:1.1rem; color:var(--primary); display:flex; align-items:center; gap:12px; cursor:pointer; text-align:right; }
+.coll-head .chev { margin-right:auto; transition:.3s; color:var(--secondary); }
+.coll.open .coll-head .chev { transform:rotate(180deg); }
+.coll-head .em { font-size:1.5rem; }
+.coll-body { display:none; padding:0 14px 14px; }
+.coll.open .coll-body { display:block; }
+.chip { display:inline-block; background:#eef5fc; color:var(--primary); font-weight:800; border-radius:16px; padding:6px 14px; margin:4px; font-size:.92rem; }
+.chip span { color:var(--secondary); font-weight:700; }
+.btn-rev { display:block; margin:22px auto 0; background:var(--accent); color:#fff; border:none; padding:13px 34px; border-radius:26px; font-family:'Cairo'; font-weight:900; font-size:1.05rem; cursor:pointer; box-shadow:0 8px 16px rgba(255,107,107,.4); }
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html" class="logo-area">
+    <img src="../images/logo.webp" alt="شعار منهجي" class="custom-logo">
+    <div class="logo-text"><h1>Manhaaji</h1><p>طريقك لفهم المنهج وإتقان العلم</p></div>
+  </a>
+  <button class="header-btn" onclick="location.href='../index.html'"><i class="fas fa-home"></i> الرئيسية</button>
+</header>
+<div class="container">
+  <div class="hero">
+    <span class="pt" id="pageTitle"></span>
+    <h2 id="unitTitle">...</h2>
+    <p id="unitDesc"></p>
+  </div>
+  <div class="video-frame"><iframe id="vidFrame" allowfullscreen loading="lazy"></iframe></div>
+  <button class="pdf-pill" onclick="document.getElementById('pdfHolder').classList.toggle('open')"><i class="fas fa-file-pdf"></i> ملزمة الفصل 📄</button>
+  <div class="pdf-holder" id="pdfHolder"><iframe id="pdfFrame" loading="lazy"></iframe></div>
+  <div id="cards"></div>
+  <div class="coll open" id="collVocab">
+    <button class="coll-head" onclick="this.parentElement.classList.toggle('open')"><span class="em">🗂️</span> شنطة الكلمات والرموز <i class="fas fa-chevron-down chev"></i></button>
+    <div class="coll-body" id="vocabBody"></div>
+  </div>
+  <button class="btn-rev" onclick="location.href='../revision.html?subject=primary/g1/pri_g1_t1_math_revision&ch=1'">يلا نتدرب! 🎯</button>
+</div>
+<script src="../data/primary/g1/pri_g1_t1_math.js"></script>
+<script>
+const unit = window.lessonData.units[0];
+document.getElementById('pageTitle').innerText = window.lessonData.pageTitle;
+document.getElementById('unitTitle').innerText = unit.title;
+document.getElementById('unitDesc').innerText = unit.description;
+let v = unit.vid||'';
+if (v.includes('watch?v=')) v = v.replace('watch?v=','embed/').split('&')[0];
+document.getElementById('vidFrame').src = v;
+document.getElementById('pdfFrame').src = unit.pdf;
+function blocks(t){ const g=[]; let c=null; t.split('\n').forEach(l=>{ l=l.trim(); if(!l)return;
+  if(l.startsWith('[')&&l.endsWith(']')){ c={title:l.slice(1,-1),lines:[]}; g.push(c);} else if(c) c.lines.push(l); }); return g; }
+const EMOJI = ['🧮','🎈','🌟','🚀','🎨','🐣','🍎','⏰','📐'];
+const C = document.getElementById('cards');
+let ci = 0;
+function funCard(title, items){
+  const cls = 'c' + ((ci % 4) + 1); const em = EMOJI[ci % EMOJI.length]; ci++;
+  const d = document.createElement('div'); d.className = 'fun-card ' + cls;
+  d.innerHTML = `<div class="fun-head"><span class="fun-emoji">${em}</span><h3 class="fun-title">${title}</h3></div>` + items.join('');
+  C.appendChild(d);
+}
+/* التلخيص: كل بلوك بطاقة ملونة، والأمثلة تظهر كبيرة */
+blocks(unit.extraTabs[1].content).forEach(g=>{
+  const items = g.lines.map(l=>{
+    const i = l.indexOf(':'); if(i<0) return '';
+    const k = l.slice(0,i).trim(), val = l.slice(i+1).trim();
+    if(k==='مثال') return `<div class="fun-item"><span class="eq">${val}</span></div>`;
+    return `<div class="fun-item"><b>${k}</b>${val}</div>`;
+  }).filter(Boolean);
+  funCard(g.title, items);
+});
+/* القواعد: بطاقات ملونة مع أمثلة كبيرة */
+blocks(unit.extraTabs[2].content).forEach(g=>{
+  const items = []; let cur='';
+  g.lines.forEach(l=>{
+    if(l.startsWith('*')) cur = l.replaceAll('*','').trim();
+    else if(l.startsWith('-')){
+      const body=l.slice(1).trim(); const parts=body.split('=');
+      const idea=parts[0].trim(); const ex=parts.slice(1).join('=').trim();
+      items.push(`<div class="fun-item"><b>${cur||'قاعدة'}</b>${idea}${ex?`<span class="eq">${ex}</span>`:''}</div>`);
+      cur='';
+    }
+  });
+  funCard(g.title, items);
+});
+/* شنطة الكلمات: شرائح */
+const vb = document.getElementById('vocabBody');
+blocks(unit.extraTabs[0].content).forEach(g=>{
+  const h = document.createElement('div'); h.style.cssText='font-weight:900;color:#0056b3;margin:10px 4px 2px'; h.innerText = g.title; vb.appendChild(h);
+  g.lines.forEach(l=>{ const p=l.split('|').map(x=>x.trim()); if(p.length===3){
+    const s=document.createElement('span'); s.className='chip'; s.innerHTML=`${p[0]} <span>${p[1]}</span> ${p[2]}`; vb.appendChild(s);
+  }});
+});
+</script>
+</body>
+</html>
