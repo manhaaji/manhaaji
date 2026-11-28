@@ -454,7 +454,7 @@
             dataArray.forEach((item, index) => {
                 
                 // Check if this is a matching question
-                if(type === 'matching' || item.type === 'matching' || (item.colA && item.colB && item.answers)) {
+                if(type === 'matching' || item.type === 'matching' || (item.colA && item.colB && (item.answers || item.answer))) {
                     const isEnglish = /[a-zA-Z]/.test(item.q || item.q_eng || item.q_ar || "");
                     const dir = isEnglish ? 'ltr' : 'rtl';
                     
@@ -463,7 +463,7 @@
                     let cleanTitle = rawTitle.split('(')[0].trim();
                     
                     // 2. AUTO-GENERATE TEXT ANSWER: Convert {"أ":"3", "ب":"1"} into "(أ مع 3 ، ب مع 1)"
-                    let textAnswerStr = Object.entries(item.answers || {})
+                    let textAnswerStr = Object.entries(item.answers || item.answer || {})
                         .map(([k, v]) => `${k} مع ${v}`)
                         .join(' ، ');
 
@@ -482,7 +482,7 @@
                     }
 
                     const uniqueId = 'match-' + Math.random().toString(36).substr(2, 9);
-                    const answersJson = encodeURIComponent(JSON.stringify(item.answers));
+                    const answersJson = encodeURIComponent(JSON.stringify(item.answers || item.answer));
                     const formattedExp = formatExplanation(item.exp);
 
                    html += `
