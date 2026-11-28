@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: Life in a Digital World",
       "description": "Unit 1 (Life in a Digital World): Tarek's blog post «A Day in My Digital Life»، Ayman's talk and the hybrid bus listening, adverbs of frequency and parts of speech, Joury's email «Digital Devices»، word families, the story «The Magic Classroom» (Chapter One), writing an email to a friend, capital letters, the team project, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=Nrz_GoQ1LMA",
       "pdf": "https://drive.google.com/uc?id=1PZCtdvX7ZifLPKh6JStLUJshw3PthHIx&export=download",
       "sections": [
         {
@@ -726,7 +726,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: Learning to Learn",
       "description": "Unit 2 (Learning to Learn): learning styles and the text «Different Ways People Learn»، the listening texts about learning how to learn and Ahmed's talk, can/can't and the present continuous, «Benefits of Learning Together» and spidergrams, the story «The Magic Classroom» (Chapter Two: The Power of Unity), writing «My Learning Plan», period and question mark, the team project, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=_OsGF67KDx0",
       "pdf": "https://drive.google.com/uc?id=13z_U7jnwEj1-6W0aHn2-el1wHLNk7Be1&export=download",
       "sections": [
         {
@@ -1463,7 +1463,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: Role Models",
       "description": "Unit 3 (Role Models): the text «Dr. Samira Moussa»، Noha's blog and the Ahmed El-Mansy dialog, the past simple, «Dr. Gamal Hemdan»، suffixes and prefixes, the story «The Magic Classroom» (Chapter Three: The Greatest Lessons)، «Dr Mohamed Ghoniem» biography writing, commas, the team project, the Assessment Corner, and Review 1 (Units 1-3) folded in.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=QlHhyr9ti3U",
       "pdf": "https://drive.google.com/uc?id=1YHsfQe1TIElOD877a5PkOZyJlApGJLWF&export=download",
       "sections": [
         {
@@ -2441,7 +2441,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: Smart Choices",
       "description": "Unit 4 (Smart Choices): the text about Youssef's party, the listening about decisions and consequences and Akmal's blog post, the first conditional and should / shouldn't, the interview «A Wise Decision»، synonyms and antonyms, the story «The Dream Team» (Chapter One: Never Give Up)، writing a blog post with advice, the exclamation point, the team project, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=vJ1D5hgtkcQ",
       "pdf": "https://drive.google.com/uc?id=1VXqs2bfBDLlAVBkJUMQUMAEeiFFA9BR-&export=download",
       "sections": [
         {
@@ -3176,7 +3176,7 @@ window.richLessonData = {
       "id": 5,
       "title": "الوحدة الخامسة: Future Dreams",
       "description": "Unit 5 (Future Dreams): the advertisement «Discover Your Future»، Malek's post and the interview with Dr. Farouq El-Baz, be + going to, Omar's career plan, collocations, the story «The Dream Team» (Chapter Two)، writing a review of a dream job, the apostrophe, the dream-job mind map, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=qxA_k49C_HY",
       "pdf": "https://drive.google.com/uc?id=1oOLknIuJYnyhLHMbjX0_U1qWx1Qv1Zt7&export=download",
       "sections": [
         {
@@ -3855,7 +3855,7 @@ window.richLessonData = {
       "id": 6,
       "title": "الوحدة السادسة: Global Citizens",
       "description": "Unit 6 (Global Citizens): the school handbook on being a global citizen, the talk between Mariam and Zaid and Hani's story, must / mustn't, review of tenses, the text «A Global Responsibility» about the oceans, connectors (because / so / although)، the story «The Dream Team» (Chapter Three: A Team of Tomorrow)، writing a social media post, the poster project, the Assessment Corner, and Review 2 (New Alamein, Sara's decision, career planning, dialog, biography).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=Eg1VMrAQykY",
       "pdf": "https://drive.google.com/uc?id=1h456QE7V_i0WiSbiArB6rLQUHFPeMIcV&export=download",
       "sections": [
         {

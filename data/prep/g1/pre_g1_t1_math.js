@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعلّم التناسب وتطبيقات النسبة والتناسب (مقياس الرسم والتقسيم التناسبي والنسبة المئوية)، ثم المجموعات والعمليات عليها، والعمليات على الأعداد الصحيحة والأعداد النسبية.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=tmOPqnBPMwg",
       "pdf": "https://drive.google.com/uc?id=13xp-5BOtP2O6OuSl3Le_SQ-FhLdp7X4k&export=download",
       "sections": [
         {
@@ -1845,7 +1845,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الجبر",
       "description": "نتعلّم استخدام الرموز لتمثيل الأعداد المجهولة، والتعبيرات والصيغ الرياضية، والحدود الجبرية وتبسيط المقادير الجبرية، ثم تكوين المعادلات الخطية وحلها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=XWUJR8fDq_8",
       "pdf": "https://drive.google.com/uc?id=1hqDQaZfR9sWn24LUunxAhqJt7-3r3Slq&export=download",
       "sections": [
         {
@@ -2634,7 +2634,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: الإحصاء",
       "description": "نتعلم تنظيم البيانات في جداول تكرارية ومدرجات ومخططات الساق والأوراق والمخطط الصندوقي، ونميز المخططات المضللة، ونحسب الوسط الحسابي للبيانات والجداول التكرارية، ونمثل البيانات بالقطاعات الدائرية.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=QsVbmzc-3Ao",
       "pdf": "https://drive.google.com/uc?id=18tF3L3uPHFOGmD8chwzfaOeZJZr-HNCx&export=download",
       "sections": [
         {
@@ -3619,7 +3619,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: الهندسة والقياس",
       "description": "نتعرف أنواع الزوايا والعلاقات بينها، والتوازي والزوايا الناتجة من قطع مستقيم لمستقيمين متوازيين، وزوايا المثلث ومتباينته، والأشكال الرباعية الخاصة، والمضلعات ومحاور تماثلها، والإحداثيات ومسقط النقطة ومنتصف القطعة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=u7hcu2qQuKU",
       "pdf": "https://drive.google.com/uc?id=18EnoE8DP2Lr5GTAl4QKgBgU0pI4v-O6H&export=download",
       "sections": [
         {
@@ -5598,7 +5598,7 @@ window.richLessonData = {
       "id": 5,
       "title": "التقييم النهائي للفصل الدراسي الأول",
       "description": "نحل معًا التقييم النهائي الوارد في الكتاب بالتفصيل، بعد تذكير سريع بقوانين الفصل: النسبة والتناسب والنسبة المئوية، العمليات على الأعداد، الجبر والمعادلات، الهندسة والإحصاء.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=7lQ46dgRpxI",
       "pdf": "https://drive.google.com/uc?id=1dJXp7OkkO7T2TE4YcLZ1NB462G3RHC7l&export=download",
       "sections": [
         {

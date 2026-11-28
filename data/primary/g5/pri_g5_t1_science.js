@@ -5,7 +5,7 @@ window.richLessonData = {
    "id": 1,
    "title": "الفصل الأول: العظام والعضلات",
    "description": "نتعلم في هذا الفصل: انقباض وانبساط العضلات، وتركيب العظام، والهيكل العظمي الكامل للجسم، وأجسام الحيوانات، وركن إثرائي: الميكانيكا الحيوية (كيف يتحرك الجسم) لعدّاء الصحراء (الجمل).",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=HVkejcqhHgQ",
    "pdf": "https://drive.google.com/uc?id=1RkPXr2t47S7M0UazsSY1gw6-vCS5lmu7&export=download",
    "sections": [
     {
@@ -710,7 +710,7 @@ window.richLessonData = {
    "id": 2,
    "title": "الفصل الثاني: التغيرات في الفصول",
    "description": "نتعلم في هذا الفصل: التغيرات خلال السنة، والحيوانات ودرجة الحرارة، وركن إثرائي: حكمة الصحراء (ثعلب الفنك والملابس التقليدية).",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=00631mIiL04",
    "pdf": "https://drive.google.com/uc?id=1W5X0fneFjRa1JplbiLWt2M-CXxSEjVof&export=download",
    "sections": [
     {
@@ -1098,7 +1098,7 @@ window.richLessonData = {
    "id": 3,
    "title": "الفصل الثالث: شروط الإنبات",
    "description": "نتعلم في هذا الفصل: تركيب البذرة وعناصرها الغذائية، والماء والإنبات، والهواء والإنبات، ودرجة الحرارة والإنبات، وملخص الإنبات، وركن إثرائي: ما أشكال وألوان بذور النباتات المألوفة؟.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=kMdB-t5CxRI",
    "pdf": "https://drive.google.com/uc?id=1WfyZIH9-tHMqVPDAJ4R6uEi9cXkljB6A&export=download",
    "sections": [
     {
@@ -1917,7 +1917,7 @@ window.richLessonData = {
    "id": 4,
    "title": "الفصل الرابع: شروط النمو",
    "description": "نتعلم في هذا الفصل: ضوء الشمس والنمو، والسماد والنمو، وركن إثرائي (الفصلان ٣ و٤): البذور السحرية التي تسافر عبر آلاف السنين.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=qEtPat-oaMM",
    "pdf": "https://drive.google.com/uc?id=1pZ7EUDln9T5xiV7I10DBXH4CTGGMiR8t&export=download",
    "sections": [
     {
@@ -2387,7 +2387,7 @@ window.richLessonData = {
    "id": 5,
    "title": "الفصل الخامس: من الزهرة إلى الثمرة",
    "description": "نتعلم في هذا الفصل: تركيب زهرة نبات اللوف، وكيف نستخدم المجهر؟، والتلقيح وكيف تنمو الثمار.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=o0U6Zf44fbk",
    "pdf": "https://drive.google.com/uc?id=1d0VpJBgXMMdxpBdxEs5nRTZNcAsKbFg5&export=download",
    "sections": [
     {
@@ -2935,7 +2935,7 @@ window.richLessonData = {
    "id": 6,
    "title": "الفصل السادس: نمو الإنسان والتكاثر",
    "description": "نتعلم في هذا الفصل: مراحل نمو الإنسان، وأوجه التشابه بين الأبناء والآباء، وشروط النمو الصحي.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=YJ_7S_mPg7Q",
    "pdf": "https://drive.google.com/uc?id=1AGeqwUOz4H44og-8zM-rp-WT-8mk5tOz&export=download",
    "sections": [
     {
@@ -3362,7 +3362,7 @@ window.richLessonData = {
    "id": 7,
    "title": "الفصل السابع: نمو الحيوانات وتكاثرها",
    "description": "نتعلم في هذا الفصل: حيوانات تلد صغارًا، وحيوانات تضع البيض، ومقارنة الحيوانات والحفاظ على النوع.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=Lr7xfSYmmfM",
    "pdf": "https://drive.google.com/uc?id=15KLV-saaE03zXYDyMm7UwcZ-aV3De7lm&export=download",
    "sections": [
     {
@@ -3779,7 +3779,7 @@ window.richLessonData = {
    "id": 8,
    "title": "الفصل الثامن: تغيرات الطقس",
    "description": "نتعلم في هذا الفصل: السحب والطقس، وحركة السحب، والتنبؤ بالطقس، وهيّا نتوسّع: كيف نلاحظ تغيرات الطقس؟.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=_eYu9ctyrOM",
    "pdf": "https://drive.google.com/uc?id=1SozEYNFXXkFsv5L9BM35o-ZK0jW_8r_8&export=download",
    "sections": [
     {
@@ -4231,7 +4231,7 @@ window.richLessonData = {
    "id": 9,
    "title": "الفصل التاسع: دورة الماء",
    "description": "نتعلم في هذا الفصل: تبخّر الماء، وبخار الماء في الهواء، وإلى أين يذهب الماء؟ (دورة الماء)، وركن إثرائي الفصل ٨: قراءة سماء الصحراء: سحب مصر وطقسها، وركن إثرائي الفصل ٩: الماء الذي يختفي ويعود: دورة ماء النيل، ومهارات العلم: صفحات نهاية الكتاب.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=X-LrTdNPaZ0",
    "pdf": "https://drive.google.com/uc?id=1MMCfsbmYIPN2wWVYJ9gD8_HCtjdVYqvy&export=download",
    "sections": [
     {

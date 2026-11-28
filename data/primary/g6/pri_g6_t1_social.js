@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
       "description": "يتعرف التلميذ على موقع الوطن العربي وأهميته، وتضاريسه ومناخه ونباته الطبيعي، والتحديات البيئية التي تواجهه.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=k4cJDhUZpbo",
       "pdf": "https://drive.google.com/uc?id=1XZ0utKVBwJpICwfiHMYy1hIFsq0_Fo0g&export=download",
       "sections": [
         {
@@ -1619,7 +1619,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
       "description": "النشأة والهجرة، الخلفاء الراشدون، الأمويون والعباسيون",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=ahyEm-JgmoM",
       "pdf": "https://drive.google.com/uc?id=1yBUXw3JfJ5eV9OuhRTmzT4iamR0fJJUY&export=download",
       "sections": [
         {
@@ -3221,7 +3221,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
       "description": "الزراعة والثروة الحيوانية والسمكية والمعادن والطاقة والسياحة",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=1Ig0ES5NJJ4",
       "pdf": "https://drive.google.com/uc?id=1EsxX9FbA1dwKkS19SZdkEYX9V9UoemhB&export=download",
       "sections": [
         {
@@ -4731,7 +4731,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة على الفصل الدراسي الأول",
       "description": "مراجعة عامة على الفصل الأول: صواب وخطأ، واختر الإجابة، وبم تفسر، والنتائج، وما تشير إليه العبارة، وماذا يحدث إذا. إجاباتها مقترحة لأن الكتاب لا يطبعها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=6kT6PlMUsY4",
       "pdf": "https://drive.google.com/uc?id=1anoWD2enOlMtJoAJ6zjlYzyW1ONYaX4j&export=download",
       "sections": [
         {

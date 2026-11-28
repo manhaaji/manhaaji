@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: مصر موقع متميز وطبيعة متنوعة",
       "description": "الموقع الفلكي، مظاهر السطح، المناخ، النباتات الطبيعية والحيوانات البرية",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=cLHUxhWU2JA",
       "pdf": "https://drive.google.com/uc?id=1q9hhpBvH2de8E9sxOs8a7e7rsfwlmwoR&export=download",
       "sections": [
         {
@@ -1691,7 +1691,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الحضارة المصرية القديمة",
       "description": "يتناول الوحدة الثانية من كتاب الدراسات الاجتماعية للصف الخامس الابتدائي: الحضارة المصرية القديمة من عصور ما قبل التاريخ حتى الفتح الإسلامي.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=bddpQvjd-Kk",
       "pdf": "https://drive.google.com/uc?id=1zdnauM-UkYHINoM55S_uBlk-ezJamAyu&export=download",
       "sections": [
         {
@@ -3142,7 +3142,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: كنوز مصر",
       "description": "الثروة المعدنية ومصادر الطاقة، موارد المياه، المشروعات القومية، مع تقييم الوحدة والمراجعة العامة على الفصل الدراسي الأول",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=0isfspNzmc8",
       "pdf": "https://drive.google.com/uc?id=1f91wAHjSRrFJmQcctvC1uKvAYrT-6rIn&export=download",
       "sections": [
         {
@@ -4865,7 +4865,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة على الفصل الدراسي الأول",
       "description": "مراجعة عامة على الفصل الأول: صواب وخطأ، واختر الإجابة، والفرق بين، وبم تفسر، والمقصود، والنتائج، وما تشير إليه العبارة. إجاباتها مقترحة لأن الكتاب لا يطبعها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=U9cpbxmLOC4",
       "pdf": "https://drive.google.com/uc?id=1sq6hOZacX01LZJ5B_9Dx-MLUoyGa1a8j&export=download",
       "sections": [
         {

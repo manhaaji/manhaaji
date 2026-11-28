@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "Unit 1: Gen Alpha",
       "description": "In this unit we learn: the reading text «Gen Alpha: The Young Digital Natives», the interview «Gen Alpha's Digital Life», the text «The Gen Z-Alpha Bridge», the story «The Little Inventor» (Chapter One: The Creative Fair), the dialog «Finding Balance», the present continuous tense, writing a blog, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=EPKJsqFiYwQ",
       "pdf": "https://drive.google.com/uc?id=1rb4Vg71KIVprjF1hYSOngZ8apxKFEzol&export=download",
       "sections": [
         {
@@ -728,7 +728,7 @@ window.richLessonData = {
       "id": 2,
       "title": "Unit 2: My Digital Footprint",
       "description": "In this unit we learn: the text «Protecting Your Privacy in the Digital Age», the podcast «Web Guardians», the text «Social Media and Your Digital Footprint», the story «The Little Inventor» (part 2: Never Stop Trying), the dialog «Staying Safe Online», the present simple and modal passive, writing tips to stay safe online, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=7BsdcjX3_3E",
       "pdf": "https://drive.google.com/uc?id=1dpcsTr_zKn0aFasNcmZyHTLknuVneJyA&export=download",
       "sections": [
         {
@@ -1421,7 +1421,7 @@ window.richLessonData = {
       "id": 3,
       "title": "Unit 3: Facing Challenges (with Review 1)",
       "description": "In this unit we learn: the text about Soha, Laila's story «Advice for Facing Challenges», the text «Traffic Problems in Cairo and Their Solutions», the story «The Little Inventor» (Chapter Three: Inspiring Success), the dialog «When Things Get Hard», the past simple and past continuous, writing a paragraph, the Assessment Corner, and Review 1.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=JI3PdmkPsrI",
       "pdf": "https://drive.google.com/uc?id=1t8JzL5pqsQ9mpSP4-Qg5VyLUySJwct5g&export=download",
       "sections": [
         {
@@ -2260,7 +2260,7 @@ window.richLessonData = {
       "id": 4,
       "title": "Unit 4: Art and Expression",
       "description": "In this unit we learn: the text «A World of Imagination!», the interview with the artist Youssef, the article «Mahmoud Mokhtar», the story «The Adventure of the Hidden Island» (Chapter One: Different, but connected), the museum dialog, the connectors because, so, but and although, writing an email about art, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=c2fu1WGUMhI",
       "pdf": "https://drive.google.com/uc?id=1PWsO1kGsN-SdoVDYLKQ7UIhXHQzahIku&export=download",
       "sections": [
         {
@@ -2954,7 +2954,7 @@ window.richLessonData = {
       "id": 5,
       "title": "Unit 5: Around the World",
       "description": "In this unit we learn: the blog «A Blogger's Journey (Japan and Morocco)», the audio «A Tour around Cairo», the text «Around the World in Four Amazing Places», the story «The Adventure of the Hidden Island» (Chapter Two: Freedom and Friendship), the dialog «Around the World», comparatives and superlatives, writing a social media post, and the Assessment Corner.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=ifg_A5kkamk",
       "pdf": "https://drive.google.com/uc?id=16iXgEhKfytAsvYNxYgMFV9qH3Z-5CEsr&export=download",
       "sections": [
         {
@@ -3674,7 +3674,7 @@ window.richLessonData = {
       "id": 6,
       "title": "Unit 6: Young Innovators (with Review 2)",
       "description": "In this unit we learn: the text «Making your Ideas Happen», the talk about Ahmed Zewail, the article about Hany Azer, the story «The Adventure of the Hidden Island» (Chapter Three: Teamwork), the dialog «Young Innovators», the first and second conditionals, writing a biography (Ahmed Idris), the Assessment Corner, and Review 2.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=sMMgislNNt0",
       "pdf": "https://drive.google.com/uc?id=1m46MPcdDzqXTK_9fm6vi1553OdNIbgGJ&export=download",
       "sections": [
         {
@@ -4504,7 +4504,7 @@ window.richLessonData = {
       "id": 7,
       "title": "Review 1 and Review 2",
       "description": "Term 1 review pages: Review 1 (Units 1 to 3: Gen Alpha, My Digital Footprint, Facing Challenges) and Review 2 (Units 4 to 6: Art and Expression, Around the World, Young Innovators), with the listening texts from the appendix, reading, grammar (Past Simple and Past Continuous, comparatives, connectors), vocabulary, writing tasks and story questions.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=SYzeh2Tu2pg",
       "pdf": "https://drive.google.com/uc?id=1WG4GXu8coFbfZ0yYAYhYxSDmsH8wnuJ2&export=download",
       "sections": [
         {

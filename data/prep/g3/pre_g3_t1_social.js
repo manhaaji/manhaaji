@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: الملامح الطبيعية والحضارية لقارات العالم الجديد",
       "description": "نتعلم في هذه الوحدة: موقع ومظاهر سطح قارات العالم الجديد، والحضارات القديمة في الأمريكتين (المايا والإنكا)، والكشوف الجغرافية لقارات العالم الجديد ودوافعها ونتائجها، والتقييم الختامي وأنشطة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=CyFxiyOPDEY",
       "pdf": "https://drive.google.com/uc?id=1xxmPZrtTsvI9IIStjVTbgbsEIe4Q2Xwm&export=download",
       "sections": [
         {
@@ -971,7 +971,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: مصر في عصر «محمد علي» وخلفائه",
       "description": "نتعلم في هذه الوحدة: تولية «محمد علي» حكم مصر وتثبيت دعائم حكمه، وسياسته الداخلية (الإدارية والعسكرية والاقتصادية والاجتماعية) والخارجية ومعاهدة لندن ١٨٤٠م، ثم مصر في عصر خلفائه (عباس الأول ومحمد سعيد وإسماعيل)، وأزمة الديون والتدخل الأجنبي، والتقييم الختامي وأنشطة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=QAU6FOV5uSM",
       "pdf": "https://drive.google.com/uc?id=1-aBaf3XzCXz0voz98XQ0K4of-YOAka7u&export=download",
       "sections": [
         {
@@ -2034,7 +2034,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: النُّظُم البيئية في قارات العالم الجديد",
       "description": "نتعلم في هذه الوحدة: نُظُم الغابات والحشائش في قارات العالم الجديد، والنُّظُم البيئية الصحراوية والمائية، ثم التغير المناخي (المقصود به وعوامله وتأثيراته والجهود الدولية ودور الفرد)، والتقييم الختامي وأنشطة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=tbu9JWUOwWo",
       "pdf": "https://drive.google.com/uc?id=1AW9Hfr64nKQnIf0W0s8ABPkGjG5tdUEy&export=download",
       "sections": [
         {
@@ -2650,7 +2650,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: الحركة الوطنية في مواجهة الاحتلال البريطاني",
       "description": "نتعلم في هذه الوحدة: الثورة العرابية وأسبابها وأحداثها، وبداية الاحتلال البريطاني لمصر وآثاره، ثم كفاح الحركة الوطنية بقيادة مصطفى كامل ومحمد فريد، والتقييم الختامي وأنشطة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=GI-rJQiRWwI",
       "pdf": "https://drive.google.com/uc?id=121MLIwOrmCXJA0Fqt3yA7ikommJjf_n7&export=download",
       "sections": [
         {
@@ -3143,7 +3143,7 @@ window.richLessonData = {
       "id": 5,
       "title": "المراجعة العامة على الفصل الدراسي الأول",
       "description": "مراجعة عامة تشمل الوحدات الأربع: خريطة صماء للأمريكيتين، واختر الإجابة الصحيحة، وصوّب ما تحته خط، وبم تفسر، وما النتائج المترتبة، ودلّل على صحة العبارات، وما العلاقة بين، وماذا كان سيحدث إذا، وقارن بين.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=jRBfyn2kYsY",
       "pdf": "https://drive.google.com/uc?id=1gMQDpU2PHw6tlD2UVmJZID2NmT6-BIu_&export=download",
       "sections": [
         {

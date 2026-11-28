@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: انتمائي قوتي",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «سيدة المقاومة المصرية (آمنة دهشان)»، ونص القراءة «العبور إلى المستقبل»، والمعرب والمبني من الأسماء والأفعال، والألف اللينة في الأسماء والأفعال، ونص «من صقور الوطنية»، وقصيدة «مصر التي في خاطري»، والمعنى المباشر والضمني.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=BpZhq9Y1DgU",
       "pdf": "https://drive.google.com/uc?id=1uDGKMiXQXkkOOUxNvEU-m5USlX6rPchz&export=download",
       "sections": [
         {
@@ -1021,7 +1021,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: بيتي مسئوليتي",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «أقدم وديعة في يد المصري»، ونص قراءة «من أجل غد» عن التنمية المستدامة والمبادرات الوطنية، وأدوات الربط، والقواعد النحوية (الضمائر - أسلوب الشرط)، والإملاء (الألف اللينة)، والخطبة الإقناعية، ونص قراءة «واحة مصرية صديقة للبيئة: مدينة الخارجة»، والنص الشعري «ريفنا المضيء» لمحمود غنيم، والتجانس اللفظي، وتقييم الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=qJMkfXeIdt4",
       "pdf": "https://drive.google.com/uc?id=1lIcRJHcL_VO0Bo_01WylsMXKrYTG5LOT&export=download",
       "sections": [
         {
@@ -2246,7 +2246,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: علم وقيم",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «إنسان أم ظل إنسان؟»، ونص «الخوارزمي»، والشرط الجازم وغير الجازم، ونص «من حضارة العرب»، وقصيدة «الكد سبيل المعالي» للإمام الشافعي، والتعبير والإملاء والخط.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=2KrPjfEVF9k",
       "pdf": "https://drive.google.com/uc?id=1FTx_55x6Paf2YavUiAgPttHQUsqZjwN9&export=download",
       "sections": [
         {
@@ -3079,7 +3079,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة",
       "description": "مراجعة عامة قبل الوحدة الأولى: قراءة نص «البطل ضمير المجتمع» وأبيات «يا وادي الكنانة» وأسئلتهما، والقواعد النحوية (اللازم والمتعدي، المجرد والمزيد، الصحيح والمعتل، الفعل ذو المفعولين، المبني للمعلوم والمجهول، الحال الجملة وشبه الجملة)، وتدريبان على فقرتين، وموضوع التعبير «السيرة الذاتية».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=5bRwcjji9ig",
       "pdf": "https://drive.google.com/uc?id=1mWmRqaVh7GJ2FDXbWyqh0fj8Mk5FqAl7&export=download",
       "sections": [
         {

@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعرّف الأعداد الحقيقية وغير النسبية، والفترات والعمليات عليها، ثم العمليات على الأعداد الحقيقية وقوانين الجذور التربيعية والتكعيبية وقوانين الأسس.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=ZT7icLldMww",
       "pdf": "https://drive.google.com/uc?id=1MncNoXTbthqDpijEKaG-U24DKKJx7B1Z&export=download",
       "sections": [
         {
@@ -1520,7 +1520,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الجبر",
       "description": "نتعلم التحليل بإخراج العامل المشترك الأكبر، وتحليل ثلاثية الحدود، وتحليل الحالات الخاصة، والتحليل بالتقسيم، ونستخدمه في حل المعادلات.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=YEIBoAultIM",
       "pdf": "https://drive.google.com/uc?id=1NYfUDPNNom1TAr5IRJeQ0MNVNImR0ZrV&export=download",
       "sections": [
         {
@@ -3279,7 +3279,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: الهندسة",
       "description": "نتعلم تطابق المثلثات ونظرية فيثاغورس وقطع المثلث المتوسطة والمتوسطات، والمثلث المتساوي الساقين، والزوايا الداخلة والخارجة للمضلعات.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=5BFcKcRNceA",
       "pdf": "https://drive.google.com/uc?id=10oGOCMqDUL2FhpNkyUCeeiQ6-F4rHieg&export=download",
       "sections": [
         {
@@ -5283,7 +5283,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: الإحصاء",
       "description": "نتعلم في هذه الوحدة: الدرس 4-1 «الجدول التكراري المتجمع الصاعد وتمثيله بيانيًا»، والدرس 4-2 «مقاييس النزعة المركزية للجدول التكراري ذي المجموعات» (الوسط الحسابي والوسيط والمنوال)، مع تقييم كل درس وتقييم الوحدة والنشاط. الأرقام منقولة من كتاب الوزارة (الصف الثاني الإعدادي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بعبارة (إجابة مشتقة).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=QAVQ21FW-UM",
       "pdf": "https://drive.google.com/uc?id=1Fqb47HUFpV15hIokzrqsVql2z1qNJrLH&export=download",
       "sections": [
         {
@@ -5984,7 +5984,7 @@ window.richLessonData = {
       "id": 5,
       "title": "التقييم النهائي للفصل الدراسي الأول",
       "description": "نحل معًا التقييم النهائي الوارد في الكتاب بالتفصيل، بعد تذكير سريع بقوانين الوحدات الأربع: الأعداد والعمليات عليها، الجبر، الهندسة، الإحصاء.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=LvDi4qUtV3Q",
       "pdf": "https://drive.google.com/uc?id=1NxBnHwtUPopCBnozR0EhEu0LgU0TrrAA&export=download",
       "sections": [
         {

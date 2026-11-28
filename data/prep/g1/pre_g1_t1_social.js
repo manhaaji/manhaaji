@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى (الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة) - الدرس الأول: قارة إفريقيا (الموقع والكشوف الجغرافية)",
       "description": "نتعلم في هذا الفصل: قارة إفريقيا (الموقع والكشوف الجغرافية).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=Ur-IGoMrkfU",
       "pdf": "https://drive.google.com/uc?id=1FtX-53l5egNOrtJSOsw9gi6c7sk_UvVr&export=download",
       "sections": [
         {
@@ -255,7 +255,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الأولى (الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة) - الدرس الثانى: مظاهر سطح قارة إفريقيا",
       "description": "نتعلم في هذا الفصل: مظاهر سطح قارة إفريقيا.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=DCIlQnmjwUE",
       "pdf": "https://drive.google.com/uc?id=1UjzHV5oKDpRyNAxyPsSTQslOEnrvsWAR&export=download",
       "sections": [
         {
@@ -510,7 +510,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الأولى (الملامح الطبيعية لقارة إفريقيا وحضاراتها القديمة) - الدرس الثالث: نهر النيل والحضارات القديمة فى إفريقيا",
       "description": "نتعلم في هذا الفصل: نهر النيل والحضارات القديمة فى إفريقيا، وتقييم ختامى على الوحدة الأولى.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=9OsCcBRGk2o",
       "pdf": "https://drive.google.com/uc?id=1EcegKTI3mcWKrpsWz_dsd2RDq69uRFlK&export=download",
       "sections": [
         {
@@ -832,7 +832,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الثانية (الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا) - الدرس الأول: عصر الدولة القديمة (عصر بناة الأهرام)",
       "description": "نتعلم في هذا الفصل: عصر الدولة القديمة (عصر بناة الأهرام).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=93zOxiPS3hY",
       "pdf": "https://drive.google.com/uc?id=1lVP5UlksqD8R9kUqeWLuPV1fbyOUQiZL&export=download",
       "sections": [
         {
@@ -1100,7 +1100,7 @@ window.richLessonData = {
       "id": 5,
       "title": "الوحدة الثانية (الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا) - الدرس الثانى: عصر الدولة الوسطى (عصر الرخاء الاقتصادى)",
       "description": "نتعلم في هذا الفصل: عصر الدولة الوسطى (عصر الرخاء الاقتصادى).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=fTcdb2KG4O8",
       "pdf": "https://drive.google.com/uc?id=1XAEolynBOSHTHiO4QR2B-dCOnzBUQKAv&export=download",
       "sections": [
         {
@@ -1368,7 +1368,7 @@ window.richLessonData = {
       "id": 6,
       "title": "الوحدة الثانية (الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا) - الدرس الثالث: عصر الدولة الحديثة (عصر المجد الحربى)",
       "description": "نتعلم في هذا الفصل: عصر الدولة الحديثة (عصر المجد الحربى)، وتقييم ختامى على الوحدة الثانية.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=dstJcMXEfMA",
       "pdf": "https://drive.google.com/uc?id=18-ep2JSSwQW7iZ_qxVPM7RTcXvs2Y9rs&export=download",
       "sections": [
         {
@@ -1696,7 +1696,7 @@ window.richLessonData = {
       "id": 7,
       "title": "الوحدة الثالثة (النظم البيئية فى قارة إفريقيا) - الدرس الأول: نظم الغابات فى إفريقيا (الغابات المدارية المطيرة وغابات البحر المتوسط)",
       "description": "نتعلم في هذا الفصل: نظم الغابات فى إفريقيا (الغابات المدارية المطيرة وغابات البحر المتوسط).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=BpeJ_MdKq1s",
       "pdf": "https://drive.google.com/uc?id=19pHqOvZAofNAqUVihMgTSvR0jx9gNhzp&export=download",
       "sections": [
         {
@@ -2010,7 +2010,7 @@ window.richLessonData = {
       "id": 8,
       "title": "الوحدة الثالثة (النظم البيئية فى قارة إفريقيا) - الدرس الثانى: نظم الحشائش (الحارة والمعتدلة) والصحارى الحارة فى إفريقيا",
       "description": "نتعلم في هذا الفصل: نظم الحشائش (الحارة والمعتدلة) والصحارى الحارة فى إفريقيا.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=huLVDc9zc10",
       "pdf": "https://drive.google.com/uc?id=1lhER-UsZVrJ2OmpFH-Wo187pPhbD6BiO&export=download",
       "sections": [
         {
@@ -2322,7 +2322,7 @@ window.richLessonData = {
       "id": 9,
       "title": "الوحدة الثالثة (النظم البيئية فى قارة إفريقيا) - الدرس الثالث: النظم البيئية المائية فى إفريقيا",
       "description": "نتعلم في هذا الفصل: النظم البيئية المائية فى إفريقيا، وتقييم ختامى على الوحدة الثالثة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=Wk5u20Dpwp0",
       "pdf": "https://drive.google.com/uc?id=1B_HDQgwAU09zUuj7n75zEC_iMLX2_dCx&export=download",
       "sections": [
         {
@@ -2715,7 +2715,7 @@ window.richLessonData = {
       "id": 10,
       "title": "انتشار الإسلام فى إفريقيا",
       "description": "نتعلم في هذا الفصل: انتشار الإسلام فى إفريقيا.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=vjCm2Zj-6W0",
       "pdf": "https://drive.google.com/uc?id=1n2kwcjPYxVVXM4z3W97juLzBcV9aESYb&export=download",
       "sections": [
         {
@@ -3165,7 +3165,7 @@ window.richLessonData = {
       "id": 11,
       "title": "دور مصر الحضارى فى قارة إفريقيا",
       "description": "نتعلم في هذا الفصل: دور مصر الحضارى فى قارة إفريقيا، وتقييم ختامى على الوحدة الرابعة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=8LBYvzTKbw0",
       "pdf": "https://drive.google.com/uc?id=1CIc0E4r0ACpSgMh2Kf59cBZSFFALh9GQ&export=download",
       "sections": [
         {
@@ -3508,7 +3508,7 @@ window.richLessonData = {
       "id": 12,
       "title": "مراجعة الفصل الدراسي الأول والاختبارات: إفريقيا وحضارة مصر",
       "description": "مراجعة عامة على الفصل الدراسي الأول (أحد عشر سؤالا عن الجغرافيا الطبيعية والنظم البيئية وتاريخ مصر القديمة والفتح الإسلامي لإفريقيا) والاختبار الأول والاختبار الثاني. الإجابات مقترحة لأن الكتاب لا يطبع نموذج الإجابة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=0IkjuqDOsRs",
       "pdf": "https://drive.google.com/uc?id=1VJ6ZZJF_3D_uPnVHZlrLaXquuyogVuK4&export=download",
       "sections": [
         {

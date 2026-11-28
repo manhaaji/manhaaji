@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: بناء المجتمع المسلم",
       "description": "نتعلم في هذه الوحدة: اسم الله الغني، وسورة المنافقون، والتفخيم والترقيق، ويسر الإسلام في الصلاة، وأعمال الرسول ﷺ في المدينة، والسيدة فاطمة الزهراء ﵂، والمسلم مهذب النفس، ومراجعة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=OTfer_bjpFY",
       "pdf": "https://drive.google.com/uc?id=1o-FAmoQ4XBoRYtJJEpK2eHHQk3S5-CqL&export=download",
       "sections": [
         {
@@ -398,7 +398,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: العفة والسماحة",
       "description": "نتعلم في هذه الوحدة: الإيمان بالقضاء والقدر، وسورة الجمعة (١-٨)، والإظهار والإدغام، والصلوات ذوات الأسباب، والمواطنة في مدينة الرسول ﷺ، وأم المؤمنين عائشة ﵂، والمسلم عفيف اللسان، ومراجعة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=i2BS7JUFKcE",
       "pdf": "https://drive.google.com/uc?id=1yBvFDpd7METxAqBF4fOZPs_7DPeM26Ns&export=download",
       "sections": [
         {
@@ -762,7 +762,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: التوحيد",
       "description": "نتعلم في هذه الوحدة: التوحيد أساس الحرية، وسورة الجمعة (٩-١١)، والإقلاب والإخفاء، وأحكام الصيام، وأحداث السنتين السابعة والثامنة للهجرة، وأم المؤمنين أم سلمة ﵂، والمسلم متسامح مع الآخر، ومراجعة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=bkipoWxnirU",
       "pdf": "https://drive.google.com/uc?id=1-Gyo4DCzIWDbRRdbOxCFl6i2oY4EsiBJ&export=download",
       "sections": [
         {
@@ -1128,7 +1128,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعات الوحدات الثلاث",
       "description": "مراجعة على الوحدات الأولى والثانية والثالثة: أسئلة اختيار من متعدد، وأكمل، وصح وخطأ مع التصويب، وأسئلة مقالية، في موضوعات: اسم الله الغني، سورة المنافقون، التفخيم والترقيق، القصر والجمع، بناء الدولة في المدينة، فاطمة الزهراء، القضاء والقدر، سورة الجمعة، الإظهار والإدغام والإقلاب والإخفاء، الاستسقاء، المواطنة، الصيام، أم سلمة، التسامح.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=bih6DPJrOFs",
       "pdf": "https://drive.google.com/uc?id=1-fVTB8sVhoiqoH7TpX6qa4fP77BUT4-p&export=download",
       "sections": [
         {

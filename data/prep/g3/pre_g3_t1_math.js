@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعلم في هذه الوحدة: الدرس 1-1 «قُوَى القُوَى» (قانون قوة القوة، وقوة حاصل ضرب قوتين، وقوة خارج قسمة قوتين)، والدرس 1-2 «المعادلات الأسية» (حل المعادلات الأسية باستخدام قوانين الأسس وخاصية تساوي القوى)، مع تقييم كل درس وتقييم الوحدة والنشاط.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=SIXEAS0oLEs",
       "pdf": "https://drive.google.com/uc?id=1uzlO9ZJjXioJVSAgogjoslXWWFALu77C&export=download",
       "sections": [
         {
@@ -1039,7 +1039,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الجبر",
       "description": "ندرس الدالة التربيعية وصيغتيها القياسية وصيغة الرأس وتمثيلها بيانياً، ونوجد أصفار كثيرات الحدود، ثم نتعامل مع دوال الكسور الجبرية النسبية: المجال والتبسيط والأصفار والمجال المشترك وتساوي الدوال والعمليات عليها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=SHYLjhPqcnA",
       "pdf": "https://drive.google.com/uc?id=1c-r_mfphAstSWTe8KdVCpdL0LtklY-64&export=download",
       "sections": [
         {
@@ -2846,7 +2846,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: الهندسة",
       "description": "ندرس تشابه المضلعات وتشابه المثلثات وحالاته، ثم التمدد في المستوى الإحداثي، والنسب المثلثية للزاوية الحادة وللزوايا الخاصة، وميل الخط المستقيم والعلاقة بين ميلي المستقيمين المتوازيين والمتعامدين، وأخيرا معادلة الخط المستقيم بصورها المختلفة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=98nB03K755E",
       "pdf": "https://drive.google.com/uc?id=1WIdXYvWKQzyTvZXj3LY3hL2kRXHG7GES&export=download",
       "sections": [
         {
@@ -5043,7 +5043,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: الإحصاء",
       "description": "نتعلم في هذه الوحدة: الدرس 4-1 «مقاييس التشتت» (المدى، والمدى الربيعي، والانحراف المعياري لمجموعة من المفردات ولتوزيع تكراري بسيط وذي مجموعات)، مع تقييم الدرس وتقييم الوحدة والنشاط. الأرقام منقولة من كتاب الوزارة (الصف الثالث الإعدادي، الترم الأول 2026/2027) والإجابات المشتقة موضحة بعبارة (إجابة مشتقة).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=6A4A3ClurvQ",
       "pdf": "https://drive.google.com/uc?id=1z-0NSFGe696QdKyLx53t2VMxBTDn6dFT&export=download",
       "sections": [
         {
@@ -5681,7 +5681,7 @@ window.richLessonData = {
       "id": 5,
       "title": "التقييم النهائي للفصل الدراسي الأول",
       "description": "نحل معًا التقييم النهائي الوارد في الكتاب بالتفصيل، بعد تذكير سريع بقوانين الوحدات الأربع: الأعداد والعمليات عليها، الجبر، الهندسة، الإحصاء.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=ToIaC7Om2fc",
       "pdf": "https://drive.google.com/uc?id=1_MRBvmDBfS5lMkoMvDcatpjRXIc7XY50&export=download",
       "sections": [
         {

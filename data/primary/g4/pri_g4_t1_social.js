@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: اتجاهاتنا ترسم خطواتنا",
       "description": "نتعلم في هذه الوحدة: كيف نحدد الأماكن من حولنا بالمخططات (منزل أحمد ومنزل ليلى ومدرسة سارة)، وكيف نختار الطريق، والاتجاهات الأصلية والفرعية وتحديدها بالشمس والنجم القطبي والبوصلة، والخريطة وعناصرها وحساب المسافة بمقياس الرسم وألوانها وأهميتها، وتطور الخريطة (المصريون القدماء، الإدريسي، مريم الإسطرلابي، نظام GPS، الصور الجوية والفضائية)، ومصادر جمع المعلومات الأولية والثانوية والتمييز بين الحقائق والآراء والشائعات.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=nn19_HChY0c",
       "pdf": "https://drive.google.com/uc?id=1Ce14ja1j6hQU_ipQe3YctIumn8j8Weee&export=download",
       "sections": [
         {
@@ -1557,7 +1557,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: مدينتنا وحياتنا اليومية",
       "description": "كيف تبدو مدينتنا، تطورها، أماكنها الخدمية، مدينتنا في المستقبل، وموقع محافظتي",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=AYBlDrDduig",
       "pdf": "https://drive.google.com/uc?id=1vm3PUxzPBwH1x3RiPy5UgnC11zgEBbmr&export=download",
       "sections": [
         {
@@ -3115,7 +3115,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: مصر وطننا",
       "description": "عَلَم مصر، مصر على خريطة العالم، تضاريس مصر، ثرواتها الطبيعية والبشرية، ومعالمها التاريخية، مع المراجعة العامة على الفصل الأول",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=6_oDphPbHGQ",
       "pdf": "https://drive.google.com/uc?id=1ynRGJnBGpx6heoiPVECqBAF1aV2XfEFh&export=download",
       "sections": [
         {
@@ -5170,7 +5170,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة على الفصل الدراسي الأول",
       "description": "مراجعة عامة على الفصل الأول: خريطة مصر وتحديد الأرقام، وصح وخطأ، واختر الإجابة، والمقصود بالمصطلحات، والتفسير والنتائج والأدلة. إجاباتها مقترحة لأن الكتاب لا يطبعها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=_OnzlFbRm40",
       "pdf": "https://drive.google.com/uc?id=1n3u0Bs8-8wj0gA-L-jo_NAOWaye2r0uF&export=download",
       "sections": [
         {

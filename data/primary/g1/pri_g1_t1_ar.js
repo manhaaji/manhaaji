@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: أسرتي",
       "description": "نتعلم في هذه الوحدة: قصة «أميرة وأسرتها السعيدة» ونشيد «أسرتي»، والحروف: أ – ب – م – ح – ج – د – خ – ت، وقصة القارئ الصغير «أحب أسرتي».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=gb_-8cRO3Qs",
       "pdf": "https://drive.google.com/uc?id=1nDVD7zq-bOoN7nTQ6e9xdJC1XHct7--7&export=download",
       "sections": [
         {
@@ -605,7 +605,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: حيواناتي",
       "description": "نتعلم في هذه الوحدة: قصة «عالم الحيوان» ونشيد «لوحتي الجديدة»، والحروف: ل – س – ن – ر – ف – ك – ق، وقصة القارئ الصغير «ماذا تأكل؟».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=FySgzklPZI4",
       "pdf": "https://drive.google.com/uc?id=1nqXh25h-8BvLxx2whSn3VkBNEb2p1M6m&export=download",
       "sections": [
         {
@@ -1148,7 +1148,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: أجزاء جسمي",
       "description": "نتعلم في هذه الوحدة: قصة «صندوق جدتي» ونشيد «أحب جسمي»، والحروف: ي – ع – ش – و – ه – ذ – ظ، وقصة القارئ الصغير «هذا جسمي».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=y0oBGuuSWW4",
       "pdf": "https://drive.google.com/uc?id=1i5PzcJR90qcAdYSUqzVHKW3qysvr-84a&export=download",
       "sections": [
         {
@@ -1672,7 +1672,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: مدرستي",
       "description": "نتعلم في هذه الوحدة: قصة «يوم في المدرسة» ونشيد «أحب مدرستي»، والحروف: ز – ط – ص – ض – ث – غ، وقصة القارئ الصغير «هذه مدرستي».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=Ix7I3jsQY6Y",
       "pdf": "https://drive.google.com/uc?id=1Tw4uhiP7bzOYdYgrRCJ-6fJ0xjvgeATC&export=download",
       "sections": [
         {

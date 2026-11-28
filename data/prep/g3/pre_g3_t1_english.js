@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: Personal Identity",
       "description": "في هذه الوحدة: نص القراءة «Who I Am Beyond My Looks»، واستماع «Self-discovery» وقصة د. مجدي يعقوب، ونص «The Mirror Moment»، وقصة «The School Garden Project» (الفصل الأول)، وحوار «Respecting Personal Identity»، وقواعد المضارع التام (مبني للمعلوم والمجهول)، وكتابة فقرة وصفية «What I Stand For»، وركن التقييم.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=5xQ4_UHgM2o",
       "pdf": "https://drive.google.com/uc?id=1V0KiDI2ctwykD6EGBMr-HbmQ7AsaNkU4&export=download",
       "sections": [
         {
@@ -794,7 +794,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: Communication with Family and Friends",
       "description": "في هذه الوحدة: نص «Stay Connected»، واستماع مقابلة مريم، ونص «The Silent Dinner»، وقصة «The School Garden Project» (الفصل الثاني)، وحوار «Proper Communication Skills»، والشرط الثالث (Third Conditional)، وكتابة فقرة رأي «Staying Close»، وركن التقييم.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=vxBlcQrvahE",
       "pdf": "https://drive.google.com/uc?id=1IEsGor9v3WogIbDoeKVL7BMiRkttbaUs&export=download",
       "sections": [
         {
@@ -1580,7 +1580,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: Artificial Intelligence (مع Review 1)",
       "description": "في هذه الوحدة: نص «Robots and AI»، واستماع آدم ولينا و«The future of technology»، ونص «A Robot Teacher»، وقصة «The School Garden Project» (الفصل الثالث)، وحوار «Talking About AI»، والمستقبل البسيط للمبني للمجهول، وكتابة بريد إلكتروني «Smart Robots»، وركن التقييم، وReview 1 (الوحدات 1-3).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=0ow08cAIrxk",
       "pdf": "https://drive.google.com/uc?id=17ZsN6WiJmMJVqhJxL8weJa6bUWelVQrs&export=download",
       "sections": [
         {
@@ -2531,7 +2531,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: Screen Time",
       "description": "في هذه الوحدة: نص «Screen Time»، واستماع «Smart Habits for Egypt's Smart Future»، ونص «Balancing Screen Time»، وقصة «The School Garden Project» (الفصل الرابع)، وحوار «Talking About Screen Time»، والأفعال الناقصة (must / can / mustn't / should) وأدوات الربط، وكتابة تدوينة «Small Change»، وركن التقييم.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=2UH5Cg3xSJU",
       "pdf": "https://drive.google.com/uc?id=188sKuvaLGaefBx4imaoOe6nSMdREhmdv&export=download",
       "sections": [
         {
@@ -3253,7 +3253,7 @@ window.richLessonData = {
       "id": 5,
       "title": "الوحدة الخامسة: Design Thinking",
       "description": "في هذه الوحدة: نص «Think Like a Designer»، واستماع مدونة سارة «Design Sprint»، ونص «See Through Their Eyes»، وقصة «The School Garden Project» (الفصل الخامس)، وحوار «Learning About Design Thinking»، وظروف الترتيب (First, Next, Then, Finally) وفعل الأمر، وكتابة مراجعة «Try, Learn, and Improve»، وركن التقييم.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=pj4rA61iv7w",
       "pdf": "https://drive.google.com/uc?id=1QITE1Z0LCmvgMu6Bh-tHCzk8raRsC8-w&export=download",
       "sections": [
         {
@@ -3960,7 +3960,7 @@ window.richLessonData = {
       "id": 6,
       "title": "الوحدة السادسة: Why Do We Like Stories? (مع Review 2)",
       "description": "في هذه الوحدة: نص «The Power of Stories»، واستماع علي وعمر «The Story That Helped Me»، وقصة «The Clever Fox» وعناصر القصة، وقصة «The School Garden Project» (الفصل السادس)، وحوار «The Power of Stories»، والكلام المنقول (Reported Speech)، وكتابة قصة «My Own Story»، وركن التقييم، وReview 2 (الوحدات 4-6).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=jbCVoxTqV7o",
       "pdf": "https://drive.google.com/uc?id=1KguSfQGx2JLYkuHc_shFD7hDw8Q4pp7z&export=download",
       "sections": [
         {
@@ -4833,7 +4833,7 @@ window.richLessonData = {
       "id": 7,
       "title": "General Review - Term 1 (Review 1 + Review 2)",
       "description": "General term-1 review combining the two review sections outside the numbered units: Review 1 (Units 1-3) and Review 2 (Units 4-6), including listening texts from the Audioscripts appendix, reading texts, grammar, vocabulary, story questions and writing.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=iE5CaXFWN7U",
       "pdf": "https://drive.google.com/uc?id=18T5dRa3sAWW7ZnYZKOeP4T5QZ1TlhoqY&export=download",
       "sections": [
         {

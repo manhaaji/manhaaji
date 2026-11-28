@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "Unit 1: Food, Nature, and Culture",
       "description": "الوحدة الأولى: الطعام والطبيعة والثقافة. الحياة على نهر النيل، الحيوانات في الصحراء الحارة، ظروف التكرار Adverbs of Frequency، قصة The Giving Tree، الـ consonant clusters، كتابة وصفة الكشري وتصميم فلاير. كل النصوص منقولة من كتاب الوزارة 2026/27 ص7-24.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=kWUAaT209g0",
       "pdf": "https://drive.google.com/uc?id=14zHYfvtC_DyicnuCZn247CUF7gWpP5kZ&export=download",
       "sections": [
         {
@@ -605,7 +605,7 @@ window.richLessonData = {
       "id": 2,
       "title": "Unit 2: My Healthy Body",
       "description": "الوحدة الثانية: جسمي الصحي. حوار Fit, Fast, and Feeling Good، عادات آدم الصحية، a/an/some/any، القلب والدم، المقاطع الصوتية syllables، كتابة نص عن العاملين في الرعاية الصحية وتصميم بوستر. كل النصوص منقولة من كتاب الوزارة 2026/27 ص25-40.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=1m0lxXBUUBk",
       "pdf": "https://drive.google.com/uc?id=1l0GXAeOZZzxC9tkk9M7qlMcPM5SlFyNT&export=download",
       "sections": [
         {
@@ -1163,7 +1163,7 @@ window.richLessonData = {
       "id": 3,
       "title": "Unit 3: When Nature Changes",
       "description": "الوحدة الثالثة: حين تتغير الطبيعة. الطقس القاسي (thunderstorm, flood, drought, wildfire...)، الطقس في مصر القديمة، الماضي البسيط Past Simple، قصة The Two Frogs، حروف العلة المزدوجة vowel digraphs، كتابة قصة خيالية وعمل كولاج، ثم Review 1 على الوحدات 1-3. كل النصوص منقولة من كتاب الوزارة 2026/27 ص41-60.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=zqxAn6-Vj6Q",
       "pdf": "https://drive.google.com/uc?id=1O5DWUsn_H5iReCGAR7z2XqHKAjILqwh2&export=download",
       "sections": [
         {
@@ -2013,7 +2013,7 @@ window.richLessonData = {
       "id": 4,
       "title": "Unit 4: My Community",
       "description": "الوحدة الرابعة: مجتمعي. أماكن في المجتمع (restaurant, bakery, club...)، حوار Let's Go Out، القرى المصرية، حروف الجر الزمنية at/in/on، مسألة ضرب بالكلمات، الـ trigraphs (igh, dge, tch)، كتابة نص سردي عن العاصمة الإدارية الجديدة. كل النصوص منقولة من كتاب الوزارة 2026/27 ص61-76.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=lMeD3g5Fqgk",
       "pdf": "https://drive.google.com/uc?id=1oEltzurZ8KruD1GjGvo-C2cVjNnA__eH&export=download",
       "sections": [
         {
@@ -2600,7 +2600,7 @@ window.richLessonData = {
       "id": 5,
       "title": "Unit 5: Our World, Our Resources",
       "description": "الوحدة الخامسة: عالمنا ومواردنا. الموارد الطبيعية في مصر، حوار Treasures of Egypt، المعادن Hidden Treasures، صيغة المقارنة Comparative Adjectives، قصة Just Watch! للحفار الصغير، البادئات prefixes (dis-, bi-, mis-)، كتابة I Am Water وبوستر My Gold. كل النصوص منقولة من كتاب الوزارة 2026/27 ص77-91.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=YYz0wA4De1s",
       "pdf": "https://drive.google.com/uc?id=19fS4hUjMa5RWMKTOTXYkUSdEni7pau06&export=download",
       "sections": [
         {
@@ -3220,7 +3220,7 @@ window.richLessonData = {
       "id": 6,
       "title": "Unit 6: The Talking Earth",
       "description": "الوحدة السادسة: The Talking Earth للكاتبة Jean Craighead George. مفردات القصة والتعريفات والشخصيات، قصة Billie Wind في الإيفرجليدز، أسئلة الفهم وترتيب الأحداث وكسر الشفرة، ثم Review 2 والمسرد Glossary. كل النصوص منقولة من كتاب الوزارة 2026/27 ص92-111.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=iMtm9RQhbsw",
       "pdf": "https://drive.google.com/uc?id=1fbtb_XM5iQ6k5MOp8APQC_fLZ3X_Ozq2&export=download",
       "sections": [
         {

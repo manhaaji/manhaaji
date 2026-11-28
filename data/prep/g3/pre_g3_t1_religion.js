@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: قيم الإسلام في بناء الفرد والمجتمع",
       "description": "نتعلم في هذه الوحدة: اسم الله الغفور، وسورة الحشر (١-١٠)، والمد المنفصل، والغسل، والتخطيط والأخذ بالأسباب في حياة الرسول ﷺ، والإمام أبو حنيفة، والمسلم مثابر على الطاعات، ومراجعة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=I-5_aqJdHI8",
       "pdf": "https://drive.google.com/uc?id=1NQlZvNeA5xqwmQupj3ONWSJvUWiNH4iK&export=download",
       "sections": [
         {
@@ -377,7 +377,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: الإسلام دين وحياة",
       "description": "نتعلم في هذه الوحدة: العقيدة، وسورة الحشر (١١-٢٤)، والمد العارض للسكون، والأوقات المنهي عن الصلاة فيها، والشورى، والإمام مالك، والثقة بالله، ومراجعة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=PAsa-BuWD9k",
       "pdf": "https://drive.google.com/uc?id=1Uk8rgyMA_HzjPgI4GriBa0XvjxUJEkUB&export=download",
       "sections": [
         {
@@ -704,7 +704,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: تحمل المسئولية في الإسلام",
       "description": "نتعلم في هذه الوحدة: الظواهر الكونية وتقوية الإيمان بالله، وسورة المجادلة (١-١٠)، والمد اللازم، ومن فضائل الصيام وفوائده، ووصية الرسول ﷺ للجيوش، والإمام الشافعي، والمسئولية في الإسلام، ومراجعة الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=LsJP1qp9wUM",
       "pdf": "https://drive.google.com/uc?id=1LOZDMyj8f43R_jkp4CKSux7BkA4RWZtj&export=download",
       "sections": [
         {

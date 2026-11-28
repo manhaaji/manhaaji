@@ -5,7 +5,7 @@ window.richLessonData = {
    "id": 1,
    "title": "الوحدة الأولى (المادة) - الدرس الأول: تركيب الذرة",
    "description": "نتعلم في هذا الفصل: تركيب الذرة.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=QP7TJYq-0Ms",
    "pdf": "https://drive.google.com/uc?id=13P-apov_rNQp0f-tBuPgmgw0fro2WGB5&export=download",
    "sections": [
     {
@@ -496,7 +496,7 @@ window.richLessonData = {
    "id": 2,
    "title": "الوحدة الأولى (المادة) - الدرس الثاني: الجدول الدوري لتصنيف العناصر",
    "description": "نتعلم في هذا الفصل: الجدول الدوري لتصنيف العناصر.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=7TVwYMWUp_w",
    "pdf": "https://drive.google.com/uc?id=1K7_u7_YTtugGbiP-zB5KOPMVvNy2ruI0&export=download",
    "sections": [
     {
@@ -903,7 +903,7 @@ window.richLessonData = {
    "id": 3,
    "title": "الوحدة الأولى (المادة) - الدرس الثالث: المادة وخصائصها",
    "description": "نتعلم في هذا الفصل: المادة وخصائصها.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=r0UjA8V57Ek",
    "pdf": "https://drive.google.com/uc?id=1T3Qy_PZDleXrC2SoSRigc0C5T0irTijd&export=download",
    "sections": [
     {
@@ -1272,7 +1272,7 @@ window.richLessonData = {
    "id": 4,
    "title": "الوحدة الأولى (المادة) - الدرس الرابع: الروابط الكيميائية",
    "description": "نتعلم في هذا الفصل: الروابط الكيميائية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=_mO3qHnB9oY",
    "pdf": "https://drive.google.com/uc?id=1Fiyp4AJm2NvdOhdZoIDHTUNvOPHvGGJ3&export=download",
    "sections": [
     {
@@ -1616,7 +1616,7 @@ window.richLessonData = {
    "id": 5,
    "title": "الوحدة الثانية (مجالات القوى) - الدرس الأول: القوى الكهربية",
    "description": "نتعلم في هذا الفصل: القوى الكهربية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=8pgDTymCQ_k",
    "pdf": "https://drive.google.com/uc?id=12KJTTh-bQNuV-39RqiL3TCu8P_2DmiJA&export=download",
    "sections": [
     {
@@ -2013,7 +2013,7 @@ window.richLessonData = {
    "id": 6,
    "title": "الوحدة الثانية (مجالات القوى) - الدرس الثاني: القوى المغناطيسية",
    "description": "نتعلم في هذا الفصل: القوى المغناطيسية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=nzDtM-EFV-k",
    "pdf": "https://drive.google.com/uc?id=16YE0ktCyoXLKpzYg4oXxL90V0xOW0HDp&export=download",
    "sections": [
     {
@@ -2303,7 +2303,7 @@ window.richLessonData = {
    "id": 7,
    "title": "الوحدة الثانية (مجالات القوى) - الدرس الثالث: قوى الجاذبية",
    "description": "نتعلم في هذا الفصل: قوى الجاذبية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=NoVxceTUoxY",
    "pdf": "https://drive.google.com/uc?id=19aJjr4VH1N1gbuv1bnC9rd71R4jglhtK&export=download",
    "sections": [
     {
@@ -2670,7 +2670,7 @@ window.richLessonData = {
    "id": 8,
    "title": "الوحدة الثالثة (الكائنات الحية) - الدرس الأول: الخلايا والحياة",
    "description": "نتعلم في هذا الفصل: الخلايا والحياة.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=uMo4cXL32gY",
    "pdf": "https://drive.google.com/uc?id=1RQYDKbnIJEiwSDr6ZVz9COvdFyz2LHsU&export=download",
    "sections": [
     {
@@ -3012,7 +3012,7 @@ window.richLessonData = {
    "id": 9,
    "title": "الوحدة الثالثة (الكائنات الحية) - الدرس الثانى: الصفات العامة للكائنات الحية",
    "description": "نتعلم في هذا الفصل: الصفات العامة للكائنات الحية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=vOMT1J5mRno",
    "pdf": "https://drive.google.com/uc?id=1A3uUovvkhYm5lqKKwhxiPalKgP-z_oHd&export=download",
    "sections": [
     {
@@ -3336,7 +3336,7 @@ window.richLessonData = {
    "id": 10,
    "title": "الوحدة الثالثة (الكائنات الحية) - الدرس الثالث: الميكروبات",
    "description": "نتعلم في هذا الفصل: الميكروبات.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=5GBxVuXPA6c",
    "pdf": "https://drive.google.com/uc?id=1Yp7DuVDdWiKQbtUx-n5xAPZLtIReAHkG&export=download",
    "sections": [
     {
@@ -3652,7 +3652,7 @@ window.richLessonData = {
    "id": 11,
    "title": "الوحدة الرابعة (نظام الأرض - الشمس - القمر) - الدرس الأول: الأرض والنظام الشمسى",
    "description": "نتعلم في هذا الفصل: الأرض والنظام الشمسى.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=N8fhgRqUR2I",
    "pdf": "https://drive.google.com/uc?id=1q2xqLdaUzbU9xDXNmLFawAMo0PD7lAK4&export=download",
    "sections": [
     {
@@ -3956,7 +3956,7 @@ window.richLessonData = {
    "id": 12,
    "title": "الوحدة الرابعة (نظام الأرض - الشمس - القمر) - الدرس الثانى: خسوف القمر",
    "description": "نتعلم في هذا الفصل: خسوف القمر.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=TXNaB-A9-wo",
    "pdf": "https://drive.google.com/uc?id=1WLuVT5a_441_LsxnZf4dedRT8TsTX_og&export=download",
    "sections": [
     {

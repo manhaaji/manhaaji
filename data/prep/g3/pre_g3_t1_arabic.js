@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: قيم تحمي شبابنا",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «آداب التعامل مع الوالدين»، ونص القراءة «أغلى من الذهب»، واسم الفاعل، والألف اللينة، ونص «الصداقة»، واسم المفعول، وقصيدة «تحية للشباب».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=DOUj1eQ30ew",
       "pdf": "https://drive.google.com/uc?id=1hmO_3KqgwwD4g6VdVW-s73v1qDs10Ido&export=download",
       "sections": [
         {
@@ -850,7 +850,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: نحو تفكير سليم",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «ثمرة القراءة»، ونص القراءة «أفضل النعم»، وصيغ المبالغة، والهمزة في بداية الكلمة ووسطها، ونص «خير جليس»، واسم المكان، وقصيدة «تاج الفضائل».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=4z90hlE-Bj0",
       "pdf": "https://drive.google.com/uc?id=16uSWkb25VasDgvuWj1HnU6saddah7sWg&export=download",
       "sections": [
         {
@@ -1761,7 +1761,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: أنا والمستقبل",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «بناء المستقبل في عصر الآلة» عن تنوع العقول والمواهب والاختيار السليم في عصر الذكاء الاصطناعي، ونص قراءة «جزاؤك بين يديك» عن التعليم الفني ودوره في بناء المجتمع، والقواعد النحوية (اسم الزمان - اسم الآلة)، والإملاء (الهمزة المتطرفة)، والنص الإقناعي والتقرير الصحفي، ونص قراءة «مستقبل مصر في الزراعة» عن المشروعات القومية الزراعية، والنص الشعري «اصنع بيدك مجدك» لمعروف الرصافي، وتقييم الوحدة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=cMakfgN5JZo",
       "pdf": "https://drive.google.com/uc?id=1cQ6Z6fQe9xjJKZ_jVsPr3vM3SkBszSOU&export=download",
       "sections": [
         {
@@ -3053,7 +3053,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة (الترم الأول)",
       "description": "مراجعة عامة شاملة قبل الوحدات: مفاهيم التذوق الجمالي من خلال أبيات إبراهيم ناجي، والقواعد الإملائية (الهمزة وعلامات الترقيم)، والقواعد النحوية (الفعل اللازم والمتعدي، المجرد والمزيد، الصحيح والمعتل، المتعدي لمفعولين، المبني للمعلوم والمجهول، الحال، المعرب والمبني، الضمير البارز، الشرط، المنادى، التمييز، كم).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=TKk3B0AhluM",
       "pdf": "https://drive.google.com/uc?id=1MiMfaYGBFI3CmX7jjCO4tIen_LYjubmp&export=download",
       "sections": [
         {

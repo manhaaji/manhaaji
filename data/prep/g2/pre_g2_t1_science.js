@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: المادة والطاقة",
       "description": "نتعلم في هذه الوحدة: حالات المادة، وتغير حالات المادة، والطاقة الداخلية ودرجة الحرارة، وطرق انتقال الحرارة (التوصيل والحمل والإشعاع).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=tdIF-HPE2dY",
       "pdf": "https://drive.google.com/uc?id=1JNtAeuW0ziOTtXjpvqX5QJnc6f9XIVt_&export=download",
       "sections": [
         {
@@ -1125,7 +1125,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: المادة والتفاعلات الكيميائية",
       "description": "نتعلم في هذه الوحدة: التفاعلات الكيميائية ودلائل حدوثها، والمعادلة الكيميائية الموزونة وقانون بقاء الكتلة، وكيمياء التغذية (الكربوهيدرات والدهون والبروتينات).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=SzZRneifc6o",
       "pdf": "https://drive.google.com/uc?id=1C9VjvCbsK9xZ7nifzsket3DsxpxdvW9h&export=download",
       "sections": [
         {
@@ -1828,7 +1828,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: تدفق الطاقة في عمليتي البناء الضوئي والتنفس الخلوي",
       "description": "نتعلم في هذه الوحدة: عملية البناء الضوئي (تجربة فان هيلمونت، البلاستيدة الخضراء، التفاعلات الضوئية واللاضوئية، العوامل المؤثرة) وعملية التنفس الخلوي (الميتوكوندريا، مراحل التنفس، البناء والهدم).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=GjNj0dY40nI",
       "pdf": "https://drive.google.com/uc?id=1UfLSKr2GWQsLg-m0hw8SJbQYOeZg4F_R&export=download",
       "sections": [
         {
@@ -2300,7 +2300,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: العمليات الجيولوجية",
       "description": "نتعلم في هذه الوحدة: تغير سطح الأرض (حركة الصفائح، الزلازل، البراكين، النيازك) وتكوين المعادن والتربة (خواص المعادن، نشأتها، أنواع التربة، محدودية الموارد غير المتجددة).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=iFucOK8WZsk",
       "pdf": "https://drive.google.com/uc?id=1mEqQ2boUJQoHchtiyNtW6FfmTi7OcuNL&export=download",
       "sections": [
         {

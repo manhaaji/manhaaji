@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: أنا مصري",
       "description": "في هذه الوحدة: نص الاستماع «مصر مهد العلم»، وقراءة «أسطورة مصرية»، وقراءة «رسالة إلى المرأة المصرية»، والنص الشعري «وجه الوطن» لفاروق جويدة، مع القواعد النحوية (اللازم والمتعدي، المجرد والمزيد)، والقواعد الإملائية، والتحدث، والتعبير الكتابي، والتشبيه.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=A84X6VtFNDY",
       "pdf": "https://drive.google.com/uc?id=10ETXDduISc4WXN_loXXBgp1nN4DE0Ciw&export=download",
       "sections": [
         {
@@ -1223,7 +1223,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الثانية: أصنع مستقبلي",
       "description": "نتعلم في هذه الوحدة: نص الاستماع «تاريخنا ... أساس لمستقبلنا»، ونص القراءة «أشياء صنعت مني كاتبا» للعقاد، والأسلوب الخبري والإنشائي، والفعل الصحيح والمعتل، والهمزة على الواو، وبطولات مصرية، وقصيدة «شباب اليوم .. صناع الغد».",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=1XNRNO7Vzv8",
       "pdf": "https://drive.google.com/uc?id=1-wqwxNkwHGxd7iCx_tnDJ7gX_Ew2YX42&export=download",
       "sections": [
         {
@@ -2028,7 +2028,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: مواقف إنسانية",
       "description": "في هذه الوحدة: نص الاستماع «دروس من الحياة»، وقراءة «رحمة تداوي وعلم يضيء» عن ابن النفيس، وقراءة «إنسان في عصر التكنولوجيا»، والنص الشعري «دعاء شاعرة» لجليلة رضا، مع التقييمات.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=4rJ0d44fOjc",
       "pdf": "https://drive.google.com/uc?id=1avatEa50JEzp0ZuzDy13GIVubqFmWnqt&export=download",
       "sections": [
         {
@@ -2830,7 +2830,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة",
       "description": "مراجعة عامة على الفصل الدراسي الأول: قراءة فقرة «الهوية»، وأبيات عن النيل، وأربعة عشر سؤالا في القواعد النحوية (المبتدأ والخبر، النواسخ، المعرفة، الأسماء الخمسة، الفاعل والمفعول به، الأفعال الخمسة، إعراب المضارع، المفعول لأجله، المفعول المطلق، الحال، الفعل الصحيح والمعتل، النعت)، والتعبير. الإجابات مقترحة لأن الكتاب لا يطبع نموذج إجابة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=XWh_GkFSF_g",
       "pdf": "https://drive.google.com/uc?id=1o20jgJ2zjNugaoi6AfdPjYUhcl78KfAw&export=download",
       "sections": [
         {

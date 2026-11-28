@@ -5,7 +5,7 @@ window.richLessonData = {
    "id": 1,
    "title": "الفصل الأول: شروط الاحتراق",
    "description": "نتعلم في هذا الفصل: الهواء واحتراق الأشياء، ودور الأكسجين، والهواء بعد الاحتراق، وهيا نتوسَّع: أدوات فحص الغازات، وركن إثرائي الفصل ١: الاحتراق وطاقة المستقبل.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=DxvLdLDvLs0",
    "pdf": "https://drive.google.com/uc?id=1dE08_LXB4kwtEwsIkgoCcLVAH3w41LUA&export=download",
    "sections": [
     {
@@ -449,7 +449,7 @@ window.richLessonData = {
    "id": 2,
    "title": "الفصل الثاني: التنفس",
    "description": "نتعلم في هذا الفصل: كيف يحدث التنفس؟، وكيف تعمل الرئتان؟.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=VvMnGwu-g58",
    "pdf": "https://drive.google.com/uc?id=16-XgOfjfa30sBoej6n2u7HVARrYfUROV&export=download",
    "sections": [
     {
@@ -680,7 +680,7 @@ window.richLessonData = {
    "id": 3,
    "title": "الفصل الثالث: الهضم",
    "description": "نتعلم في هذا الفصل: أين يذهب الطعام؟، ووظيفة اللُّعاب، وكيف يتم الامتصاص؟، وهيا نتوسَّع: وظائف الكبد.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=jJB1s2mElH0",
    "pdf": "https://drive.google.com/uc?id=1T-klZoi_1tK5tYk_QFLiDV4c_ZzRWR1Q&export=download",
    "sections": [
     {
@@ -1092,7 +1092,7 @@ window.richLessonData = {
    "id": 4,
    "title": "الفصل الرابع: الدورة الدموية والإخراج",
    "description": "نتعلم في هذا الفصل: القلب والدم، وكيف تعمل الكليتان؟، وأعضاء مختلفة، وركن إثرائي الفصل ٤: لُغز جسم الإنسان - الحكمة القديمة والعلم الحديث.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=mgDkWrKYfLU",
    "pdf": "https://drive.google.com/uc?id=1WA64UdBUmH3gMnVHz4uiMAFATV2sAGpE&export=download",
    "sections": [
     {
@@ -1537,7 +1537,7 @@ window.richLessonData = {
    "id": 5,
    "title": "الفصل الخامس: البناء الضوئي",
    "description": "نتعلم في هذا الفصل: ضوء الشمس والنشا، وتبادل الغازات.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=Uj-rIMV4ar8",
    "pdf": "https://drive.google.com/uc?id=10ISsWncrB_EyvLxwM-eGfveQvzcQamBI&export=download",
    "sections": [
     {
@@ -1783,7 +1783,7 @@ window.richLessonData = {
    "id": 6,
    "title": "الفصل السادس: انتقال الماء في النبات",
    "description": "نتعلم في هذا الفصل: النتح، ومسار الماء، وركن إثرائي الفصل ٦: خيرات النيل - إستراتيجيات بقاء النباتات.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=UyM3l_R2WrM",
    "pdf": "https://drive.google.com/uc?id=1XSfAi9--PrltRPX9HcZm9uT3dcEK9Ou7&export=download",
    "sections": [
     {
@@ -2049,7 +2049,7 @@ window.richLessonData = {
    "id": 7,
    "title": "الفصل السابع: السلسلة الغذائية",
    "description": "نتعلم في هذا الفصل: السلسلة الغذائية، والكائنات الحية والماء والهواء.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=4lehfKJlltI",
    "pdf": "https://drive.google.com/uc?id=1CvUX8CvDh6A3z7KITes3pwUWTSrEzwMR&export=download",
    "sections": [
     {
@@ -2282,7 +2282,7 @@ window.richLessonData = {
    "id": 8,
    "title": "الفصل الثامن: السلاسل الغذائية في مصر",
    "description": "نتعلم في هذا الفصل: السلاسل الغذائية في الصحراء ونهر النيل، وهيا نتوسع، وركن إثرائي الفصل ٨: دائمًا تبدأ بـ «النباتات».",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=vJgmJ6DoTTw",
    "pdf": "https://drive.google.com/uc?id=13Vnxt4lb-OH3x_eZamEE5b9I_t4rVYsE&export=download",
    "sections": [
     {
@@ -2500,7 +2500,7 @@ window.richLessonData = {
    "id": 9,
    "title": "الفصل التاسع: خصائص المحاليل",
    "description": "نتعلم في هذا الفصل: تصنيف المحاليل، وما الذي يذوب في المحاليل؟، وركن إثرائي الفصل ٩: «العين الكيميائية» التي ترى القوى غير المرئية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=koU2mVwpENU",
    "pdf": "https://drive.google.com/uc?id=1HMU-Mm4CeF1YLwm7bmyGXndOKxS4jKvt&export=download",
    "sections": [
     {
@@ -2805,7 +2805,7 @@ window.richLessonData = {
    "id": 10,
    "title": "الفصل العاشر: تفاعل المحاليل مع الفلزات",
    "description": "نتعلم في هذا الفصل: المحاليل المائية والفلزات، وماذا يتبقى بعد التبخير؟، ومراجعة وتدريب الفصل ١٠، وركن إثرائي الفصل ١٠: علم التغيُّر - كيف تُبعث المعادن من جديد؟، وسلامة المُختبَر والأدوات المهنية.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=hvAxQ1NZI6c",
    "pdf": "https://drive.google.com/uc?id=1Bcg5mIgAPDjc72pISGpDfw-tS6n0Ukfc&export=download",
    "sections": [
     {

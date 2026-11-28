@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى (التفاعلات الكيميائية وآثارها البيئية) - الدرس الأول: أنواع التفاعلات الكيميائية",
       "description": "نتعلم في هذا الفصل: أنواع التفاعلات الكيميائية.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=b7U5Yxmzsys",
       "pdf": "https://drive.google.com/uc?id=1GOW3vAyxnpnAKLdFdJe6eFE325CocVWE&export=download",
       "sections": [
         {
@@ -733,7 +733,7 @@ window.richLessonData = {
       "id": 2,
       "title": "الوحدة الأولى (التفاعلات الكيميائية وآثارها البيئية) - الدرس الثاني: تفاعلات الاحتراق والتلوث البيئى",
       "description": "نتعلم في هذا الفصل: تفاعلات الاحتراق والتلوث البيئى.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=2Owinv6mp8g",
       "pdf": "https://drive.google.com/uc?id=1LuYy-iv5-j3fz6GOyNA4VQj-RqPj-oDU&export=download",
       "sections": [
         {
@@ -1276,7 +1276,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الأولى (التفاعلات الكيميائية وآثارها البيئية) - الدرس الثالث: التدخين ومخاطره",
       "description": "نتعلم في هذا الفصل: التدخين ومخاطره.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=Pl9nvHzcATU",
       "pdf": "https://drive.google.com/uc?id=1q8O-VVQtKmVqV1z-O956MfJCrInZERzI&export=download",
       "sections": [
         {
@@ -1752,7 +1752,7 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الثانية (الكهربية والمغناطيسية) - الدرس الأول: التيار الكهربى",
       "description": "نتعلم في هذا الفصل: التيار الكهربى.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=9W_OfV8RPgQ",
       "pdf": "https://drive.google.com/uc?id=1S3U0s_Xhpqeb_6YGnPOmu6t4RLRFQq3H&export=download",
       "sections": [
         {
@@ -2341,7 +2341,7 @@ window.richLessonData = {
       "id": 5,
       "title": "الوحدة الثانية (الكهربية والمغناطيسية) - الدرس الثاني: الدوائر الكهربية",
       "description": "نتعلم في هذا الفصل: قانون أوم وتمثيله بيانيًا، وتوصيل المقاومات المتماثلة على التوالي وعلى التوازي، والطاقة والقدرة الكهربية وحساب تكلفة استهلاك الطاقة، واحتياطات الأمن والسلامة.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=dLI69dRMlI0",
       "pdf": "https://drive.google.com/uc?id=1smLsE9JUNEwgMqpHQ0JXNmdD1A5Jb_dL&export=download",
       "sections": [
         {
@@ -2856,7 +2856,7 @@ window.richLessonData = {
       "id": 6,
       "title": "الوحدة الثانية (الكهربية والمغناطيسية) - الدرس الثالث: القوى الكهربية والمغناطيسية",
       "description": "نتعلم في هذا الفصل: التأثير المغناطيسي للتيار الكهربي، والمغناطيس الكهربي وقوته، والقوة المغناطيسية المؤثرة على سلك يمر به تيار، والمحرك الكهربي البسيط وعزم الازدواج، والمولد الكهربي واستخداماته.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=nOBU0aycPhc",
       "pdf": "https://drive.google.com/uc?id=1QoLUZlWap7ywu1hhohnjwXePfOE5pN9v&export=download",
       "sections": [
         {
@@ -3446,7 +3446,7 @@ window.richLessonData = {
       "id": 7,
       "title": "الوحدة الثالثة (تنوع الصفات في الكائنات الحية) - الدرس الأول: الوراثة وتنوع الصفات",
       "description": "نتعلم في هذا الفصل: الوراثة وتنوع الصفات.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=YIXOEhQ3y1I",
       "pdf": "https://drive.google.com/uc?id=1WpeR5DYo1_HVOFtL4EhkT47U8UdwX9I3&export=download",
       "sections": [
         {
@@ -4020,7 +4020,7 @@ window.richLessonData = {
       "id": 8,
       "title": "الوحدة الثالثة (تنوع الصفات في الكائنات الحية) - الدرس الثاني: الانتخاب الطبيعي والانتخاب الصناعي",
       "description": "نتعلم في هذا الفصل: الانتخاب الطبيعي والانتخاب الصناعي.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=BQoSe_sM1uo",
       "pdf": "https://drive.google.com/uc?id=1PmAj3yAmn44mIjhskBQxP0BnTEo33YCN&export=download",
       "sections": [
         {
@@ -4524,7 +4524,7 @@ window.richLessonData = {
       "id": 9,
       "title": "الوحدة الرابعة (تأريخ كوكب الأرض) - الدرس الأول: السجل الحفري",
       "description": "نتعلم في هذا الدرس: الحفريات وأنواعها، والسجل الحفري وأهميته، وأسباب انقراض وتنوع الكائنات، والمقارنة التشريحية. (الإجابات المشتقة موضحة بعبارة مشتق.)",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=dyfERpBC64g",
       "pdf": "https://drive.google.com/uc?id=1e_qSQZlFREjSfG5RmL34s5jpJaJFsEd5&export=download",
       "sections": [
         {
@@ -4970,7 +4970,7 @@ window.richLessonData = {
       "id": 10,
       "title": "الوحدة الرابعة (تأريخ كوكب الأرض) - الدرس الثاني: الأزمنة الچيولوجية",
       "description": "نتعلم في هذا الدرس: مقياس الزمن الجيولوجي، والعُمر النسبي والعُمر المطلق للصخور. (الإجابات المشتقة موضحة بعبارة مشتق.)",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=aTMUezJb7Jo",
       "pdf": "https://drive.google.com/uc?id=1OaBfg0fm06_sqwdi2T9TeF4CQejSQ9ek&export=download",
       "sections": [
         {

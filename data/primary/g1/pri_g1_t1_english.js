@@ -5,7 +5,7 @@ window.richLessonData = {
       "id": 1,
       "title": "Unit 1: Welcome to My School",
       "description": "الوحدة الأولى: التحيات والتعريف بالنفس (Hello / Goodbye / What's your name?)، وأدوات الفصل وتعليماته (book, bag, pencil, chair, desk, board)، وحرفا Tt و Ii وصوتهما وكلماتهما (table, tomato, tiger, teacher, tree — in, ill, insect, ink).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=OhXBCR2z-lE",
       "pdf": "https://drive.google.com/uc?id=1OwrVDTabc1lwwC3E_wC7ljkdbCeMFyL3&export=download",
       "sections": [
         {
@@ -480,7 +480,7 @@ window.richLessonData = {
       "id": 2,
       "title": "Unit 2: The Garden of Colors and Shapes",
       "description": "الوحدة الثانية: في الحديقة (sky, butterfly, bird, tree, grass, flower)، والألوان (green, blue, yellow, red)، والأشكال (circle, square, triangle, rectangle)، وحرفا Ss و Aa وصوتهما وكلماتهما (sun, star, snake, spoon, spider — ant, axe, arrow, apple).",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=K4c69ShQl_0",
       "pdf": "https://drive.google.com/uc?id=12iBMOWD02aFit5AGCSkJnNu1LNqaSgFL&export=download",
       "sections": [
         {
@@ -935,7 +935,7 @@ window.richLessonData = {
       "id": 3,
       "title": "Unit 3: I Love My Family",
       "description": "الوحدة الثالثة: أفراد الأسرة (father, mother, parents, grandfather, grandmother, brother, sister)، والأرقام من 1 إلى 5 والعدّ بها، وحروف Nn و Pp و Hh و Dd وكلماتها، ثم Review 1 لمراجعة الوحدات الثلاث.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=tQCh48eitAs",
       "pdf": "https://drive.google.com/uc?id=1ehfdRMmR3d4lPnl9qaMYErsTaigDWLVo&export=download",
       "sections": [
         {
@@ -1523,7 +1523,7 @@ window.richLessonData = {
       "id": 4,
       "title": "Unit 4: My Body and Senses",
       "description": "الوحدة الرابعة: أعضاء الجسم (head, eye, ear, nose, mouth, tongue, arms, hand, legs, foot/feet, toes)، والحواس الخمس (see, hear, smell, taste, touch)، وحروف Rr و Ee و Cc و Kk وكلماتها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=pAEm91FrG9w",
       "pdf": "https://drive.google.com/uc?id=1OvmzuOLNYWG03P03CnLaEYLp79ReYQBv&export=download",
       "sections": [
         {
@@ -2009,7 +2009,7 @@ window.richLessonData = {
       "id": 5,
       "title": "Unit 5: On the Farm",
       "description": "الوحدة الخامسة: حيوانات المزرعة (cow, duck, horse, chicken) ووصف الحجم (big / small)، والأرقام من 6 إلى 10، وحروف Mm و Gg و Oo و Ff وكلماتها.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=dixEpPXsmH0",
       "pdf": "https://drive.google.com/uc?id=1JU0SgTKnyTrm_1tenhd-ZlhUWn-D5Lk3&export=download",
       "sections": [
         {
@@ -2566,7 +2566,7 @@ window.richLessonData = {
       "id": 6,
       "title": "Unit 6: Animals Around Me",
       "description": "الوحدة السادسة: حيوانات الغابة (lion, tiger, monkey, elephant, giraffe, snake)، والحيوانات الأليفة (cat, dog, bird, turtle)، وحروف Bb و Ll و Uu و Jj، وحروف الجر in / on / under.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=7Bem8_5pUtc",
       "pdf": "https://drive.google.com/uc?id=1KwDj-2XJuGUYFyWdJbfs3x-6s4UgTaGy&export=download",
       "sections": [
         {

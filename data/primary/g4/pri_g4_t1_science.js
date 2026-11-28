@@ -5,7 +5,7 @@ window.richLessonData = {
    "id": 1,
    "title": "الفصل الأول: الطبيعة من حولنا",
    "description": "نتعلم في هذا الفصل: الكائنات الحية والحيوانات والنباتات، وأماكن معيشتها، وقواعد الملاحظة بالعدسة المكبّرة وبطاقة تسجيل الملاحظات، وتصنيف الكائنات الحية حسب اللون والشكل والحجم، والعلاقة بين الموطن والكائن الحي (التكيّف)، وأساليب الكائنات الحية الصحراوية في البقاء، ومواطن الحيوانات والنباتات في مصر.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=KhRayZZTjmU",
    "pdf": "https://drive.google.com/uc?id=19aR0GDcUwim7cTifLMbSJzJe--hM2XNL&export=download",
    "sections": [
     {
@@ -915,7 +915,7 @@ window.richLessonData = {
    "id": 2,
    "title": "الفصل الثاني: كيف تنمو الحشرات؟",
    "description": "نتعلم في هذا الفصل: بداية حياة الحشرات من البيض، واليرقة والانسلاخ، ومراحل نمو الفراشة (بيضة ← يرقة ← شرنقة ← حشرة بالغة)، وتركيب جسم الحشرات البالغة (الرأس والصدر والبطن وست أرجل وقرون الاستشعار)، وخطوات تربية الفراشات بدءًا من البيض.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=n3KfCmsLCmI",
    "pdf": "https://drive.google.com/uc?id=1I19qsL_bC11kaaEs-vVRypqDPga052iy&export=download",
    "sections": [
     {
@@ -1337,7 +1337,7 @@ window.richLessonData = {
    "id": 3,
    "title": "الفصل الثالث: كيف تنمو النباتات؟",
    "description": "نتعلم في هذا الفصل: زراعة البذور وتوقيتها وطريقتها، وما يحدث بعد الإنبات (الأوراق البذرية والأوراق الحقيقية وارتفاع النبات)، ومراحل تكوّن الأزهار والثمار والبذور، وأجزاء النبات الرئيسية ووظائفها، ودورات حياة نباتات مختلفة.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=Nf4bJQfZ_Fc",
    "pdf": "https://drive.google.com/uc?id=18qPrEo9H6trWYSVL0jjIjxfbLg9d8g7C&export=download",
    "sections": [
     {
@@ -1961,7 +1961,7 @@ window.richLessonData = {
    "id": 4,
    "title": "الفصل الرابع: خصائص الضوء",
    "description": "نتعلم في هذا الفصل: انعكاس الضوء وانتقاله في خطوط مستقيمة، وتجميع الضوء بالعدسة المكبّرة وأثره في السطوع والحرارة، وقواعد تكوّن الظلال واتجاهها، وحركة الظلال والساعة الشمسية، والفرق بين الأرض في الشمس والأرض في الظل، واستخدام البوصلة.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=mH8X6PV7_jo",
    "pdf": "https://drive.google.com/uc?id=1JxpEYi1742OsDKGqOfw4XXObjKXf8rmy&export=download",
    "sections": [
     {
@@ -2672,7 +2672,7 @@ window.richLessonData = {
    "id": 5,
    "title": "الفصل الخامس: خصائص الصوت",
    "description": "نتعلم في هذا الفصل: كيف يتكوّن الصوت من اهتزاز الأجسام، وكيف ينتقل الاهتزاز عبر الهواء حتى يصل إلى آذاننا، وكيف تُحدَّد شدة الصوت بمقدار الاهتزاز، وكيف ينتقل الصوت عبر الأجسام الصلبة مثل الخيط المشدود، ونصنع هاتفًا خيطيًّا.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=eGo93AFPOaY",
    "pdf": "https://drive.google.com/uc?id=15bdGNfClzc60CBU2UAdt8CQC06LVetIt&export=download",
    "sections": [
     {
@@ -3251,7 +3251,7 @@ window.richLessonData = {
    "id": 6,
    "title": "الفصل السادس: قوة الرياح",
    "description": "نتعلم في هذا الفصل: معنى القوة، وكيف تؤثر قوة الرياح في حركة الأجسام، ولماذا تقطع السيارة مسافة أطول مع الرياح القوية، وكيف يزيد حجم الشراع القوة الناتجة عن الرياح والمسافة المقطوعة، مع تجربتين لصنع سيارة تعمل بقوة الرياح.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=g0RNs9EQC9Y",
    "pdf": "https://drive.google.com/uc?id=1-ePQOQx7aLmlQJDB39QiMhLgCRGnQB6m&export=download",
    "sections": [
     {
@@ -3619,7 +3619,7 @@ window.richLessonData = {
    "id": 7,
    "title": "الفصل السابع: قوة المطاط",
    "description": "نتعلم في هذا الفصل: خاصية الشريط المطاطي في العودة إلى شكله الأصلي، وكيف تُستخدم القوة الناتجة عن ذلك في تحريك الأجسام، وكيف يزيد مقدار الشدّ القوة والمسافة، وكيف يؤدي تجميع عدد من الأشرطة إلى قوة أكبر، مع تجربتين لصنع سيارة تعمل بالشريط المطاطي.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=RAJvR_kRl_M",
    "pdf": "https://drive.google.com/uc?id=1UFYLaouSXs27It9vDZpBacRUeIC2RsB-&export=download",
    "sections": [
     {
@@ -3990,7 +3990,7 @@ window.richLessonData = {
    "id": 8,
    "title": "الفصل الثامن: التربة والماء والحياة في مصر",
    "description": "نتعلم في هذا الفصل: العلاقة بين حجم حبيبات التربة وسرعة تسرب الماء فيها، والفرق بين التربة الرملية والتربة الطينية في مصر، وكيف يحتفظ طمي نهر النيل بالماء والعناصر الغذائية، وكيف نقل المصريون القدماء التماثيل الحجرية الضخمة بتجميع القوى وجعل السطح أكثر انزلاقًا.",
-   "vid": "",
+   "vid": "https://www.youtube.com/watch?v=eDp4cJJGdOc",
    "pdf": "https://drive.google.com/uc?id=1upYkNCGiA7QcjWNEOwqEo7UPbkV6EHwh&export=download",
    "sections": [
     {
