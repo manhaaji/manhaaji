@@ -704,7 +704,7 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: تحمل المسئولية في الإسلام",
       "description": "نتعلم في هذه الوحدة: الظواهر الكونية وتقوية الإيمان بالله، وسورة المجادلة (١-١٠)، والمد اللازم، ومن فضائل الصيام وفوائده، ووصية الرسول ﷺ للجيوش، والإمام الشافعي، والمسئولية في الإسلام، ومراجعة الوحدة.",
-      "vid": "https://www.youtube.com/watch?v=LsJP1qp9wUM",
+      "vid": "https://www.youtube.com/watch?v=B2Jk3JSSaU0",
       "pdf": "https://drive.google.com/uc?id=1LOZDMyj8f43R_jkp4CKSux7BkA4RWZtj&export=download",
       "sections": [
         {
@@ -1031,7 +1031,7 @@ window.richLessonData = {
       "id": 4,
       "title": "مراجعة عامة على الفصل الدراسي الأول",
       "description": "المراجعة العامة على الفصل الدراسي الأول من آخر الكتاب: أسئلة شاملة على وحدات الترم (قيم الإسلام في بناء الفرد والمجتمع - الإسلام دين وحياة - تحمل المسئولية في الإسلام): اختيار من متعدد، إكمال، صح وخطأ، وأسئلة مقالية.",
-      "vid": "",
+      "vid": "https://www.youtube.com/watch?v=R7UPettIeXA",
       "pdf": "https://drive.google.com/uc?id=1d6lAcKUoHwZDWFI4i8sb1_9pVr03VPef&export=download",
       "sections": [
         {
