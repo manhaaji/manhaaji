@@ -23,7 +23,8 @@ window.revisionData = {
     "2": "Unit 2: Colors, Shapes, and Numbers",
     "3": "Unit 3: Classroom Actions & Routines",
     "4": "Unit 4: Everyday Life",
-    "5": "Unit 5: My Home"
+    "5": "Unit 5: My Home",
+    "6": "Unit 6: Rooms at Home"
   },
   "chapters": [
     null,
@@ -2811,6 +2812,537 @@ window.revisionData = {
             "هـ": "٢"
           },
           "exp": "sheep=خروف، ship=سفينة، shop=متجر، fish=سمكة، brush=فرشاة."
+        }
+      ]
+    },
+    {
+      "mcq": [
+        {
+          "q_ar": "Which room is for cooking?",
+          "options": [
+            "kitchen",
+            "bathroom",
+            "bedroom"
+          ],
+          "a_ar": "kitchen",
+          "exp": "kitchen = مطبخ."
+        },
+        {
+          "q_ar": "Which room is for sleeping?",
+          "options": [
+            "bedroom",
+            "kitchen",
+            "garden"
+          ],
+          "a_ar": "bedroom",
+          "exp": "bedroom = غرفة النوم."
+        },
+        {
+          "q_ar": "Which room is for brushing teeth?",
+          "options": [
+            "bathroom",
+            "dining room",
+            "hall"
+          ],
+          "a_ar": "bathroom",
+          "exp": "bathroom = حمّام."
+        },
+        {
+          "q_ar": "Which room is for watching TV?",
+          "options": [
+            "living room",
+            "bathroom",
+            "balcony"
+          ],
+          "a_ar": "living room",
+          "exp": "living room = غرفة المعيشة."
+        },
+        {
+          "q_ar": "Which room is for eating?",
+          "options": [
+            "dining room",
+            "garden",
+            "bedroom"
+          ],
+          "a_ar": "dining room",
+          "exp": "dining room = غرفة الطعام."
+        },
+        {
+          "q_ar": "Which word means «حديقة»?",
+          "options": [
+            "garden",
+            "hall",
+            "balcony"
+          ],
+          "a_ar": "garden",
+          "exp": "garden = حديقة."
+        },
+        {
+          "q_ar": "Which word means «شرفة»?",
+          "options": [
+            "balcony",
+            "hall",
+            "kitchen"
+          ],
+          "a_ar": "balcony",
+          "exp": "balcony = شرفة."
+        },
+        {
+          "q_ar": "Where do you eat?",
+          "options": [
+            "I eat in the kitchen.",
+            "I sleep in the kitchen.",
+            "I wash in the table."
+          ],
+          "a_ar": "I eat in the kitchen.",
+          "exp": "الجواب يذكر المكان."
+        },
+        {
+          "q_ar": "Where do you watch TV?",
+          "options": [
+            "I watch TV in the living room.",
+            "I watch TV in the bathroom.",
+            "I eat TV."
+          ],
+          "a_ar": "I watch TV in the living room.",
+          "exp": "watch TV in the living room."
+        },
+        {
+          "q_ar": "Where is the table?",
+          "options": [
+            "It is in the dining room.",
+            "It is eat.",
+            "It is mother."
+          ],
+          "a_ar": "It is in the dining room.",
+          "exp": "in the dining room."
+        },
+        {
+          "q_ar": "Where is the bed?",
+          "options": [
+            "It is next to the window.",
+            "It is cook.",
+            "It is cheese."
+          ],
+          "a_ar": "It is next to the window.",
+          "exp": "next to = بجانب."
+        },
+        {
+          "q_ar": "There ____ a kitchen in my house.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "a_ar": "is",
+          "exp": "مع المفرد: There is."
+        },
+        {
+          "q_ar": "There ____ three bedrooms.",
+          "options": [
+            "are",
+            "is",
+            "a"
+          ],
+          "a_ar": "are",
+          "exp": "مع الجمع: There are."
+        },
+        {
+          "q_ar": "The flowers are ____ the garden.",
+          "options": [
+            "in",
+            "next",
+            "a"
+          ],
+          "a_ar": "in",
+          "exp": "in the garden."
+        },
+        {
+          "q_ar": "The bed is ____ the window.",
+          "options": [
+            "next to",
+            "in a",
+            "two"
+          ],
+          "a_ar": "next to",
+          "exp": "next to the window."
+        },
+        {
+          "q_ar": "There ____ dishes in the kitchen.",
+          "options": [
+            "are",
+            "is",
+            "a"
+          ],
+          "a_ar": "are",
+          "exp": "dishes جمع."
+        },
+        {
+          "q_ar": "There ____ a TV in the living room.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "a_ar": "is",
+          "exp": "TV مفرد."
+        },
+        {
+          "q_ar": "Which word has the «ch» sound?",
+          "options": [
+            "cheese",
+            "ship",
+            "this"
+          ],
+          "a_ar": "cheese",
+          "exp": "cheese تبدأ بـ ch."
+        },
+        {
+          "q_ar": "Which word has the «ch» sound at the end?",
+          "options": [
+            "lunch",
+            "table",
+            "bed"
+          ],
+          "a_ar": "lunch",
+          "exp": "lunch تنتهي بـ ch."
+        },
+        {
+          "q_ar": "Which word means «ذقن»?",
+          "options": [
+            "chin",
+            "chair",
+            "ship"
+          ],
+          "a_ar": "chin",
+          "exp": "chin = ذقن."
+        },
+        {
+          "q_ar": "Which word means «شاطئ»?",
+          "options": [
+            "beach",
+            "cheese",
+            "chicken"
+          ],
+          "a_ar": "beach",
+          "exp": "beach = شاطئ."
+        },
+        {
+          "q_ar": "I wash my face in the ____.",
+          "options": [
+            "bathroom",
+            "garden",
+            "hall"
+          ],
+          "a_ar": "bathroom",
+          "exp": "wash my face in the bathroom."
+        },
+        {
+          "q_ar": "We eat in the ____.",
+          "options": [
+            "dining room",
+            "bathroom",
+            "balcony"
+          ],
+          "a_ar": "dining room",
+          "exp": "We eat in the dining room."
+        },
+        {
+          "q_ar": "There are cups in the ____.",
+          "options": [
+            "kitchen",
+            "bed",
+            "hall"
+          ],
+          "a_ar": "kitchen",
+          "exp": "cups in the kitchen."
+        }
+      ],
+      "tf": [
+        {
+          "q_ar": "«kitchen» means «مطبخ».",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "kitchen = مطبخ."
+        },
+        {
+          "q_ar": "«bathroom» means «غرفة النوم».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "bathroom = حمّام."
+        },
+        {
+          "q_ar": "We sleep in the bedroom.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "I sleep in my bedroom."
+        },
+        {
+          "q_ar": "We cook dinner in the kitchen.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "We cook dinner in the kitchen."
+        },
+        {
+          "q_ar": "We watch TV in the bathroom.",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "We watch TV in the living room."
+        },
+        {
+          "q_ar": "We say «There is three bedrooms.»",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "الصحيح: There are three bedrooms."
+        },
+        {
+          "q_ar": "We say «There is a kitchen in my house.»",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "مفرد: There is."
+        },
+        {
+          "q_ar": "«The bed is next to the window.» is a correct sentence.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "جملة صحيحة."
+        },
+        {
+          "q_ar": "«cheese» has the «ch» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "cheese فيها ch."
+        },
+        {
+          "q_ar": "«chicken» starts with the «ch» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "chicken تبدأ بـ ch."
+        },
+        {
+          "q_ar": "«beach» ends with the «ch» sound.",
+          "a_ar": "صح",
+          "isCorrect": true,
+          "exp": "beach تنتهي بـ ch."
+        },
+        {
+          "q_ar": "«garden» means «شرفة».",
+          "a_ar": "خطأ",
+          "isCorrect": false,
+          "exp": "garden = حديقة، balcony = شرفة."
+        }
+      ],
+      "text": [
+        {
+          "q_ar": "أكمل: There is a ____ in my home. (مطبخ)",
+          "a_ar": "kitchen",
+          "exp": "There is a kitchen in my home."
+        },
+        {
+          "q_ar": "أكمل: There are two ____ in my home. (غرف نوم)",
+          "a_ar": "bedrooms",
+          "exp": "There are two bedrooms in my home."
+        },
+        {
+          "q_ar": "أكمل: The flowers are ____ the garden. (في)",
+          "a_ar": "in",
+          "exp": "The flowers are in the garden."
+        },
+        {
+          "q_ar": "أكمل: The TV is ____ the table. (على)",
+          "a_ar": "on",
+          "exp": "The TV is on the table."
+        },
+        {
+          "q_ar": "أكمل: The bed is ____ the window. (بجانب)",
+          "a_ar": "next to",
+          "exp": "The bed is next to the window."
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: c h e s e e",
+          "a_ar": "cheese",
+          "exp": "cheese"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: c h n i",
+          "a_ar": "chin",
+          "exp": "chin"
+        },
+        {
+          "q_ar": "أعد ترتيب الحروف: a b c e h",
+          "a_ar": "beach",
+          "exp": "beach"
+        },
+        {
+          "q_ar": "أكمل: I wash my face in the ____.",
+          "a_ar": "bathroom",
+          "exp": "I wash my face in the bathroom."
+        },
+        {
+          "q_ar": "أكمل: We eat in the ____ room.",
+          "a_ar": "dining",
+          "exp": "We eat in the dining room."
+        }
+      ],
+      "matching": [
+        {
+          "type": "matching",
+          "q_ar": "صل الغرفة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "kitchen"
+            },
+            {
+              "id": "ب",
+              "text": "bedroom"
+            },
+            {
+              "id": "ج",
+              "text": "bathroom"
+            },
+            {
+              "id": "د",
+              "text": "garden"
+            },
+            {
+              "id": "ه",
+              "text": "balcony"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "حمّام"
+            },
+            {
+              "id": "٢",
+              "text": "حديقة"
+            },
+            {
+              "id": "٣",
+              "text": "مطبخ"
+            },
+            {
+              "id": "٤",
+              "text": "شرفة"
+            },
+            {
+              "id": "٥",
+              "text": "غرفة النوم"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "١",
+            "د": "٢",
+            "هـ": "٤"
+          },
+          "exp": "kitchen=مطبخ، bedroom=غرفة النوم، bathroom=حمّام، garden=حديقة، balcony=شرفة."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الغرفة بما نفعله فيها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "kitchen"
+            },
+            {
+              "id": "ب",
+              "text": "bedroom"
+            },
+            {
+              "id": "ج",
+              "text": "bathroom"
+            },
+            {
+              "id": "د",
+              "text": "living room"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "We watch TV."
+            },
+            {
+              "id": "٢",
+              "text": "We cook dinner."
+            },
+            {
+              "id": "٣",
+              "text": "I sleep at night."
+            },
+            {
+              "id": "٤",
+              "text": "I brush my teeth."
+            }
+          ],
+          "answer": {
+            "أ": "٢",
+            "ب": "٣",
+            "ج": "٤",
+            "د": "١"
+          },
+          "exp": "kitchen: cook، bedroom: sleep، bathroom: brush teeth، living room: watch TV."
+        },
+        {
+          "type": "matching",
+          "q_ar": "صل الكلمة بمعناها:",
+          "colA": [
+            {
+              "id": "أ",
+              "text": "cheese"
+            },
+            {
+              "id": "ب",
+              "text": "chicken"
+            },
+            {
+              "id": "ج",
+              "text": "chin"
+            },
+            {
+              "id": "د",
+              "text": "lunch"
+            },
+            {
+              "id": "ه",
+              "text": "beach"
+            }
+          ],
+          "colB": [
+            {
+              "id": "١",
+              "text": "غداء"
+            },
+            {
+              "id": "٢",
+              "text": "شاطئ"
+            },
+            {
+              "id": "٣",
+              "text": "جبن"
+            },
+            {
+              "id": "٤",
+              "text": "ذقن"
+            },
+            {
+              "id": "٥",
+              "text": "دجاج"
+            }
+          ],
+          "answer": {
+            "أ": "٣",
+            "ب": "٥",
+            "ج": "٤",
+            "د": "١",
+            "هـ": "٢"
+          },
+          "exp": "cheese=جبن، chicken=دجاج، chin=ذقن، lunch=غداء، beach=شاطئ."
         }
       ]
     }

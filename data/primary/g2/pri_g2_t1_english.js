@@ -3249,6 +3249,472 @@ window.richLessonData = {
           ]
         }
       ]
+    },
+    {
+      "id": 6,
+      "title": "Unit 6: Rooms at Home",
+      "description": "الوحدة السادسة: غرف البيت. أسماء الغرف (kitchen, living room, bedroom, bathroom, dining room, garden, hall, balcony)، وماذا نفعل في كل غرفة، والسؤال والجواب عن المكان (Where do you eat? / Where is the table?)، وعبارتا there is / there are مع in / on / next to، وصوت ch (cheese, chicken, chin, lunch, beach).",
+      "vid": "",
+      "pdf": "https://manhaaji.com/data/pdfs/primary/g2/english/u6.pdf",
+      "sections": [
+        {
+          "title": "🌟 الوحدة السادسة: Rooms at Home",
+          "steps": [
+            {
+              "title": "أهداف الوحدة Learning Outcomes — ص82",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Unit 6: Rooms at Home</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple sentences to describe rooms and their functions<br>• Answer and ask simple questions about room<br>• Recognize and repeat phonics sound: \"ch\" words<br><br><b>Listening</b><br>• Identify related vocabulary when someone talks about different rooms and what they do there<br>• Follow simple questions about location<br><br><b>Reading</b><br>• Recognize vocabulary for rooms and home-related words<br>• Read simple sentences describing objects and activities in each room<br><br><b>Writing</b><br>• Write words for rooms and furniture correctly<br>• Reorder sentences describing rooms and their contents<br>• Write short descriptive sentences about favorite rooms"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "kitchen",
+                    "living room",
+                    "bedroom",
+                    "bathroom",
+                    "dining room",
+                    "garden",
+                    "hall",
+                    "balcony"
+                  ]
+                },
+                {
+                  "t": "think",
+                  "html": "كم غرفة في بيتك؟ جرّب أن تقول: «There are three bedrooms in my home.»"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🏡 Lesson 1: My Home",
+          "steps": [
+            {
+              "title": "1) المفردات Vocabulary — ص83",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u6/01-vocabulary-rooms.mp3",
+                  "label": "🎧 Listen, repeat, and practice"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>My Home</b><br>• <b>kitchen</b> = مطبخ<br>• <b>living room</b> = غرفة المعيشة<br>• <b>bedroom</b> = غرفة النوم<br>• <b>bathroom</b> = حمّام<br>• <b>dining room</b> = غرفة الطعام<br>• <b>garden</b> = حديقة<br>• <b>hall</b> = ردهة / صالة<br>• <b>balcony</b> = شرفة"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "kitchen",
+                    "living room",
+                    "bedroom",
+                    "bathroom",
+                    "dining room",
+                    "garden",
+                    "hall",
+                    "balcony"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2) تدريبات الكتاب ص84",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "Look and number — bathroom (المنزل المقطوع: الحرف D)",
+                  "a": "D ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number — living room (الحرف B)",
+                  "a": "B ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number — kitchen (الحرف C)",
+                  "a": "C ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number — bedroom (الحرف A)",
+                  "a": "A ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة الحمّام",
+                  "a": "2 (bathroom) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة المطبخ",
+                  "a": "5 (kitchen) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة غرفة المعيشة",
+                  "a": "3 (living room) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة غرفة النوم",
+                  "a": "8 (bedroom) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة غرفة الطعام",
+                  "a": "1 (dining room) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة الحديقة",
+                  "a": "4 (garden) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة الردهة",
+                  "a": "6 (hall) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and number (3) — صورة الشرفة",
+                  "a": "7 (balcony) ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Draw your home — ص85",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Draw your own home and label the rooms.</b> ارسم بيتك وسمِّ الغرف: kitchen, bedroom, bathroom, living room …"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🗣️ Lesson 2: Let's Talk About Our Home!",
+          "steps": [
+            {
+              "title": "1) Listening and Speaking — ص86",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u6/02-listen-and-number.mp3",
+                  "label": "🎧 Listen, repeat, and number"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Listen, repeat, and number</b><br>a. I sleep in my bedroom at night.<br>b. We cook dinner in the kitchen.<br>c. I brush my teeth in the bathroom.<br>d. We watch TV in the living room.<br><i>(رقّم الجمل حسب ترتيب ما تسمعه.)</i>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — طفل يشاهد التلفاز",
+                  "a": "living room ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — بنت تفرّش أسنانها",
+                  "a": "bathroom ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — ولد نائم",
+                  "a": "bedroom ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Listen and match — العائلة تطبخ",
+                  "a": "kitchen ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Ask and answer — ص87",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u6/03-dialog-ask-and-answer.mp3",
+                  "label": "🎧 Ask and answer questions in pairs"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ask and answer questions in pairs</b><br>Where do you eat? — I eat in the kitchen.<br>Where do you watch TV? — I watch TV in the living room.<br>Where is the table? — It is in the dining room.<br>Where is the bed? — It is next to the window.<br>What is in your house? — There is a bathroom."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where do you watch TV?",
+                  "a": "I watch TV in the living room. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the table?",
+                  "a": "It is in the dining room. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Where is the bed?",
+                  "a": "It is next to the window. ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Guessing Game — ص87",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u6/04-dialog-guessing-game.mp3",
+                  "label": "🎧 Listen to your teacher giving clues"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Guessing Game — Listen to your teacher giving clues</b><br>Student 1: There are a table and chairs. We eat here.<br>Student 2: The dining room!<br>Student 1: There is a bed. We sleep there.<br>Student 1: There is a shower.<br>Student 1: There is a chair. We watch TV there.<br>Student 1: There are flowers and trees.<br>Student 1: There is a fridge. We cook food there.<br><b>Switch roles and repeat.</b>"
+                },
+                {
+                  "t": "reveal",
+                  "q": "There are a table and chairs. We eat here. — Where are we?",
+                  "a": "The dining room! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "There is a bed. We sleep there. — Where are we?",
+                  "a": "The bedroom! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "There is a shower. — Where are we?",
+                  "a": "The bathroom! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "There is a chair. We watch TV there. — Where are we?",
+                  "a": "The living room! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "There are flowers and trees. — Where are we?",
+                  "a": "The garden! ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "There is a fridge. We cook food there. — Where are we?",
+                  "a": "The kitchen! ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "📖 Lesson 3: Where Things Are in My House!",
+          "steps": [
+            {
+              "title": "1) Language in Use — There is / There are — ص88",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>There is / There are</b><br>There <u>is</u> <b>a</b> kitchen in my house.<br>There <u>are</u> <b>three</b> bedrooms.<br><br><b>Where is it? (in, on, next to)</b><br>The table is <b>in</b> the dining room.<br>The bed is <b>next to</b> the window."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 1. There is a ____ in my home.",
+                  "a": "kitchen ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 2. There are two ____ in my home.",
+                  "a": "bedrooms ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 3. The flowers are ____ the garden.",
+                  "a": "in ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 4. The TV is ____ the table.",
+                  "a": "on ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and complete — 5. The bed is ____ the window.",
+                  "a": "next to ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — a. There (is - are) a bed in the bedroom.",
+                  "a": "is ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — b. There (is - are) chairs in the kitchen.",
+                  "a": "are ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — c. There (is - are) a TV in the living room.",
+                  "a": "is ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — d. There (is - are) dishes in the kitchen.",
+                  "a": "are ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Phonics Focus: Digraph \"ch\" sound — ص89",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "/audio/primary/g2/pri_g2_t1_english/u6/05-phonics-ch.mp3",
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Phonics Focus: Digraph \"ch\" sound</b><br>• <b>cheese</b> = جبن<br>• <b>chicken</b> = دجاج<br>• <b>chin</b> = ذقن<br>• <b>lunch</b> = غداء<br>• <b>beach</b> = شاطئ"
+                },
+                {
+                  "t": "chips",
+                  "items": [
+                    "cheese",
+                    "chicken",
+                    "chin",
+                    "lunch",
+                    "beach"
+                  ]
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — الشاطئ",
+                  "a": "beach ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — الدجاجة المشوية",
+                  "a": "chicken ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — الذقن",
+                  "a": "chin ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — الجبن الأبيض",
+                  "a": "cheese ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Match the word to the picture — طبق السمك مع السلطة",
+                  "a": "lunch ✓"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "✍️ Lesson 4: I Can Read and Write About My Home!",
+          "steps": [
+            {
+              "title": "1) تدريبات الكتاب ص90",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Trace the words:</b> kitchen – living room – bedroom – bathroom – dining room – garden – hall – balcony."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write — الصورة الأولى (حمّام)",
+                  "a": "bathroom ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write — الصورة الثانية (مطبخ)",
+                  "a": "kitchen ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write — الصورة الثالثة (غرفة معيشة فيها تلفاز)",
+                  "a": "living room ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write — الصورة الرابعة (طاولة طعام)",
+                  "a": "dining room ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write — الصورة الخامسة (غرفة نوم بها سرير ومكتب)",
+                  "a": "bedroom ✓"
+                }
+              ]
+            },
+            {
+              "title": "2) Look, read, and write — ص91",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "Word box: wash my face – cups – kitchen – living room – table – dining room – eat – bathroom"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a. I ____ in the ____. (ولد يغسل وجهه)",
+                  "a": "I wash my face in the bathroom. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b. There is a ____ in the ____. (طاولة صغيرة وأريكة)",
+                  "a": "There is a table in the living room. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c. There are ____ in the ____. (أكواب في درج)",
+                  "a": "There are cups in the kitchen. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d. We ____ in the ____. (العائلة تأكل)",
+                  "a": "We eat in the dining room. ✓"
+                }
+              ]
+            },
+            {
+              "title": "3) Write and self-assess — ص92",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Write one sentence about a room in your house.</b><br>Examples: The kitchen is big. / The living room has a TV."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can name rooms in my house.<br>• I can draw and label a house.<br>• I can say what I do in each room."
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تسأل عن مكان الأكل؟",
+                  "a": "Where do you eat? ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "كيف تقول إن في بيتك ثلاث غرف نوم؟",
+                  "a": "There are three bedrooms. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "اذكر كلمتين فيهما صوت ch.",
+                  "a": "cheese, chicken, chin, lunch, beach ✓"
+                },
+                {
+                  "t": "think",
+                  "html": "اكتب جملتين عن غرفتك المفضلة مثل: «The kitchen is big. There is a table in the kitchen.»"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };
