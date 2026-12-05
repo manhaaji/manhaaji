@@ -1,5 +1,5 @@
 {
- "count": 15,
+ "count": 19,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -65,6 +65,70 @@
    "stepTitle": "Assessment Corner",
    "description": "A. Vocabulary 1. Read and complete using the words from the box: printer - speaker - keyboard - microphone 1. A ........ is a device that produces sound from a computer, phone, or music player. 2. A ........ is a device used to type letters, numbers, and commands into a computer. 3. A ........ is a device used for printing text or images on paper.",
    "prompt": "Clean educational illustration for an Egyptian preparatory grade 1 English language lesson. Show: Assessment Corner — A. Vocabulary 1. Read and complete using the words from the box: printer - speaker - keyboard - microphone 1. A ........ is a device that produces sound from a computer, phone, or music player. 2. A ........ is a device used to type letters, numbers, and commands into a computer. 3. A ........ is a . Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l10-s1.webp",
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l10-s1",
+   "subject": "اللغة العربية",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "unit": 3,
+   "lesson": 10,
+   "step": 1,
+   "lessonTitle": "🎯 تقييم الوحدة الثالثة",
+   "stepTitle": "تقييم الوحدة: أنا والمستقبل (ص١٤٤-١٤٦)",
+   "description": "١) أتخير الإجابة الصحيحة مما بين القوسين: معنى «يصقلها»: (يتهمها - يحسنها - يبدلها - يطلقها).",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تقييم الوحدة: أنا والمستقبل (ص١٤٤-١٤٦) — ١) أتخير الإجابة الصحيحة مما بين القوسين: معنى «يصقلها»: (يتهمها - يحسنها - يبدلها - يطلقها).. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l11-s1.webp",
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l11-s1",
+   "subject": "اللغة العربية",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "unit": 3,
+   "lesson": 11,
+   "step": 1,
+   "lessonTitle": "🌾 حَصَادُ الْوَحْدَةِ (ص١٤٧)",
+   "stepTitle": "أُسَجِّلُ مَا تَعَلَّمْتُهُ",
+   "description": "حَصَادُ الْوَحْدَةِ: أُسَجِّلُ مَا تَعَلَّمْتُهُ مِنْ مَعَارِفَ وَمَهَارَاتٍ وَخِبْرَاتٍ وَقِيَمٍ اكْتَسَبْتُهَا: • تَعْبِيرَاتٌ أَعْجَبَتْنِي. • مَعْلُومَاتٌ جَدِيدَةٌ تَعَرَّفْتُهَا. • مَهَارَاتٌ اكْتَسَبْتُهَا. • تَسَاؤُلَاتٌ أَطْرَحُهَا عَمَّا وَرَدَ بِالْوَحْدَةِ. • قِيَمٌ وَدُرُوسٌ مُسْتَفَادَةٌ.",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: أُسَجِّلُ مَا تَعَلَّمْتُهُ — حَصَادُ الْوَحْدَةِ: أُسَجِّلُ مَا تَعَلَّمْتُهُ مِنْ مَعَارِفَ وَمَهَارَاتٍ وَخِبْرَاتٍ وَقِيَمٍ اكْتَسَبْتُهَا: • تَعْبِيرَاتٌ أَعْجَبَتْنِي. • مَعْلُومَاتٌ جَدِيدَةٌ تَعَرَّفْتُهَا. • مَهَارَاتٌ اكْتَسَبْتُهَا. • تَسَاؤُلَاتٌ أَطْرَحُهَا عَمَّا وَرَدَ بِالْوَحْدَةِ. • قِيَمٌ وَدُرُوسٌ مُسْتَفَادَ. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l4-s2.webp",
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l4-s2",
+   "subject": "اللغة العربية",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "unit": 3,
+   "lesson": 4,
+   "step": 2,
+   "lessonTitle": "✏️ الدرس الثاني: النحو (اسم الزمان) والإملاء (الهمزة المتطرفة)",
+   "stepTitle": "الهمزة المتطرفة + التحدث والتعبير (ص١١٩-١٢٢)",
+   "description": "نشاط (١): أملأ الفراغ بالكلمة المناسبة: ١. للتكنولوجيا دور بارز في تحقيق ...... (الرخاء - الرخاي). ٢. تحمل مسؤوليتك من دون تردد أو ...... (تلكُّؤ - تلكِّي). ٣. ...... الأمل النفس. (ملأً - ملئً). ٤. ...... المجتمع المبدعين. (يُكافِئ - يُكافيء).",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: الهمزة المتطرفة + التحدث والتعبير (ص١١٩-١٢٢) — نشاط (١): أملأ الفراغ بالكلمة المناسبة: ١. للتكنولوجيا دور بارز في تحقيق ...... (الرخاء - الرخاي). ٢. تحمل مسؤوليتك من دون تردد أو ...... (تلكُّؤ - تلكِّي). ٣. ...... الأمل النفس. (ملأً - ملئً). ٤. ...... المجتمع المبدعين. (يُكافِئ - يُكافيء).. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l7-s2.webp",
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l7-s2",
+   "subject": "اللغة العربية",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "unit": 3,
+   "lesson": 7,
+   "step": 2,
+   "lessonTitle": "✏️ الدرس الثالث: النحو (اسم الآلة) والإملاء",
+   "stepTitle": "تطبيقات الهمزة المتطرفة + التحدث والتعبير (ص١٣٣-١٣٥)",
+   "description": "نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( )",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تطبيقات الهمزة المتطرفة + التحدث والتعبير (ص١٣٣-١٣٥) — نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g1/pri_g1_t1_english/u3-l3-s2.webp",
