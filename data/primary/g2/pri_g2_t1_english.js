@@ -3141,6 +3141,10 @@ window.richLessonData = {
                   "html": "<b>There is / There are</b><br>There <u>is</u> <b>a</b> kitchen in my house.<br>There <u>are</u> <b>three</b> bedrooms.<br><br><b>Where is it? (in, on, next to)</b><br>The table is <b>in</b> the dining room.<br>The bed is <b>next to</b> the window."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>Read and Complete</b> — Word box: kitchen – bedrooms – on – in – next to"
+                },
+                {
                   "t": "reveal",
                   "q": "Read and complete — 1. There is a ____ in my home.",
                   "a": "kitchen ✓"
