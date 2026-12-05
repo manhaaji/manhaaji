@@ -2964,6 +2964,40 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
+                  "html": "<b>4. Listen, look and write.</b> (six pictures: spoon, moon, a plate of pasta, logs of wood, an open book, a foot)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 1",
+                  "a": "spoon (derived from the picture; the book gives no key) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 2",
+                  "a": "moon (derived from the picture; the book gives no key) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 3",
+                  "a": "food (picture of a meal; the book gives no key: الكتاب لا يحدد) (derived from the picture; the book gives no key) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 4",
+                  "a": "wood (derived from the picture; the book gives no key) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 5",
+                  "a": "book (derived from the picture; the book gives no key) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 6",
+                  "a": "foot (derived from the picture; the book gives no key) ✓"
+                },
+                {
+                  "t": "teach",
                   "html": "<b>Listen and circle.</b><br>/ʊ/: 1. zoo / good / boot  2. wood / group / moon  3. moon / tooth / foot<br>/uː/: 1. foot / food / good  2. good / spoon / look  3. hook / school / book"
                 },
                 {
