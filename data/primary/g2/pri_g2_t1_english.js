@@ -550,25 +550,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 2: Colors, Shapes, and Numbers</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Name and describe colors, numbers, and shapes using simple sentences.<br>• Ask and answer questions about colors, numbers, and shapes.<br>• Recognize and repeat phonics sounds for short \"o\", short \"u\", and long \"a\".<br><br><b>Listening</b><br>• Identify color, number, and shape names when heard in simple instructions or descriptions.<br>• Respond to simple questions appropriately.<br>• Identify numbers from 1 to 10 and count by tens.<br><br><b>Reading</b><br>• Differentiate between singular and plural nouns.<br>• Match written words to corresponding colored shapes.<br><br><b>Writing</b><br>• Write color, number, and shape words accurately.<br>• Reorder words to form correct sentences.<br>• Develop basic spelling skills by reordering letters to make words.<br>• Label drawings using accurate color and shape words."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "red",
-                    "blue",
-                    "green",
-                    "yellow",
-                    "circle",
-                    "square",
-                    "triangle",
-                    "one",
-                    "five",
-                    "ten"
-                  ]
-                },
-                {
-                  "t": "think",
-                  "html": "انظر إلى الأشياء حولك: ما شكل السبورة؟ وما لونها؟ وكم بابًا في فصلك؟"
                 }
               ]
             },
@@ -597,19 +578,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Colors and Shapes</b><br><b>What is this? This is a red circle.</b><br><br><b>Shapes:</b><br>• <b>circle</b> = دائرة<br>• <b>square</b> = مربع<br>• <b>triangle</b> = مثلث<br><br><b>Colors:</b><br>• <b>red</b> = أحمر<br>• <b>blue</b> = أزرق<br>• <b>orange</b> = برتقالي<br>• <b>green</b> = أخضر<br>• <b>yellow</b> = أصفر"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "circle",
-                    "square",
-                    "triangle",
-                    "red",
-                    "blue",
-                    "orange",
-                    "green",
-                    "yellow"
-                  ]
                 }
               ]
             },
@@ -702,26 +670,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Color and say</b>: Color the ball red. / Color the book blue. / Color the triangle yellow.<br>لوّن في كتابك ثم قل: <b>This is a red ball.</b> / <b>This is a blue book.</b> / <b>This is a yellow triangle.</b>"
+                  "html": "<b>Color and say</b>: Color the ball red. / Color the book blue. / Color the triangle yellow.<br>لوّن في كتابك حسب التعليمات ثم قل ما لوّنته."
                 },
                 {
                   "t": "reveal",
                   "q": "Color the shapes and complete the sentences — This is a/an ____ circle. (لوّنتها بالأزرق)",
-                  "a": "This is a blue circle. ✓"
+                  "a": "(الكتاب لا يحدد اللون لكل شكل؛ الألوان في الصندوق: blue – green – orange). مثال: This is a/an blue circle."
                 },
                 {
                   "t": "reveal",
                   "q": "Color the shapes and complete the sentences — This is a/an ____ square. (لوّنته بالأخضر)",
-                  "a": "This is a green square. ✓"
+                  "a": "(الكتاب لا يحدد اللون لكل شكل؛ الألوان في الصندوق: blue – green – orange). مثال: This is a/an green square."
                 },
                 {
                   "t": "reveal",
                   "q": "Color the shapes and complete the sentences — This is a/an ____ triangle. (لوّنته بالبرتقالي)",
-                  "a": "This is an orange triangle. ✓ (نستخدم an قبل orange)"
-                },
-                {
-                  "t": "think",
-                  "html": "ارسم شكلًا واحدًا فقط (دائرة أو مربعًا أو مثلثًا)، لوّنه، ثم قل لزميلك: «This is a … …». وليحاول هو رسم ما تصفه."
+                  "a": "(الكتاب لا يحدد اللون لكل شكل؛ الألوان في الصندوق: blue – green – orange). مثال: This is a/an orange triangle."
                 }
               ]
             }
@@ -776,17 +740,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: Short \"o\" and \"u\" sounds</b><br>• <b>dog</b> = كلب — <b>box</b> = صندوق — <b>fox</b> = ثعلب (صوت o القصير /ɒ/)<br>• <b>sun</b> = شمس — <b>cup</b> = كوب — <b>bun</b> = خبز صغير (صوت u القصير /ʌ/)"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "dog",
-                    "box",
-                    "fox",
-                    "sun",
-                    "cup",
-                    "bun"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -929,21 +882,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Numbers and Counting</b><br><b>How many pencils do you have? I have ____ pencils.</b><br><br>• <b>one</b> = 1<br>• <b>two</b> = 2<br>• <b>three</b> = 3<br>• <b>four</b> = 4<br>• <b>five</b> = 5<br>• <b>six</b> = 6<br>• <b>seven</b> = 7<br>• <b>eight</b> = 8<br>• <b>nine</b> = 9<br>• <b>ten</b> = 10"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "one",
-                    "two",
-                    "three",
-                    "four",
-                    "five",
-                    "six",
-                    "seven",
-                    "eight",
-                    "nine",
-                    "ten"
-                  ]
                 }
               ]
             },
@@ -987,7 +925,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Count the red balloons then circle the right number: six / ten / five / three / four",
-                  "a": "three ✓ (ثلاثة بالونات حمراء)"
+                  "a": "four ✓ (4 بالونات حمراء)"
                 },
                 {
                   "t": "reveal",
@@ -1024,14 +962,18 @@ window.richLessonData = {
                   "html": "<b>Singular and Plural</b><br>• \"I have <b>one book</b>.\"<br>• \"I have <b>two chairs</b>.\"<br>• \"I have <b>three chairs</b>.\"<br><br><b>Singular</b> ← One — Example: 1 pencil<br><b>Plural</b> ← More than one (<b>add -s</b>) — Example: 2 pencils, 3 books, 5 pens<br>We say \"book\" for one and \"books\" for more than one."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>Look and write</b> — مثال من الكتاب: How many bags are there? <b>There are three bags.</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "Look and write: How many pencils are there? (صورة قلمين) There are ____ pencils.",
                   "a": "two ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "Look and write: How many books are there? (صورة أربعة كتب) There are ____ books.",
-                  "a": "four ✓"
+                  "q": "Look and write: How many books are there? (صورة خمسة كتب) There are ____ books.",
+                  "a": "five ✓"
                 },
                 {
                   "t": "reveal",
@@ -1106,17 +1048,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: Long \"a\" sound</b> /eɪ/<br>• <b>cake</b> = كعكة<br>• <b>lake</b> = بحيرة<br>• <b>gate</b> = بوابة<br>• <b>cave</b> = كهف<br>• <b>snake</b> = ثعبان<br>• <b>grapes</b> = عنب"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "cake",
-                    "lake",
-                    "gate",
-                    "cave",
-                    "snake",
-                    "grapes"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -1204,50 +1135,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can say color and shape words.<br>• I can talk about things using colors and shapes.<br>• I can draw a picture using shapes.<br>• I can write sentences about my picture.<br>• I can count and write numbers from 1–10.<br>• I can count by 10s to 100."
-                }
-              ]
-            },
-            {
-              "title": "5) مراجعة شفهية للوحدة",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "ما أسماء الأشكال الثلاثة في الوحدة؟",
-                  "a": "circle – square – triangle ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "ما الألوان الخمسة في الوحدة؟",
-                  "a": "red – blue – green – yellow – orange ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تسأل عن لون شيء؟",
-                  "a": "What color is this? ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تسأل عن شكل شيء؟",
-                  "a": "What shape is this? ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تسأل عن عدد الأقلام؟",
-                  "a": "How many pencils are you have? → How many pencils do you have? ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "ما الفرق بين book و books؟",
-                  "a": "book = واحد (مفرد)، books = أكثر من واحد (جمع نضيف له s) ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "عُدّ بالعشرات من 10 إلى 100.",
-                  "a": "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred ✓"
-                },
-                {
-                  "t": "think",
-                  "html": "ارسم صورة صغيرة من الأشكال الثلاثة (دائرة ومربع ومثلث)، لوّنها، ثم اكتب جملتين عنها مثل: «This is a green circle. I see three triangles.»"
                 }
               ]
             }
