@@ -2749,12 +2749,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(4) acted in many ____ movies",
-                  "a": "original ✓  (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) made him a ____ of Egyptian cinema",
-                  "a": "star ✓  (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -2764,7 +2764,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(7) Her ____ roles as a kind mother",
-                  "a": "amazing ✓  (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "think",
