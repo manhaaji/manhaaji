@@ -2110,8 +2110,88 @@ window.richLessonData = {
                   "html": "<b>1. Label the pictures</b> (the 8 jobs): paramedic, architect, water resources engineer, mechanic, tailor, delivery person, street cleaner, traffic officer."
                 },
                 {
+                  "t": "reveal",
+                  "q": "Picture 1",
+                  "a": "paramedic (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 2",
+                  "a": "architect (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 3",
+                  "a": "water resources engineer (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 4",
+                  "a": "mechanic (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 5",
+                  "a": "tailor (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 6",
+                  "a": "delivery person (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 7",
+                  "a": "street cleaner (same pictures as p.37; derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 8",
+                  "a": "traffic officer (same pictures as p.37; derived) ✓"
+                },
+                {
                   "t": "teach",
-                  "html": "<b>2. Choose can, can't or able to.</b> (as in the book key)<br>1. Can a delivery person ride motorcycles?<br>2. My brother is able to fix my computer.<br>3. Ali can't run fast. He hurt his leg.<br>4. She is able to answer all the questions of the test.<br>5. My little brother can't write yet, but he's learning.<br>6. Laila and Hana are able to finish their homework before dinner.<br>7. Can you speak French? Yes, I can.<br>8. I can't go to the park today. I have a lot of work to do."
+                  "html": "<b>2. Read and complete the sentences using can, can't, or able to.</b><br>1. ____ a delivery person ride motorcycles?<br>2. My brother is ____ fix my computer.<br>3. Ali ____ run fast. He hurt his leg.<br>4. She is ____ answer all the questions of the test.<br>5. My little brother ____ write yet, but he's learning.<br>6. Laila and Hana are ____ finish their homework before dinner.<br>7. ____ you speak French? Yes, I can.<br>8. I ____ go to the park today. I have a lot of work to do."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. ____ a delivery person ride motorcycles?",
+                  "a": "Can (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. My brother is ____ fix my computer.",
+                  "a": "able to (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Ali ____ run fast. He hurt his leg.",
+                  "a": "can't (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. She is ____ answer all the questions of the test.",
+                  "a": "able to (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. My little brother ____ write yet, but he's learning.",
+                  "a": "can't (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "6. Laila and Hana are ____ finish their homework before dinner.",
+                  "a": "able to (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "7. ____ you speak French? Yes, I can.",
+                  "a": "Can (derived from the sentence) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "8. I ____ go to the park today. I have a lot of work to do.",
+                  "a": "can't (derived from the sentence) ✓"
                 },
                 {
                   "t": "teach",
@@ -2130,7 +2210,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. ...where did he continue his research?",
-                  "a": "In the United States (the passage says he was born in 1933; the book's biography on p.46 says he was born in Egypt). ✓"
+                  "a": "He was born in Egypt (the biography on p.46) and continued his research in the United States. ✓"
                 }
               ]
             }
