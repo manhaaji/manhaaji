@@ -42,11 +42,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/002_043.mp3",
+    "path": "audio/quran/minshawi-trim/002_043_w1-4.mp3",
     "role": "verse",
     "ref": "2:43",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "4/7"
+    "words_printed": "4/7",
+    "word_range": "1-4"
    },
    {
     "kind": "tts",
@@ -70,11 +70,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/002_043.mp3",
+    "path": "audio/quran/minshawi-trim/002_043_w1-4.mp3",
     "role": "verse",
     "ref": "2:43",
-    "full_ayah_book_quotes_part": false,
-    "book_quotes_words": "7/7"
+    "words_printed": "4/7",
+    "word_range": "1-4"
    },
    {
     "kind": "tts",
@@ -98,11 +98,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/033_040.mp3",
+    "path": "audio/quran/minshawi-trim/033_040_w1-12.mp3",
     "role": "verse",
     "ref": "33:40",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "11/17"
+    "words_printed": "12/17",
+    "word_range": "1-12"
    },
    {
     "kind": "tts",
@@ -126,11 +126,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/034_039.mp3",
+    "path": "audio/quran/minshawi-trim/034_039_w12-20.mp3",
     "role": "verse",
     "ref": "34:39",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "9/20"
+    "words_printed": "9/20",
+    "word_range": "12-20"
    },
    {
     "kind": "tts",
@@ -167,11 +167,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/002_185.mp3",
+    "path": "audio/quran/minshawi-trim/002_185_w1-12.mp3",
     "role": "verse",
     "ref": "2:185",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "12/44"
+    "words_printed": "12/44",
+    "word_range": "1-12"
    },
    {
     "kind": "tts",
@@ -236,11 +236,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/058_011.mp3",
+    "path": "audio/quran/minshawi-trim/058_011_w18-26.mp3",
     "role": "verse",
     "ref": "58:11",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "9/31"
+    "words_printed": "9/30",
+    "word_range": "18-26"
    },
    {
     "kind": "tts",
@@ -264,11 +264,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/002_004.mp3",
+    "path": "audio/quran/minshawi-trim/002_004_w10-12.mp3",
     "role": "verse",
     "ref": "2:4",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "3/12"
+    "words_printed": "3/12",
+    "word_range": "10-12"
    },
    {
     "kind": "tts",
@@ -292,11 +292,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/003_097.mp3",
+    "path": "audio/quran/minshawi-trim/003_097_w10-18.mp3",
     "role": "verse",
     "ref": "3:97",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "9/25"
+    "words_printed": "9/25",
+    "word_range": "10-18"
    },
    {
     "kind": "tts",
@@ -333,11 +333,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/017_044.mp3",
+    "path": "audio/quran/minshawi-trim/017_044_w8-13.mp3",
     "role": "verse",
     "ref": "17:44",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "6/21"
+    "words_printed": "6/21",
+    "word_range": "8-13"
    },
    {
     "kind": "tts",
@@ -402,11 +402,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/058_011.mp3",
+    "path": "audio/quran/minshawi-trim/058_011_w18-26.mp3",
     "role": "verse",
     "ref": "58:11",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "9/31"
+    "words_printed": "9/30",
+    "word_range": "18-26"
    },
    {
     "kind": "tts",
@@ -415,11 +415,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/039_009.mp3",
+    "path": "audio/quran/minshawi-trim/039_009_w13-20.mp3",
     "role": "verse",
     "ref": "39:9",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "8/24"
+    "words_printed": "8/24",
+    "word_range": "13-20"
    },
    {
     "kind": "tts",
@@ -441,11 +441,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/018_066.mp3",
+    "path": "audio/quran/minshawi-trim/018_066_w4-11.mp3",
     "role": "verse",
     "ref": "18:66",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "8/11"
+    "words_printed": "8/11",
+    "word_range": "4-11"
    },
    {
     "kind": "tts",
@@ -497,11 +497,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/002_197.mp3",
+    "path": "audio/quran/minshawi-trim/002_197_w8-15.mp3",
     "role": "verse",
     "ref": "2:197",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "8/30"
+    "words_printed": "8/29",
+    "word_range": "8-15"
    },
    {
     "kind": "tts",
@@ -525,11 +525,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/049_013.mp3",
+    "path": "audio/quran/minshawi-trim/049_013_w12-16.mp3",
     "role": "verse",
     "ref": "49:13",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "4/21"
+    "words_printed": "5/20",
+    "word_range": "12-16"
    },
    {
     "kind": "tts",
@@ -553,11 +553,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/073_004.mp3",
+    "path": "audio/quran/minshawi-trim/073_004_w4-6.mp3",
     "role": "verse",
     "ref": "73:4",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "3/6"
+    "words_printed": "3/6",
+    "word_range": "4-6"
    },
    {
     "kind": "tts",
@@ -670,11 +670,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/016_053.mp3",
+    "path": "audio/quran/minshawi-trim/016_053_w1-6.mp3",
     "role": "verse",
     "ref": "16:53",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "6/12"
+    "words_printed": "6/12",
+    "word_range": "1-6"
    },
    {
     "kind": "tts",
@@ -708,11 +708,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/023_014.mp3",
+    "path": "audio/quran/minshawi-trim/023_014_w18-21.mp3",
     "role": "verse",
     "ref": "23:14",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "4/21"
+    "words_printed": "4/21",
+    "word_range": "18-21"
    },
    {
     "kind": "tts",
@@ -744,11 +744,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/039_053.mp3",
+    "path": "audio/quran/minshawi-trim/039_053_w12-20.mp3",
     "role": "verse",
     "ref": "39:53",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "9/21"
+    "words_printed": "9/20",
+    "word_range": "12-20"
    },
    {
     "kind": "tts",
@@ -762,11 +762,11 @@
    },
    {
     "kind": "clip",
-    "path": "audio/quran/minshawi/040_060.mp3",
+    "path": "audio/quran/minshawi-trim/040_060_w1-5.mp3",
     "role": "verse",
     "ref": "40:60",
-    "full_ayah_book_quotes_part": true,
-    "book_quotes_words": "5/13"
+    "words_printed": "5/13",
+    "word_range": "1-5"
    },
    {
     "kind": "tts",
@@ -795,21 +795,6 @@
    }
   ]
  },
- "_full_ayah_played_book_quotes_part": [
-  "audio/primary/g4/pri_g4_t1_religion/u1/04-zakat.mp3",
-  "audio/primary/g4/pri_g4_t1_religion/u3/01-prophethood.mp3",
-  "audio/primary/g4/pri_g4_t1_religion/u3/05-generosity.mp3",
-  "audio/primary/g5/pri_g5_t1_religion/u1/03-ramadan.mp3",
-  "audio/primary/g5/pri_g5_t1_religion/u2/05-seeking-knowledge.mp3",
-  "audio/primary/g6/pri_g6_t1_religion/u1/01-aqeeda.mp3",
-  "audio/primary/g6/pri_g6_t1_religion/u1/03-hajj.mp3",
-  "audio/primary/g6/pri_g6_t1_religion/u1/06-rifq.mp3",
-  "audio/primary/g6/pri_g6_t1_religion/u2/06-ijtihad.mp3",
-  "audio/primary/g6/pri_g6_t1_religion/u3/03-hajj.mp3",
-  "audio/primary/g6/pri_g6_t1_religion/u3/06-taqwa.mp3",
-  "audio/prep/g1/pre_g1_t1_religion/u1/03-tajweed.mp3",
-  "audio/prep/g1/pre_g1_t1_religion/u2/01-karim.mp3"
- ],
  "_plain_tts_no_verse_in_audio_text": [
   "audio/primary/g5/pri_g5_t1_religion/u1/01-books.mp3",
   "audio/primary/g5/pri_g5_t1_religion/u1/04-hudaybiyyah.mp3",
@@ -817,5 +802,5 @@
   "audio/prep/g1/pre_g1_t1_religion/u1/01-mughith.mp3",
   "audio/prep/g1/pre_g1_t1_religion/u1/05-wahy.mp3"
  ],
- "_note": "parts are ordered: tts (before verse), basmala clip (once per slot, before the first verse), verse clip, tts (after, starts with the citation as written). tts text is the manifest text verbatim; verse words are removed from tts because the clip replaces them. voice = narrator voice of the segment. clips marked full_ayah_book_quotes_part play the whole ayah although the book prints only part of it (decision: play the full ayah, never cut mid-ayah, never leave silent)."
+ "_note": "parts are ordered: tts (before verse), basmala clip (once per slot, before the first verse), verse clip, tts (after, starts with the citation as written). tts text is the manifest text verbatim; verse words are removed from tts because the clip replaces them. voice = narrator voice of the segment. clips marked full_ayah_book_quotes_part play the whole ayah although the book prints only part of it (decision: play the full ayah, never cut mid-ayah, never leave silent). UPDATE: partial verses are now cut on the printed words (word-range in each clip part); basmala/verse source clips live in audio/quran/minshawi-raw/."
 }
