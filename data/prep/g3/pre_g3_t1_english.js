@@ -49,18 +49,6 @@ window.richLessonData = {
                   "note": "Read the text. Guess the meanings of the words in bold."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "background",
-                    "identity",
-                    "self-discovery",
-                    "value",
-                    "confidence",
-                    "strength",
-                    "stressed"
-                  ]
-                },
-                {
                   "t": "think",
                   "html": "1. How does Ahmed feel about social media?<br>2. What helps him stay confident?<br>3. What values does Ahmed mention?<br>4. What message is Ahmed trying to give from this text?"
                 },
@@ -72,17 +60,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "What helps him stay confident?",
-                  "a": "✓ (إجابة مقترحة) Reminding himself that being real is more important than being popular, and his self-discovery, strength and self-respect."
+                  "a": "✓ (إجابة مقترحة) Reminding himself that being real is more important than being popular; through self-discovery he found more confidence."
                 },
                 {
                   "t": "reveal",
                   "q": "What values does Ahmed mention?",
-                  "a": "✓ (إجابة مقترحة) Hard work and kindness (also honesty-type values like listening and self-respect)."
+                  "a": "✓ (إجابة مقترحة) Hard work and kindness."
                 },
                 {
                   "t": "reveal",
                   "q": "What message is Ahmed trying to give from this text?",
-                  "a": "✓ (إجابة مقترحة) Identity is about who you really are inside, not about how you look or what others think. Being unique means being real."
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -91,27 +79,27 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: 1. background  2. identity  3. self-discovery  4. value",
-                  "a": "✓ (إجابة مقترحة) 1 → d (where someone comes from); 2 → c (who a person is); 3 → a (learning more about who you are); 4 → b (have a high opinion of someone or something)."
+                  "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. background 2. identity 3. self-discovery 4. value. B (printed order): a. learning more about who you are / b. have a high opinion of someone or something / c. who a person is / d. where someone comes from",
+                  "a": "✓ (إجابة مقترحة) 1 → d; 2 → c; 3 → a; 4 → b (letters follow the printed order of column B)."
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill in: ___ helps you overcome life's challenges. (confidence / value / strength / stressed)",
+                  "q": "5. Fill in the blanks using these words: confidence – value – Strength – stressed. 1. ___ helps you overcome life’s challenges.",
                   "a": "✓ (إجابة مقترحة) Strength"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill in: So much homework usually makes students feel ___.",
+                  "q": "5.2 So much homework usually makes students feel ___ .",
                   "a": "✓ (إجابة مقترحة) stressed"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill in: His ___ grew after he scored three goals in the final match.",
+                  "q": "5.3 His ___ grew after he scored three goals in the final match.",
                   "a": "✓ (إجابة مقترحة) confidence"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill in: People usually ___ those who do something useful like scientists.",
+                  "q": "5.4 People usually ___ those who do something useful like scientists.",
                   "a": "✓ (إجابة مقترحة) value"
                 }
               ]
@@ -155,40 +143,30 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "🎙️",
                   "text": "Host: Today, we're speaking with Leila, a 15-year-old student from Alexandria. Leila has been on a journey of self-discovery — learning what identity means to her. Welcome, Leila!\nLeila: Hi! I'm happy to share.\nHost: So, how would you describe your identity?\nLeila: Well, I think identity is not just your name or where you're from — it's your personality, values, and your dreams. I come from a big Egyptian family that values traditions, but I also love reading, solving problems, and volunteering. That's part of who I am.\nHost: Have your beliefs changed over time?\nLeila: Yes. When I was younger, I thought being quiet was a weakness. But now I see it as a strength — I'm a good listener and I think before I speak. That helps me build confidence.\nHost: What influenced your growth the most?\nLeila: Honestly, my teachers. One encouraged me to enter a science fair, and that made me believe in my ideas. I realized my voice matters.\nHost: What does being real mean to you?\nLeila: It means showing who I really am, even if I'm different. I've learned that individuality is something to celebrate.\nHost: Any advice for other teens about exploring who they are?\nLeila: Be patient with yourself. Identity isn't fixed — it grows and your differences are your power.\nHost: Thank you, Leila. That was inspiring.",
-                  "note": "Audio script, Lesson 2 page 16 Exercise 2 (book appendix, Audioscripts)."
+                  "note": "Audio script, Lesson 2 page 16 Exercise 2 (book Audioscripts, printed pp103-104)."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "support",
-                    "growth",
-                    "individuality",
-                    "confidence"
-                  ]
+                  "t": "think",
+                  "html": "2. Listen to the audio. Then, in pairs, guess the meanings of the words in the box: <b>support – growth – individuality – confidence</b>"
                 },
                 {
                   "t": "reveal",
-                  "q": "Guess the meanings: support – growth – individuality – confidence",
-                  "a": "✓ (إجابة مقترحة) support = help and encouragement from others; growth = developing and becoming stronger; individuality = what makes you different from others; confidence = feeling sure of yourself."
+                  "q": "3.1 What challenges do you think Leila faced?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "What challenges do you think Leila faced?",
-                  "a": "✓ (إجابة مقترحة) She thought being quiet was a weakness when she was younger, and she had to believe in her own ideas and voice."
-                },
-                {
-                  "t": "reveal",
-                  "q": "According to Leila, what does identity mean?",
+                  "q": "3.2 According to Leila, what does identity mean?",
                   "a": "✓ (إجابة مقترحة) It is not just your name or where you are from; it is your personality, values and dreams."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1 Leila's main message is \"......\"",
+                  "q": "4.1 Leila's main message is \"......\". a. Be like others to succeed / b. Identity never changes / c. Individuality and growth are important / d. Science fairs are for everyone",
                   "a": "✓ (إجابة مقترحة) c. Individuality and growth are important"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2 ...... helped Leila gain confidence.",
+                  "q": "4.2 ...... helped Leila gain confidence. a. Winning a sports competition / b. Reading books / c. Support from her teachers / d. Changing her school",
                   "a": "✓ (إجابة مقترحة) c. Support from her teachers"
                 }
               ]
@@ -205,16 +183,16 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "❤️",
                   "text": "Dr. Magdi Yacoub was born in Egypt in 1935. When he was young, he enjoyed reading about science and medicine. When his father's sister died from heart disease, Magdi felt very sad. He began to wonder how doctors could save people with heart problems.\n\nThis question stayed in his mind for years. He decided to study medicine and learn everything about the heart.\n\nHis search for answers led him to become a heart surgeon. By following his curiosity, Magdi discovered his true purpose: to save lives.\n\nHis story shows that sometimes our goal comes from a question or a problem we want to solve.",
-                  "note": "Audio script, Lesson 2 page 16 Exercise 5."
+                  "note": "Audio script, Lesson 2 page 16 Exercise 5 (book Audioscripts, printed pp103-104)."
                 },
                 {
                   "t": "reveal",
-                  "q": "What did Dr. Magdi Yacoub enjoy reading about when he was young?",
+                  "q": "5.1 What did Dr. Magdi Yacoub enjoy reading about when he was young?",
                   "a": "✓ (إجابة مقترحة) Science and medicine."
                 },
                 {
                   "t": "reveal",
-                  "q": "What was his true purpose in life?",
+                  "q": "5.2 What was his true purpose in life?",
                   "a": "✓ (إجابة مقترحة) To save lives."
                 }
               ]
@@ -278,7 +256,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "7.4 ___ (Has) you ever ___ (eat) falafel?",
-                  "a": "✓ (إجابة مقترحة) Have you ever eaten falafel? (The book prints \"Has\" with \"you\"; this looks like a printing error, so the correct form is \"Have\".)"
+                  "a": "✓ (إجابة مقترحة) Have you ever eaten falafel? (the book prints \"Has\" before \"you\")"
                 },
                 {
                   "t": "reveal",
@@ -288,12 +266,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "7.6 Have you ___ (never be) to Aswan?",
-                  "a": "✓ (إجابة مقترحة) Have you ever been / Have you never been to Aswan? (the printed cue \"never be\" is odd after \"Have you\"; \"been\" is the p.p.)"
+                  "a": "✓ (إجابة مقترحة) been (Have you never been to Aswan?)"
                 },
                 {
                   "t": "reveal",
                   "q": "7.7 The window has ___ (broken).",
-                  "a": "✓ (إجابة مقترحة) been broken (passive: The window has been broken.)"
+                  "a": "✓ (إجابة مقترحة) been broken (The window has been broken.)"
                 },
                 {
                   "t": "reveal",
@@ -356,17 +334,6 @@ window.richLessonData = {
                   "note": "Question before reading: What does Leila think about Nour's portraits?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "curious",
-                    "values",
-                    "adjusting",
-                    "confident",
-                    "strong",
-                    "adjust"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "What does Leila think about Nour's portraits?",
                   "a": "✓ (إجابة مقترحة) She liked them: she gave Nour a thumbs-up after she finished."
@@ -378,33 +345,33 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. Nour stood in front of the mirror because she was trying to ......",
+                  "q": "3a.1 Nour stood in front of the mirror because she was trying to ...... a. draw her face / b. talk to herself / c. practice for a play / d. have a look at herself",
                   "a": "✓ (إجابة مقترحة) d. have a look at herself"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Nour loved drawing ......",
+                  "q": "3a.2 Nour loved drawing ...... a. perfect faces / b. real faces / c. animals / d. flowers",
                   "a": "✓ (إجابة مقترحة) b. real faces"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. When Ms. Hanan introduced the project, Nour felt ......",
-                  "a": "✓ (إجابة مقترحة) c. confused (the text says she panicked and asked \"Who am I?\")"
+                  "q": "3a.3 When Ms. Hanan introduced the project, Nour felt ...... a. angry / b. happy but ashamed / c. confused / d. proud of herself",
+                  "a": "✓ (إجابة مقترحة) c. confused (the text says she panicked: \"Who am I?\")"
                 },
                 {
                   "t": "reveal",
-                  "q": "What does Nour like to do in her free time?",
+                  "q": "3b.1 What does Nour like to do in her free time?",
                   "a": "✓ (إجابة مقترحة) She likes drawing faces in her sketchbook."
                 },
                 {
                   "t": "reveal",
-                  "q": "What assignment did Ms. Hanan give the class?",
+                  "q": "3b.2 What assignment did Ms. Hanan give the class?",
                   "a": "✓ (إجابة مقترحة) To create an Identity Map showing who they are: their dreams, values and challenges."
                 },
                 {
                   "t": "reveal",
-                  "q": "What does Leila think of Nour's portrait?",
-                  "a": "✓ (إجابة مقترحة) She was impressed and gave her a thumbs-up."
+                  "q": "3b.3 What does Leila think of Nour's portrait?",
+                  "a": "✓ (إجابة مقترحة) She gave her a thumbs-up (the class clapped)."
                 },
                 {
                   "t": "think",
@@ -417,22 +384,22 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: 1. curious  2. values  3. adjusting  4. confident",
-                  "a": "✓ (إجابة مقترحة) 1 → a (interested in discovering new things); 2 → c (the beliefs and principles that guide how we live); 3 → d (changing something a little to make it better); 4 → b (feeling sure about your abilities, qualities or decisions)."
+                  "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. curious 2. values 3. adjusting 4. confident. B (printed order): a. interested in discovering new things / b. feeling sure about your abilities, qualities or decisions / c. the beliefs and principles that guide how we live / d. changing something a little to make it better",
+                  "a": "✓ (إجابة مقترحة) 1 → a; 2 → c; 3 → d; 4 → b (letters follow the printed order of column B)."
                 },
                 {
                   "t": "reveal",
-                  "q": "The child was ___ about how the toys work. (strong – adjust – curious)",
+                  "q": "5. Complete with the words in the box: strong – adjust – curious. 1. The child was ___ about how the toys work.",
                   "a": "✓ (إجابة مقترحة) curious"
                 },
                 {
                   "t": "reveal",
-                  "q": "After failing the exam, she stayed ___ and studied harder.",
+                  "q": "5.2 After failing the exam, she stayed ___ and studied harder.",
                   "a": "✓ (إجابة مقترحة) strong"
                 },
                 {
                   "t": "reveal",
-                  "q": "New students should ___ to their new school quickly.",
+                  "q": "5.3 New students should ___ to their new school quickly.",
                   "a": "✓ (إجابة مقترحة) adjust"
                 }
               ]
@@ -462,18 +429,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "Zeina was a new student at a preparatory school. She was always curious and liked to notice everything around her. On her first day, she looked around the school playground. It was large but empty and gray. The ground was all concrete, and there were just a few old benches. Students threw their trash on the ground, and no one seemed to care.\n\n\"This place could be so much better,\"\n\nZeina thought. She had an idea, but she didn't know if anyone would listen to a new student. At lunch, she sat with her new friend Nancy, who was kind and always honest about how she felt.\n\n\"I don't like this area. It's a little depressing.\"\n\n\"What if we changed it? What if we planted a garden?\"\n\nNancy looked surprised.\n\n\"A garden? Do you know how to grow plants?\"\n\n\"Not really,\"\n\nZeina said, showing honesty.\n\n\"But I want to learn. We could learn together.\"\n\nThe idea stayed in Zeina's mind all day. She imagined students eating lunch among flowers, plants, and maybe even vegetables. She imagined students being proud of the place. She knew the idea wasn't easy. It would need time, hard work, help, and even money maybe. But something inside her said it was worth it. Maybe, just maybe, this garden could be more than just a place. It could be a way to bring the school together.",
+                  "text": "Zeina was a new student at a preparatory school. She was always curious and liked to notice everything around her. On her first day, she looked around the school playground. It was large but empty and gray. The ground was all concrete, and there were just a few old benches. Students threw their trash on the ground, and no one seemed to care.\n\n\"This place could be so much better,\" Zeina thought. She had an idea, but she didn't know if anyone would listen to a new student. At lunch, she sat with her new friend Nancy, who was kind and always honest about how she felt.\n\n\"I don't like this area,\" Nancy said.\n\"It's a little depressing.\"\n\n\"What if we changed it?\" Zeina asked.\n\"What if we planted a garden?\"\n\nNancy looked surprised.\n\n\"A garden? Do you know how to grow plants?\"\n\n\"Not really,\" Zeina said, showing honesty.\n\"But I want to learn. We could learn together.\"\n\nThe idea stayed in Zeina's mind all day. She imagined students eating lunch among flowers, plants, and maybe even vegetables. She imagined students being proud of the place. She knew the idea wasn't easy. It would need time, hard work, help, and even money maybe. But something inside her said it was worth it. Maybe, just maybe, this garden could be more than just a place. It could be a way to bring the school together.",
                   "note": "Question before reading: Why wouldn't Zeina's idea be easy?"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "worth",
-                    "proud",
-                    "depressing",
-                    "honest",
-                    "curious"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -487,7 +444,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: 1. worth  2. proud  3. depressing  4. honest",
+                  "q": "3. Read and match the words to their meaning. A: 1. worth 2. proud 3. depressing 4. honest. B (printed order): a. always telling the truth / b. good enough to deserve the time, effort, or money / c. something that makes you feel sad / d. feeling good about success",
                   "a": "✓ (إجابة مقترحة) 1 → b (good enough to deserve the time, effort, or money); 2 → d (feeling good about success); 3 → c (something that makes you feel sad); 4 → a (always telling the truth)."
                 },
                 {
@@ -508,7 +465,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. What did Nancy think of the garden idea?",
-                  "a": "✓ (إجابة مقترحة) She was surprised and asked if Zeina knew how to grow plants (she did not seem sure at first)."
+                  "a": "✓ (إجابة مقترحة) She looked surprised and asked: \"Do you know how to grow plants?\""
                 },
                 {
                   "t": "reveal",
@@ -518,7 +475,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. What are some small actions students can take to improve their school environment?",
-                  "a": "✓ (إجابة مقترحة) Not throwing trash on the ground, picking up litter, planting flowers or plants, helping keep the yard clean (open answer)."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -548,16 +505,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. Why do you think Zeina wanted to improve the playground?<br>2. How can small ideas, like planting a garden, lead to bigger changes in a community? (open answers)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 1",
-                  "a": "✓ (إجابة مقترحة) Because she cared about her school and wanted students to be proud of a clean, green place."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 2",
-                  "a": "✓ (إجابة مقترحة) A small idea can inspire others to help, bring people together, and lead to more improvements."
                 }
               ]
             }
@@ -633,7 +580,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Mariam: Hi Salma! You look really happy today.<br>Salma: Hi! Yes, I had a great talk with my teacher yesterday.<br>Mariam: Oh wow! What did you talk about?<br>Salma: ______<br>Mariam: Personal identity! That sounds interesting. ______?<br>Salma: I learned that it's okay to be different. Everyone is different in their own way.<br>Mariam: True.<br>Salma: Exactly! Being yourself is more important than trying to copy others.<br>Mariam: ______?<br>Salma: Yes. She said I should focus on my strengths and accept my weaknesses.<br>Mariam: That's good advice. I think I need to work on my self-respect too."
+                  "html": "Mariam: Hi Salma! You look really happy today.<br>Salma: Hi! Yes, I had a great talk with my teacher yesterday.<br>Mariam: Oh wow! What did you talk about?<br>Salma: ______<br>Mariam: Personal identity! That sounds interesting. ______?<br>Salma: I learned that it's okay to be different. Everyone is different in their own way.<br>Mariam: True. ______.<br>Salma: Exactly! Being yourself is more important than trying to copy others.<br>Mariam: ______?<br>Salma: Yes. She said I should focus on my strengths and accept my weaknesses.<br>Mariam: That's good advice. I think I need to work on my self-respect too."
                 },
                 {
                   "t": "reveal",
@@ -647,7 +594,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Blank 3 (Mariam)",
+                  "q": "Blank 3 (Mariam, after \"True.\")",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Blank 4 (Mariam, last question)",
                   "a": "✓ (إجابة مقترحة) Did your teacher give you any advice?"
                 }
               ]
@@ -700,11 +652,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "<b>Your task:</b> Think about the values that are important to you. What do you stand for? Write a paragraph of (110) words explaining what you believe in, how you have shown these values in your actions, and why they are important for your identity."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Which sentence is the topic sentence in the model?",
-                  "a": "✓ (إجابة مقترحة) \"I stand for kindness, honesty, and responsibility, and these values have shaped my personal identity.\""
                 }
               ]
             }
@@ -718,17 +665,17 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. A journalist needs to be ___ to look for new news.",
+                  "q": "A.1 A journalist needs to be ...... to look for new news. a. indifferent / b. kind / c. curious / d. lazy",
                   "a": "✓ (إجابة مقترحة) c. curious"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Sama's ___ helps her overcome different situations.",
+                  "q": "A.2 Sama's ...... helps her overcome different situations. a. weakness / b. curiosity / c. strength / d. popularity",
                   "a": "✓ (إجابة مقترحة) c. strength"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Being a talented programmer, Rodina soon became ___ in the world of digital technology.",
+                  "q": "A.3 Being a talented programmer, Rodina soon became ...... in the world of digital technology. a. self-respect / b. unpopular / c. unknown / d. popular",
                   "a": "✓ (إجابة مقترحة) d. popular"
                 }
               ]
@@ -773,7 +720,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a descriptive paragraph of (110) words about the values you stand for. (open; use the model paragraph)"
+                  "html": "Write a descriptive paragraph of (110) words about the values you stand for."
                 }
               ]
             },
