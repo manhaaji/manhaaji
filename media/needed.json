@@ -1,5 +1,5 @@
 {
- "count": 21,
+ "count": 24,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -195,6 +195,22 @@
    "prompt": "Clean educational illustration for an Egyptian primary grade 1 English language lesson. Show: تدريبات الكتاب — تدريبات الكتاب (ص79-83): Trace and write the letter (Cc) (ص79 ص80) و (Kk) (ص81 ص82) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
+   "path": "media/primary/g1/pri_g1_t1_religion/u1-l2-s3.webp",
+   "key": "primary/g1/pri_g1_t1_religion",
+   "slot": "u1-l2-s3",
+   "subject": "التربية الدينية",
+   "stage": "ابتدائي",
+   "grade": 1,
+   "term": 1,
+   "unit": 1,
+   "lesson": 2,
+   "step": 3,
+   "lessonTitle": "📖 القرآن والتفسير: سُورَةُ الْفَاتِحَةِ",
+   "stepTitle": "الأنشطة والتدريبات",
+   "description": "نشاط (١): تَتَبَّعِ النِّقَاطَ: «بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ»",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 1 Religious education lesson. Show: الأنشطة والتدريبات — نشاط (١): تَتَبَّعِ النِّقَاطَ: «بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ». Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
    "path": "media/primary/g2/pri_g2_t1_ar/u1-l2-s2.webp",
    "key": "primary/g2/pri_g2_t1_ar",
    "slot": "u1-l2-s2",
@@ -337,6 +353,38 @@
    "stepTitle": "حاول (ص١٠)",
    "description": "(٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.",
    "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول (ص١٠) — (٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g4/pri_g4_t1_science/u2-l2-s3.webp",
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u2-l2-s3",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "unit": 2,
+   "lesson": 2,
+   "step": 3,
+   "lessonTitle": "📖 الدرس الثاني: الشّرنقة والحشرات البالغة",
+   "stepTitle": "حاول (ص٣٠)",
+   "description": "(٢) اختر الإجابة الصحيحة عن مرحلة الشرنقة مما يأتي: أ: داخل هذه المرحلة، تستعد لتتحول إلى حشرة بالغة. ب: خلال هذه المرحلة، تأكل أوراقًا أكثر مما كانت تأكله عندما كانت يرقة. ج: تبقى الشرنقة تتحرك بهذا الشكل طوال بقية حياتها.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول (ص٣٠) — (٢) اختر الإجابة الصحيحة عن مرحلة الشرنقة مما يأتي: أ: داخل هذه المرحلة، تستعد لتتحول إلى حشرة بالغة. ب: خلال هذه المرحلة، تأكل أوراقًا أكثر مما كانت تأكله عندما كانت يرقة. ج: تبقى الشرنقة تتحرك بهذا الشكل طوال بقية حياتها.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g4/pri_g4_t1_science/u2-l3-s2.webp",
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u2-l3-s2",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "unit": 2,
+   "lesson": 3,
+   "step": 2,
+   "lessonTitle": "📖 الدرس الثالث: تركيب جسم الحشرات البالغة",
+   "stepTitle": "نشاط: لنلاحظ أجسام الحشرات",
+   "description": "انظر إلى الجراد والفراشات والنمل لتكتشف أوجه التشابه بينها. ١ حدّد أجزاء الجسم: لاحظ الأماكن التي ينقسم عندها الجسم إلى أجزاء. ٢ افحص موضع اتصال الأرجل: استخدم عدسة مكبّرة لتتحقق من الجزء الذي تتصل به الأرجل. ٣ قارنها بحيوانات أخرى: هل تمتلك العناكب نفس هذا التركيب الذي تمتلكه الحشرات؟ اذكر عدد أرجلها للمقارنة.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: نشاط: لنلاحظ أجسام الحشرات — انظر إلى الجراد والفراشات والنمل لتكتشف أوجه التشابه بينها. ١ حدّد أجزاء الجسم: لاحظ الأماكن التي ينقسم عندها الجسم إلى أجزاء. ٢ افحص موضع اتصال الأرجل: استخدم عدسة مكبّرة لتتحقق من الجزء الذي تتصل به الأرجل. ٣ قارنها بحيوانات أخرى: هل تمتلك العناكب نفس هذا التركيب الذي تمتلكه الحشرات؟ اذكر عدد أرجل. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   }
  ]
 }
