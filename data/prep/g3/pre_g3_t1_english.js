@@ -1510,17 +1510,6 @@ window.richLessonData = {
                   "text": "Many people think robots and Artificial Intelligence (AI) are the same, but they are different. A robot is a machine that can move and do tasks. Some robots are very simple, like a machine in a factory that puts bottles in a box. Other robots are more advanced, like robot dogs that can walk, run, and even play with people.\n\nAI is the \"brain\" that can go inside a robot. AI allows the robot to make decisions, learn from actions, and change its behavior. For example, a robot vacuum cleaner with AI can learn the shape of your room and clean it better each time. Without AI, the robot can only follow basic orders.\n\nSome robots with AI are used in hospitals. They can bring medicine to patients or help during surgery. In schools, robots can help students learn new languages or solve math problems.\n\nStill, robots and AI have limits. They can't truly understand emotions, and they often need humans to help or program them. Also, making smart robots can be very expensive.\n\nAs technology improves, we will see more robots in our daily lives. But it's important to know: not all AI is in robots, and not all robots are smart."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "emotions",
-                    "behavior",
-                    "advanced",
-                    "limits",
-                    "tasks",
-                    "humans"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "1. What is the difference between a robot and AI?",
                   "a": "✓ (إجابة مقترحة) A robot is a machine that can move and do tasks; AI is the \"brain\" that can go inside a robot and lets it make decisions and learn."
@@ -1582,6 +1571,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Topic: New Technology</b><br>1. <b>Think:</b> Do you think robots can help doctors in surgery?<br>2. <b>Pair:</b> Ask your partner: Do you think robots can do all human work? Do you think AI and robots can make our life better? Why or why not? Do you expect AI will control everything in the future?<br>3. <b>Share:</b> Discuss your ideas with your classmates."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"Do you think AI will be able to replace humans?\" — \"No, I don't think so.\""
                 }
               ]
             }
@@ -1612,14 +1605,6 @@ window.richLessonData = {
                   "emoji": "🎙️",
                   "text": "Lina: Hey Adham, I read something interesting today. It said that AI can make art and music. Isn't that something only humans can do?\nAdham: Yeah, a lot of people think that. But with all the new innovation in technology, AI can actually create pictures, songs, and even stories!\nLina: Really? How does that work?\nAdham: Well, there are AI programs. For example, you type something like \"a cat flying in space,\" and it makes a picture! It uses a special algorithm to turn words into images.\nLina: Wow! That sounds fun. Can it make music too?\nAdham: Yes! Some AI can compose music or even write poems. Some writers use AI to get ideas or write the first draft of a story.\nLina: But can AI really be creative? Doesn't it just copy things?\nAdham: Good question. AI learns by studying thousands of human-made songs, books, and art. Then it finds patterns and makes something new. It's like a virtual artist.\nLina: Can AI feel emotions like a human artist?\nAdham: No. AI is just a tool, not a replacement. But it's an exciting way to help humans be even more creative.",
                   "note": "Audio script, Lesson 2 page 44 Exercise 2 (book appendix)."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "innovation",
-                    "compose",
-                    "creative"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -1659,12 +1644,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is one benefit of AI mentioned in the article?",
+                  "q": "4.1 What is one benefit of AI mentioned in the article? a. It gets tired quickly. / b. It replaces students at school. / c. It reduces human errors. / d. It works only at night.",
                   "a": "✓ (إجابة مقترحة) c. It reduces human errors."
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Where is AI used today?",
+                  "q": "4.2 Where is AI used today? a. In schools only. / b. In games only. / c. In many fields like medicine, transportation and education. / d. In factories only.",
                   "a": "✓ (إجابة مقترحة) c. In many fields like medicine, transportation and education."
                 }
               ]
@@ -1774,16 +1759,6 @@ window.richLessonData = {
                   "emoji": "🤖",
                   "text": "One rainy morning, Sara walked into her classroom and saw something surprising. Her teacher wasn't there. Instead, a shiny robot stood at the front of the room.\n\n\"Good morning, students,\" it said. \"I am a robot teacher. I will be your AI teacher this week.\"\n\nThe students were confused. The robot teacher explained, \"I will help each of you learn in a special way. At the end of the week, your lessons will be customized just for you.\"\n\nThe robot teacher knew what each student needed. It gave Sara extra grammar practice. Nader was given fun math games. All homework was checked instantly, and no one had to wait long for feedback.\n\n\"You will be taught so much by Friday,\" the robot teacher said.\n\nBut after a few days, Sara missed her real teacher. The robot teacher was helpful, but it didn't smile or notice when students felt tired or sad.\n\nBy the time their human teacher returned, everyone had improved. But they had also learned something important: technology can help, but it cannot replace the care and connection of a real teacher. In the future, AI will be used in many classrooms—but it will not replace real teachers completely.",
                   "note": "Read the text and guess the meanings of the words in bold."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "customize",
-                    "connection",
-                    "instantly",
-                    "confused",
-                    "notice"
-                  ]
                 }
               ]
             },
@@ -1792,17 +1767,17 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. Sara saw ___ something in the classroom.",
+                  "q": "a.1 Sara saw something ___ in the classroom. a. ordinary / b. surprising / c. dangerous / d. normal",
                   "a": "✓ (إجابة مقترحة) b. surprising"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Sara and her classmates ___ their real teacher.",
+                  "q": "a.2 Sara and her classmates ___ their real teacher. a. missed / b. lost / c. hated / d. congratulated",
                   "a": "✓ (إجابة مقترحة) a. missed"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. We understand from the story that AI can't ___ humans.",
+                  "q": "a.3 We understand from the story that AI can't ___ humans. a. benefit / b. help / c. replace / d. wait",
                   "a": "✓ (إجابة مقترحة) c. replace"
                 },
                 {
@@ -1818,12 +1793,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. Why do you think robots can't replace humans?",
-                  "a": "✓ (إجابة مقترحة) They don't have real feelings or care (open answer)."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "7. In your opinion, who is smarter: humans or AI? Why?",
-                  "a": "✓ (إجابة مقترحة) Open answer, e.g. humans, because humans create AI and have emotions and creativity."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -1838,13 +1813,17 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "Do you think AI will change jobs in the future? Why or why not? Discuss in pairs, then share each other's opinions."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"Do you think robots will replace teachers?\" — \"No, I don't think so.\""
                 }
               ]
             }
           ]
         },
         {
-          "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Three: Solving Problems with Determination",
+          "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Three: Facing Problems with Determination",
           "steps": [
             {
               "title": "Before you read",
@@ -1866,18 +1845,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "The project started, but it wasn't easy. First, they needed money to buy seeds, tools, and soil. Zeina showed initiative by asking local community for donations. She was always honest about how the money would be used. Then, it rained for two weeks, and some of their first plants died. Amal was upset.\n\n\"This is too hard. Maybe we should just quit.\"\n\nZeina felt disappointed, too. But instead of giving up, she showed determination.\n\n\"I understand you're frustrated. But we're doing something good for the school. We can't stop now.\"\n\nThe team worked together to solve the problems. They decided to change their plan. They researched which plants grow best in their climate and how to protect them from too much rain. They also built a better watering system and learned how to care for different kinds of plants. Slowly, the garden started to look better again. The team felt proud because they had solved the problems together.",
+                  "text": "The project started, but it wasn't easy. First, they needed money to buy seeds, tools, and soil. Zeina showed initiative by asking local community for donations. She was always honest about how the money would be used. Then, it rained for two weeks, and some of their first plants died. Amal was upset.\n\n\"This is too hard,\" she said. \"Maybe we should just quit.\"\n\nZeina felt disappointed, too. But instead of giving up, she showed determination.\n\n\"I understand you're frustrated,\" she said kindly. \"But we're doing something good for the school. We can't stop now.\"\n\nThe team worked together to solve the problems. They decided to change their plan. They researched which plants grow best in their climate and how to protect them from too much rain. They also built a better watering system and learned how to care for different kinds of plants. Slowly, the garden started to look better again. The team felt proud because they had solved the problems together.",
                   "note": "Could the team solve the problem they faced?"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "initiative",
-                    "donations",
-                    "quit",
-                    "climate",
-                    "disappointed"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -1896,17 +1865,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. When the project ran into trouble, Zeina showed ___",
-                  "a": "✓ (إجابة مقترحة) c. initiative (derived; the text says she showed initiative by asking for donations; also determination)"
+                  "q": "4.1 When the project ran into trouble, Zeina showed ___. a. donation / b. climate / c. initiative / d. sadness",
+                  "a": "✓ (إجابة مقترحة) c. initiative"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Some members wanted to ___, but Zeina encouraged them to go on.",
+                  "q": "4.2 Some members wanted to ___, but Zeina encouraged them to go on. a. quit / b. compose / c. create / d. innovate",
                   "a": "✓ (إجابة مقترحة) a. quit"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. The students considered which plants suit their ___ best.",
+                  "q": "4.3 The students considered which plants suit their ___ best. a. behavior / b. emotion / c. limit / d. climate",
                   "a": "✓ (إجابة مقترحة) d. climate"
                 },
                 {
@@ -1942,11 +1911,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. How can failure help you learn something new?<br>2. If you were in Zeina's place, would you do the same thing? Why?<br>3. What do you think helped Zeina stay motivated when things were hard? (open)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 3",
-                  "a": "✓ (إجابة مقترحة) Her belief that the garden was good for the school and her determination."
                 }
               ]
             }
@@ -2013,18 +1977,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Fill in the blanks with the correct future simple form: Student A: Have you thought about how AI ___ (change) our lives in the future? Student B: Yes! I think smart robots ___ (customize) to help in homes and schools. ..."
-                },
-                {
-                  "t": "audio",
-                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/07-roleplay-ai-future.mp3",
-                  "label": "🎧 Listen to the completed dialogue"
-                },
-                {
-                  "t": "story",
-                  "emoji": "🎭",
-                  "text": "Student A: Have you thought about how AI will change our lives in the future?\nStudent B: Yes! I think smart robots will be customized to help in homes and schools.\nStudent A: That's cool! AI will be more advanced soon and do many jobs.\nStudent B: Do you think AI will learn to understand feelings like people?\nStudent A: I don't know. AI still has some limits, but because of new ideas, it will improve a lot.\nStudent B: Yes. Also, AI will be controlled by people to keep us safe and helpful.\nStudent A: I think people and technology will grow closer with AI.\nStudent B: Me too! AI will create many new chances for everyone.",
-                  "note": "Completed dialogue (answers derived)."
+                  "html": "<b>AI and the Future</b> (Role-Play, work with a partner, take turns reading; fill in the blanks with the correct future simple form of the verbs in brackets.)<br>Student A: Have you thought about how AI ___ (change) our lives in the future?<br>Student B: Yes! I think smart robots ___ (customize) to help in homes and schools.<br>Student A: That's cool! AI ___ (be) more advanced soon and do many jobs.<br>Student B: Do you think AI ___ (learn) to understand feelings like people?<br>Student A: I don't know. AI still has some limits, but because of new ideas, it ___ (improve) a lot.<br>Student B: Yes. Also, AI ___ (control) by people to keep us safe and helpful.<br>Student A: I think people and technology ___ (grow) closer with AI.<br>Student B: Me too! AI ___ (create) many new chances for everyone."
                 },
                 {
                   "t": "reveal",
@@ -2071,7 +2024,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Helpful Hints:</b> Start your email with Hi / Dear ... Say why you are writing. Use short and simple sentences. Finish your email with a closing sentence/phrase like: Write back soon! or Talk to you later!"
+                  "html": "<b>Helpful Hints:</b> Start your email with: Hi [friend's name]. Say why you are writing. Use short and simple sentences. Finish your email with a closing sentence/phrase like: Write back soon! or Talk to you later!"
                 }
               ]
             },
@@ -2105,17 +2058,17 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. The word ___ means the point where something stops or cannot go further.",
+                  "q": "1.1 The word ___ means the point where something stops or cannot go further. a. advanced / b. limits / c. tasks / d. feelings",
                   "a": "✓ (إجابة مقترحة) b. limits"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Robots can't truly understand ___.",
+                  "q": "1.2 Robots can't truly understand ___. a. emotions / b. orders / c. technology / d. music",
                   "a": "✓ (إجابة مقترحة) a. emotions"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. AI can ___ music and write poetry.",
+                  "q": "1.3 AI can ___ music and write poetry. a. do / b. feel / c. imagine / d. compose",
                   "a": "✓ (إجابة مقترحة) d. compose"
                 }
               ]
@@ -2178,27 +2131,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "✓ (إجابة مقترحة) It's going well, thanks! I've almost finished it."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "✓ (إجابة مقترحة) It's about artificial intelligence and personal development."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "✓ (إجابة مقترحة) Which part of it have you been researching?"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "✓ (إجابة مقترحة) I think they will once it is explained simply, but some people may find it confusing at first."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(5)",
-                  "a": "✓ (إجابة مقترحة) What do you hope to do with your project when you finish it?"
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -2262,17 +2215,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What's special about Egypt's new capital?",
+                  "q": "a.1 What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
                   "a": "✓ (إجابة مقترحة) b. Smart technology"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What energy is Egypt developing?",
+                  "q": "a.2 What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
                   "a": "✓ (إجابة مقترحة) b. Solar power"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. One of the challenges in the text is ......",
+                  "q": "a.3 One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
                   "a": "✓ (إجابة مقترحة) b. overpopulation"
                 },
                 {
@@ -2297,12 +2250,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is the main idea of the passage?",
+                  "q": "2a.1 What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
                   "a": "✓ (إجابة مقترحة) b. Technology in education has both benefits and downsides."
                 },
                 {
                   "t": "reveal",
-                  "q": "2. According to the passage, what can AI help teachers do?",
+                  "q": "2a.2 According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
                   "a": "✓ (إجابة مقترحة) b. Customize lessons for individual students."
                 },
                 {
@@ -2313,7 +2266,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Summarize how schools are helping students develop strength.",
-                  "a": "✓ (إجابة مقترحة) They use AI and advanced technologies to give personalized support and immediate feedback, which builds confidence and reduces stress (open answer)."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "think",
@@ -2341,47 +2294,47 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. She has always been ___ about new technology.",
+                  "q": "4.1 She has always been ___ about new technology. She always wants to learn more. a. frustrated / b. curious / c. disappointed / d. confusing",
                   "a": "✓ (إجابة مقترحة) b. curious"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. If he ___ his limits, he wouldn't have got injured.",
+                  "q": "4.2 If he ___ his limits, he wouldn't have got injured. a. knew / b. had known / c. knows / d. has known",
                   "a": "✓ (إجابة مقترحة) b. had known"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. The message ___ to everyone next week.",
+                  "q": "4.3 The message ___ to everyone next week. a. will send / b. will be sent / c. has sent / d. sent",
                   "a": "✓ (إجابة مقترحة) b. will be sent"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. His ___ helped him overcome many difficulties.",
+                  "q": "4.4 His ___ helped him overcome many difficulties. a. distraction / b. strength / c. emotion / d. donation",
                   "a": "✓ (إجابة مقترحة) b. strength"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. The ___ of this new app is that it can adapt to each user's needs.",
+                  "q": "4.5 The ___ of this new app is that it can adapt to each user's needs. a. background / b. distraction / c. strength / d. curiosity",
                   "a": "✓ (إجابة مقترحة) c. strength (derived; the best fit among the options)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6. If ___ more time, I would have finished the project earlier.",
+                  "q": "4.6 If I ___ more time, I would have finished the project earlier. a. have / b. had had / c. will have / d. would have",
                   "a": "✓ (إجابة مقترحة) b. had had"
                 },
                 {
                   "t": "reveal",
-                  "q": "7. She felt ___ when she couldn't understand the advanced mathematics.",
+                  "q": "4.7 She felt ___ when she couldn't understand the advanced mathematics. a. curious / b. confused / c. creative / d. confident",
                   "a": "✓ (إجابة مقترحة) b. confused"
                 },
                 {
                   "t": "reveal",
-                  "q": "8. The prefix \"dis-\" in \"disappointed\" means ___.",
+                  "q": "4.8 The prefix \"dis-\" in \"disappointed\" means ___. a. again / b. not / c. very / d. together",
                   "a": "✓ (إجابة مقترحة) b. not"
                 },
                 {
                   "t": "reveal",
-                  "q": "9. The students showed great ___ when they continued working despite difficulties.",
+                  "q": "4.9 The students showed great ___ when they continued working despite difficulties. a. honesty / b. determination / c. curiosity / d. courage",
                   "a": "✓ (إجابة مقترحة) b. determination"
                 }
               ]
@@ -2400,12 +2353,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B1. Zeina felt ___ when students laughed at her.",
+                  "q": "5B.1 Zeina felt ___ when students laughed at her. a. happy / b. tired / c. hurt / d. ignored",
                   "a": "✓ (إجابة مقترحة) c. hurt"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2. The team could build a better watering ___.",
+                  "q": "5B.2 The team could build a better watering ___. a. system / b. fence / c. garden / d. tools",
                   "a": "✓ (إجابة مقترحة) a. system"
                 }
               ]
