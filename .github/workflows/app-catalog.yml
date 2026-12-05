@@ -1,0 +1,23 @@
+# Rebuilds app/catalog.js (subjects, units, step and question counts) whenever lesson data changes,
+# so new subjects appear in the منهجي app automatically.
+name: app catalog
+on:
+  push:
+    paths: ['data/**', '.github/scripts/catalog.js']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: app-catalog, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node .github/scripts/catalog.js .
+      - name: commit if changed
+        run: |
+          git diff --quiet app/catalog.js && exit 0
+          git config user.name "manhaaji-bot"; git config user.email "bot@manhaaji.com"
+          git add app/catalog.js && git commit -m "app: refresh catalog" && git pull --rebase && git push
