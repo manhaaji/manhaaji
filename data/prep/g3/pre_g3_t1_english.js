@@ -2415,17 +2415,6 @@ window.richLessonData = {
                   "note": "Is all screen time the same? Why?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "physical",
-                    "entertainment",
-                    "expert",
-                    "balance",
-                    "useful",
-                    "screen time"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "Is all screen time the same? Why?",
                   "a": "✓ (إجابة مقترحة) No. Some is useful (schoolwork, learning a skill) and some, like hours of videos or games, may not be helpful."
@@ -2501,6 +2490,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Model answers",
                   "a": "✓ (إجابة مقترحة) Experts recommend no more than two hours a day. Healthy activities: physical activity, face-to-face time with friends, rest."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"How much time should I spend using computers a day?\" — \"You shouldn't spend more than two hours.\""
                 }
               ]
             }
@@ -2533,15 +2526,6 @@ window.richLessonData = {
                   "note": "Audio script, Lesson 2 page 62 Exercise 2 (book appendix p107)."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "smart",
-                    "focused",
-                    "modern",
-                    "distraction"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "Match: 1. smart 2. focused 3. modern 4. distraction",
                   "a": "✓ (إجابة مقترحة) smart → uses technology; focused → not easily distracted; modern → something new and advanced; distraction → something that takes attention away."
@@ -2553,8 +2537,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Too much time ___ makes you lose energy and focus.",
-                  "a": "✓ (إجابة مقترحة) scrolling (or gaming)"
+                  "q": "3.2 Too much ___ time makes you lose energy and focus.",
+                  "a": "✓ (إجابة مقترحة) screen (the script says \"If we spend too much time scrolling or gaming\"; the word is not printed)"
                 },
                 {
                   "t": "reveal",
@@ -2582,7 +2566,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Tip 1 — Using Modals:</b> \"must\" for obligation (You must follow safety rules). \"can\" / \"can't\" for permission (You can change your settings). \"mustn't\" for prohibition (You mustn't lie about your identity online). \"should\" / \"shouldn't\" for advice (You should limit your screen time).<br><b>Tip 2 — Connectors:</b> \"While / Although / Even though\" for contrast (Although he is rich, he isn't happy). \"On one hand / On the other hand\" for balance (On one hand, social media helps students know a lot of things. On the other hand, social media can waste time)."
+                  "html": "<b>Tip (1) — Using Modals \"must / can / can't / should\":</b> We use \"must\" for obligation (You must follow safety rules). We use \"can\" / \"can't\" for permission (You can change your settings). We use \"mustn't\" for prohibition (You mustn't lie about your identity online). We use \"should\" / \"shouldn't\" for advice (You should limit your screen time).<br><b>Tip (2) — Connectors:</b> We use \"While / Although / Even though\" for contrast (Although he is rich, he isn't happy). We use \"On one hand / On the other hand\" for balance (On one hand, studying online is easy. On the other hand, it can be hard to focus at home.)"
                 },
                 {
                   "t": "reveal",
@@ -2602,7 +2586,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. She ___ use her laptop at school.",
-                  "a": "✓ (إجابة مقترحة) can (the book gives no more context; \"can't\" is also possible if the school forbids it)"
+                  "a": "✓ (إجابة مقترحة) can"
                 },
                 {
                   "t": "reveal",
@@ -2653,6 +2637,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Write: I / like / pizza / while / My brother / pasta",
                   "a": "✓ (إجابة مقترحة) I like pizza while my brother likes pasta."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"Do you think teens should limit social media use for mental health?\" — \"On one hand, social media helps students know a lot of things. On the other hand, social media can waste time.\""
                 }
               ]
             }
@@ -2683,17 +2671,6 @@ window.richLessonData = {
                   "emoji": "⏱️",
                   "text": "Last weekend, I checked my screen time report. I was shocked—I used my phone for almost six hours each day! I didn't realize how often I picked it up. I want to make a change.\n\nThis week, I made a new plan. I will only use my phone for one hour after school. I will turn off social media notifications and keep my phone away when I study. Before bedtime, I will read a book or write in my journal. I also plan to spend more time outside and meet my friends in person.\n\nI hope this plan helps me sleep better, feel less stressed, and have more time for fun activities. I know it won't be easy, but I want to feel more in control of my time. Little by little, I believe I can improve.",
                   "note": "Read the text and guess the meanings of the words in bold."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "screen time",
-                    "notifications",
-                    "journal",
-                    "in control",
-                    "stressed",
-                    "realize"
-                  ]
                 }
               ]
             },
@@ -2702,22 +2679,22 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. Last weekend, the writer was surprised because he/she ......",
+                  "q": "a.1 Last weekend, the writer was surprised because he/she ___. a. lost their phone while they were at school / b. watched a movie for six hours / c. used their phone for six hours a day / d. had no internet connection",
                   "a": "✓ (إجابة مقترحة) c. used their phone for six hours a day"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. To focus better while studying, the writer decided to ......",
+                  "q": "a.2 To focus better while studying, the writer decided to ___. a. listen to music before bedtime / b. keep their phone nearby / c. turn off social media notifications / d. text friends during breaks",
                   "a": "✓ (إجابة مقترحة) c. turn off social media notifications"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. In the evening, the writer plans to ......",
+                  "q": "a.3 In the evening, the writer plans to ___. a. play games online / b. read a book / c. call friends / d. watch TV",
                   "a": "✓ (إجابة مقترحة) b. read a book"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. The underlined word \"stressed\" is the opposite of ......",
+                  "q": "a.4 The underlined word \"stressed\" is the opposite of ___. a. worried / b. relaxed / c. angry / d. nervous",
                   "a": "✓ (إجابة مقترحة) b. relaxed"
                 },
                 {
@@ -2760,16 +2737,6 @@ window.richLessonData = {
                   "note": "How would you behave, if you were a leader?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "leader",
-                    "eco-friendly",
-                    "global responsibility",
-                    "blame",
-                    "natural fertilizers"
-                  ]
-                },
-                {
                   "t": "think",
                   "html": "How would you behave, if you were a leader? (open)"
                 }
@@ -2785,22 +2752,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The students used ___ methods, only natural fertilizers.",
+                  "q": "4.1 The students used ___ methods, only natural fertilizers. a. chemical / b. eco-friendly / c. harmful / d. hard",
                   "a": "✓ (إجابة مقترحة) b. eco-friendly"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. The students were no longer just classmates, they were ___",
+                  "q": "4.2 The students were no longer just classmates, they were ___. a. teachers / b. a team / c. a game / d. a tourist",
                   "a": "✓ (إجابة مقترحة) b. a team"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Zeina learned something new about being a ___",
+                  "q": "4.3 Zeina learned something new about being a ___. a. gardener / b. visitor / c. leader / d. student",
                   "a": "✓ (إجابة مقترحة) c. leader"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Leadership means being ___ for both successes and mistakes.",
+                  "q": "4.4 Leadership means being ___ for both successes and mistakes. a. runner / b. responsible / c. athlete / d. sports person",
                   "a": "✓ (إجابة مقترحة) b. responsible"
                 },
                 {
@@ -2826,22 +2793,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. Why did they use eco-friendly methods?",
-                  "a": "✓ (إجابة مقترحة) To care for nature and the soil and to show global responsibility."
+                  "a": "✓ (إجابة مقترحة) The text says the methods helped the soil and reduced trash, and the students learned about global responsibility."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The Egyptians are ___ of their glorious past.",
+                  "q": "6.1 The Egyptians are ___ of their glorious past. a. natural / b. proud / c. eco-friendly / d. fertile",
                   "a": "✓ (إجابة مقترحة) b. proud"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Using solar energy is ___",
+                  "q": "6.2 Using solar energy is ___. a. friendly / b. unfriendly / c. eco-friendly / d. a & b",
                   "a": "✓ (إجابة مقترحة) c. eco-friendly"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Sama faces problems and ___ solutions.",
-                  "a": "✓ (إجابة مقترحة) a. finds (derived)"
+                  "q": "6.3 Sama faces problems and ___ solutions. a. finds / b. solves / c. resolves / d. takes",
+                  "a": "✓ (إجابة مقترحة) a. finds"
                 }
               ]
             },
@@ -2851,11 +2818,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. Can a small project like a garden really help the world? How?<br>2. Why is it important to accept mistakes when you're leading a group?<br>3. Why do you think Zeina didn't blame anyone when the plants didn't grow well? (open)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 3",
-                  "a": "✓ (إجابة مقترحة) Because a good leader takes responsibility and looks for solutions instead of blaming."
                 }
               ]
             }
@@ -3027,18 +2989,18 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 1. Too much ___ time can affect sleep and mood.",
-                  "a": "✓ (إجابة مقترحة) screen (the word box is not clear in the print; derived)"
+                  "q": "2.1 (focused – screen – future – healthy) Too much ___ time can affect sleep and mood.",
+                  "a": "✓ (إجابة مقترحة) screen"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 2. Staying ___ during class helps us learn more.",
-                  "a": "✓ (إجابة مقترحة) focused (derived)"
+                  "q": "2.2 Staying ___ during class helps us learn more.",
+                  "a": "✓ (إجابة مقترحة) focused"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 3. Good habits make our minds and bodies ___",
-                  "a": "✓ (إجابة مقترحة) healthy (derived)"
+                  "q": "2.3 Good habits make our minds and bodies ___.",
+                  "a": "✓ (إجابة مقترحة) healthy"
                 },
                 {
                   "t": "reveal",
