@@ -665,16 +665,6 @@ window.richLessonData = {
                   "html": "<b>Match the words to their definitions.</b><br>1. fit 2. mental health 3. stressed 4. lungs 5. muscles<br>a. how you feel and think<br>b. the parts of your body that help you move<br>c. the organs in your chest that help you breathe<br>d. feeling unhappy or tired<br>e. being healthy and strong because you exercise"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "fit",
-                    "mental health",
-                    "stressed",
-                    "lungs",
-                    "muscles"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "1. fit",
                   "a": "e. being healthy and strong because you exercise ✓"
@@ -872,7 +862,7 @@ window.richLessonData = {
           "title": "❤️ Lesson 3: Heart and Blood — ص31-33",
           "steps": [
             {
-              "title": "Our Body's Super Pump! — ص31",
+              "title": "Our Body's Super Pump! — ص31-32",
               "blocks": [
                 {
                   "t": "teach",
@@ -886,6 +876,67 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Our Body's Super Pump!</b><br><br>We have an amazing body. The heart is one of the most important organs of our body. It is about the size of your fist. The heart’s job is to pump blood to all parts of the body.<br><br>Blood carries oxygen and nutrients to every cell. It also takes away waste like carbon dioxide. The heart pumps blood through blood vessels, which are like small tubes.<br><br>The heart is a strong muscle that keeps us alive. Too much stress can hurt your heart, so it’s important to keep it healthy. You can take care of your heart by eating good food, sleeping well, and drinking a lot of water.<br><br>Also, exercise helps your heart pump better and keeps you from getting sick. If you follow these tips, your heart will stay strong. It may be small, but it is very powerful!<br><br><b>Think:</b> How do food, water, sleep, and exercise help our hearts?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Match the words to their definitions.</b><br>1. organ 2. blood vessels 3. fist 4. oxygen 5. nutrients<br>a. tubes that carry blood through the body<br>b. substances that give us energy and help our bodies grow.<br>c. a body part that does a job<br>d. a gas that we breathe<br>e. a hand when it is tightly closed"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. organ",
+                  "a": "c. a body part that does a job (derived from the definitions) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. blood vessels",
+                  "a": "a. tubes that carry blood through the body ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. fist",
+                  "a": "e. a hand when it is tightly closed ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. oxygen",
+                  "a": "d. a gas that we breathe ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. nutrients",
+                  "a": "b. substances that give us energy and help our bodies grow ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Read and write T (True) or F (False).</b><br>1. The heart is about the size of your fist.<br>2. Blood carries waste products like carbon dioxide.<br>3. Water is bad for the heart.<br>4. Blood vessels are like large tubes."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.",
+                  "a": "T (derived from the text) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.",
+                  "a": "T (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3.",
+                  "a": "F (the text says drinking a lot of water helps the heart) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.",
+                  "a": "F (the text says they are like small tubes) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Read, think, and answer.</b><br>1. What does the heart pump into the body?<br>2. Where is the heart located in our bodies?<br>3. How can we keep our heart healthy?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Work in groups. Explain.</b><br>How do good habits protect our hearts? Share your ideas with the class."
                 }
               ]
             },
