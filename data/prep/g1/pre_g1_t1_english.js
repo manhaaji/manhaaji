@@ -257,8 +257,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website.",
-                  "a": "الكتاب لا يحدد"
+                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website. (إجابة مقترحة)",
+                  "a": "Noun: screen, website. Verb: remind, search. Adjective: digital, amazing. ✓"
                 },
                 {
                   "t": "bigex",
@@ -457,8 +457,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.",
-                  "a": "الكتاب لا يحدد"
+                  "q": "8. (إجابة مقترحة)",
+                  "a": "My sister always checks her emails in the morning. She usually watches videos on her phone. She sometimes plays online games. ✓"
                 }
               ]
             }
@@ -557,8 +557,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Complete the word families.",
-                  "a": "الكتاب لا يحدد"
+                  "q": "4. Complete the word families. (إجابة مقترحة)",
+                  "a": "phone: smartphone, headphones, telephone, phone call.<br>web: website, webcam, webpage, web browser. ✓"
                 },
                 {
                   "t": "reveal",
@@ -817,8 +817,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2",
-                  "a": "الكتاب لا يحدد"
+                  "q": "B.2 (إجابة مقترحة)",
+                  "a": "1. I always check my phone in the morning. 2. I usually do my homework on my laptop. 3. I often watch videos. 4. I sometimes play online games. 5. I never use my phone in class. ✓"
                 },
                 {
                   "t": "bigex",
@@ -1136,8 +1136,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.4",
-                  "a": "الكتاب لا يحدد"
+                  "q": "8.4 (إجابة مقترحة)",
+                  "a": "My favorite subject is English; I can speak it very well. ✓"
                 }
               ]
             }
@@ -1385,8 +1385,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete My Learning Plan",
-                  "a": "الكتاب لا يحدد"
+                  "q": "Complete My Learning Plan (إجابة مقترحة)",
+                  "a": "(1) sit (2) write (3) listen (4) watch (5) practicing (6) talk / speak ✓"
                 },
                 {
                   "t": "bigex",
@@ -1820,8 +1820,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.4",
-                  "a": "الكتاب لا يحدد"
+                  "q": "7.4 (إجابة مقترحة)",
+                  "a": "She didn't visit her grandpa. ✓"
                 },
                 {
                   "t": "reveal",
@@ -2517,8 +2517,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.5",
-                  "a": "الكتاب لا يحدد"
+                  "q": "5.5 (إجابة مقترحة)",
+                  "a": "on ✓"
                 },
                 {
                   "t": "bigex",
@@ -3762,8 +3762,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
-                  "a": "الكتاب لا يحدد"
+                  "q": "6.1 (إجابة مقترحة)",
+                  "a": "He is going to watch a movie. ✓"
                 },
                 {
                   "t": "reveal",
@@ -4194,8 +4194,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "9.7",
-                  "a": "الكتاب لا يحدد"
+                  "q": "9.7 (إجابة مقترحة)",
+                  "a": "collected ✓"
                 }
               ]
             }
@@ -4436,8 +4436,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete the post",
-                  "a": "الكتاب لا يحدد"
+                  "q": "Complete the post (إجابة مقترحة)",
+                  "a": "(1) world (2) proud (3) share (4) actions (5) respect ✓"
                 },
                 {
                   "t": "bigex",
@@ -4703,8 +4703,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3 Dialog",
-                  "a": "الكتاب لا يحدد"
+                  "q": "3 Dialog (إجابة مقترحة)",
+                  "a": "(1) great (2) must ✓"
                 },
                 {
                   "t": "bigex",
