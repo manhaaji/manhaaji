@@ -1,140 +1,465 @@
-// منهجي — app prototype. Vanilla JS (same stack as the site). Reads the platform's own data/*.js files.
+// منهجي v3 — vanilla JS (same stack as the site). Reads the platform's own data/*.js files.
 const P = new URLSearchParams(location.search), DATA = P.get('data') === 'live' ? 'https://manhaaji.com/data/' : (P.get('data') || (location.protocol === 'file:' ? '../../manhaaji-live/data/' : '../data/')), ROOT = DATA.replace(/data\/$/, '');
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], I = c => `<i class="fa">&#x${c};</i>`;
-const ST = { get: (k, d) => { try { return JSON.parse(localStorage.getItem('mz_' + k)) ?? d } catch { return d } }, set: (k, v) => localStorage.setItem('mz_' + k, JSON.stringify(v)) };
-const SUBJ = { ar: ['اللغة العربية', 'f02d', '#071431'], arabic: ['اللغة العربية', 'f02d', '#071431'], english: ['اللغة الإنجليزية', 'f1ab', '#2f7bf0'], math: ['الرياضيات', 'f698', '#0a5bd8'], science: ['العلوم', 'f0c3', '#12a5f0'], social: ['الدراسات الاجتماعية', 'f0ac', '#06235c'], religion: ['التربية الدينية', 'f687', '#0b2c74'] };
-const STAGE = { primary: 'الابتدائي', prep: 'الإعدادي' }, ORD = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس'], AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
-// catalog: one entry per subject file, parsed from its key (data/<stage>/g<n>/<x>_g<n>_t<k>_<subject>)
-const CAT = (window.CATALOG || []).map(c => { const m = c.key.match(/^(primary|prep)\/g(\d)\/\w+?_g\d_t(\d)_(\w+)$/); if (!m) return null; const s = SUBJ[m[4]] || [m[4], 'f02d', '#0a5bd8']; return { ...c, stage: m[1], grade: +m[2], term: +m[3], sub: m[4], name: s[0], icon: s[1], col: s[2] } }).filter(Boolean);
+const ST = { get: (k, d) => { try { return JSON.parse(localStorage.getItem('mz_' + k)) ?? d } catch { return d } }, set: (k, v) => localStorage.setItem('mz_' + k, JSON.stringify(v)), del: k => localStorage.removeItem('mz_' + k) };
+const AR = n => typeof n === 'number' && n >= 1000 ? n.toLocaleString('en') : String(n), ORD = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس'];
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const SITE = { ar: 'منهجي', en: 'Manhaaji', tag: 'طريقك لفهم المنهج وإتقان العلم', url: 'manhaaji.com' };
+const LINK = { about: ROOT + 'about.html', contact: ROOT + 'pages/contact.html', privacy: ROOT + 'legal/privacy.html', terms: ROOT + 'legal/terms.html', classic: ROOT + 'index.html' };
+const SOC = { wa: 'https://wa.me/201019094352', fb: 'https://www.facebook.com/share/1ArXWABznv/', ig: 'https://www.instagram.com/manhaaji1', tg: 'https://t.me/Mazen_ve', mail: 'mailto:Manhaaji@gmail.com' };
+const SVG = {
+  fb: '<svg viewBox="0 0 24 24"><path d="M14 8.5V6.8c0-.8.5-1.3 1.4-1.3H17V2h-2.6C11.7 2 10 3.7 10 6.4v2.1H7.5V12H10v10h4V12h2.7l.5-3.5z"/></svg>',
+  ig: '<svg viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>',
+  wa: '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.2 14.8l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4zm-3.1 3.6c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.3 2.4.9 2.9.8 3.4.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4l-.5-.3-1.8-.9c-.3-.1-.5-.1-.7.2l-.8 1c-.2.2-.3.2-.6.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.5l-.8-2c-.2-.5-.4-.4-.6-.4z"/></svg>',
+  tg: '<svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.4-.1-.6-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>',
+  mail: '<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.4zM5.4 7 12 11.4 18.6 7z"/></svg>'
+};
+// ---------- catalogue ----------
+const SUBJ = { ar: ['اللغة العربية', 'f02d', '#0b2c74'], arabic: ['اللغة العربية', 'f02d', '#0b2c74'], english: ['اللغة الإنجليزية', 'f1ab', '#2f7bf0'], math: ['الرياضيات', 'f698', '#0a5bd8'], science: ['العلوم', 'f0c3', '#12a5f0'], social: ['الدراسات الاجتماعية', 'f0ac', '#06235c'], religion: ['التربية الدينية', 'f66b', '#0b6fa8'] };
+const STAGES = [
+  { k: 'primary', n: 'الابتدائية', s: 'الابتدائي', d: 'شرح وتدريبات لجميع الصفوف الابتدائية', i: 'f1ae', g: 6 },
+  { k: 'prep', n: 'الإعدادية', s: 'الإعدادي', d: 'تأسيس قوي لمرحلة التعليم الإعدادي', i: 'f518', g: 3 },
+  { k: 'sec', n: 'الثانوية العامة', d: 'مراجعات نهائية وتدريبات بنظام التقييم الحديث', i: 'f19d', soon: 1 },
+  { k: 'ind', n: 'التعليم الصناعي', d: 'شرح وتدريبات الدبلوم الصناعي', i: 'f7d9', soon: 1 },
+  { k: 'com', n: 'التعليم التجاري', d: 'شرح وتدريبات الدبلوم التجاري', i: 'f1ec', soon: 1 },
+  { k: 'agr', n: 'التعليم الزراعي', d: 'شرح وتدريبات الدبلوم الزراعي', i: 'f722', soon: 1 },
+  { k: 'nur', n: 'التمريض (فني)', d: 'شرح ومراجعات الباطنة والجراحة', i: 'f21e', soon: 1 }];
+const SG = k => STAGES.find(s => s.k === k);
+const CAT = (window.CATALOG || []).map(c => { const m = c.key.match(/^(primary|prep)\/g(\d)\/\w+?_g\d_t(\d)_(\w+)$/); if (!m) return null; const s = SUBJ[m[4]] || [m[4], 'f02d', '#0a5bd8']; return { ...c, stage: m[1], grade: +m[2], term: +m[3], sub: m[4], name: s[0], icon: s[1], col: s[2] } }).filter(c => c && (c.steps || c.q));
 const find = k => CAT.find(c => c.key === k);
-const gradeName = c => `الصف ${ORD[c.grade]} ${STAGE[c.stage]}`;
+const gradeName = c => `الصف ${ORD[c.grade]} ${SG(c.stage).s}`;
+const termName = t => `الترم ${ORD[t]}`;
+const subsOf = (st, g, t) => CAT.filter(c => c.stage === st && (g == null || c.grade === g) && (t == null || c.term === t));
+const MEDIA = window.MEDIA || null, AUDIO_BASE = 'https://manhaaji.github.io/manhaaji-audio/';
+const slotName = (u, s, j) => `u${u + 1}-l${s + 1}-s${j + 1}`;
+const mediaFile = (key, slot, kind) => { const m = MEDIA && MEDIA[kind] && MEDIA[kind][key]; return m && m[slot] ? `${ROOT}media/${key}/${slot}.${m[slot]}` : null };
+const audioOk = src => !MEDIA || !MEDIA.have || !src.startsWith(AUDIO_BASE) || MEDIA.have.includes(src.slice(AUDIO_BASE.length));
 // ---------- data loading (the site's own script files) ----------
 const CACHE = {};
-const load = (key, rev) => { const id = key + (rev ? '_revision' : ''); if (CACHE[id]) return Promise.resolve(CACHE[id]); return new Promise((ok, no) => { delete window.richLessonData; delete window.revisionData; const s = document.createElement('script'); s.src = DATA + id + '.js'; s.onload = () => { CACHE[id] = rev ? window.revisionData : window.richLessonData; s.remove(); ok(CACHE[id]) }; s.onerror = () => no(id); document.head.append(s) }) };
-const flat = L => L.units.map(u => u.sections.flatMap(s => s.steps.map(st => ({ ...st, sec: s.title }))));
-const bank = R => { const out = []; (R.chapters || []).forEach((c, ci) => c && ['mcq', 'tf', 'text', 'matching'].forEach(t => (c[t] || []).forEach(q => out.push({ ...q, type: t, ch: ci })))); return out };
-// progress
-const done = k => new Set(ST.get('done_' + k, [])), mark = (k, id) => { const d = done(k); d.add(id); ST.set('done_' + k, [...d]); ST.set('last', { k, id, t: Date.now() }) };
+const load = (key, rev) => { const id = key + (rev ? '_revision' : ''); if (CACHE[id] !== undefined) return Promise.resolve(CACHE[id]); return new Promise(ok => { delete window.richLessonData; delete window.revisionData; const s = document.createElement('script'); s.src = DATA + id + '.js'; s.onload = () => { CACHE[id] = (rev ? window.revisionData : window.richLessonData) || null; s.remove(); ok(CACHE[id]) }; s.onerror = () => { CACHE[id] = null; ok(null) }; document.head.append(s) }) };
+const bank = R => { const out = []; ((R && R.chapters) || []).forEach((c, ci) => c && ['mcq', 'tf', 'text', 'matching'].forEach(t => (c[t] || []).forEach(q => out.push({ ...q, type: t, ch: ci })))); return out };
+const clean = t => String(t || '').replace(/^[\p{Extended_Pictographic}️\s]+/u, '').trim();
+const utitle = t => clean(t).replace(/^الوحدة\s+[^:：]*[:：]\s*/, '');
+// progress: done_<key> holds "unit.stepIndexInUnit" (same ids as before, progress kept)
+const done = k => new Set(ST.get('done_' + k, [])), mark = (k, ids, last) => { const d = done(k); ids.forEach(x => d.add(x)); ST.set('done_' + k, [...d]); if (last) ST.set('last', { k, ...last, t: Date.now() }) };
 const ring = (p, sz = 62, w = 7, col = '#7fd0ff', bg = 'rgba(255,255,255,.18)') => { const r = (sz - w) / 2, c = 2 * Math.PI * r; return `<svg viewBox="0 0 ${sz} ${sz}"><circle cx="${sz / 2}" cy="${sz / 2}" r="${r}" fill="none" stroke="${bg}" stroke-width="${w}"/><circle cx="${sz / 2}" cy="${sz / 2}" r="${r}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${c * p} ${c}"/></svg>` };
-const pct = c => { const n = c.steps || 1; return Math.min(1, done(c.key).size / n) };
-const math = h => h.replace(/⁦([^⁩]{1,60})⁩/g, (m, x) => `<span class="mth">${x.replace(/([\w٠-٩.]+)\s*\/\s*([\w٠-٩.]+)/g, '<span class="fr"><i>$1</i><i>$2</i></span>')}</span>`);
-const verse = h => (h || '').replace(/﴿[^﴾]*﴾/g, m => `<span class="q">${m}</span>`);
-// ---------- shell ----------
-const NAV = [['#/', 'f015', 'الرئيسية'], ['#/subjects', 'f02d', 'المواد'], ['#/exams', 'f303', 'الامتحانات'], ['#/me', 'f007', 'حسابي']];
-function shell(html, tab = '#/', notab = false) { document.body.classList.toggle('notab', notab); $('#app').innerHTML = `<nav class="side"><div class="brand"><img src="img/lg_mark.png"><img class="w" src="img/lg_word.png"></div>${NAV.map(([h, i, t]) => `<a href="${h}" class="${h === tab ? 'on' : ''}">${I(i)} ${t}</a>`).join('')}<button class="inst" onclick="mzInstall()" hidden>${I('f390')} ثبّت البرنامج</button><div class="foot">منهجي — طريقك لفهم المنهج<br>تصميم وتطوير مازن خالد</div></nav><main class="main">${html}</main><nav class="tabbar">${NAV.map(([h, i, t]) => `<a href="${h}" class="${h === tab ? 'on' : ''}">${I(i)}<span>${t}</span></a>`).join('')}</nav>`; scrollTo(0, 0) }
-const spin = t => `<div class="loading"><div><div class="spin"></div></div>${t}</div>`;
-// ---------- home ----------
+const pct = c => Math.min(1, done(c.key).size / (c.steps || 1));
+const math = h => String(h || '').replace(/⁦([^⁩]{1,60})⁩/g, (m, x) => `<span class="mth">${x.replace(/([\w٠-٩.]+)\s*\/\s*([\w٠-٩.]+)/g, '<span class="fr"><i>$1</i><i>$2</i></span>')}</span>`);
+const verse = h => String(h || '').replace(/﴿[^﴾]*﴾/g, m => `<span class="q">${m}</span>`);
+const toast = t => { $$('.toast').forEach(x => x.remove()); const d = document.createElement('div'); d.className = 'toast'; d.innerHTML = t; document.body.append(d); setTimeout(() => d.remove(), 3400) };
+const spin = t => `<div class="loading"><div class="spin"></div>${t}</div>`;
+const shuffle = (a, seed) => { a = [...a]; let s = seed ?? Math.random() * 1e9; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor((seed == null ? Math.random() : r()) * (i + 1));[a[i], a[j]] = [a[j], a[i]] } return a };
+
+// ================= shell: top bar (logo + name), drawer, footer, tab bar =================
+const NAV = [['#/', 'f015', 'الرئيسية'], ['#/x', 'f5a2', 'الامتحانات'], ['#/me', 'f201', 'تقدّمي'], ['#/more', 'f0c9', 'المزيد']];
+const brand = () => `<a class="brand" href="#/"><img src="img/lg_mark.png" alt="منهجي"><span><b>${SITE.en}</b><small>${SITE.tag}</small><small class="mar">منصة منهجي التعليمية</small></span></a>`;
+function drawer() {
+  return `<div class="drawer"><div class="sc" onclick="document.body.classList.remove('dr')"></div><div class="pn"><div class="ph">${brand()}<button class="tbtn" onclick="document.body.classList.remove('dr')">${I('f00d')}</button></div>
+  <h6>اختار مسارك التعليمي</h6>${STAGES.map(s => s.soon ? `<a class="soon">${I(s.i)} ${s.n}<em>قريبًا</em></a>` : `<details><summary>${I(s.i)} المرحلة ${s.n}</summary><div class="gl">${[...Array(s.g)].map((_, g) => `<a href="#/go/${s.k}/${g + 1}">الصف ${ORD[g + 1]}</a>`).join('')}</div></details>`).join('')}
+  <h6>المنصة</h6><a href="#/x">${I('f5a2')} الامتحانات والشهادات</a><a href="#/me">${I('f201')} تقدّمي</a><a href="#/dev">${I('f2bd')} صفحة المطور</a><a href="${LINK.contact}">${I('f0e0')} اتصل بنا</a><a href="${LINK.about}">${I('f05a')} من نحن</a><a href="#/media">${I('f87c')} ركن الوسائط (الصور والأصوات)</a><button class="inst" onclick="mzInstall()" hidden style="display:flex;align-items:center;gap:12px;padding:12px;font-weight:800">${I('f3cd')} ثبّت البرنامج</button>
+  <h6>قانوني</h6><a href="${LINK.privacy}">${I('f3ed')} سياسة الخصوصية</a><a href="${LINK.terms}">${I('f15c')} شروط الاستخدام</a></div></div>`
+}
+function footer() {
+  return `<footer class="foot"><div class="wrap"><div class="fb1"><div class="fbrand"><span><img src="img/lg_mark.png" alt=""></span><div><b>${SITE.en}</b><small>منصة ${SITE.ar} — ${SITE.tag}</small></div></div><p>المنصة التعليمية الأذكى لمراجعة المناهج والتدريب على الامتحانات التفاعلية. شرح منظم خطوة بخطوة، مراجعة ذكية، وامتحانات بشهادات تقدير.</p><div class="socials"><a href="${SOC.wa}" target="_blank" rel="noopener" aria-label="WhatsApp">${SVG.wa}</a><a href="${SOC.fb}" target="_blank" rel="noopener" aria-label="Facebook">${SVG.fb}</a><a href="${SOC.ig}" target="_blank" rel="noopener" aria-label="Instagram">${SVG.ig}</a><a href="${SOC.tg}" target="_blank" rel="noopener" aria-label="Telegram">${SVG.tg}</a><a href="${SOC.mail}" aria-label="Email">${SVG.mail}</a></div></div>
+  <div><h5>المراحل</h5><ul>${STAGES.slice(0, 2).map(s => `<li><a href="#/go/${s.k}">${I(s.i)} المرحلة ${s.n}</a></li>`).join('')}<li><a href="#/x">${I('f5a2')} الامتحانات</a></li><li><a href="#/me">${I('f201')} تقدّمي</a></li></ul></div>
+  <div><h5>المنصة</h5><ul><li><a href="#/dev">${I('f2bd')} المطور</a></li><li><a href="${LINK.about}">${I('f05a')} من نحن</a></li><li><a href="${LINK.contact}">${I('f0e0')} اتصل بنا</a></li><li><a href="#/more">${I('f059')} الأسئلة الشائعة</a></li></ul></div>
+  <div><h5>قانوني</h5><ul><li><a href="${LINK.privacy}">${I('f3ed')} سياسة الخصوصية</a></li><li><a href="${LINK.terms}">${I('f15c')} شروط الاستخدام</a></li><li><a href="${LINK.classic}">${I('f0ac')} النسخة الكلاسيكية</a></li></ul></div>
+  <div class="copy"><span>جميع الحقوق محفوظة © ${AR(new Date().getFullYear())} منصة منهجي (Manhaaji.com)</span><span>تصميم وتطوير <a href="#/dev">مازن خالد</a></span></div></div></footer>`
+}
+function shell(html, tab = '', o = {}) {
+  document.body.classList.toggle('notab', !!o.notab); document.body.classList.remove('dr', 'ol');
+  const top = o.bare ? '' : `<header class="topbar"><div class="wrap">${brand()}<nav class="tnav">${NAV.map(([h, i, t]) => `<a href="${h}" class="${h === tab ? 'on' : ''}">${I(i)} ${t}</a>`).join('')}</nav><div class="tacts"><button class="inst tinst" onclick="mzInstall()" hidden>${I('f3cd')} ثبّت البرنامج</button><a class="tbtn" href="#/x" title="الامتحانات">${I('f0f3')}${EX ? '<span class="dot"></span>' : ''}</a><button class="tbtn tmenu" onclick="document.body.classList.add('dr')" aria-label="القائمة">${I('f0c9')}</button></div></div></header>`;
+  $('#app').innerHTML = `${top}<main class="main">${html}</main>${o.foot ? footer() : ''}<nav class="tabbar">${NAV.map(([h, i, t]) => `<a href="${h}" class="${h === tab ? 'on' : ''}">${I(i)}<span>${t}</span></a>`).join('')}</nav>${drawer()}`;
+  if (!o.keep) scrollTo({ top: 0, behavior: 'instant' }); exFloat()
+}
+const crumbs = a => `<div class="crumbs"><a href="#/">${I('f015')}</a>${a.map(([h, t]) => `${I('f053')}${h ? `<a href="${h}">${t}</a>` : `<span>${t}</span>`}`).join('')}</div>`;
+
+// ================= home =================
+const FAQ = [['هل استخدام منصة منهجي مجاني؟', 'نعم، الشروحات الأساسية والمراجعات والامتحانات التفاعلية متاحة مجانًا لمساعدتك على التفوق.'],
+['إزاي أبدأ أذاكر؟', 'اختار مرحلتك، وبعدها الصف، وبعدها الترم، وهتظهرلك موادك. افتح أي مادة واختار «الشرح» وهتلاقي كل وحدة متقسمة لدروس، وكل درس بيتفتح خطوة بخطوة.'],
+['إزاي أمتحن وآخد شهادة تقدير؟', 'من «الامتحانات» اختار مرحلتك والترم والمادة، واكتب اسمك وبياناتك. الامتحان ٤٠ سؤال في ٢٠ دقيقة، وبعد ما تسلّم بتطلعلك النتيجة وشهادة تقدير باسمك تقدر تحمّلها وتشاركها.'],
+['هل أقدر أستخدم المنصة من الموبايل أو أثبتها كبرنامج؟', 'أكيد. المنصة متوافقة مع كل الأجهزة، وتقدر تثبتها كبرنامج على الكمبيوتر أو تنزّل برنامج منهجي على موبايلك من زرار «ثبّت البرنامج».'],
+['لو خرجت من الامتحان هيضيع؟', 'لا. الامتحان بيفضل شغال والوقت بيعد، وهيظهرلك إشعار فيه العداد عشان ترجع تكمّل من نفس السؤال.']];
+const faqHtml = () => `<div class="faq">${FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
+const founderCard = () => `<a class="founder" href="#/dev"><img src="${ROOT}images/profile.webp" alt="مازن خالد" onerror="this.src='img/lg_mark.png'"><div><small>المؤسس والمدير التنفيذي</small><h3>مازن خالد شعبان</h3><p>نسخّر فنون التصميم وقوة التكنولوجيا لابتكار تجارب تعليمية بصرية تفاعلية لا تُنسى.</p></div><span class="go">${I('f053')}</span></a>`;
+function banner(o = {}) {
+  const tot = CAT.reduce((a, c) => [a[0] + c.steps, a[1] + c.q], [0, 0]), pr = ST.get('prof');
+  const fl = [['f698', 3, 72, 0], ['f0c3', 40, 10, 1.2], ['f1ab', 41, 80, 2.1], ['f02d', 2, 14, 3], ['f5a2', 22, 88, .6]];
+  return `<section class="banner" onpointermove="bpar(event)"><div class="fx"><i class="b1"></i><i class="b2"></i><div class="grid"></div></div>${fl.map(([i, x, y, d]) => `<span class="fl" style="left:${x}%;top:${y}%;animation-delay:${d}s">${I(i)}</span>`).join('')}
+  <div class="wrap"><div><span class="hi">${I('f5da')} مرحبًا بك في منصة منهجي</span><h1>ذاكر صح…<span>من الدرس للامتحان</span></h1><p class="sub">المنصة التعليمية الأذكى لمراجعة المناهج والتدريب على الامتحانات التفاعلية — شرح منظم، مراجعة ذكية، وشهادات تقدير.</p>
+  ${pr ? `<div class="who">${I('f501')}<span>${gradeName({ stage: pr.st, grade: pr.g })} • ${termName(pr.t)}</span><a href="#/go">تغيير</a></div>` : ''}
+  <div class="bcta"><a class="btn white" href="${pr ? `#/go/${pr.st}/${pr.g}/${pr.t}` : '#/go'}">${I('f518')} ${pr ? 'كمّل مذاكرة' : 'اختار مرحلتك وابدأ'}</a><a class="btn glass" href="#/x">${I('f5a2')} امتحن نفسك</a></div>
+  <label class="search">${I('f002')}<input placeholder="ابحث عن مادة أو وحدة…" oninput="srch(this.value)"><div class="sres" id="sres" hidden></div></label></div>
+  <div class="bside"><div class="bstats"><div data-i="&#xf518;"><span><b data-count="${tot[0]}">٠</b><small>خطوة شرح مبسّطة</small></span></div><div data-i="&#xf059;"><span><b data-count="${tot[1]}">٠</b><small>سؤال مراجعة وامتحان</small></span></div><div data-i="&#xf02d;"><span><b data-count="${CAT.length}">٠</b><small>مادة جاهزة</small></span></div></div></div></div></section>`
+}
+window.bpar = e => { const r = e.currentTarget.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; $$('.fl', e.currentTarget).forEach((f, i) => f.style.translate = `${x * (14 + i * 6)}px ${y * (14 + i * 6)}px`) };
+function counters() { $$('[data-count]').forEach(b => { const n = +b.dataset.count, t0 = performance.now(); const f = t => { const p = Math.min(1, (t - t0) / 1400), v = Math.round(n * (1 - Math.pow(1 - p, 3))); b.textContent = v.toLocaleString('en'); if (p < 1) requestAnimationFrame(f) }; requestAnimationFrame(f) }) }
+const stageCard = (s, href) => `<a class="stg ${s.soon ? 'soon' : ''}" href="${href}">${I(s.i)}<h3>${s.n}</h3><small>${s.d}</small></a>`;
+const card = (c, href) => `<a class="sj" style="--c:${c.col}" href="${href || `#/s/${c.key}`}"><span class="ic">${I(c.icon)}</span>${!c.steps ? '<span class="chip">مراجعة فقط</span>' : pct(c) ? `<span class="chip">${AR(Math.round(pct(c) * 100))}%</span>` : ''}<h3>${c.name}</h3><small>${c.steps ? `${AR(c.units.length)} وحدات • ${AR(c.steps)} خطوة` : `${AR(c.q)} سؤال`}</small><div class="bar"><u style="width:${pct(c) * 100}%"></u></div></a>`;
 function home() {
-  const st = ST.get('stage', 'prep'), gr = ST.get('grade', 1), last = ST.get('last'), lc = last && find(last.k);
-  const grades = [...new Set(CAT.filter(c => c.stage === st).map(c => c.grade))].sort(), g = grades.includes(gr) ? gr : grades[0];
-  const subs = CAT.filter(c => c.stage === st && c.grade === g && c.term === 1).concat(CAT.filter(c => c.stage === st && c.grade === g && c.term === 2));
-  const tot = CAT.reduce((a, c) => [a[0] + c.steps, a[1] + c.q], [0, 0]);
-  shell(`<header class="hero"><i class="blob a"></i><i class="blob b"></i><i class="blob c"></i>
-   <div class="top"><span class="av">${I('f501')}</span><div><small>صباح الخير</small><b>${ST.get('name', 'يا بطل')}</b></div><a class="ib" href="#/me">${I('f0f3')}</a></div>
-   <h1>ذاكر صح…<br><span>من الدرس للامتحان</span></h1><p>شرح خطوة بخطوة • مراجعة • امتحانات بتتصحح فورًا</p>
-   <div class="hst"><div>${I('f518')}<span><b>${AR(tot[0].toLocaleString('en'))}</b><small>خطوة شرح مبسّطة</small></span></div><div>${I('f059')}<span><b>+${AR(Math.floor(tot[1] / 1000))} ألف</b><small>سؤال مراجعة وامتحان</small></span></div><div>${I('f025')}<span><b>${AR(CAT.length)}</b><small>مادة بالصوت والشرح</small></span></div></div><label class="search">${I('f002')}<input placeholder="ابحث عن مادة أو درس…" oninput="srch(this.value)"></label></header>
-   ${lc ? `<section class="sec"><a class="cont" href="#/l/${lc.key}/${last.id.split('.')[0]}/${last.id.split('.')[1]}"><span class="ring">${ring(pct(lc))}<b class="ltr">${Math.round(pct(lc) * 100)}%</b></span><div><small>كمّل من حيث وقفت</small><h3>${lc.name}</h3><p>${gradeName(lc)}</p></div><span class="go">${I('f04b')}</span></a></section>` : ''}
-   <section class="sec"><div class="seg">${Object.entries(STAGE).map(([k, n]) => `<button class="${k === st ? 'on' : ''}" onclick="ST.set('stage','${k}');home()">${n}</button>`).join('')}<button class="soon" disabled>الثانوي <em>قريبًا</em></button></div>
-   <div class="chips" style="margin-top:12px">${grades.map(n => `<button class="${n === g ? 'on' : ''}" onclick="ST.set('grade',${n});home()">الصف ${ORD[n]}</button>`).join('')}</div></section>
-   <section class="sec"><div class="sh"><h2>المواد</h2><small>${gradeName({ grade: g, stage: st })}</small></div><div class="grid" id="sg">${subs.map(card).join('')}</div></section>
-   <section class="sec"><div class="stats"><div class="st"><b>${AR(CAT.length)}</b><small>مادة جاهزة</small></div><div class="st"><b>${AR(tot[0].toLocaleString('en'))}</b><small>خطوة شرح</small></div><div class="st"><b>+${AR(Math.floor(tot[1] / 1000))} ألف</b><small>سؤال</small></div></div></section>`, '#/')
+  const pr = ST.get('prof'), last = ST.get('last'), lc = last && find(last.k);
+  const mine = pr ? subsOf(pr.st, pr.g, pr.t) : [];
+  shell(`${banner()}<div class="wrap">
+   ${lc && last.u != null ? `<section class="sec"><a class="cont" href="#/l/${lc.key}/${last.u}/${last.s}"><span class="ring">${ring(pct(lc))}<b class="ltr">${AR(Math.round(pct(lc) * 100))}%</b></span><div><small>كمّل من حيث وقفت</small><h3>${lc.name}</h3><p>${gradeName(lc)} • ${esc(last.title || '')}</p></div><span class="go">${I('f04b')}</span></a></section>` : ''}
+   ${pr ? `<section class="sec"><div class="sh"><h2>موادك</h2><a class="more" href="#/go">${gradeName({ stage: pr.st, grade: pr.g })} • ${termName(pr.t)} — تغيير</a></div>${mine.length ? `<div class="grid">${mine.map(c => card(c)).join('')}</div>` : `<div class="empty">مواد ${termName(pr.t)} لسه بتتجهز — <a href="#/go/${pr.st}/${pr.g}">اختار ترم تاني</a></div>`}</section>` : ''}
+   <section class="sec"><div class="sh"><h2>${pr ? 'كل المراحل' : 'اختار مرحلتك الدراسية'}</h2><small>المرحلة ← الصف ← الترم ← المادة</small></div><div class="grid">${STAGES.map(s => stageCard(s, `#/go/${s.k}`)).join('')}</div></section>
+   <section class="sec"><div class="sh"><h2>إزاي تذاكر على منهجي؟</h2></div><div class="how"><div>${I('f518')}<span><em>01</em><b>الشرح</b><p>كل وحدة متقسمة لدروس، وكل درس بيتفتح خطوة بخطوة بالصور والأصوات والأمثلة، وفي آخره سؤال سريع.</p></span></div><div>${I('f2f1')}<span><em>02</em><b>المراجعة</b><p>اختبر نفسك بتصحيح فوري، وبطاقات تقلبها، وتوصيل — من آلاف الأسئلة الحقيقية.</p></span></div><div>${I('f5a2')}<span><em>03</em><b>الامتحان والشهادة</b><p>٤٠ سؤال في ٢٠ دقيقة، ونتيجتك وشهادة تقدير باسمك تحمّلها وتشاركها.</p></span></div></div></section>
+   <section class="sec"><div class="sh"><h2>الأسئلة الشائعة</h2></div>${faqHtml()}</section>
+   <section class="sec"><div class="sh"><h2>من نحن</h2><a class="more" href="#/dev">صفحة المطور</a></div>${founderCard()}</section></div>`, '#/', { foot: 1 }); counters()
 }
-const card = c => `<a class="sj" href="#/s/${c.key}"><span class="ic" style="background:${c.col}">${I(c.icon)}</span><h3>${c.name}</h3><small>${c.term === 2 ? 'الترم الثاني • ' : ''}${AR(c.units.length)} وحدات • ${AR(c.steps)} خطوة</small><div class="bar"><u style="width:${pct(c) * 100}%"></u></div></a>`;
-window.srch = v => { v = v.trim(); const g = $('#sg'); if (!g) return; const r = v ? CAT.filter(c => (c.name + c.title + c.units.map(u => u.t).join()).includes(v)).slice(0, 12) : null; if (r) g.innerHTML = r.map(card).join('') || '<div class="empty">مفيش نتايج</div>'; else home() };
-// ---------- subject ----------
+window.srch = v => { v = v.trim(); const box = $('#sres'); if (!box) return; if (!v) { box.hidden = true; return } const r = CAT.filter(c => (c.name + ' ' + gradeName(c) + ' ' + c.units.map(u => u.t).join(' ')).includes(v)).slice(0, 10); box.hidden = false; box.innerHTML = r.map(c => `<a href="#/s/${c.key}"><i class="fa" style="background:${c.col}">&#x${c.icon};</i><span><b>${c.name}</b><small>${gradeName(c)} • ${termName(c.term)}${c.units.find(u => u.t.includes(v)) ? ' • ' + esc(utitle(c.units.find(u => u.t.includes(v)).t)) : ''}</small></span></a>`).join('') || '<div class="empty" style="padding:16px">مفيش نتايج</div>' };
+
+// ================= picker: stage → grade → term → subject (used by study and exams) =================
+function picker(mode, st, g, t) {
+  const base = mode === 'x' ? '#/x' : '#/go', isX = mode === 'x', S = st && SG(st);
+  const title = isX ? 'الامتحانات وشهادات التقدير' : 'اختار مسارك التعليمي';
+  let head = [], body = '', h1 = title, sub = isX ? 'اختار مرحلتك، والصف، والترم، والمادة — وبعدها اكتب بياناتك وابدأ.' : 'المرحلة ← الصف ← الترم ← المادة';
+  if (!S) { body = `<div class="grid">${STAGES.map(s => stageCard(s, `${base}/${s.k}`)).join('')}</div>` }
+  else if (!g) { head = [[base, isX ? 'الامتحانات' : 'المراحل'], ['', S.n]]; h1 = `المرحلة ${S.n}`; sub = 'اختار صفك'; body = `<div class="grid">${[...Array(S.g)].map((_, i) => { const n = subsOf(st, i + 1).length; return `<a class="stg ${n ? '' : 'soon'}" href="${base}/${st}/${i + 1}"><span class="ord">${AR(i + 1)}</span><h3>الصف ${ORD[i + 1]}</h3><small>${n ? `${AR(n)} مادة` : 'قريبًا'}</small></a>` }).join('')}</div>` }
+  else if (!t) { head = [[base, isX ? 'الامتحانات' : 'المراحل'], [`${base}/${st}`, S.n], ['', `الصف ${ORD[g]}`]]; h1 = gradeName({ stage: st, grade: g }); sub = 'اختار الترم'; body = `<div class="grid">${[1, 2].map(k => { const n = subsOf(st, g, k).length; return `<a class="stg big ${n ? '' : 'soon'}" href="${base}/${st}/${g}/${k}">${I(k === 1 ? 'f185' : 'f186')}<h3>${termName(k)}</h3><small>${n ? `${AR(n)} مادة جاهزة` : 'قريبًا'}</small></a>` }).join('')}</div>` }
+  else { if (!isX) ST.set('prof', { st, g: +g, t: +t }); const L = subsOf(st, +g, +t); head = [[base, isX ? 'الامتحانات' : 'المراحل'], [`${base}/${st}`, S.n], [`${base}/${st}/${g}`, `الصف ${ORD[g]}`], ['', termName(+t)]]; h1 = `${gradeName({ stage: st, grade: +g })} — ${termName(+t)}`; sub = isX ? 'اختار المادة اللي هتمتحن فيها' : 'موادك — افتح أي مادة وابدأ'; body = L.length ? `<div class="grid">${L.map(c => card(c, isX ? `#/e/${c.key}` : null)).join('')}</div>` : '<div class="empty">المواد دي لسه بتتجهز</div>' }
+  shell(`<section class="pban"><i class="fa big">&#x${isX ? 'f5a2' : 'f19d'};</i><div class="wrap">${crumbs(head.length ? head : [['', isX ? 'الامتحانات' : 'المراحل']])}<h1>${h1}</h1><p>${sub}</p></div></section><div class="wrap">${isX && EX ? `<section class="sec"><a class="cont" href="#/e/${EX.key}/run"><span class="ring">${ring(left() / EX.dur, 62, 7, '#7fd0ff')}<b class="ltr" style="font-size:12px">${mmss(left())}</b></span><div><small>عندك امتحان شغال</small><h3>${EX.c.name}</h3><p>جاوبت ${AR(Object.keys(EX.ans).length)} من ${AR(EX.qs.length)}</p></div><span class="go">${I('f04b')}</span></a></section>` : ''}<section class="sec">${body}</section>${isX && !st ? `<section class="sec"><div class="sh"><h2>نتايجك السابقة</h2><a class="more" href="#/me">الكل</a></div>${hist(4)}</section>` : ''}</div>`, isX ? '#/x' : '#/', { foot: 1 })
+}
+
+// ================= subject =================
 async function subject(key) {
-  const c = find(key); if (!c) return home(); shell(spin('بنجهّز المادة…'), '#/subjects');
-  const L = await load(key), S = flat(L), d = done(key);
-  shell(`<header class="shd"><i class="blob a"></i><a class="back" href="#/">${I('f054')}</a><span class="big">${I(c.icon)}</span><h1>${c.name}</h1><div class="tags"><span>${gradeName(c)}</span><span>الترم ${ORD[c.term]}</span></div></header>
-   <div class="acts"><a class="act" href="#/l/${key}/0/0">${I('f518')}<b>الشرح</b><small>${AR(c.steps)} خطوة</small></a><a class="act" href="#/r/${key}">${I('f2f1')}<b>المراجعة</b><small>${AR(c.q)} سؤال</small></a><a class="act" href="#/e/${key}">${I('f303')}<b>الامتحان</b><small>٤٠ سؤال</small></a></div>
-   <section class="sec"><div class="sh"><h2>الوحدات</h2><small>${AR(L.units.length)} وحدات</small></div><div class="units">${L.units.map((u, i) => { const n = S[i].length, k = S[i].filter((_, j) => d.has(i + '.' + j)).length; return `<div class="unit"><div class="uh" onclick="this.parentNode.classList.toggle('x')"><span class="un">${AR(i + 1)}</span><div><h3>${u.title.replace(/^الوحدة [^:]*:\s*/, '')}</h3><small>${AR(n)} خطوة • ${AR(k)} خلصت</small></div><span class="ring">${ring(n ? k / n : 0, 44, 6, '#0a5bd8', '#e3eefc')}<b class="ltr">${n ? Math.round(k / n * 100) : 0}%</b></span></div><div class="ss">${S[i].slice(0, 6).map((s, j) => `<a class="sr ${d.has(i + '.' + j) ? 'done' : ''}" href="#/l/${key}/${i}/${j}"><s>${d.has(i + '.' + j) ? I('f00c') : AR(j + 1)}</s>${s.title.replace(/\(.*?\)/g, '')}<em>${I('f053')}</em></a>`).join('')}${n > 6 ? `<a class="sr" href="#/l/${key}/${i}/0"><s>${I('f141')}</s>كل الخطوات (${AR(n)})</a>` : ''}</div></div>` }).join('')}</div></section>`, '#/subjects')
+  const c = find(key); if (!c) return home(); shell(spin('بنجهّز المادة…'), '#/');
+  const L = await load(key), d = done(key), S = SG(c.stage);
+  const head = `<section class="pban" style="--c1:${c.col};--c2:#12a5f0"><i class="fa big">&#x${c.icon};</i><div class="wrap">${crumbs([[`#/go/${c.stage}`, S.n], [`#/go/${c.stage}/${c.grade}`, `الصف ${ORD[c.grade]}`], [`#/go/${c.stage}/${c.grade}/${c.term}`, termName(c.term)]])}<h1>${c.name}</h1><div class="tags"><span>${I('f19d')} ${gradeName(c)}</span><span>${I('f073')} ${termName(c.term)}</span>${c.steps ? `<span>${I('f5fd')} ${AR(c.units.length)} وحدات</span>` : ''}<span>${I('f059')} ${AR(c.q)} سؤال</span></div></div></section>`;
+  const lastL = ST.get('last'), resume = lastL && lastL.k === key && lastL.u != null ? `#/l/${key}/${lastL.u}/${lastL.s}` : `#/l/${key}/0/0`;
+  const acts = `<div class="wrap"><div class="acts"><a class="act ${L ? '' : 'off'}" href="${resume}">${I('f518')}<b>${d.size ? 'كمّل الشرح' : 'الشرح'}</b><small>${AR(c.steps)} خطوة</small></a><a class="act ${c.q ? '' : 'off'}" href="#/r/${key}">${I('f2f1')}<b>المراجعة</b><small>${AR(c.q)} سؤال</small></a><a class="act ${c.q ? '' : 'off'}" href="#/e/${key}">${I('f5a2')}<b>الامتحان</b><small>وشهادة تقدير</small></a></div>`;
+  if (!L) return shell(head + acts + '<div class="empty">الشرح لسه بيتجهز — تقدر تراجع وتمتحن</div></div>', '#/', { foot: 1 });
+  shell(head + acts + `<section class="sec"><div class="sh"><h2>الوحدات والدروس</h2><small>اضغط على الوحدة تشوف دروسها</small></div><div class="units">${L.units.map((u, i) => {
+    let k = 0; const n = u.sections.reduce((a, s) => a + s.steps.length, 0), dn = [...Array(n)].filter((_, j) => d.has(i + '.' + j)).length;
+    return `<div class="unit ${i === (lastL && lastL.k === key ? lastL.u : 0) ? 'x' : ''}"><div class="uh" onclick="this.parentNode.classList.toggle('x')"><span class="un">${AR(i + 1)}</span><div><h3>${esc(utitle(u.title))}</h3><small>${AR(u.sections.length)} دروس • ${AR(n)} خطوة • ${AR(dn)} خلصت</small></div><span class="ring">${ring(n ? dn / n : 0, 46, 6, '#0a5bd8', '#e3eefc')}<b class="ltr">${AR(n ? Math.round(dn / n * 100) : 0)}%</b></span></div>
+    <div class="ud">${u.description ? `<div class="uds">${esc(u.description)}</div>` : ''}${u.vid || u.pdf ? `<div class="umedia">${u.vid ? `<a class="yt" href="${u.vid}" target="_blank" rel="noopener">${I('f144')} فيديو الوحدة</a>` : ''}${u.pdf ? `<a href="${u.pdf}" target="_blank" rel="noopener">${I('f1c1')} ملف PDF</a>` : ''}</div>` : ''}
+    ${u.sections.map((s, j) => { const a = k; k += s.steps.length; const m = s.steps.filter((_, x) => d.has(i + '.' + (a + x))).length; return `<a class="ls ${m === s.steps.length ? 'done' : m ? 'part' : ''}" href="#/l/${key}/${i}/${j}"><s>${m === s.steps.length ? I('f00c') : AR(j + 1)}</s><span><b>${esc(clean(s.title))}</b><small>${AR(s.steps.length)} خطوة${m && m < s.steps.length ? ` • ${AR(m)} اتفتحت` : ''}</small></span><em>${I('f053')}</em></a>` }).join('')}</div></div>` }).join('')}</div></section></div>`, '#/', { foot: 1 })
 }
-// ---------- lesson player ----------
-let AUD = null;
-function blk(b, st) {
+
+// ================= lesson: one section; steps unlock one by one =================
+let AUD = null, LS = null;
+function blk(b, st, ctx) {
   const lbl = (i, t) => `<span class="lbl">${I(i)} ${t}</span>`;
   switch (b.t) {
     case 'teach': return `<div class="blk teach">${math(verse(b.html))}${b.img ? `<img class="bx" src="${ROOT + b.img}" onclick="zoom(this)" alt="">` : ''}</div>`;
-    case 'audio': { const qr = /\/quran\//.test(b.src), ay = qr && (st.blocks.map(x => x.html || x.q || x.text || '').join(' ').match(/﴿[^﴾]*﴾/) || [])[0]; return `<div class="blk ${qr ? 'verse' : ''}">${lbl(qr ? 'f687' : 'f025', qr ? 'الآية الكريمة' : (b.label || '').replace(/^\W+/, '') || 'استمع للشرح')}${ay ? `<div class="vq">${ay}</div>` : ''}<div class="pl" data-src="${b.src}"><button class="pb" onclick="play(this)">${I('f04b')}</button><div class="wv">${[...Array(34)].map((_, i) => `<u style="height:${22 + 70 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * .63))}%"></u>`).join('')}</div><small>0:00</small></div>${qr ? '<div style="font-size:12px;opacity:.7;margin-top:8px;position:relative">بصوت الشيخ المنشاوي • استمع وردّد</div>' : ''}</div>` }
+    case 'audio': { if (!audioOk(b.src)) return ''; const qr = /\/quran\//.test(b.src), ay = qr && (st.blocks.map(x => x.html || x.q || x.text || '').join(' ').match(/﴿[^﴾]*﴾/) || [])[0]; return `<div class="blk ${qr ? 'verse' : ''}">${lbl(qr ? 'f66b' : 'f025', qr ? 'الآية الكريمة' : clean(b.label) || 'استمع للشرح')}${ay ? `<div class="vq">${ay}</div>` : ''}${player(b.src)}${qr ? '<div style="font-size:12px;opacity:.7;margin-top:8px;position:relative">بصوت الشيخ المنشاوي • استمع وردّد</div>' : ''}</div>` }
     case 'story': return `<div class="blk story"><span class="em">${b.emoji || '💬'}</span><div class="bub">${verse(b.text)}</div></div>`;
-    case 'chips': return `<div class="blk">${b.html}<div class="kw">${b.items.map(x => `<span>${x}</span>`).join('')}</div></div>`;
+    case 'chips': { const dual = b.items.every(x => /[a-z]/i.test(x) && /[؀-ۿ]/.test(x)); return `<div class="blk">${b.html ? b.html : lbl('f02b', 'كلمات مهمة')}<div class="kw ${dual ? 'dual' : ''}">${b.items.map(x => { if (!dual) return `<button onclick="this.classList.toggle('on')">${x}</button>`; const m = x.match(/^([^؀-ۿ]+)\s+(.+)$/); return m ? `<button onclick="this.classList.toggle('on')"><span class="ltr" style="font-family:Pop">${m[1]}</span><small>${m[2]}</small></button>` : `<button>${x}</button>` }).join('')}</div></div>` }
     case 'reveal': return `<div class="blk rv">${lbl('f059', 'سؤال')}<div class="qq">${verse(b.q)}</div><button class="btn ghost" onclick="this.parentNode.classList.add('open');this.remove()">${I('f06e')} اعرض الإجابة</button><div class="ans">${verse(b.a)}${b.exp ? `<div class="ex">${b.exp}</div>` : ''}</div></div>`;
-    case 'think': return `<div class="blk think">${lbl('f0eb', 'فكّر')}<div>${verse(b.html)}</div></div>`;
-    case 'bigex': return `<div class="blk bigex">${lbl('f06e', b.g || 'انظر وفكّر')}<div>${math(verse(b.html))}</div>${b.img ? `<img class="bx" src="${ROOT + b.img}" onclick="zoom(this)" alt="">` : ''}</div>`;
+    case 'think': return `<div class="blk think" onclick="this.classList.add('open')">${lbl('f0eb', 'فكّر')}<div>${verse(b.html)}</div></div>`;
+    case 'bigex': { const im = b.img ? ROOT + b.img : null; return `<div class="blk bigex">${lbl('f06e', b.g || 'انظر وفكّر')}<div>${math(verse(b.html))}</div>${im ? `<img class="bx" src="${im}" onclick="zoom(this)" alt="">` : ''}</div>` }
     case 'nasheed': return `<div class="blk nas">${lbl('f001', 'نشيد')}<div>${(b.lines || []).join('<br>')}</div></div>`;
-    case 'img': return `<figure class="blk fig"><img src="${/^https?:/.test(b.src) ? b.src : ROOT + b.src}" alt="${b.alt || ''}" loading="lazy" onclick="zoom(this)"><figcaption><b>${I('f03e')} ${b.alt || ''}</b>${b.credit ? `<a href="${b.curl || '#'}" target="_blank" rel="noopener">${b.credit}</a>` : ''}</figcaption><span class="zm">${I('f00e')}</span></figure>`;
+    case 'img': return `<figure class="blk fig"><img src="${/^https?:/.test(b.src) ? b.src : ROOT + b.src}" alt="${esc(b.alt || '')}" loading="lazy" onclick="zoom(this)" onerror="this.closest('figure').remove()"><figcaption><b>${I('f03e')} ${b.alt || ''}</b>${b.credit ? `<a href="${b.curl || '#'}" target="_blank" rel="noopener">${b.credit}</a>` : ''}</figcaption><span class="zm">${I('f00e')}</span></figure>`;
     case 'bignum': return `<div class="blk" style="text-align:center"><b class="ltr" style="font-size:64px;color:var(--blue)">${b.num}</b><div style="font-weight:900">${b.word || ''}</div></div>`;
     case 'compare': return `<div class="blk" style="text-align:center;font-size:34px;font-weight:900">${b.left} <span style="color:var(--cyan)">${b.sym}</span> ${b.right}</div>`;
     case 'letter': return `<div class="blk" style="text-align:center"><b style="font-size:90px;color:var(--blue);line-height:1.2">${b.letter}</b><div style="font-weight:900;font-size:22px">${b.word || ''}</div>${b.note ? `<small>${b.note}</small>` : ''}</div>`;
     case 'objs': return `<div class="blk" style="text-align:center;font-size:40px;letter-spacing:6px">${(b.emoji || '⭐').repeat(Math.min(20, b.n || 1))}</div>`;
-    default: return `<div class="blk">${b.html || b.text || ''}</div>`
+    case 'numline': return `<div class="blk" style="text-align:center;direction:ltr;font:22px Pop;letter-spacing:4px">${(b.nums || b.items || []).join(' — ')}</div>`;
+    case 'objs2': return '';
+    default: return b.html || b.text ? `<div class="blk">${math(verse(b.html || b.text))}</div>` : ''
   }
 }
-window.play = btn => { const pl = btn.parentNode, src = pl.dataset.src; if (AUD && AUD.pl === pl) { if (AUD.paused) AUD.play(); else AUD.pause(); return } if (AUD) { AUD.pause(); AUD.pl.querySelector('.pb').innerHTML = I('f04b') } AUD = new Audio(src); AUD.pl = pl; const U = $$('u', pl), T = $('small', pl), f = s => `${s / 60 | 0}:${String(Math.floor(s % 60)).padStart(2, '0')}`; AUD.ontimeupdate = () => { const p = AUD.currentTime / (AUD.duration || 1); U.forEach((u, i) => u.classList.toggle('on', i / U.length < p)); T.textContent = `${f(AUD.currentTime)} / ${f(AUD.duration || 0)}` }; AUD.onplay = () => btn.innerHTML = I('f04c'); AUD.onpause = AUD.onended = () => btn.innerHTML = I('f04b'); AUD.play() };
-function toc(key, L, S, u, i) {
-  const d = done(key); let k = 0;
-  return `<div class="tochd"><b>${I('f0cb')} فهرس الوحدة</b><button class="tx" onclick="document.body.classList.remove('toc')">${I('f00d')}</button></div><div class="tocu">${L.units.map((un, j) => `<a class="${j === u ? 'on' : ''}" href="#/l/${key}/${j}/0">${AR(j + 1)}</a>`).join('')}</div><h5>${L.units[u].title}</h5>${L.units[u].sections.map((sc, si) => { const st0 = k; k += sc.steps.length; return `<div class="tocs"><div class="tsh"><em>${AR(si + 1)}</em>${clean(sc.title)}</div>${sc.steps.map((x, j) => { const n = st0 + j; return `<a class="ts ${n === i ? 'cur' : d.has(u + '.' + n) ? 'done' : ''}" href="#/l/${key}/${u}/${n}"><s>${d.has(u + '.' + n) && n !== i ? I('f00c') : AR(n + 1)}</s><span>${clean(x.title)}</span></a>` }).join('')}</div>` }).join('')}`
+const player = src => `<div class="pl" data-src="${src}"><button class="pbt" onclick="play(this)">${I('f04b')}</button><div class="wv" onclick="seek(event,this)">${[...Array(34)].map((_, i) => `<u style="height:${22 + 70 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * .63))}%"></u>`).join('')}</div><small>0:00</small></div>`;
+window.play = btn => { const pl = btn.parentNode, src = pl.dataset.src; if (AUD && AUD.pl === pl) { if (AUD.paused) AUD.play(); else AUD.pause(); return } if (AUD) { AUD.pause(); AUD.pl.querySelector('.pbt').innerHTML = I('f04b') } AUD = new Audio(src); AUD.pl = pl; const U = $$('u', pl), T = $('small', pl), f = s => `${s / 60 | 0}:${String(Math.floor(s % 60)).padStart(2, '0')}`; AUD.ontimeupdate = () => { const p = AUD.currentTime / (AUD.duration || 1); U.forEach((u, i) => u.classList.toggle('on', i / U.length < p)); T.textContent = `${f(AUD.currentTime)} / ${f(AUD.duration || 0)}` }; AUD.onplay = () => btn.innerHTML = I('f04c'); AUD.onpause = AUD.onended = () => btn.innerHTML = I('f04b'); AUD.onerror = () => { T.textContent = 'الصوت مش متاح'; btn.innerHTML = I('f6a9') }; AUD.play().catch(() => { }) };
+window.seek = (e, wv) => { const pl = wv.parentNode; if (!AUD || AUD.pl !== pl) return play($('.pbt', pl)); const r = wv.getBoundingClientRect(); AUD.currentTime = (AUD.duration || 0) * (e.clientX - r.left) / r.width };
+window.zoom = img => { const z = document.createElement('div'); z.className = 'lb'; z.innerHTML = `<img src="${img.src}"><p>${esc(img.alt)}</p>`; z.onclick = () => z.remove(); document.body.append(z) };
+function stepHtml(n) {
+  const { key, u, s, sec, start } = LS, st = sec.steps[n], slot = slotName(u, s, n), im = mediaFile(key, slot, 'img'), au = mediaFile(key, slot, 'aud');
+  return `<div class="stp" data-n="${n}"><span class="node">${AR(n + 1)}</span><div class="sth"><em>خطوة ${AR(n + 1)}</em><h2>${esc(clean(st.title))}</h2></div>${im ? `<figure class="blk fig"><img src="${im}" alt="${esc(clean(st.title))}" onclick="zoom(this)"><span class="zm">${I('f00e')}</span></figure>` : ''}${au ? `<div class="blk"><span class="lbl">${I('f025')} استمع للشرح</span>${player(au)}</div>` : ''}${st.blocks.map(b => blk(b, st)).join('')}</div>`
 }
-const clean = t => String(t || '').replace(/^[\p{Extended_Pictographic}️\s]+/u, '');
-async function lesson(key, u, i) {
-  u = +u; i = +i; const c = find(key); if (!c) return home(); if (!CACHE[key]) shell(spin('بنجهّز الدرس…'), '#/subjects', true);
-  const L = await load(key), S = flat(L)[u]; if (!S || !S[i]) return subject(key); const st = S[i]; if (AUD) { AUD.pause(); AUD = null } document.body.classList.remove('toc');
-  mark(key, u + '.' + i); const last = i + 1 >= S.length, nx = !last ? `#/l/${key}/${u}/${i + 1}` : (u + 1 < L.units.length ? `#/l/${key}/${u + 1}/0` : `#/r/${key}`), pv = i ? `#/l/${key}/${u}/${i - 1}` : `#/s/${key}`;
-  const secs = L.units[u].sections, si = secs.findIndex(x => x.title === st.sec), en = c.sub === 'english', nxt = S[i + 1];
-  shell(`<div class="lp"><header class="lph"><div class="r1"><a class="back" href="#/s/${key}">${I('f00d')}</a><div class="lt"><h4>${c.name} <span>• ${gradeName(c)}</span></h4><small>${L.units[u].title}</small></div><button class="tb" onclick="document.body.classList.toggle('toc')">${I('f0cb')}<span>الفهرس</span></button><span class="cnt">${AR(i + 1)}/${AR(S.length)}</span></div><div class="pbar"><u style="width:${(i + 1) / S.length * 100}%"></u></div></header>
-   <div class="lgrid"><aside class="toc">${toc(key, L, S, u, i)}</aside><div class="scrim" onclick="document.body.classList.remove('toc')"></div>
-   <article class="stage ${en ? 'en' : ''}"><div class="part"><span>${I('f02e')} الجزء ${AR(si + 1)} من ${AR(secs.length)}</span><b>${clean(st.sec)}</b></div><div class="cap"><b>${AR(i + 1)}</b><h2>${clean(st.title)}</h2></div><div class="blks">${st.blocks.map(b => blk(b, st)).join('')}</div>
-   <a class="nxt" href="${nx}"><small>${last ? (u + 1 < L.units.length ? 'الوحدة الجاية' : 'خلّصت المادة') : 'الخطوة الجاية'}</small><b>${last ? (u + 1 < L.units.length ? clean(L.units[u + 1].title) : 'يلا نراجع ونمتحن') : clean(nxt.title)}</b><span>${I('f053')}</span></a></article></div>
-   <div class="lnav"><a class="btn ghost" href="${pv}">${I('f054')} السابق</a><a class="btn" href="${nx}">${!last ? 'التالي' : 'كمّل'} ${I('f053')}</a></div></div>`, '#/subjects', true);
-  const cur = $('.ts.cur'), tc = $('.toc'); if (cur && tc) tc.scrollTop = cur.offsetTop - tc.clientHeight / 2; scrollTo(0, 0)
+async function lesson(key, u, s) {
+  u = +u; s = +s; const c = find(key); if (!c) return home(); if (CACHE[key] === undefined) shell(spin('بنجهّز الدرس…'), '#/', { notab: 1, bare: 1 });
+  const L = await load(key); if (!L || !L.units[u] || !L.units[u].sections[s]) return subject(key);
+  if (AUD) { AUD.pause(); AUD = null }
+  const unit = L.units[u], sec = unit.sections[s], start = unit.sections.slice(0, s).reduce((a, x) => a + x.steps.length, 0), d = done(key);
+  let k = 0; while (k < sec.steps.length && d.has(u + '.' + (start + k))) k++; k = Math.max(1, k);
+  LS = { key, c, L, u, s, unit, sec, start, k, n: sec.steps.length };
+  const nxt = s + 1 < unit.sections.length ? [u, s + 1] : u + 1 < L.units.length ? [u + 1, 0] : null, prv = s ? [u, s - 1] : u ? [u - 1, L.units[u - 1].sections.length - 1] : null; LS.nxt = nxt;
+  const outline = `<aside class="ol"><div class="oh"><b>${I('f0cb')} دروس المادة</b><button onclick="document.body.classList.remove('ol')">${I('f00d')}</button></div>${L.units.map((un, i) => { let a = 0; return `<div class="ou ${i === u ? 'on x' : ''}"><button onclick="this.parentNode.classList.toggle('x')"><s>${AR(i + 1)}</s>${esc(utitle(un.title))}</button><div class="ols">${un.sections.map((x, j) => { const b = a; a += x.steps.length; const m = x.steps.filter((_, y) => d.has(i + '.' + (b + y))).length; return `<a class="${i === u && j === s ? 'cur' : ''} ${m === x.steps.length ? 'done' : m ? 'part' : ''}" href="#/l/${key}/${i}/${j}"><s>${m === x.steps.length ? I('f00c') : ''}</s>${esc(clean(x.title))}</a>` }).join('')}</div></div>` }).join('')}</aside><div class="olsc" onclick="document.body.classList.remove('ol')"></div>`;
+  shell(`<header class="lh"><div class="wrap"><a class="x" href="#/s/${key}" title="رجوع للمادة">${I('f00d')}</a><div class="t"><b>${esc(clean(sec.title))}</b><small>${c.name} • الوحدة ${AR(u + 1)}: ${esc(utitle(unit.title))}</small></div><div class="tools"><button onclick="fsz(-1)" title="تصغير الخط">A-</button><button onclick="fsz(1)" title="تكبير الخط">A+</button><button onclick="aiOpen()" title="المساعد الذكي">${I('f544')}</button><button class="olb" onclick="document.body.classList.add('ol')">${I('f0cb')}<span class="lbl2">الدروس</span></button></div></div><div class="pb"><u id="lpb"></u></div></header>
+  <div class="lgrid">${outline}<article class="lbody ${c.sub === 'english' ? 'en' : ''}"><div class="lhero" style="--c1:${c.col}" data-n="${AR(s + 1)}"><small>${I('f5fd')} الوحدة ${AR(u + 1)} • الدرس ${AR(s + 1)} من ${AR(unit.sections.length)}</small><h1>${esc(clean(sec.title))}</h1><div class="meta"><span>${I('f0cb')} ${AR(sec.steps.length)} خطوات</span><span>${I('f017')} حوالي ${AR(Math.max(2, Math.round(sec.steps.length * 1.5)))} دقايق</span>${unit.vid && s === 0 ? `<span><a href="${unit.vid}" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">${I('f144')} فيديو الوحدة</a></span>` : ''}</div></div>
+  <div class="tl" id="tl">${[...Array(k)].map((_, i) => stepHtml(i)).join('')}</div><div id="tail"></div></article></div>
+  <div class="lnav"><div class="in">${prv ? `<a class="btn ghost" href="#/l/${key}/${prv[0]}/${prv[1]}">${I('f054')} السابق</a>` : `<a class="btn ghost" href="#/s/${key}">${I('f054')} المادة</a>`}<button class="btn" id="lgo" onclick="lgo()"></button></div></div>`, '#/', { notab: 1, bare: 1 });
+  document.documentElement.style.setProperty('--fs', ST.get('fs', 1));
+  lsync(); const ol = $('.ol a.cur'), oc = $('.ol'); if (ol && oc) oc.scrollTop = ol.offsetTop - oc.clientHeight / 2
 }
-window.zoom = img => { const z = document.createElement('div'); z.className = 'lb'; z.innerHTML = `<img src="${img.src}"><p>${img.alt}</p>`; z.onclick = () => z.remove(); document.body.append(z) };
-// ---------- revision (practice with instant feedback) ----------
+window.fsz = d => { const v = Math.min(1.3, Math.max(.9, +(ST.get('fs', 1) + d * .1).toFixed(1))); ST.set('fs', v); document.documentElement.style.setProperty('--fs', v) };
+function lsync() {
+  const { key, u, s, k, n, start, sec } = LS; mark(key, [...Array(k)].map((_, i) => u + '.' + (start + i)), { u, s, title: clean(sec.title) });
+  $$('.stp').forEach((e, i) => { e.classList.toggle('seen', i < k - 1); e.classList.toggle('cur', i === k - 1 && k < n); if (k === n) e.classList.add('seen') });
+  $('#lpb').style.width = (k / n * 100) + '%'; $('#tl').style.setProperty('--tp', (k === n ? 100 : (k - .5) / k * 100) + '%');
+  const go = $('#lgo'), tail = $('#tail');
+  if (k < n) { go.innerHTML = `كمّل ${I('f063')}`; tail.innerHTML = `<div class="more"><button class="btn" onclick="lgo()">${I('f063')} الخطوة الجاية</button><small>فاضل ${AR(n - k)} من ${AR(n)} خطوات</small></div>${sec.steps.slice(k).map((x, i) => `<div class="lock">${I('f023')} ${AR(k + i + 1)}. ${esc(clean(x.title))}</div>`).join('')}` }
+  else { go.innerHTML = LS.nxt ? `الدرس الجاي ${I('f053')}` : `يلا نمتحن ${I('f5a2')}`; tail.innerHTML = `<div id="chk"></div>${finish()}`; quick() }
+}
+window.lgo = () => { if (LS.k < LS.n) { LS.k++; $('#tl').insertAdjacentHTML('beforeend', stepHtml(LS.k - 1)); const e = $$('.stp').pop(); e.classList.add('new'); lsync(); const y = e.getBoundingClientRect().top + scrollY - 90; scrollTo({ top: y, behavior: 'smooth' }) } else location.hash = LS.nxt ? `#/l/${LS.key}/${LS.nxt[0]}/${LS.nxt[1]}` : `#/e/${LS.key}` };
+function finish() { const { key, nxt, L } = LS; return `<div class="fin"><div class="md">${I('f091')}</div><h3>برافو! خلّصت الدرس</h3><p>${AR(LS.n)} خطوات اتفتحت — تقدّمك اتحفظ</p><div class="row"><a class="btn white" href="#/r/${key}">${I('f2f1')} راجع</a><a class="btn glass" href="#/e/${key}">${I('f5a2')} امتحن</a></div>${nxt ? `<a class="nextl" href="#/l/${key}/${nxt[0]}/${nxt[1]}"><span class="go" style="margin:0;background:var(--blue);color:#fff">${I('f053')}</span><span><small>${nxt[0] !== LS.u ? 'الوحدة الجاية' : 'الدرس الجاي'}</small><b>${esc(clean(L.units[nxt[0]].sections[nxt[1]].title))}</b></span></a>` : ''}</div>` }
+async function quick() {
+  const { key, u, s } = LS, R = await load(key, true), box = $('#chk'); if (!box || !R) return;
+  const pool = bank(R).filter(q => q.ch === u + 1 && (q.type === 'mcq' || q.type === 'tf')); if (!pool.length) return;
+  const qs = shuffle(pool, (s + 1) * 7919 + u).slice(0, 3); LS.qs = qs;
+  box.innerHTML = `<div class="chk"><h3>${I('f0e7')} سؤال سريع</h3><p>اختبر فهمك للوحدة — التصحيح فوري</p>${qs.map((q, i) => `<div class="cq" data-i="${i}"><div class="qt">${AR(i + 1)}. ${verse(q.q_ar)}</div><div class="ops">${opts(q).map((o, j) => `<button onclick="qpick(${i},${j},this)">${esc(stripL(o))}</button>`).join('')}</div></div>`).join('')}</div>`
+}
+window.qpick = (i, j, b) => { const q = LS.qs[i], o = opts(q), w = b.closest('.cq'); if (w.dataset.d) return; w.dataset.d = 1; const ok = right(q, o[j]); b.classList.add(ok ? 'ok' : 'no'); if (!ok) $$('.ops button', w).forEach((e, x) => right(q, o[x]) && e.classList.add('ok')); w.insertAdjacentHTML('beforeend', `<div class="why">${ok ? '✓ إجابة صحيحة! ' : 'الإجابة الصح: ' + esc(ansText(q)) + ' — '}${q.exp || ''}</div>`) };
+
+// ================= revision =================
 const norm = s => String(s ?? '').replace(/<[^>]*>/g, '').replace(/[ً-ْـ]/g, '').replace(/^[أابجدهـ]\s*[.)\-]\s*/, '').replace(/[إأآا]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[.،,:؛!؟?\s]+/g, ' ').trim();
 const opts = q => q.type === 'tf' ? ['صح', 'خطأ'] : q.options || [];
+const stripL = o => String(o).replace(/^[أبجده]\s*[.)\-]\s*/, '');
 const right = (q, o) => q.type === 'tf' ? ((o === 'صح') === (q.isCorrect ?? /صح|صواب/.test(q.a_ar))) : (norm(o) === norm(q.a_ar) || (norm(q.a_ar).length > 2 && norm(o).includes(norm(q.a_ar))));
+const ansText = q => q.type === 'tf' ? (right(q, 'صح') ? 'صح' : 'خطأ') : q.a_ar;
 let RS = null;
 async function revision(key) {
-  const c = find(key); if (!c) return home(); shell(spin('بنجهّز المراجعة…'), '#/subjects'); const R = await load(key, true), B = bank(R);
-  const m = P.get('m') || ST.get('rmode', 'quiz'), pool = B.filter(q => m === 'cards' ? q.type === 'text' : m === 'match' ? q.type === 'matching' : (q.type === 'mcq' || q.type === 'tf'));
-  RS = { key, c, m, pool: pool.sort(() => Math.random() - .5).slice(0, 20), i: 0, ok: 0, R }; rq()
+  const c = find(key); if (!c) return home(); shell(spin('بنجهّز المراجعة…'), '#/'); const R = await load(key, true), B = bank(R);
+  const m = ST.get('rmode', 'quiz'), pool = B.filter(q => m === 'cards' ? q.type === 'text' : m === 'match' ? q.type === 'matching' : (q.type === 'mcq' || q.type === 'tf'));
+  RS = { key, c, m, pool: shuffle(pool).slice(0, 20), i: 0, ok: 0 }; rq()
 }
-window.rmode = m => { ST.set('rmode', m); P.set('m', m); revision(RS.key) };
+window.rmode = m => { ST.set('rmode', m); revision(RS.key) };
 function rq() {
   const { c, m, pool, i } = RS, q = pool[i], segs = [['quiz', 'f00c', 'اختبر نفسك'], ['cards', 'f2f1', 'بطاقات'], ['match', 'f0c1', 'توصيل']];
-  const head = `<div class="qz"><div class="r1" style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><a class="back" style="background:var(--off);color:var(--blue)" href="#/s/${RS.key}">${I('f054')}</a><div><b style="font-size:18px;font-weight:900">مراجعة ${c.name}</b><div style="font-size:12px;color:var(--mut);font-weight:800">${gradeName(c)}</div></div></div><div class="seg" style="margin-bottom:14px">${segs.map(([k, ic, t]) => `<button class="${k === m ? 'on' : ''}" onclick="rmode('${k}')">${I(ic)} ${t}</button>`).join('')}</div>`;
-  if (!q) return shell(head + (pool.length ? `<div class="intro"><div class="tr">${I('f091')}</div><h2>خلّصت المراجعة!</h2><p>${m === 'quiz' ? `جاوبت ${AR(RS.ok)} صح من ${AR(pool.length)}` : 'برافو عليك'}</p><button class="btn" onclick="revision('${RS.key}')">${I('f2f1')} مراجعة جديدة</button></div>` : '<div class="empty">مفيش أسئلة من النوع ده في المادة دي</div>') + '</div>', '#/subjects');
-  const dots = `<div class="qh"><b>${AR(i + 1)} من ${AR(pool.length)}</b>${m === 'quiz' ? `<span class="tm">${I('f00c')} ${AR(RS.ok)}</span>` : ''}</div><div class="dots">${pool.map((_, j) => `<u class="${j < i ? 'on' : j === i ? 'cur' : ''}"></u>`).join('')}</div>`;
-  if (m === 'cards') return shell(head + dots + `<div class="flip" onclick="this.classList.toggle('on')"><div class="in"><div class="f"><small>سؤال</small>${verse(q.q_ar)}<em>${I('f25a')} اضغط لعرض الإجابة</em></div><div class="b"><small>الإجابة</small>${verse(q.a_ar)}<em style="color:#bfe6ff">${q.exp || ''}</em></div></div></div><div style="display:flex;gap:10px"><button class="btn ghost" style="flex:1" onclick="RS.i++;rq()">${I('f2f1')} لسه</button><button class="btn" style="flex:1" onclick="RS.ok++;RS.i++;rq()">${I('f00c')} حفظتها</button></div></div>`, '#/subjects');
-  if (m === 'match') { const B = [...q.colB].sort(() => Math.random() - .5); RS.sel = null; RS.got = 0; return shell(head + dots + `<div class="qcard"><span class="tp">توصيل</span><div>${q.q_ar}</div></div><div class="mt"><div style="display:grid;gap:10px">${q.colA.map(a => `<button data-a="${a.id}" onclick="mpick(this)">${a.text}</button>`).join('')}</div><div style="display:grid;gap:10px">${B.map(b => `<button data-b="${b.id}" onclick="mpick(this)">${b.text}</button>`).join('')}</div></div><div id="fb" style="margin-top:14px"></div></div>`, '#/subjects') }
-  shell(head + dots + `<div class="qcard"><span class="tp">${q.type === 'tf' ? 'صح أم خطأ' : 'اختر الإجابة'}</span><div>${verse(q.q_ar)}</div></div><div id="ops">${opts(q).map((o, k) => `<button class="op" onclick="rpick(this,${k})"><u>${q.type === 'tf' ? (k ? I('f00d') : I('f00c')) : 'أبجده'[k]}</u>${String(o).replace(/^[أبجده]\s*[.)\-]\s*/, '')}</button>`).join('')}</div><div id="fb"></div></div>`, '#/subjects')
+  const head = `<div class="qz"><div style="display:flex;align-items:center;gap:12px;margin-bottom:14px"><a class="back" href="#/s/${RS.key}">${I('f054')}</a><div><b style="font-size:18px;font-weight:900">مراجعة ${c.name}</b><div style="font-size:12px;color:var(--mut);font-weight:800">${gradeName(c)} • ${termName(c.term)}</div></div></div><div class="seg" style="margin-bottom:14px">${segs.map(([k, ic, t]) => `<button class="${k === m ? 'on' : ''}" onclick="rmode('${k}')">${I(ic)} ${t}</button>`).join('')}</div>`;
+  if (!q) return shell(head + (pool.length ? `<div class="intro"><div class="tr">${I('f091')}</div><h2>خلّصت المراجعة!</h2><p>${m === 'quiz' ? `جاوبت ${AR(RS.ok)} صح من ${AR(pool.length)}` : 'برافو عليك'}</p><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn" onclick="revision('${RS.key}')">${I('f2f1')} مراجعة جديدة</button><a class="btn dark" href="#/e/${RS.key}">${I('f5a2')} ادخل الامتحان</a></div></div>` : '<div class="empty">مفيش أسئلة من النوع ده في المادة دي</div>') + '</div>', '#/');
+  const dots = `<div class="qh"><b>${AR(i + 1)} من ${AR(pool.length)}</b>${m === 'quiz' ? `<span style="font-weight:900;color:var(--good)">${I('f00c')} ${AR(RS.ok)}</span>` : ''}</div><div class="dots">${pool.map((_, j) => `<u class="${j < i ? 'on' : j === i ? 'cur' : ''}"></u>`).join('')}</div>`;
+  if (m === 'cards') return shell(head + dots + `<div class="flip qslide" onclick="this.classList.toggle('on')"><div class="in"><div class="f"><small>سؤال</small>${verse(q.q_ar)}<em>${I('f25a')} اضغط لعرض الإجابة</em></div><div class="b"><small>الإجابة</small>${verse(q.a_ar)}<em style="color:#bfe6ff">${q.exp || ''}</em></div></div></div><div style="display:flex;gap:10px"><button class="btn ghost" style="flex:1" onclick="RS.i++;rq()">${I('f2f1')} لسه</button><button class="btn" style="flex:1" onclick="RS.ok++;RS.i++;rq()">${I('f00c')} حفظتها</button></div></div>`, '#/');
+  if (m === 'match') { const B = shuffle(q.colB); RS.sel = null; RS.got = 0; return shell(head + dots + `<div class="qcard qslide"><span class="tp">توصيل</span><div>${q.q_ar || 'وصّل كل عنصر بما يناسبه'}</div></div><div class="mt"><div style="display:grid;gap:10px">${q.colA.map(a => `<button data-a="${a.id}" onclick="mpick(this)">${a.text}</button>`).join('')}</div><div style="display:grid;gap:10px">${B.map(b => `<button data-b="${b.id}" onclick="mpick(this)">${b.text}</button>`).join('')}</div></div><div id="fb" style="margin-top:14px"></div></div>`, '#/') }
+  shell(head + dots + `<div class="qslide"><div class="qcard"><span class="tp">${q.type === 'tf' ? 'صح أم خطأ' : 'اختر الإجابة'}</span><div>${verse(q.q_ar)}</div></div><div id="ops">${opts(q).map((o, k) => `<button class="op" onclick="rpick(this,${k})"><u>${q.type === 'tf' ? (k ? I('f00d') : I('f00c')) : 'أبجده'[k]}</u>${esc(stripL(o))}</button>`).join('')}</div><div id="fb"></div></div></div>`, '#/')
 }
-window.rpick = (b, k) => { const q = RS.pool[RS.i], o = opts(q), ok = right(q, o[k]); if ($('#ops').dataset.d) return; $('#ops').dataset.d = 1; b.classList.add(ok ? 'ok' : 'no'); if (!ok) $$('#ops .op').forEach((e, j) => right(q, o[j]) && e.classList.add('ok')); if (ok) RS.ok++; $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}">${I(ok ? 'f058' : 'f057')}<div>${ok ? 'إجابة صحيحة! برافو' : `الإجابة الصح: ${q.a_ar}`}${q.exp ? `<small>${q.exp}</small>` : ''}</div></div><button class="btn" style="width:100%;margin-top:12px" onclick="RS.i++;rq()">التالي ${I('f053')}</button>` };
-window.mpick = b => { const q = RS.pool[RS.i]; if (b.classList.contains('ok')) return; if (b.dataset.a) { $$('.mt [data-a]').forEach(e => e.classList.remove('sel')); b.classList.add('sel'); RS.sel = b; return } if (!RS.sel) return; const a = RS.sel.dataset.a; if (String(q.answer[a]) === b.dataset.b) { RS.sel.classList.add('ok'); b.classList.add('ok'); RS.sel.classList.remove('sel'); RS.sel = null; if (++RS.got === q.colA.length) $('#fb').innerHTML = `<div class="fb ok">${I('f058')}<div>وصّلت كله صح!${q.exp ? `<small>${q.exp}</small>` : ''}</div></div><button class="btn" style="width:100%;margin-top:12px" onclick="RS.i++;rq()">التالي ${I('f053')}</button>` } else { b.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-8px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(0)' }], 300) } };
-// ---------- exam (same rules as the site: 40 questions, 20 min, 50 marks, certificate from 45) ----------
-let EX = null;
-async function exam(key) {
-  const c = find(key); if (!c) return home(); shell(spin('بنجهّز الامتحان…'), '#/exams'); const [L, R] = await Promise.all([load(key), load(key, true)]); const B = bank(R).filter(q => q.type !== 'matching');
-  shell(`<div class="qz"><a class="back" style="background:var(--off);color:var(--blue);margin-bottom:14px" href="#/s/${key}">${I('f054')}</a><div class="intro"><div class="tr">${I('f091')}</div><h2>امتحان ${c.name}</h2><p>${gradeName(c)} • الترم ${ORD[c.term]}</p><div class="meta"><span>${I('f059')} ٤٠ سؤال</span><span>${I('f2f2')} ٢٠ دقيقة</span><span>${I('f5a2')} شهادة من ٤٥/٥٠</span></div><input class="inp" id="nm" placeholder="اكتب اسمك الثلاثي (للشهادة)" value="${ST.get('name', '')}"><select class="inp" id="sc"><option value="all">المنهج كله</option>${L.units.map((u, i) => `<option value="${i + 1}">${u.title.split(':')[0]}</option>`).join('')}</select><button class="btn" style="width:100%" onclick="exStart('${key}')">${I('f04b')} ابدأ الامتحان</button></div></div>`, '#/exams'); EX = { key, c, B }
+window.rpick = (b, k) => { const q = RS.pool[RS.i], o = opts(q), ok = right(q, o[k]); if ($('#ops').dataset.d) return; $('#ops').dataset.d = 1; b.classList.add(ok ? 'ok' : 'no'); if (!ok) $$('#ops .op').forEach((e, j) => right(q, o[j]) && e.classList.add('ok')); if (ok) RS.ok++; $('#fb').innerHTML = `<div class="fbk ${ok ? 'ok' : 'no'}">${I(ok ? 'f058' : 'f057')}<div>${ok ? 'إجابة صحيحة! برافو' : `الإجابة الصح: ${esc(ansText(q))}`}${q.exp ? `<small>${q.exp}</small>` : ''}</div></div><button class="btn" style="width:100%;margin-top:12px" onclick="RS.i++;rq()">التالي ${I('f053')}</button>` };
+window.mpick = b => { const q = RS.pool[RS.i]; if (b.classList.contains('ok')) return; if (b.dataset.a) { $$('.mt [data-a]').forEach(e => e.classList.remove('sel')); b.classList.add('sel'); RS.sel = b; return } if (!RS.sel) return; const a = RS.sel.dataset.a; if (String(q.answer[a]) === b.dataset.b) { RS.sel.classList.add('ok'); b.classList.add('ok'); RS.sel.classList.remove('sel'); RS.sel = null; if (++RS.got === q.colA.length) $('#fb').innerHTML = `<div class="fbk ok">${I('f058')}<div>وصّلت كله صح!${q.exp ? `<small>${q.exp}</small>` : ''}</div></div><button class="btn" style="width:100%;margin-top:12px" onclick="RS.i++;rq()">التالي ${I('f053')}</button>` } else b.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-8px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(0)' }], 300) };
+
+// ================= exam: setup (name & details) → run (auto-next, can go back) → review → result + certificate =================
+// rules from the site: 40 questions, 20 minutes, out of 50 (text = 2 marks)
+const GOVS = ['القاهرة', 'الجيزة', 'الإسكندرية', 'القليوبية', 'الشرقية', 'الدقهلية', 'الغربية', 'المنوفية', 'البحيرة', 'كفر الشيخ', 'دمياط', 'بورسعيد', 'الإسماعيلية', 'السويس', 'الفيوم', 'بني سويف', 'المنيا', 'أسيوط', 'سوهاج', 'قنا', 'الأقصر', 'أسوان', 'البحر الأحمر', 'الوادي الجديد', 'مطروح', 'شمال سيناء', 'جنوب سيناء'];
+let EX = (() => { const e = ST.get('exam'); if (!e) return null; e.c = find(e.key); return e.c ? e : null })();
+const saveEx = () => { if (EX) { const { c, ...x } = EX; ST.set('exam', x) } else ST.del('exam') };
+const left = () => EX ? Math.max(0, Math.round((EX.end - Date.now()) / 1000)) : 0;
+const mmss = r => `${String(r / 60 | 0).padStart(2, '0')}:${String(r % 60).padStart(2, '0')}`;
+const clock = (r, tot, sz = 62, light) => { const w = 6, R = (sz - w) / 2, C = 2 * Math.PI * R, p = tot ? r / tot : 0; return `<div class="clock ${r < 120 ? 'warn' : ''}" data-clock><svg viewBox="0 0 ${sz} ${sz}"><circle cx="${sz / 2}" cy="${sz / 2}" r="${R}" fill="none" stroke="${light ? 'rgba(255,255,255,.18)' : '#dcecff'}" stroke-width="${w}"/><circle cx="${sz / 2}" cy="${sz / 2}" r="${R}" fill="none" stroke="${r < 120 ? '#e0435a' : light ? '#7fd0ff' : '#0a5bd8'}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - p)}" data-c="${C}"/></svg><b>${mmss(r)}</b></div>` };
+async function exSetup(key) {
+  const c = find(key); if (!c) return picker('x'); if (EX && EX.key === key) { location.hash = `#/e/${key}/run`; return }
+  shell(spin('بنجهّز الامتحان…'), '#/x'); const [L, R] = await Promise.all([load(key), load(key, true)]); const B = bank(R).filter(q => q.type !== 'matching'), S = SG(c.stage), me = ST.get('me', {});
+  const units = L ? L.units : (R && R.chaptersTitles ? R.chaptersTitles.slice(1).map(t => ({ title: t })) : []);
+  shell(`<section class="pban" style="--c1:${c.col}"><i class="fa big">&#xf5a2;</i><div class="wrap">${crumbs([['#/x', 'الامتحانات'], [`#/x/${c.stage}`, S.n], [`#/x/${c.stage}/${c.grade}`, `الصف ${ORD[c.grade]}`], [`#/x/${c.stage}/${c.grade}/${c.term}`, termName(c.term)]])}<h1>امتحان ${c.name}</h1><div class="tags"><span>${I('f19d')} ${gradeName(c)}</span><span>${I('f073')} ${termName(c.term)}</span><span>${I('f059')} ${AR(B.length)} سؤال في البنك</span></div></div></section>
+  <div class="wrap" style="max-width:900px"><div class="exform"><h3>${I('f2bb')} بيانات الطالب</h3><p>البيانات دي بتتكتب على شهادة التقدير — بتتحفظ على جهازك بس.</p>
+  <div class="fgrid"><div class="fld full"><label>الاسم ثلاثي <em>*</em></label><input class="inp" id="f_nm" maxlength="40" placeholder="مثال: أحمد محمد علي" value="${esc(me.nm || ST.get('name', ''))}"></div>
+  <div class="fld"><label>المدرسة</label><input class="inp" id="f_sc" maxlength="50" placeholder="اسم المدرسة (اختياري)" value="${esc(me.sc || '')}"></div>
+  <div class="fld"><label>المحافظة</label><select class="inp" id="f_gv"><option value="">اختار المحافظة (اختياري)</option>${GOVS.map(g => `<option ${me.gv === g ? 'selected' : ''}>${g}</option>`).join('')}</select></div>
+  <div class="fld full"><label>الامتحان على</label><select class="inp" id="f_rg"><option value="all">المنهج كله</option>${units.map((u, i) => `<option value="${i + 1}">${esc(clean(u.title).split(/[:：]/)[0])}${utitle(u.title) !== clean(u.title) ? ' — ' + esc(utitle(u.title)) : ''}</option>`).join('')}</select></div></div>
+  <div class="rules"><div>${I('f059')}<b>${AR(Math.min(40, B.length))}</b><small>سؤال</small></div><div>${I('f2f2')}<b>${AR(20)}</b><small>دقيقة</small></div><div>${I('f5a2')}<b>${AR(50)}</b><small>الدرجة النهائية</small></div><div>${I('f559')}<b>${AR(25)}+</b><small>للشهادة</small></div></div>
+  <p style="color:var(--mut);font-weight:700;font-size:13.5px;line-height:1.9;margin-bottom:14px">${I('f05a')} أول ما تختار الإجابة بننقلك للسؤال اللي بعده تلقائي، وتقدر ترجع لأي سؤال تعدّله قبل التسليم. لو خرجت من الامتحان الوقت بيفضل يعد وهيظهرلك إشعار ترجع منه.</p>
+  ${EX ? `<p style="background:#fff0f2;color:#a3162b;border-radius:16px;padding:10px 14px;font-weight:800;margin-bottom:12px">${I('f071')} عندك امتحان ${EX.c.name} شغال — لو بدأت ده هيتلغي.</p>` : ''}
+  <button class="btn" style="width:100%;height:58px;font-size:18px" onclick="exStart('${key}')">${I('f04b')} ابدأ الامتحان</button></div></div>`, '#/x', { foot: 1 }); EXB = { key, B }
 }
-window.exStart = key => { const nm = $('#nm').value.trim(); if (nm.length < 3) { $('#nm').focus(); $('#nm').style.boxShadow = 'inset 0 0 0 3px #e0435a'; return } ST.set('name', nm); const sc = $('#sc').value, pool = EX.B.filter(q => sc === 'all' || q.ch == sc).sort(() => Math.random() - .5).slice(0, 40); Object.assign(EX, { nm, qs: pool, i: 0, ans: {}, end: Date.now() + 20 * 60e3 }); clearInterval(EX.tk); EX.tk = setInterval(tick, 1000); eq() };
-function tick() { const r = Math.max(0, Math.round((EX.end - Date.now()) / 1000)), e = $('.tm'); if (e) { e.innerHTML = `${I('f2f2')} ${String(r / 60 | 0).padStart(2, '0')}:${String(r % 60).padStart(2, '0')}`; e.classList.toggle('warn', r < 120) } if (!r) exEnd() }
-function eq() {
-  const q = EX.qs[EX.i], a = EX.ans[EX.i];
-  shell(`<div class="qz"><div class="qh"><b>السؤال ${AR(EX.i + 1)} من ${AR(EX.qs.length)}</b><span class="tm"></span></div><div class="dots">${EX.qs.map((_, j) => `<u class="${j === EX.i ? 'cur' : EX.ans[j] != null ? 'on' : ''}" onclick="EX.i=${j};eq()" style="cursor:pointer"></u>`).join('')}</div><div class="qcard"><span class="tp">${{ mcq: 'اختر الإجابة', tf: 'صح أم خطأ', text: 'أكمل (درجتين)' }[q.type]}</span><div>${verse(q.q_ar)}</div></div>${q.type === 'text' ? `<input class="inp" placeholder="اكتب إجابتك هنا…" value="${a ?? ''}" oninput="EX.ans[EX.i]=this.value">` : opts(q).map((o, k) => `<button class="op ${a === k ? 'sel' : ''}" onclick="EX.ans[EX.i]=${k};eq()"><u>${q.type === 'tf' ? (k ? I('f00d') : I('f00c')) : 'أبجده'[k]}</u>${String(o).replace(/^[أبجده]\s*[.)\-]\s*/, '')}</button>`).join('')}</div><div class="lnav"><button class="btn ghost" onclick="EX.i=Math.max(0,EX.i-1);eq()">${I('f054')} السابق</button>${EX.i + 1 < EX.qs.length ? `<button class="btn" onclick="EX.i++;eq()">التالي ${I('f053')}</button>` : `<button class="btn dark" onclick="exEnd()">${I('f00c')} سلّم الامتحان</button>`}</div>`, '#/exams', true); tick()
-}
-window.exEnd = () => {
-  clearInterval(EX.tk); let s = 0, tot = 0; const rev = EX.qs.map((q, j) => { const p = q.type === 'text' ? 2 : 1, a = EX.ans[j], ok = q.type === 'text' ? (a && norm(a) && (norm(a) === norm(q.a_ar) || norm(q.a_ar).includes(norm(a)) && norm(a).length > 2)) : a != null && right(q, opts(q)[a]); tot += p; if (ok) s += p; return { q, ok, a } }); const sc = Math.round(s / tot * 50), pc = s / tot;
-  const lv = pc >= .9 ? 'ممتاز' : pc >= .75 ? 'جيد جدًا' : pc >= .5 ? 'جيد' : 'محتاج مراجعة', c = EX.c;
-  shell(`<div class="qz res"><div class="gauge"><svg viewBox="-170 -170 340 190"><path d="M-140 0A140 140 0 0 1 140 0" fill="none" stroke="#dcecff" stroke-width="30" stroke-linecap="round"/><path d="M-140 0A140 140 0 0 1 140 0" fill="none" stroke="#12a5f0" stroke-width="30" stroke-linecap="round" pathLength="100" stroke-dasharray="${Math.max(.1, pc * 100)} 100"/><g transform="rotate(${-90 + 180 * pc})"><path d="M-7 0L0 -112L7 0Z" fill="#071431"/><circle r="16" fill="#071431"/></g></svg></div><div class="pc ltr">${sc}/50</div><div class="grade">${lv} ${I('f005')}</div>
-   ${sc >= 45 ? `<div class="cert"><svg class="bg" viewBox="0 0 760 540" preserveAspectRatio="none"><path d="M0 0H300C260 70 190 60 150 110S70 190 0 170Z" fill="#0a5bd8"/><path d="M0 0H190C170 50 110 50 90 90S40 120 0 110Z" fill="#12a5f0"/><path d="M760 540H470C510 470 580 480 620 430S700 350 760 370Z" fill="#071431"/><path d="M760 540H580C600 490 650 490 675 450S720 420 760 430Z" fill="#0a5bd8"/><rect x="18" y="18" width="724" height="504" rx="18" fill="none" stroke="#7fd0ff" stroke-width="3"/></svg><div class="in"><img src="img/logo.png"><h3>شهادة تقدير</h3><p>تُمنح للطالب المتفوق</p><h2>${EX.nm}</h2><p>في امتحان ${c.name} — ${gradeName(c)}</p><div class="sc">${sc}/50</div></div></div>` : `<p style="color:var(--mut);font-weight:800">الشهادة بتطلع من ٤٥/٥٠ — راجع الأسئلة اللي غلطت فيها وجرّب تاني</p>`}
-   <div style="display:flex;gap:10px;margin:14px 0"><button class="btn" style="flex:1" onclick="exam('${EX.key}')">${I('f2f1')} امتحان جديد</button><a class="btn ghost" style="flex:1" href="#/r/${EX.key}">راجع ${I('f053')}</a></div>
-   <div style="text-align:right">${rev.filter(r => !r.ok).slice(0, 10).map(r => `<div class="blk" style="font-size:15px"><span class="lbl" style="background:#fff0f2;color:#a3162b">${I('f00d')} راجع</span><div>${verse(r.q.q_ar)}</div><div style="color:var(--blue);font-weight:900">الإجابة: ${r.q.type === 'tf' ? (right(r.q, 'صح') ? 'صح' : 'خطأ') : r.q.a_ar}</div></div>`).join('')}</div></div>`, '#/exams')
+let EXB = null;
+window.exStart = key => {
+  const nm = $('#f_nm').value.trim().replace(/\s+/g, ' '); if (nm.length < 3 || !/[؀-ۿa-z]/i.test(nm)) { $('#f_nm').focus(); $('#f_nm').style.boxShadow = 'inset 0 0 0 3px #e0435a'; toast('اكتب اسمك عشان يتكتب على الشهادة'); return }
+  const me = { nm, sc: $('#f_sc').value.trim(), gv: $('#f_gv').value }; ST.set('me', me); ST.set('name', nm.split(' ')[0]);
+  const rg = $('#f_rg').value; let pool = EXB.B.filter(q => rg === 'all' || q.ch == rg); if (pool.length < 10) pool = EXB.B;
+  const qs = shuffle(pool).slice(0, 40).map(q => ({ ...q, options: q.type === 'mcq' ? q.options : undefined }));
+  EX = { key, c: find(key), ...me, rg, qs, i: 0, ans: {}, dur: 20 * 60, start: Date.now(), end: Date.now() + 20 * 60e3 }; saveEx(); location.hash = `#/e/${key}/run`
 };
-// ---------- lists ----------
-function subjects(tab) { const st = ST.get('stage', 'prep'); shell(`<section class="sec"><div class="sh"><h2>${tab === '#/exams' ? 'الامتحانات' : 'كل المواد'}</h2><small>${AR(CAT.length)} مادة</small></div>${Object.keys(STAGE).map(s => [...new Set(CAT.filter(c => c.stage === s).map(c => c.grade))].map(g => `<div class="sh" style="margin-top:18px"><h2 style="font-size:17px">الصف ${ORD[g]} ${STAGE[s]}</h2></div><div class="grid">${CAT.filter(c => c.stage === s && c.grade === g).map(c => tab === '#/exams' ? card(c).replace('#/s/', '#/e/') : card(c)).join('')}</div>`).join('')).join('')}</section>`, tab) }
-function me() { shell(`<header class="hero"><i class="blob a"></i><i class="blob b"></i><div class="top"><span class="av">${I('f501')}</span><div><small>حسابي</small><b>${ST.get('name', 'طالب منهجي')}</b></div></div><h1>تقدّمك</h1></header><button class="meinst inst" onclick="mzInstall()" hidden>${I('f3cd')}<div>ثبّت برنامج منهجي<small>على الموبايل أو الكمبيوتر — أسرع ويشتغل من غير نت</small></div></button><section class="sec"><div class="grid">${CAT.filter(c => done(c.key).size).map(card).join('') || '<div class="empty">لسه مابدأتش… افتح أي مادة</div>'}</div></section>`, '#/me') }
-// ---------- router ----------
-function route() { const h = location.hash.slice(2).split('/'), r = h[0]; const k = h.slice(1).join('/').replace(/\/\d+\/\d+$/, ''); if (r === 's') return subject(h.slice(1).join('/')); if (r === 'l') return lesson(h.slice(1, -2).join('/'), h[h.length - 2], h[h.length - 1]); if (r === 'r') return revision(h.slice(1).join('/')); if (r === 'e') return exam(h.slice(1).join('/')); if (r === 'subjects') return subjects('#/subjects'); if (r === 'exams') return subjects('#/exams'); if (r === 'me') return me(); home() }
-addEventListener('hashchange', route); addEventListener('keydown', e => { if (!location.hash.startsWith('#/l/')) return; const a = $$('.lnav a'); if (e.key === 'ArrowLeft' && a[1]) location.hash = a[1].getAttribute('href'); if (e.key === 'ArrowRight' && a[0]) location.hash = a[0].getAttribute('href') });
-route();
+let DIR = 1;
+function exRun(key) {
+  if (!EX || EX.key !== key) return exSetup(key); document.body.classList.add('exon');
+  const q = EX.qs[EX.i], a = EX.ans[EX.i], n = EX.qs.length, nA = Object.keys(EX.ans).filter(k => EX.ans[k] !== '' && EX.ans[k] != null).length;
+  shell(`<div class="exrun"><div class="exbar"><div class="r"><a class="back" href="#/" title="خروج مؤقت — الامتحان هيفضل شغال">${I('f00d')}</a><div class="tt"><b>امتحان ${EX.c.name}</b><small>${esc(EX.nm)} • جاوبت ${AR(nA)} من ${AR(n)}</small></div>${clock(left(), EX.dur)}</div><div class="qmap" id="qmap">${EX.qs.map((_, j) => `<button class="${j === EX.i ? 'c' : ''} ${EX.ans[j] != null && EX.ans[j] !== '' ? 'a' : ''}" onclick="exGo(${j})">${AR(j + 1)}</button>`).join('')}</div></div>
+  <div class="qstage"><div class="qslide ${DIR < 0 ? 'rev' : ''}" id="qs"><div class="qnum"><span>${AR(EX.i + 1)}/${AR(n)}</span>${{ mcq: 'اختر الإجابة الصحيحة', tf: 'صح أم خطأ', text: 'أكمل' }[q.type]}<em>${q.type === 'text' ? 'درجتين' : 'درجة'}</em></div><div class="auto" id="auto"><u></u></div><div class="qcard">${verse(q.q_ar)}</div>
+  ${q.type === 'text' ? `<input class="inp" id="tans" placeholder="اكتب إجابتك هنا…" value="${esc(a ?? '')}" oninput="EX.ans[EX.i]=this.value;saveEx()" onkeydown="if(event.key==='Enter')exGo(EX.i+1)">` : opts(q).map((o, k) => `<button class="op ${a === k ? 'sel' : ''}" onclick="exPick(${k},this,event)"><u>${q.type === 'tf' ? (k ? I('f00d') : I('f00c')) : 'أبجده'[k]}</u>${esc(stripL(o))}</button>`).join('')}</div></div></div>
+  <div class="exnav"><div class="in"><button class="btn ghost" onclick="exGo(EX.i-1)" ${EX.i ? '' : 'disabled style="opacity:.4"'}>${I('f054')} السابق</button>${EX.i + 1 < n ? `<button class="btn" onclick="exGo(EX.i+1)">${a != null && a !== '' ? 'التالي' : 'تخطّي'} ${I('f053')}</button>` : `<button class="btn dark" onclick="location.hash='#/e/${key}/review'">${I('f00c')} راجع وسلّم</button>`}</div></div>`, '#/x', { notab: 1, bare: 1 });
+  const c = $('#qmap .c'); if (c) c.scrollIntoView({ inline: 'center', block: 'nearest' }); if (q.type === 'text') setTimeout(() => $('#tans') && $('#tans').focus({ preventScroll: true }), 300)
+}
+window.exPick = (k, b, e) => {
+  if (EX.lock) return; EX.ans[EX.i] = k; saveEx(); $$('.op').forEach(x => x.classList.remove('sel')); b.classList.add('sel');
+  const r = b.getBoundingClientRect(), rp = document.createElement('i'), sz = Math.max(r.width, r.height); rp.className = 'rip'; rp.style.cssText = `width:${sz}px;height:${sz}px;left:${(e ? e.clientX : r.left + r.width / 2) - r.left - sz / 2}px;top:${(e ? e.clientY : r.top + r.height / 2) - r.top - sz / 2}px`; b.append(rp);
+  const m = $(`#qmap button:nth-child(${EX.i + 1})`); if (m) m.classList.add('a');
+  EX.lock = 1; $('#auto').classList.add('go'); setTimeout(() => { EX.lock = 0; const n = EX.qs.length; if (EX.i + 1 >= n) { location.hash = `#/e/${EX.key}/review`; return } let j = EX.i + 1; exGo(j) }, 600)
+};
+window.exGo = j => { if (!EX) return; j = Math.max(0, Math.min(EX.qs.length - 1, j)); if (j === EX.i && $('#qs')) return; DIR = j > EX.i ? 1 : -1; const s = $('#qs'); EX.i = j; saveEx(); if (s) { s.classList.add('out'); s.style.setProperty('--d', DIR); setTimeout(() => exRun(EX.key), 180) } else exRun(EX.key) };
+function exReview(key) {
+  if (!EX || EX.key !== key) return exSetup(key); const n = EX.qs.length, emp = EX.qs.map((_, j) => EX.ans[j] == null || EX.ans[j] === '').filter(Boolean).length;
+  shell(`<div class="exrun"><div class="exbar"><div class="r"><a class="back" href="#/e/${key}/run">${I('f054')}</a><div class="tt"><b>راجع إجاباتك قبل التسليم</b><small>${EX.c.name}</small></div>${clock(left(), EX.dur)}</div></div>
+  <div class="intro" style="margin-top:10px"><div class="tr">${I('f46c')}</div><h2>${emp ? `فاضل ${AR(emp)} سؤال من غير إجابة` : 'جاوبت على كل الأسئلة 👏'}</h2><p>اضغط على أي رقم ترجع للسؤال وتعدّله</p>
+  <div class="legend" style="justify-content:center"><span><u style="background:var(--blue)"></u> متجاوب</span><span><u style="box-shadow:inset 0 0 0 2px var(--bad)"></u> من غير إجابة</span></div>
+  <div class="rvgrid">${EX.qs.map((_, j) => `<button class="${EX.ans[j] == null || EX.ans[j] === '' ? 'e' : 'a'}" onclick="EX.i=${j};saveEx();location.hash='#/e/${key}/run'">${AR(j + 1)}</button>`).join('')}</div>
+  <button class="btn dark" style="width:100%;height:58px;font-size:18px" onclick="exFinish()">${I('f1d8')} سلّم الامتحان</button></div></div>`, '#/x', { notab: 1, bare: 1 })
+}
+window.exFinish = auto => {
+  if (!EX) return; let s = 0, tot = 0, g = 0, w = 0, sk = 0;
+  const items = EX.qs.map((q, j) => { const p = q.type === 'text' ? 2 : 1, a = EX.ans[j], emp = a == null || a === ''; const ok = !emp && (q.type === 'text' ? (norm(a) && (norm(a) === norm(q.a_ar) || norm(q.a_ar).includes(norm(a)) && norm(a).length > 2)) : right(q, opts(q)[a])); tot += p; if (ok) { s += p; g++ } else if (emp) sk++; else w++; return { q: q.q_ar, t: q.type, y: emp ? null : q.type === 'text' ? a : stripL(opts(q)[a]), r: ansText(q), e: q.exp || '', ok: !!ok } });
+  const sc = Math.round(s / tot * 50), rec = { id: Date.now().toString(36), key: EX.key, nm: EX.nm, sc: EX.sc, gv: EX.gv, score: sc, g, w, sk, n: EX.qs.length, secs: Math.round((Math.min(Date.now(), EX.end) - EX.start) / 1000), date: Date.now(), items };
+  const H = ST.get('results', []); H.unshift(rec); H.forEach((r, i) => { if (i > 9) delete r.items }); ST.set('results', H.slice(0, 40));
+  EX = null; saveEx(); document.body.classList.remove('exon'); $$('.exfloat').forEach(x => x.remove()); if (auto) toast(`${I('f2f2')} الوقت خلص — اتسلّم الامتحان تلقائي`); location.hash = `#/res/${rec.id}`
+};
+// global ticking: clocks everywhere + the floating "exam running" notice
+function exFloat() {
+  const on = EX && !/^#\/e\/[^]*\/(run|review)$/.test(location.hash); let f = $('.exfloat');
+  if (!on) { if (f) f.remove(); return }
+  if (!f) { f = document.createElement('a'); f.className = 'exfloat'; document.body.append(f) }
+  f.href = `#/e/${EX.key}/run`; const r = left(); f.classList.toggle('warn', r < 120);
+  f.innerHTML = `<span class="lv"></span>${clock(r, EX.dur, 54, 1)}<span><small>امتحان شغال — الوقت بيعد</small><strong>${EX.c.name} • ${AR(Object.keys(EX.ans).length)}/${AR(EX.qs.length)}</strong></span><span class="go">${I('f04b')}</span>`
+}
+setInterval(() => { if (!EX) return; const r = left(); $$('[data-clock]').forEach(cl => { if (cl.closest('.exfloat')) return; const c = $('circle[data-c]', cl), C = +c.dataset.c; c.setAttribute('stroke-dashoffset', C * (1 - r / EX.dur)); cl.classList.toggle('warn', r < 120); if (r < 120) c.setAttribute('stroke', '#e0435a'); $('b', cl).textContent = mmss(r) }); exFloat(); if (!r) exFinish(1) }, 1000);
+// ---------- result + certificate ----------
+const level = s => s >= 45 ? 'امتياز' : s >= 38 ? 'جيد جدًا' : s >= 32 ? 'جيد' : s >= 25 ? 'مقبول' : 'محتاج مراجعة';
+const fdate = t => new Date(t).toLocaleDateString('ar-EG', { year: 'numeric', month: 'long', day: 'numeric' });
+function result(id) {
+  const H = ST.get('results', []), r = H.find(x => x.id === id); if (!r) return picker('x'); const c = find(r.key); if (!c) return home();
+  const pass = r.score >= 25, R = 85, C = 2 * Math.PI * R;
+  shell(`<section class="pban" style="--c1:${pass ? '#0a5bd8' : '#9b1730'};--c2:${pass ? '#12a5f0' : '#e0435a'}"><i class="fa big">&#x${pass ? 'f091' : 'f2f1'};</i><div class="wrap">${crumbs([['#/x', 'الامتحانات'], ['', 'النتيجة']])}<h1>${pass ? `مبروك يا ${esc(r.nm.split(' ')[0])}! 🎉` : `ولا يهمك يا ${esc(r.nm.split(' ')[0])}`}</h1><p>امتحان ${c.name} • ${gradeName(c)} • ${termName(c.term)}</p></div></section>
+  <div class="res"><div class="score"><div class="sring"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="${R}" fill="none" stroke="#e8f1fd" stroke-width="16"/><circle class="v" cx="100" cy="100" r="${R}" fill="none" stroke="url(#sg)" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 ${C}" data-to="${C * r.score / 50} ${C}"/><defs><linearGradient id="sg"><stop offset="0" stop-color="${pass ? '#12a5f0' : '#e0435a'}"/><stop offset="1" stop-color="${pass ? '#0a5bd8' : '#9b1730'}"/></linearGradient></defs></svg><div><b data-count="${r.score}">٠</b><small>من ٥٠</small></div></div>
+  <div class="lvl ${pass ? '' : 'low'}">${I(pass ? 'f005' : 'f2f1')} ${level(r.score)}</div>
+  <div class="rstats"><div class="g"><b>${AR(r.g)}</b><small>صح</small></div><div class="w"><b>${AR(r.w)}</b><small>غلط</small></div><div class="s"><b>${AR(r.sk)}</b><small>متروك</small></div><div><b>${AR(mmss(r.secs))}</b><small>الوقت</small></div></div></div>
+  ${pass ? `<div class="certbox" id="cert">${certSvg(r, c)}</div><div class="racts"><button class="btn" onclick="certPng('${r.id}')">${I('f019')} حمّل الشهادة صورة</button><button class="btn ghost" onclick="print()">${I('f02f')} اطبع / PDF</button>${navigator.share ? `<button class="btn dark" onclick="certShare('${r.id}')">${I('f1e0')} شارك</button>` : ''}</div>` : `<div class="intro" style="margin:18px 0"><div class="tr">${I('f559')}</div><h2>الشهادة بتطلع من ٢٥ درجة</h2><p>راجع الأسئلة اللي غلطت فيها تحت، وجرّب تاني — إنت قدها!</p></div>`}
+  <div class="racts"><a class="btn" href="#/e/${r.key}">${I('f2f1')} امتحان جديد</a><a class="btn ghost" href="#/r/${r.key}">${I('f02d')} راجع المادة</a><a class="btn ghost" href="#/s/${r.key}">${I('f518')} الشرح</a></div>
+  ${r.items ? `<section class="sec"><div class="sh"><h2>مراجعة الإجابات</h2><div class="mfilter" style="margin:0"><button class="on" onclick="wf(this,'x')">الغلط والمتروك</button><button onclick="wf(this,'all')">الكل</button></div></div><div class="wrong" id="wl">${r.items.every(x => x.ok) ? '<div class="empty">كل إجاباتك صح 👏 — اضغط «الكل» تشوف الأسئلة</div>' : ''}${r.items.map((it, i) => `<div class="wq" data-ok="${it.ok ? 1 : 0}" ${it.ok ? 'hidden' : ''}><div class="h"><span class="${it.ok ? 'k' : it.y == null ? 's' : 'x'}">${it.ok ? 'صح' : it.y == null ? 'متروك' : 'غلط'}</span>سؤال ${AR(i + 1)}</div><div class="qt">${verse(it.q)}</div>${it.y != null && !it.ok ? `<div class="ya">إجابتك: ${esc(it.y)}</div>` : ''}<div class="ra">الإجابة الصح: ${esc(it.r)}</div>${it.e ? `<div class="ex">${it.e}</div>` : ''}</div>`).join('')}</div></section>` : ''}</div>`, '#/x', { foot: 1 });
+  requestAnimationFrame(() => setTimeout(() => { const v = $('.sring .v'); if (v) v.setAttribute('stroke-dasharray', v.dataset.to); counters() }, 120)); if (r.score >= 45 && Date.now() - r.date < 15000) confetti()
+}
+window.wf = (b, m) => { $$('.mfilter button').forEach(x => x.classList.toggle('on', x === b)); $$('#wl .wq').forEach(e => e.hidden = m !== 'all' && e.dataset.ok === '1') };
+function certSvg(r, c) {
+  const W = 1600, H = 1130, cx = 1010, nm = r.nm, nfs = Math.min(104, Math.round(1500 / Math.max(8, nm.length * 1.05))), hon = r.score >= 45, no = 'MNH-' + new Date(r.date).getFullYear() + '-' + r.id.toUpperCase().slice(-6);
+  const t = (x, y, s, w, f, txt, ex = '') => `<text x="${x}" y="${y}" font-size="${s}" font-weight="${w}" fill="${f}" text-anchor="middle" direction="rtl" font-family="Num, Cairo" ${ex}>${esc(txt)}</text>`;
+  const corner = (x, y, sx, sy) => `<path transform="translate(${x} ${y}) scale(${sx} ${sy})" d="M0 70V18Q0 0 18 0H70M14 70V30Q14 14 30 14H70" fill="none" stroke="url(#cb)" stroke-width="5" stroke-linecap="round"/><circle transform="translate(${x} ${y}) scale(${sx} ${sy})" cx="34" cy="34" r="6" fill="#12a5f0"/>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${W} ${H}" id="certsvg">
+<defs><linearGradient id="cn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071431"/><stop offset=".6" stop-color="#0b2c74"/><stop offset="1" stop-color="#0a5bd8"/></linearGradient>
+<linearGradient id="cb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a5bd8"/><stop offset="1" stop-color="#12a5f0"/></linearGradient>
+<radialGradient id="cs" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#7fd0ff"/><stop offset=".55" stop-color="#12a5f0"/><stop offset="1" stop-color="#0a5bd8"/></radialGradient>
+<pattern id="gu" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 15Q15 0 30 15T60 15" fill="none" stroke="#0a5bd8" stroke-opacity=".055" stroke-width="1.6"/><path d="M0 25Q15 10 30 25T60 25" fill="none" stroke="#12a5f0" stroke-opacity=".04" stroke-width="1.2"/></pattern>
+<pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".1"/></pattern>
+<path id="sp" d="M210 620m-118 0a118 118 0 1 1 236 0a118 118 0 1 1-236 0"/></defs>
+<rect width="${W}" height="${H}" fill="#fff"/><rect width="${W}" height="${H}" fill="url(#gu)"/>
+<path d="M0 0H392C452 260 362 720 438 1130H0Z" fill="url(#cn)"/><path d="M0 0H392C452 260 362 720 438 1130H0Z" fill="url(#dt)"/>
+<path d="M392 0C452 260 362 720 438 1130" fill="none" stroke="url(#cb)" stroke-width="10"/><path d="M414 0C474 260 384 720 460 1130" fill="none" stroke="#7fd0ff" stroke-width="2" stroke-opacity=".7"/>
+<rect x="105" y="66" width="210" height="160" rx="34" fill="#fff"/><image href="img/lg_mark.png" x="125" y="80" width="170" height="132" preserveAspectRatio="xMidYMid meet"/>
+${t(210, 290, 40, 900, '#fff', 'منصة منهجي')}<text x="210" y="330" font-size="19" fill="#7fd0ff" text-anchor="middle" font-family="Pop" letter-spacing="5">MANHAAJI.COM</text>
+<circle cx="210" cy="620" r="168" fill="none" stroke="#7fd0ff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 10"/>
+<circle cx="210" cy="620" r="150" fill="url(#cs)"/><circle cx="210" cy="620" r="100" fill="#071431" fill-opacity=".25"/>
+<text font-size="21" font-weight="800" fill="#fff" font-family="Cairo" letter-spacing="1"><textPath href="#sp" startOffset="0">★ منصة منهجي التعليمية ★ شهادة معتمدة ★ MANHAAJI ★ ${esc(level(r.score))} ★</textPath></text>
+<text x="210" y="640" font-size="92" font-weight="900" fill="#fff" text-anchor="middle" font-family="Pop">${AR(r.score)}</text>${t(210, 685, 26, 800, '#dff3ff', 'من ٥٠ درجة')}
+<rect x="80" y="808" width="260" height="62" rx="31" fill="#fff"/>${t(210, 850, 30, 900, '#0a5bd8', level(r.score))}
+${t(210, 945, 20, 700, '#9fc3ee', 'تاريخ الإصدار')}${t(210, 980, 25, 800, '#fff', fdate(r.date))}<text x="210" y="1040" font-size="17" fill="#7fd0ff" text-anchor="middle" font-family="Pop" letter-spacing="2">${no}</text>
+<rect x="490" y="48" width="1062" height="1034" rx="26" fill="none" stroke="#dcecff" stroke-width="3"/><rect x="510" y="68" width="1022" height="994" rx="18" fill="none" stroke="#12a5f0" stroke-opacity=".5" stroke-width="1.4"/>
+${corner(526, 84, 1, 1)}${corner(1516, 84, -1, 1)}${corner(526, 1046, 1, -1)}${corner(1516, 1046, -1, -1)}
+${hon ? `<g transform="translate(1390 92)"><path d="M0 0H110V150L55 120L0 150Z" fill="url(#cb)"/>${t(55, 62, 24, 900, '#fff', 'مرتبة')}${t(55, 95, 24, 900, '#fff', 'التفوق')}</g>` : ''}
+${t(cx, 228, 104, 900, 'url(#cb)', 'شهادة تقدير')}<text x="${cx}" y="290" font-size="24" fill="#6c82a8" text-anchor="middle" font-family="Pop" letter-spacing="11">CERTIFICATE OF ACHIEVEMENT</text>
+<path d="M${cx - 230} 330H${cx - 26}M${cx + 26} 330H${cx + 230}" stroke="url(#cb)" stroke-width="3" stroke-linecap="round"/><rect x="${cx - 13}" y="317" width="26" height="26" transform="rotate(45 ${cx} 330)" fill="#12a5f0"/>
+${t(cx, 410, 32, 700, '#40557d', 'تتشرف منصة منهجي بمنح هذه الشهادة إلى')}
+<text x="${cx}" y="525" font-size="${nfs}" fill="#071431" text-anchor="middle" direction="rtl" font-family="Aref Ruqaa, Cairo" font-weight="700">${esc(nm)}</text>
+<path d="M${cx - 300} 568Q${cx} 548 ${cx + 300} 568" fill="none" stroke="url(#cb)" stroke-width="4" stroke-linecap="round"/>
+${t(cx, 650, 34, 800, '#071431', `تقديرًا لاجتيازه امتحان ${c.name} بنجاح`)}
+${t(cx, 708, 30, 800, '#0a5bd8', `${gradeName(c)} — ${termName(c.term)}`)}
+${t(cx, 764, 30, 700, '#071431', `وحصوله على ${AR(r.score)} من ${AR(50)} درجة بتقدير «${level(r.score)}»`)}
+${r.sc || r.gv ? t(cx, 818, 24, 700, '#6c82a8', [r.sc, r.gv].filter(Boolean).join(' — ')) : ''}
+${t(cx, 868, 22, 700, '#6c82a8', 'متمنين له دوام التفوق والنجاح')}
+<text x="1370" y="975" font-size="58" fill="#071431" text-anchor="middle" font-family="Aref Ruqaa, Cairo" font-weight="700">مازن خالد</text>
+<path d="M1230 995H1510" stroke="#071431" stroke-width="2"/>${t(1370, 1032, 22, 800, '#6c82a8', 'المؤسس والمدير التنفيذي')}
+<g transform="translate(650 960)"><circle r="56" fill="none" stroke="url(#cb)" stroke-width="4"/><circle r="44" fill="#eef5ff"/><text y="14" font-size="40" font-family="FA" font-weight="900" fill="#0a5bd8" text-anchor="middle">&#xf5a2;</text></g>
+${t(820, 958, 22, 900, '#071431', 'منصة منهجي التعليمية')}<text x="820" y="992" font-size="19" fill="#0a5bd8" text-anchor="middle" font-family="Pop">manhaaji.com</text>
+</svg>`
+}
+// PNG export: embed the fonts + logo into the SVG, draw it on a canvas
+const b64 = async url => { const b = await (await fetch(url)).blob(); return await new Promise(ok => { const f = new FileReader(); f.onload = () => ok(f.result); f.readAsDataURL(b) }) };
+let FONTCSS = null;
+async function fontCss() {
+  if (FONTCSS) return FONTCSS; let css = `@font-face{font-family:Cairo;src:url(${await b64('fonts/Cairo.ttf')});font-weight:200 1000}@font-face{font-family:Pop;src:url(${await b64('fonts/Poppins-Bold.ttf')})}@font-face{font-family:Num;src:url(${await b64('fonts/Poppins-Bold.ttf')});unicode-range:U+0025,U+002B-002F,U+0030-0039,U+003A}@font-face{font-family:FA;src:url(${await b64('fonts/fa.woff2')});font-weight:900}`;
+  try { const g = await (await fetch('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap')).text(); for (const m of g.matchAll(/@font-face\s*{[^}]*}/g)) { const u = m[0].match(/url\((https:[^)]+)\)/); if (u) css += m[0].replace(u[1], await b64(u[1])) } } catch (e) { }
+  return FONTCSS = css
+}
+async function certBlob(id) {
+  toast(`${I('f110')} بنجهّز الشهادة…`); const svg = $('#certsvg').cloneNode(true); svg.setAttribute('width', 2400); svg.setAttribute('height', 1695);
+  const st = document.createElementNS('http://www.w3.org/2000/svg', 'style'); st.textContent = await fontCss(); svg.prepend(st);
+  const im = svg.querySelector('image'); im.setAttribute('href', await b64('img/lg_mark.png'));
+  const url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(svg)), img = new Image(); img.src = url; await img.decode(); await new Promise(r => setTimeout(r, 120));
+  const cv = document.createElement('canvas'); cv.width = 2400; cv.height = 1695; const x = cv.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 2400, 1695); x.drawImage(img, 0, 0, 2400, 1695);
+  return await new Promise(ok => cv.toBlob(ok, 'image/png'))
+}
+window.certPng = async id => { try { const b = await certBlob(id), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `شهادة-منهجي-${id}.png`; a.click(); toast(`${I('f00c')} الشهادة اتحفظت`) } catch (e) { toast('حصلت مشكلة — جرّب «اطبع / PDF»') } };
+window.certShare = async id => { try { const b = await certBlob(id), f = new File([b], 'manhaji-certificate.png', { type: 'image/png' }); await navigator.share({ files: [f], title: 'شهادة تقدير من منصة منهجي', text: 'شهادتي من منصة منهجي 🎓 manhaaji.com' }) } catch (e) { } };
+function confetti() { const cv = document.createElement('canvas'); cv.className = 'confetti'; cv.width = innerWidth; cv.height = innerHeight; document.body.append(cv); const x = cv.getContext('2d'), C = ['#0a5bd8', '#12a5f0', '#7fd0ff', '#071431', '#ffffff'], P = [...Array(160)].map(() => ({ x: Math.random() * cv.width, y: -20 - Math.random() * cv.height * .5, v: 2 + Math.random() * 4, a: Math.random() * 6, s: 6 + Math.random() * 8, c: C[Math.random() * 5 | 0], w: Math.random() * .2 - .1 })); let t = 0; const f = () => { x.clearRect(0, 0, cv.width, cv.height); P.forEach(p => { p.y += p.v; p.x += Math.sin(p.a += .05) * 1.5; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.c; x.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); x.restore() }); if (++t < 220) requestAnimationFrame(f); else cv.remove() }; f() }
+
+// ================= progress, more, developer =================
+const hist = n => { const H = ST.get('results', []).filter(r => find(r.key)).slice(0, n); return H.length ? `<div class="hist">${H.map(r => { const c = find(r.key); return `<a href="#/res/${r.id}"><span class="sc ${r.score >= 25 ? 'hi' : ''}">${AR(r.score)}/${AR(50)}</span><span><b>${c.name} — ${level(r.score)}</b><small>${gradeName(c)} • ${fdate(r.date)}</small></span><span class="go" style="width:38px;height:38px;background:var(--off)">${I('f053')}</span></a>` }).join('')}</div>` : '<div class="empty">لسه ما امتحنتش — ادخل «الامتحانات» وجرّب</div>' };
+function me() {
+  const all = CAT.filter(c => done(c.key).size), steps = all.reduce((a, c) => a + done(c.key).size, 0), H = ST.get('results', []), best = H.reduce((a, r) => Math.max(a, r.score), 0), m = ST.get('me', {});
+  shell(`<section class="pban"><i class="fa big">&#xf201;</i><div class="wrap">${crumbs([['', 'تقدّمي']])}<h1>${m.nm ? esc(m.nm) : 'تقدّمك'}</h1><p>${ST.get('prof') ? (p => `${gradeName({ stage: p.st, grade: p.g })} • ${termName(p.t)}`)(ST.get('prof')) : 'اختار مرحلتك من الرئيسية'}</p></div></section>
+  <div class="wrap"><div class="pst"><div><b>${AR(steps)}</b><small>خطوة شرح اتفتحت</small></div><div><b>${AR(all.length)}</b><small>مادة بدأتها</small></div><div><b>${AR(H.length)}</b><small>امتحان</small></div><div><b>${AR(best)}</b><small>أعلى درجة</small></div></div>
+  <section class="sec"><div class="sh"><h2>موادك</h2></div>${all.length ? `<div class="grid">${all.map(c => card(c)).join('')}</div>` : '<div class="empty">لسه مابدأتش… افتح أي مادة</div>'}</section>
+  <section class="sec"><div class="sh"><h2>نتايج الامتحانات والشهادات</h2></div>${hist(20)}</section></div>`, '#/me', { foot: 1 })
+}
+function more() {
+  shell(`<section class="pban"><i class="fa big">&#xf0c9;</i><div class="wrap">${crumbs([['', 'المزيد']])}<h1>منصة منهجي</h1><p>${SITE.tag}</p></div></section><div class="wrap">
+  <section class="sec"><div class="mlist"><a href="#/dev">${I('f2bd')}<span>صفحة المطور<small>مازن خالد — المؤسس والمدير التنفيذي</small></span><em>${I('f053')}</em></a><a href="${LINK.contact}">${I('f0e0')}<span>اتصل بنا<small>واتساب، فيسبوك، إنستجرام، تيليجرام، إيميل</small></span><em>${I('f053')}</em></a>
+  <a href="${LINK.about}">${I('f05a')}<span>من نحن<small>قصة المنصة ورؤيتها</small></span><em>${I('f053')}</em></a><button class="inst" onclick="mzInstall()" hidden>${I('f3cd')}<span>ثبّت البرنامج<small>على الموبايل أو الكمبيوتر</small></span><em>${I('f053')}</em></button>
+  <button onclick="aiOpen()">${I('f544')}<span>المساعد الذكي<small>اسأل في أي درس، جدول مذاكرة، تلخيص</small></span><em>${I('f053')}</em></button><a href="#/media">${I('f87c')}<span>ركن الوسائط<small>الصور التوضيحية والأصوات — للمعلّم</small></span><em>${I('f053')}</em></a>
+  <a href="${LINK.privacy}">${I('f3ed')}<span>سياسة الخصوصية</span><em>${I('f053')}</em></a><a href="${LINK.terms}">${I('f15c')}<span>شروط الاستخدام</span><em>${I('f053')}</em></a><a href="${LINK.classic}">${I('f0ac')}<span>النسخة الكلاسيكية من الموقع</span><em>${I('f053')}</em></a></div></section>
+  <section class="sec"><div class="sh"><h2>الأسئلة الشائعة</h2></div>${faqHtml()}</section><section class="sec">${founderCard()}</section></div>`, '#/more', { foot: 1 })
+}
+function dev() {
+  const TL = [['2024 - الآن', 'المؤسس والمدير التنفيذي (CEO)', 'منصة منهجي التعليمية (Manhaaji)', 'قيادة وتطوير منصة تعليمية متكاملة، برمجة واجهات المستخدم، وبناء نظام امتحانات تفاعلي ذكي يحاكي احتياجات الطالب.'],
+  ['2021 - الآن', 'مصمم هويات رقمية ومواد دعائية', 'منصات الألعاب والرياضات الإلكترونية', 'تصميم شارات وبانرات للمسابقات وهويات بصرية للفرق التنافسية.'],
+  ['2019 - الآن', 'مصمم جرافيك ومحرر فيديو', 'مشاريع مستقلة — OUT BUT Studio', 'هويات بصرية، إعلانات وموشن جرافيك، ودمج تقنيات الذكاء الاصطناعي في المحتوى المرئي والصوتي.'],
+  ['2018 - 2022', 'صانع محتوى تعليمي', 'منصة YouTube', 'قناة تعليمية لشرح برامج التصميم والمونتاج وصلت لـ 18,000 مشترك.']];
+  const SK = [['f1fc', 'Graphic Design'], ['f03d', 'Video Editing & Motion'], ['f5fd', 'UI/UX Design'], ['f121', 'Web Development'], ['f544', 'AI Content'], ['f1c3', 'Advanced Excel']];
+  shell(`<section class="devh"><div class="fx" style="position:absolute;inset:0"><i class="b1" style="position:absolute;width:420px;height:420px;left:-140px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(127,208,255,.4),transparent 70%)"></i></div><div class="wrap">${crumbs([['#/more', 'المزيد'], ['', 'المطور']])}<div class="ph" style="margin-top:14px"><img src="${ROOT}images/profile.webp" alt="مازن خالد شعبان" onerror="this.src='img/lg_mark.png'"></div><h1>مازن خالد شعبان</h1><div class="role">المؤسس والمدير التنفيذي لمنصة منهجي</div><p>مصمم جرافيك، مونتير وموشن ديزاينر، ومطور واجهات (UI/UX) من ٢٠١٨. بنيت منهجي عشان الطالب ياخد شرح مبسط ومراجعات منظمة وتدريبات ذكية — بأقل مجهود وأحسن نتيجة.</p><div class="bcta" style="justify-content:center"><a class="btn white" href="${SOC.wa}" target="_blank" rel="noopener">${I('f095')} تواصل معايا</a><a class="btn glass" href="${LINK.about}">${I('f2bb')} السيرة الكاملة</a></div></div></section>
+  <div class="wrap"><div class="dstats"><div><b>+٨</b><small>سنين خبرة</small></div><div><b>١٨K</b><small>مشترك يوتيوب</small></div><div><b>١٢</b><small>شهادة دولية</small></div></div>
+  <div class="dcols"><section class="sec"><div class="sh"><h2>المسيرة المهنية</h2></div><div class="tline">${TL.map(([y, b, s, p]) => `<div><em>${y}</em><b>${b}</b><small>${s}</small><p>${p}</p></div>`).join('')}</div></section>
+  <div><section class="sec"><div class="sh"><h2>المهارات</h2></div><div class="skills">${SK.map(([i, t]) => `<span>${I(i)} ${t}</span>`).join('')}</div></section>
+  <section class="sec"><div class="sh"><h2>تواصل</h2></div><div class="contacts"><a href="https://wa.me/201019094352" target="_blank" rel="noopener"><span style="background:#25d366">${SVG.wa}</span><div>واتساب<small>01019094352</small></div></a><a href="https://www.facebook.com/share/1EHCheb4D4/" target="_blank" rel="noopener"><span style="background:#1877f2">${SVG.fb}</span><div>فيسبوك<small>Mazen Khaled</small></div></a><a href="https://www.instagram.com/mazen.ve" target="_blank" rel="noopener"><span style="background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4)">${SVG.ig}</span><div>إنستجرام<small>@mazen.ve</small></div></a><a href="https://t.me/Mazen_ve" target="_blank" rel="noopener"><span style="background:#229ed9">${SVG.tg}</span><div>تيليجرام<small>@Mazen_ve</small></div></a></div></section></div></div></div>`, '#/more', { foot: 1 })
+}
+
+// ================= media corner: where the images and sounds go =================
+async function mediaPage(key) {
+  if (!key) return shell(`<section class="pban"><i class="fa big">&#xf87c;</i><div class="wrap">${crumbs([['#/more', 'المزيد'], ['', 'ركن الوسائط']])}<h1>ركن الوسائط</h1><p>المكان المخصص للصور التوضيحية والأصوات — ترفعها وتظهر لوحدها في الشرح</p></div></section><div class="wrap">
+  <section class="sec"><div class="mnote"><b style="color:var(--ink);font-size:16px">${I('f03e')} الصور والأصوات بتتحط إزاي؟</b><ol>
+  <li>اختار المادة تحت، وهتلاقي كل خطوة محتاجة صورة أو صوت، ومكتوب جنبها <b>اسم الملف بالظبط</b> (اضغط عليه يتنسخ).</li>
+  <li>ارفع الصورة (webp أو jpg أو png) أو الصوت (mp3) في ريبو <code>manhaaji/manhaaji</code> جوه فولدر <code>media/</code> بالمسار المكتوب.</li>
+  <li>بعد الرفع بدقيقتين، GitHub بيحدّث الفهرس لوحده والصورة أو الصوت يظهروا في الخطوة دي.</li>
+  <li>أصوات الشرح القديمة الناقصة بتترفع في ريبو <code>manhaaji/manhaaji-audio</code> بنفس المسار المكتوب.</li></ol>
+  <p style="margin-top:8px">${I('f05a')} تقدر تحط صورة أو صوت لأي خطوة، مش بس المعلّمة «محتاجة صورة». اسم الخطوة: <code>u1-l2-s3</code> = الوحدة ١، الدرس ٢، الخطوة ٣.</p></div></section>
+  ${STAGES.filter(s => !s.soon).map(s => `<section class="sec"><div class="sh"><h2>المرحلة ${s.n}</h2></div><div class="grid">${subsOf(s.k).filter(c => c.steps).map(c => card(c, `#/media/${c.key}`).replace(/<small>[^<]*<\/small>/, `<small>${gradeName(c)} • ${termName(c.term)}</small>`)).join('')}</div></section>`).join('')}</div>`, '#/more', { foot: 1 });
+  const c = find(key); if (!c) return mediaPage(); shell(spin('بنجهّز قايمة الوسائط…'), '#/more'); const L = await load(key); if (!L) return mediaPage();
+  const rows = []; L.units.forEach((u, i) => u.sections.forEach((s, j) => s.steps.forEach((st, k) => {
+    const slot = slotName(i, j, k), where = `الوحدة ${AR(i + 1)} • الدرس ${AR(j + 1)} • الخطوة ${AR(k + 1)}`, href = `#/l/${key}/${i}/${j}`;
+    const img = mediaFile(key, slot, 'img'), au = mediaFile(key, slot, 'aud');
+    const needImg = st.blocks.some(b => b.t === 'bigex' && !b.img) || /الشكل|الصورة|لاحظ الصور|انظر/.test(st.blocks.map(b => b.html || '').join(' ')) && !st.blocks.some(b => b.t === 'img' || b.img);
+    if (img || needImg) rows.push({ k: 'i', ok: !!img, t: clean(st.title), where, href, path: `media/${key}/${slot}.webp` });
+    if (au) rows.push({ k: 'a', ok: true, t: clean(st.title), where, href, path: `media/${key}/${slot}.mp3` });
+    st.blocks.forEach(b => { if (b.t === 'audio' && b.src.startsWith(AUDIO_BASE)) rows.push({ k: 'a', ok: audioOk(b.src), t: clean(b.label) || clean(st.title), where, href, path: b.src.slice(AUDIO_BASE.length), repo: 'manhaaji-audio' }) })
+  })));
+  const cnt = (k, ok) => rows.filter(r => r.k === k && r.ok === ok).length;
+  shell(`<section class="pban" style="--c1:${c.col}"><i class="fa big">&#xf87c;</i><div class="wrap">${crumbs([['#/media', 'ركن الوسائط'], ['', c.name]])}<h1>وسائط ${c.name}</h1><p>${gradeName(c)} • ${termName(c.term)}</p></div></section><div class="wrap">
+  <div class="mcount"><div><b style="color:var(--bad)">${AR(cnt('i', false))}</b><small>صورة ناقصة</small></div><div><b style="color:var(--good)">${AR(cnt('i', true))}</b><small>صورة موجودة</small></div><div><b style="color:var(--bad)">${AR(cnt('a', false))}</b><small>صوت ناقص</small></div><div><b style="color:var(--good)">${AR(cnt('a', true))}</b><small>صوت شغال</small></div></div>
+  <div class="mfilter"><button class="on" onclick="mf(this,'no')">الناقص بس</button><button onclick="mf(this,'i')">الصور</button><button onclick="mf(this,'a')">الأصوات</button><button onclick="mf(this,'all')">الكل</button></div>
+  <div id="ml">${rows.map(r => `<div class="mrow" data-k="${r.k}" data-ok="${r.ok ? 1 : 0}" ${r.ok ? 'hidden' : ''}><span class="k ${r.k}">${I(r.k === 'i' ? 'f03e' : 'f025')}</span><div><b>${esc(r.t)}</b><small>${r.where}${r.repo ? ' • ريبو manhaaji-audio' : ''} • <a href="${r.href}">افتح الخطوة</a></small><code onclick="navigator.clipboard&&navigator.clipboard.writeText(this.textContent);toast('اتنسخ المسار')">${r.path}</code></div><span class="st ${r.ok ? 'ok' : 'no'}">${r.ok ? 'موجود' : 'ناقص'}</span></div>`).join('') || '<div class="empty">مفيش خطوات محتاجة وسائط هنا</div>'}</div></div>`, '#/more', { foot: 1 })
+}
+window.mf = (b, m) => { $$('.mfilter button').forEach(x => x.classList.toggle('on', x === b)); $$('#ml .mrow').forEach(e => e.hidden = m === 'no' ? e.dataset.ok === '1' : m !== 'all' && e.dataset.k !== m) };
+
+// ================= AI assistant (same as the old site's) =================
+function aiUi() {
+  if ($('.aib')) return; document.body.insertAdjacentHTML('beforeend', `<button class="aib" onclick="aiOpen()" aria-label="المساعد الذكي">${I('f544')}</button><div class="aiw"><div class="ah">${I('f544')}<div><b>المساعد الذكي</b><small>متصل الآن</small></div><button onclick="document.body.classList.remove('ai')">${I('f00d')}</button></div><div class="aim" id="aim"><div class="a">أهلاً بيك يا بطل في منصة منهجي! 🚀 أنا المساعد الذكي.. إزاي أقدر أساعدك في مذاكرتك النهاردة؟</div></div><div class="aiq">${['اعملي جدول مذاكرة', 'لخّصلي درس', 'امتحنّي في مادة'].map(t => `<button onclick="aiSend('${t}')">${t}</button>`).join('')}</div><form class="aif" onsubmit="event.preventDefault();aiSend()"><input id="aii" placeholder="اكتب سؤالك…" autocomplete="off"><button>${I('f1d8')}</button></form></div>`)
+}
+window.aiOpen = () => { aiUi(); document.body.classList.add('ai'); setTimeout(() => $('#aii') && $('#aii').focus(), 200) };
+window.aiSend = async t => {
+  const inp = $('#aii'), text = (t || inp.value).trim(); if (!text) return; inp.value = ''; const box = $('#aim'), add = (h, c) => { const d = document.createElement('div'); d.className = c; d.innerHTML = h; box.append(d); box.scrollTop = box.scrollHeight; return d };
+  add(esc(text), 'u'); const ty = add('<span class="ty"><u></u><u></u><u></u></span>', 'a'); const key = window.MZ_AI_KEY;
+  if (!key) { ty.innerHTML = 'المساعد مش متاح دلوقتي — جرّب بعدين أو كلّمنا من «اتصل بنا».'; return }
+  const pr = ST.get('prof'), sys = `أنت المرشد الأكاديمي والمعلم الخصوصي لـ "منصة منهجي" (Manhaaji). مؤسس المنصة هو "مازن خالد". المنصة مجانية. رد بالعامية المصرية بلطف وتحفيز وباختصار. تقدر تعمل جداول مذاكرة، تلخيص دروس في نقاط، اختبارات سريعة (٣-٥ أسئلة اختيار من متعدد)، شرح مصطلحات، وشرح تصحيحي للأخطاء.${pr ? ` الطالب في ${gradeName({ stage: pr.st, grade: pr.g })} ${termName(pr.t)}.` : ''}\n\nسؤال الطالب: ${text}`;
+  try { const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${key}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ contents: [{ parts: [{ text: sys }] }] }) }), d = await r.json(), out = d.candidates && d.candidates[0] && d.candidates[0].content.parts[0].text; ty.innerHTML = out ? esc(out).replace(/\*\*(.*?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>') : 'معلش حصلت مشكلة، جرّب تاني.' } catch (e) { ty.innerHTML = 'مفيش اتصال بالنت — جرّب تاني.' } box.scrollTop = box.scrollHeight
+};
+
+// ================= router =================
+function route() {
+  const h = location.hash.slice(2).split('/').filter(Boolean), r = h[0]; document.body.classList.remove('exon', 'ai'); if (AUD && r !== 'l') { AUD.pause(); AUD = null }
+  if (r === 'go' || r === 'x') return picker(r, h[1], h[2] && +h[2], h[3] && +h[3]);
+  if (r === 's') return subject(h.slice(1).join('/'));
+  if (r === 'l') return lesson(h.slice(1, -2).join('/'), h[h.length - 2], h[h.length - 1]);
+  if (r === 'r') return revision(h.slice(1).join('/'));
+  if (r === 'e') { const last = h[h.length - 1]; if (last === 'run') return exRun(h.slice(1, -1).join('/')); if (last === 'review') return exReview(h.slice(1, -1).join('/')); return exSetup(h.slice(1).join('/')) }
+  if (r === 'res') return result(h[1]);
+  if (r === 'me') return me(); if (r === 'more') return more(); if (r === 'dev') return dev(); if (r === 'media') return mediaPage(h.slice(1).join('/'));
+  if (r === 'subjects') return picker('go'); if (r === 'exams') return picker('x');
+  home()
+}
+addEventListener('hashchange', route);
+addEventListener('keydown', e => { if (!location.hash.startsWith('#/l/') || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return; if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowLeft') { e.preventDefault(); lgo() } });
+document.addEventListener('click', e => { if (!e.target.closest('.search')) { const s = $('#sres'); if (s) s.hidden = true } });
+route(); aiUi();

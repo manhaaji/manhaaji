@@ -1,9 +1,11 @@
-# Rebuilds app/catalog.js (subjects, units, step and question counts) whenever lesson data changes,
-# so new subjects appear in the منهجي app automatically.
+# Rebuilds app/catalog.js (subjects, units, counts) and app/media.js (step images/sounds under media/,
+# lesson audio present in manhaaji-audio) so new content shows in the منهجي app automatically.
 name: app catalog
 on:
   push:
-    paths: ['data/**', '.github/scripts/catalog.js']
+    paths: ['data/**', 'media/**', '.github/scripts/**']
+  schedule:
+    - cron: '17 3 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,9 +17,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: node .github/scripts/catalog.js .
+      - run: node .github/scripts/catalog.js . && node .github/scripts/media.js .
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
       - name: commit if changed
         run: |
-          git diff --quiet app/catalog.js && exit 0
+          git diff --quiet app/catalog.js app/media.js && exit 0
           git config user.name "manhaaji-bot"; git config user.email "bot@manhaaji.com"
-          git add app/catalog.js && git commit -m "app: refresh catalog" && git pull --rebase && git push
+          git add app/catalog.js app/media.js && git commit -m "app: refresh catalog + media index" && git pull --rebase && git push

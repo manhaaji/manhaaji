@@ -18,7 +18,7 @@
 
   const checkApk = () => apkOk !== null ? Promise.resolve(apkOk) : fetch(APK, { method: 'HEAD', cache: 'no-store' })
     .then(r => { apkSize = +r.headers.get('content-length') || 0; return apkOk = r.ok && !/text\/html/.test(r.headers.get('content-type') || '') }).catch(() => apkOk = false);
-  const mb = b => (b / 1048576).toLocaleString('ar-EG', { maximumFractionDigits: 1 });
+  const mb = b => (b / 1048576).toLocaleString('en', { maximumFractionDigits: 1 });
   const ic = c => `<i class="ico">&#x${c};</i>`;
 
   function el(html, cls) { close(); const d = document.createElement('div'); d.className = 'ig ' + cls; d.innerHTML = html; document.body.appendChild(d); requestAnimationFrame(() => d.classList.add('in')); d.addEventListener('click', e => { const a = e.target.closest('[data-a]'); if (a) act(a.dataset.a) }); return d }
@@ -37,7 +37,7 @@
   }
   async function download() {
     const box = document.getElementById('igbox');
-    box.innerHTML = `<div class="igpr"><div class="igpt"><b id="igpc">٠٪</b><span id="igmb">بيبدأ التحميل…</span></div><div class="igbar"><i id="igfill"></i></div></div>`;
+    box.innerHTML = `<div class="igpr"><div class="igpt"><b id="igpc">0%</b><span id="igmb">بيبدأ التحميل…</span></div><div class="igbar"><i id="igfill"></i></div></div>`;
     const fill = document.getElementById('igfill'), pc = document.getElementById('igpc'), mbx = document.getElementById('igmb');
     try {
       const r = await fetch(APK, { cache: 'no-store' }); if (!r.ok || !r.body) throw 0;
@@ -46,18 +46,18 @@
         const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length;
         const p = total ? Math.min(100, got / total * 100) : 0;
         fill.style.width = (total ? p : (got / 1048576 * 8) % 100) + '%';
-        pc.textContent = total ? Math.floor(p).toLocaleString('ar-EG') + '٪' : '…'; mbx.textContent = `${mb(got)}${total ? ' من ' + mb(total) : ''} م.ب`;
+        pc.textContent = total ? Math.floor(p).toLocaleString('en') + '%' : '…'; mbx.textContent = `${mb(got)}${total ? ' من ' + mb(total) : ''} م.ب`;
       }
       const url = URL.createObjectURL(new Blob(parts, { type: 'application/vnd.android.package-archive' }));
       const a = document.createElement('a'); a.href = url; a.download = 'manhaji.apk'; document.body.appendChild(a); a.click(); a.remove();
-      fill.style.width = '100%'; pc.textContent = '١٠٠٪'; mbx.textContent = 'اكتمل التحميل ✓';
+      fill.style.width = '100%'; pc.textContent = '100%'; mbx.textContent = 'اكتمل التحميل ✓';
       setTimeout(() => steps(url), 700);
     } catch (e) { location.href = APK; setTimeout(() => steps(APK), 1200) }   // fallback: let the browser download it directly
   }
   function steps(url) {
     const S = [['f15b', 'افتح الملف', 'اضغط «فتح» من إشعار التحميل أو من التنزيلات'], ['f3ed', 'اسمح بالتثبيت', 'لو طلب إذن «مصادر غير معروفة» فعّله للمتصفح'], ['f0ad', 'تثبيت', 'اضغط «تثبيت» واستنى ثواني'], ['f04b', 'افتح منهجي', 'هتلاقيه على الشاشة الرئيسية']];
     el(`<div class="igs">${HEAD}<div class="igdone">${ic('f00c')}</div><h2>تم التحميل<br><span>فاضل خطوة التثبيت</span></h2>
-      <ol class="igst">${S.map((s, i) => `<li style="--d:${i * .12}s"><em>${(i + 1).toLocaleString('ar-EG')}</em>${ic(s[0])}<div><b>${s[1]}</b><small>${s[2]}</small></div></li>`).join('')}</ol>
+      <ol class="igst">${S.map((s, i) => `<li style="--d:${i * .12}s"><em>${(i + 1).toLocaleString('en')}</em>${ic(s[0])}<div><b>${s[1]}</b><small>${s[2]}</small></div></li>`).join('')}</ol>
       <a class="igb" href="${url}" download="manhaji.apk">${ic('f15b')} افتح الملف</a><button class="igk" data-a="later">تمام، كمّل من المتصفح</button></div>`, 'full');
     document.body.classList.add('igl');
   }
