@@ -704,7 +704,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Protecting Your Privacy in the Digital Age",
           "steps": [
             {
-              "title": "Reading: Protecting Your Privacy in the Digital Age",
+              "title": "Reading: Protecting Your Privacy in the Digital Age (book pp. 28-29)",
               "blocks": [
                 {
                   "t": "audio",
@@ -725,19 +725,6 @@ window.richLessonData = {
                   "html": "<b>Word Tip:</b> An antonym is a word that has the opposite meaning of another word. Example: strong ≠ weak. A synonym is a word that has the same meaning as another word."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "digital footprint",
-                    "privacy",
-                    "secure",
-                    "password",
-                    "data",
-                    "trace",
-                    "setting"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "1. What is the main idea of this text?",
                   "a": "To stay safe online and protect your privacy by using strong passwords, checking privacy settings and thinking before you share. ✓  (إجابة مقترحة)"
@@ -745,7 +732,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. What is a digital footprint?",
-                  "a": "Everything you do online (websites you visit, things you post) leaves a trace, like a footprint. ✓"
+                  "a": "Everything you do online (websites you visit, things you post) leaves a trace, like a footprint. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -765,11 +752,11 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary + Speaking",
+              "title": "Vocabulary + Speaking (book p. 29)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: digital footprint → ?",
+                  "q": "Vocabulary Ex. 4. Match: digital footprint → ?",
                   "a": "the path or history of your activities online ✓  (إجابة مقترحة)"
                 },
                 {
@@ -800,11 +787,11 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Match: setting → ?",
-                  "a": "the environment in which something is set ✓ (low confidence: in the text, \"settings\" means controls for privacy)  (إجابة مقترحة)"
+                  "a": "the environment in which something is set ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: How to stay safe online. Think: Is it important to stay safe online? Ask your partner: Why is it important to stay safe online? What should you do to stay safe online? What shouldn't you do? Share some tips your friend told you.<br>Model answers from the book: <b>Yes, I don't share my personal data online. I also use strong passwords.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking, Ex. 5):</b> Topic: How to stay safe online. Think: Is it important to stay safe online? Ask your partner: Why is it important to stay safe online? What should you do to stay safe online? What shouldn't you do? Share some tips your friend told you.<br>Speech bubbles in the book: «Do you know how to keep your personal information safe online?» / <b>Yes, I don't share my personal data online. I also use strong passwords.</b>"
                 }
               ]
             }
@@ -814,7 +801,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Staying Safe Online",
           "steps": [
             {
-              "title": "Listening: podcast \"Web Guardians\" (Audioscripts, Lesson 2 page 30 Exercise 2)",
+              "title": "Listening: podcast \"Web Guardians\" (Lesson 2 page 30 Exercise 2) (book p. 30; audioscript book pp. 103-104)",
               "blocks": [
                 {
                   "t": "audio",
@@ -832,22 +819,22 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🎙️",
-                  "text": "Host 1 (Adam): Welcome to \"Web Guardians,\" where we learn how to stay safe online! I'm Adam.\nwoHost 1 (Adam): And I'm Nadia. Today, we're going to explore how to be superheroes of the internet!\nHost 1 (Adam): Nadia, have you ever thought about what it means to leave a digital footprint online?\nwoHost 1 (Adam): Yes, Adam! A digital footprint is like a trail of breadcrumbs you leave behind when you're online. Everything you do, from visiting websites to sharing posts, leaves a trace of your online experience.\nHost 1 (Adam): Exactly! And that's why it's so important to keep your personal information private.\nwoHost 1 (Adam): Right, Adam. If you share personal information online, it can be seen by others. So, you should always think before you post to keep your privacy secure.\nHost 1 (Adam): And what makes a password strong?\nwoHost 1 (Adam): A strong password is like a secret code that only you know. If your password is easy to guess, your information might not be safe. So, you should create a strong password to protect your accounts.\nHost 1 (Adam): That's a great point! Did you know that most websites and apps have settings to help you control your privacy?\nwoHost 1 (Adam): Yes, and if these settings aren't used, your information might be shared more widely than you want. So, always check your privacy settings.\nHost 1 (Adam): Absolutely! And remember, if you ever feel uncomfortable about something online, you should talk to a trusted adult.\nwoHost 1 (Adam): That's right, Adam. What you do online can have real effects, so always think carefully about your actions.\nHost 1 (Adam): Today, we learned how to protect our digital footprint and stay safe online. Keep your privacy secure and use strong passwords, everyone.\nwoHost 1 (Adam): Thanks for joining us on \"Web Guardians.\" Stay safe and see you next time!"
+                  "text": "Host 1: Welcome to \"Web Guardians,\" where we learn how to stay safe online! I'm Adam.\nHost 2: And I'm Nadia. Today, we're going to explore how to be superheroes of the internet!\nHost 1: Nadia, have you ever thought about what it means to leave a digital footprint online?\nHost 2: Yes, Adam! A digital footprint is like a trail of breadcrumbs you leave behind when you're online. Everything you do, from visiting websites to sharing posts, leaves a trace of your online experience.\nHost 1: Exactly! And that's why it's so important to keep your personal information private.\nHost 2: Right, Adam. If you share personal information online, it can be seen by others. So, you should always think before you post to keep your privacy secure.\nHost 1: And what makes a password strong?\nHost 2: A strong password is like a secret code that only you know. If your password is easy to guess, your information might not be safe. So, you should create a strong password to protect your accounts.\nHost 1: That's a great point! Did you know that most websites and apps have settings to help you control your privacy?\nHost 2: Yes, and if these settings aren't used, your information might be shared more widely than you want. So, always check your privacy settings.\nHost 1: Absolutely! And remember, if you ever feel uncomfortable about something online, you should talk to a trusted adult.\nHost 2: That's right, Adam. What you do online can have real effects, so always think carefully about your actions.\nHost 1: Today, we learned how to protect our digital footprint and stay safe online. Keep your privacy secure and use strong passwords, everyone.\nHost 2: Thanks for joining us on \"Web Guardians.\" Stay safe and see you next time!"
                 },
                 {
                   "t": "reveal",
-                  "q": "Before you start 1: What should you do before posting something online?",
+                  "q": "Before you start Ex. 1.1: What should you do before posting something online?",
                   "a": "Think carefully before you post. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Before you start 2: What should your strong password include?",
+                  "q": "Before you start Ex. 1.2: What should your strong password include?",
                   "a": "It should be like a secret code that only you know (letters, numbers and symbols). ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Before you start 3: What should you do if you experience something uncomfortable online?",
-                  "a": "Talk to a trusted adult. ✓"
+                  "q": "Listening Ex. 2: What should you do if you experience something uncomfortable online?",
+                  "a": "Talk to a trusted adult. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -901,60 +888,60 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Tip from the book (speech bubbles):</b> \"What should you do before posting something online?\" - \"I should make sure it is respectful and won't hurt anyone.\""
+                  "html": "<b>Speech bubbles in the book:</b> «What should you do before posting something online?» / «I should make sure it is respectful and won't hurt anyone.»"
                 }
               ]
             },
             {
-              "title": "Language in Use: the passive",
+              "title": "Language in Use: the passive (book p. 31)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Present Simple Passive:</b> object + am / is / are + p.p.<br>People share photos online. (Active) → Photos are shared online. (Passive)<br><b>Modal Passive:</b> object + modal + be + p.p.<br>You should keep your passwords secret. (Active) → Your passwords should be kept secret. (Passive)<br>Book examples: People create a digital trail. → A digital trail is created by people. / You should limit the use of social media. → The use of social media should be limited."
+                  "html": "<b>Present Simple Passive:</b> object + am / is / are + p.p.<br>People share photos online. (Active) → Photos are shared online. (Passive)<br><b>Modal Passive:</b> object + modal + be + p.p.<br>You should keep your passwords secret. (Active) → Your passwords should be kept secret. (Passive)<br>Book examples (Ex. 6): People create a digital trail. → A digital trail is created by people. / You should limit the use of social media. → The use of social media should be limited."
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 9.1 People upload videos on social media. (passive)",
+                  "q": "Ex. 7.1 People upload videos on social media. (passive)",
                   "a": "Videos are uploaded on social media (by people). ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 9.2 You should protect your privacy on the internet.",
+                  "q": "Ex. 7.2 You should protect your privacy on the internet.",
                   "a": "Your privacy should be protected on the internet. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 9.3 Teachers explain the rules of behavior in the classroom.",
+                  "q": "Ex. 7.3 Teachers explain the rules of behavior in the classroom.",
                   "a": "The rules of behavior are explained in the classroom (by teachers). ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 9.4 We use strong passwords to protect our data.",
+                  "q": "Ex. 7.4 We use strong passwords to protect our data.",
                   "a": "Strong passwords are used to protect our data. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 9.5 Students should follow the school rules.",
+                  "q": "Ex. 7.5 Students should follow the school rules.",
                   "a": "The school rules should be followed (by students). ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 10.1 Passwords ____ by users often.",
+                  "q": "Ex. 8.1 Passwords ____ by users often. (a. should change  b. should be changed  c. are changing  d. change)",
                   "a": "b. should be changed ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 10.2 Important data ____ by the system every hour.",
+                  "q": "Ex. 8.2 Important data ____ by the system every hour. (a. is saved  b. are saving  c. be saved  d. saves)",
                   "a": "a. is saved ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 10.3 Online profiles ____ carefully.",
+                  "q": "Ex. 8.3 Online profiles ____ carefully. (a. should design  b. are design  c. should be designed  d. designed)",
                   "a": "c. should be designed ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 10.4 Personal photos ____ without permission.",
+                  "q": "Ex. 8.4 Personal photos ____ without permission. (a. have not shared  b. should not share  c. should not be shared  d. not shared)",
                   "a": "c. should not be shared ✓  (إجابة مقترحة)"
                 }
               ]
@@ -965,7 +952,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: Managing Your Online Data",
           "steps": [
             {
-              "title": "Reading: Social Media and Your Digital Footprint",
+              "title": "Reading: Social Media and Your Digital Footprint (book pp. 32-33)",
               "blocks": [
                 {
                   "t": "audio",
@@ -982,21 +969,9 @@ window.richLessonData = {
                   "text": "Social Media and Your Digital Footprint\nWhen you use social media - like posting pictures, writing comments, or liking videos — you leave behind clues about what you like, what you think, and who you are. These clues make up something called your digital footprint. There are two types: Active footprints — these happen when you choose to share something online. Passive footprints — these happen without your knowing, like when websites collect information about what you look for. Everything you do online helps build your online identity. People- like your friends, teachers, or even future schools - might look at your posts and get an idea of who you are. That's why it's super important to think before you share. Social media is fun and exciting, but it's also forever. Be smart, be kind, and be careful with what you post!"
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "clue",
-                    "collect",
-                    "forever",
-                    "online identity",
-                    "active footprint",
-                    "passive footprint"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "1. What is the difference between active and passive footprints?",
-                  "a": "Active footprints happen when you choose to share something online. Passive footprints happen without your knowing, like when websites collect information about what you look for. ✓"
+                  "a": "Active footprints happen when you choose to share something online. Passive footprints happen without your knowing, like when websites collect information about what you look for. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1026,11 +1001,11 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary",
+              "title": "Vocabulary (book p. 33)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: clue → ?",
+                  "q": "Vocabulary Ex. 5. Match: clue → ?",
                   "a": "a small piece of information that helps you solve a problem ✓  (إجابة مقترحة)"
                 },
                 {
@@ -1047,6 +1022,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Match: online identity → ?",
                   "a": "the way a person presents themselves on the internet ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex. 6 In pairs, fill in the spaces using words from the box:</b> <i>collect - active - forever - clue - online identity</i>"
                 },
                 {
                   "t": "reveal",
@@ -1074,8 +1053,9 @@ window.richLessonData = {
                   "a": "online identity ✓  (إجابة مقترحة)"
                 },
                 {
-                  "t": "teach",
-                  "html": "<b>Synonyms and antonyms (use online dictionaries):</b> active - synonym: energetic / antonym: inactive; adult - synonym: grown-up / antonym: child; forever - synonym: always / antonym: never; private - synonym: personal / antonym: public; secure - synonym: safe / antonym: unsafe; trace - synonym: mark / antonym: (no clear antonym, low confidence); trusted - synonym: reliable / antonym: untrusted. <i>All derived (إجابة مقترحة), the book leaves the table empty.</i>"
+                  "t": "reveal",
+                  "q": "Ex. 7 Use online dictionaries to find synonyms and antonyms for: active, adult, forever, private, secure, trace, trusted (the book gives an empty table)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1085,7 +1065,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Little Inventor, part 2: Never Stop Trying",
           "steps": [
             {
-              "title": "Reading: Never Stop Trying",
+              "title": "Reading: Never Stop Trying (book pp. 34-35)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1099,48 +1079,37 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🤖",
-                  "text": "As the fair day came closer, Amal faced many problems. The robot wouldn't talk. The wires kept breaking. Some children laughed behind her back.\n\nAmal felt like giving up. But then she remembered her parents' words and decided to persevere. \"I won't give up. I will fix this,\" she said.\n\nYara helped her by giving ideas. She showed empathy when Amal felt frustrated. \"It's okay to make mistakes,\" she told her. \"You can do it.\"\n\nLittle by little, Amal fixed the problems. She checked her sources online to make sure she was learning from safe, trustworthy places. She stayed true to her values and never copied others' work without permission.\n\nFinally, on the night before the fair, the robot blinked its eyes and said, \"Hello!\" Amal and Yara cheered with joy."
-                },
-                {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "persevere",
-                    "empathy",
-                    "frustrated",
-                    "trustworthy",
-                    "values"
-                  ]
+                  "text": "As the fair day came closer, Amal faced many problems. The robot wouldn't talk. The wires kept breaking. Some children laughed behind her back.\n\nAmal felt like giving up. But then she remembered her parents' words and decided to persevere. \"I won't give up. I will fix this,\" she said.\n\nYara helped her by giving ideas. She showed empathy when Amal felt frustrated. \"It's okay to make mistakes,\" She told her. \"You can do it.\"\n\nLittle by little, Amal fixed the problems. She checked her sources online to make sure she was learning from safe, trustworthy places. She stayed true to her values and never copied others' work without permission.\n\nFinally, on the night before the fair, the robot blinked its eyes and said, \"Hello!\" Amal and Yara cheered with joy."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Amal faced many problems as the fair day came closer, such as the robot didn't talk and the wires ____.",
+                  "q": "1. Amal faced many problems as the fair day came closer, such as the robot didn't talk and the wires ____. (a. changed colors  b. kept warm  c. kept breaking  d. got shorter)",
                   "a": "c. kept breaking ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. When Amal felt like giving up, she remembered her parents' words and decided to ____.",
+                  "q": "2. When Amal felt like giving up, she remembered her parents' words and decided to ____. (a. go home  b. persevere  c. hide  d. cry)",
                   "a": "b. persevere ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Yara helped Amal by giving ideas, and she showed ____ when she felt frustrated.",
+                  "q": "3. Yara helped Amal by giving ideas, and she showed ____ when she felt frustrated. (a. anger  b. surprise  c. empathy  d. confusion)",
                   "a": "c. empathy ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Amal made sure she never copied others' work without ____.",
+                  "q": "4. Amal made sure she never copied others' work without ____. (a. thinking  b. permission  c. trying  d. asking a question)",
                   "a": "b. permission ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "1. What problems did Amal face as the fair day came closer?",
-                  "a": "The robot wouldn't talk, the wires kept breaking, and some children laughed behind her back. ✓"
+                  "a": "The robot wouldn't talk, the wires kept breaking, and some children laughed behind her back. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Who helped Amal when she felt frustrated?",
-                  "a": "Yara. ✓"
+                  "a": "Yara. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1150,12 +1119,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Critical thinking 1. \"It's okay to make mistakes.\" Why was this an important thing for Yara to say?",
-                  "a": "It made Amal feel better and encouraged her to keep trying. ✓ (إجابة مقترحة: open answer)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "Critical thinking 2. What does it tell us about Amal that she didn't give up?",
-                  "a": "She is determined, patient and strong. ✓ (إجابة مقترحة: open answer)"
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1165,7 +1134,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: Staying Safe Online - A Conversation About Digital Habits",
+              "title": "Dialog: Staying Safe Online - A Conversation About Digital Habits (book p. 36)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1183,7 +1152,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Conversation Tip:</b> To give strong advice or opinion about online habits use expressions like \"It's important to ...\" and \"We should ...\". Example: We should always check our privacy settings."
+                  "html": "<b>Conversation Tip:</b> To give strong advice or opinion about online habits use expressions like \"It's important to ...\" and \"We should ...\". Example: I believe we should always check our privacy settings."
                 },
                 {
                   "t": "reveal",
@@ -1193,21 +1162,30 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Do you agree with Hana's advice? Why or why not?",
-                  "a": "Open answer. Model: Yes, because it keeps my data safe. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "3. What would you add to Hana's tips?",
-                  "a": "Open answer. Model: Never click on links from strangers. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary",
+              "title": "Role-Play + Target Vocabulary (book p. 37)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Role-Play:</b> Student A: I don't worry much about my digital footprint. I just have fun online.<br>Student B: That's true, I have fun, too. But I think we should all take care. Our data can be traced and used by others.<br>Student A: I only use a few simple passwords.<br>Student B: You should make them strong and always check your privacy settings."
+                  "html": "<b>Role-Play:</b> Work with a partner. Read the short conversation below, then switch roles and try creating your own using the words in bold.<br>Student A: I don't worry much about my digital footprint. I just have fun online.<br>Student B: That's true, I have fun, too. But I think we should all take care. Our data can be traced and used by others.<br>Student A: I only use a few simple passwords.<br>Student B: You should make them strong and always check your privacy settings."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary, Ex. 4 Practice:</b> Work with a partner. Use the words and expressions in the box below to fill in the spaces in the following dialog.<br><i>account - hack - password - privacy - scary - secure - trace - I believe - it is important</i>"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💬",
+                  "text": "Mr. Aziz: Good morning, Rody. Today, I'd like to talk with you about digital identity. Do you know what that means?\nRody: Yes, sir. I think it's the information people can see about me online, like my social media (1) ........ and what I post.\nMr. Aziz: Exactly. Your online identity can shape how others see you, and sometimes it can even leave a permanent digital mark.\nRody: That sounds a bit (2) ........ , sir. Can people really find things I posted years ago?\nMr. Aziz: Yes, they can. That's why what you share online is so important. If you're not careful, someone could even try to steal your identity or personal details.\nRody: You mean like trying to (3) ........ into my account ?\nMr. Aziz: Exactly. That's why we always say (4) ........ to use strong, special passwords and not share them with anyone.\nRody: I usually use my name and birth year as my (5) ........ is that OK?\nMr. Aziz: That's very easy to guess, Rody. Try something more complex to keep your account (6) ........ . Also, always check your account's (7) ........ settings.\nRody: I understand. (8) ........ we should think twice before posting or clicking anything online."
                 },
                 {
                   "t": "reveal",
@@ -1247,7 +1225,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(8) ____ we should think twice before posting or clicking anything online.",
-                  "a": "I believe ✓ (the word \"trace\" is not used)  (إجابة مقترحة)"
+                  "a": "I believe ✓  (إجابة مقترحة)"
                 }
               ]
             }
@@ -1257,7 +1235,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: Digital Detectives (Writing)",
           "steps": [
             {
-              "title": "Writing: tips to stay safe online",
+              "title": "Writing: tips to stay safe online (book p. 38)",
               "blocks": [
                 {
                   "t": "teach",
@@ -1265,26 +1243,16 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Complete the list of dangers and tips (example from the book):</b> Danger: sharing personal information. Tip to stay safe: full name, address or school shouldn't be shared online."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model: Danger - weak passwords",
-                  "a": "Tip: Passwords should be changed often and should include letters, numbers and symbols. ✓  (إجابة مقترحة)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model: Danger - public privacy settings",
-                  "a": "Tip: Privacy settings should be checked regularly. ✓  (إجابة مقترحة)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model: Danger - old software",
-                  "a": "Tip: Apps should be updated to the latest version. ✓  (إجابة مقترحة)"
+                  "html": "<b>Writing:</b> Complete the list of dangers and the tips to stay safe. Example from the book: Danger: Sharing personal information. Tip to stay safe: Full name, address or school shouldn't be shared online."
                 },
                 {
                   "t": "think",
-                  "html": "Your task: 1. Use the information from the list to write 5-7 tips to protect your online privacy. 2. Present one tip from the list to the class and identify the best tip."
+                  "html": "<b>Your Task:</b> 1. Use the information from the list above to write 5-7 tips to protect your online privacy. 2. Present one tip from the list to the class and identify the best tip."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the list of dangers and tips (empty table in the book)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1294,7 +1262,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing",
+              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing (book p. 39; Self-Reflection p. 40)",
               "blocks": [
                 {
                   "t": "story",
@@ -1323,7 +1291,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1 Always keep your accounts ____ by using strong passwords.",
+                  "q": "(Box: footprint – password – privacy – share – secure) B.1 Always keep your accounts ____ by using strong passwords.",
                   "a": "secure ✓  (إجابة مقترحة)"
                 },
                 {
@@ -1374,11 +1342,11 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "D. Write 3 tips to stay safe online.",
-                  "a": "Model: 1. Use strong passwords. 2. Don't share personal information. 3. Check your privacy settings. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (I can...):</b> find key details and main ideas; recognize synonyms, antonyms and prefixes in context; use key online safety words (privacy, password, digital footprint); understand the main idea of a podcast about online safety; take part in role-plays about real online situations; present tips clearly; recognize and write the present simple passive and the modal passive; write clear tips to help others stay safe online; check my writing for mistakes. <b>Life Skills & Values:</b> think carefully about what I do online; act with honesty and show digital responsibility; make safe and smart choices on the internet."
+                  "html": "<b>My Self-Reflection (book p. 40):</b><br><b>Reading</b> - I can find key details and main ideas in a reading text. / I can recognize synonyms, antonyms, and prefixes in context. / I can answer questions to show my understanding of online safety texts.<br><b>Vocabulary</b> - I can use key online safety words like privacy, password, and digital footprint. / I can identify words with prefixes and their meanings. / I can find and explain synonyms and antonyms.<br><b>Listening</b> - I can understand the main idea of a podcast or audio about online safety. / I can answer questions and join discussions based on what I heard.<br><b>Speaking</b> - I can talk with a partner or group about online safety. / I can take part in role-plays about real online situations. / I can present tips clearly using good vocabulary and tone.<br><b>Language</b> - I can recognize the present simple passive voice in a sentence. / I can write sentences using the passive voice correctly. / I can use modal passive correctly.<br><b>Writing</b> - I can write clear tips to help others stay safe online. / I can check my writing for spelling, grammar, and vocabulary mistakes. / I can improve my writing using feedback from a classmate.<br><b>Life Skills & Values</b> - I can think carefully about what I do online. / I can work well with others and share ideas respectfully. / I can act with honesty and show digital responsibility. / I can make safe and smart choices when I use the internet."
                 }
               ]
             }
