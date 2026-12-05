@@ -1241,17 +1241,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>thunderstorm</b><br>• <b>sandstorm</b><br>• <b>flood</b><br>• <b>drought</b><br>• <b>wildfire</b><br>• <b>heat wave</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "thunderstorm",
-                    "sandstorm",
-                    "flood",
-                    "drought",
-                    "wildfire",
-                    "heat wave"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Read, think, and match.</b><br>1. A wildfire ...<br>2. In a thunderstorm, ...<br>3. A sandstorm ...<br>4. A flood ...<br>5. In a heat wave, ...<br>6. A drought ...<br><br>a. children are afraid of the lightning.<br>b. is when there’s too much water covering dry land.<br>c. is a severe wind that carries sand and dust through the air making it hard to breathe.<br>d. burns through forests and homes.<br>e. happens when there is no rain for a long time.<br>f. the temperature is dangerously high for days."
                 },
@@ -1534,6 +1523,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "2. leap",
                   "a": "a. to jump high and far in one big movement ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Pictures (a well, b pond/lake, c flies)",
+                  "a": "1 = b (pond), 2 = a (well), 3 = c (flies) (derived from the pictures) ✓"
                 }
               ]
             },
@@ -1722,6 +1716,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Ending",
                   "a": "The problem is solved ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Writing page (Lesson 4):</b> Title: ....<br><b>Beginning:</b> (Introducing Ziad and the setting) One day, a boy named Ziad found something strange near his house.<br><b>Problem:</b> (Describe the problem or challenge) But then, something unexpected happened that changed everything.<br><b>Middle:</b> (Write what Ziad tried to do) Ziad tried different ways to fix it, but nothing seemed to work at first.<br><b>Climax:</b> (Make up something exciting) Just when it seemed impossible, something big happened.<br><b>Ending:</b> (What did Ziad learn in the end?) In the end, Ziad learned that ....<br><b>Think:</b> Imagine an impossible thing like a red cat with purple wings. Where would this cat go?"
                 }
               ]
             }
@@ -1982,6 +1980,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3.",
                   "a": "Was there a new city built in Egypt last year? (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. He never sleeps early. (use \"always\")",
+                  "a": "He always sleeps early. (derived) ✓"
                 },
                 {
                   "t": "reveal",
