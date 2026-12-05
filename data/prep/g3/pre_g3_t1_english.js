@@ -785,18 +785,6 @@ window.richLessonData = {
                   "note": "Read the text. How can we create stronger relationships?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "communicate",
-                    "misunderstanding",
-                    "bond",
-                    "supportive",
-                    "resolve",
-                    "siblings",
-                    "respectful"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "How can we create stronger relationships?",
                   "a": "✓ (إجابة مقترحة) Through kind words, active listening and thoughtful messages; by talking openly, honestly and respectfully."
@@ -883,6 +871,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Topic: Staying Connected</b><br>1. <b>Think:</b> What affects your communication?<br>2. <b>Pair:</b> Ask your partner: Why is it important to listen to others during a conversation? What can you do when you feel misunderstood?<br>3. <b>Share:</b> Tell your class one thing your partner told you."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"How can you stay connected with others?\" — \"Through kind words, active listening and thoughtful messages.\""
                 }
               ]
             }
@@ -912,15 +904,7 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "🎙️",
                   "text": "Host: Hi everyone! Today, we're joined by Mariam, a 15-year-old student who's here to talk about communication with family and friends. Welcome, Mariam!\nMariam: Hi! Thanks for having me.\nHost: So let's start with your family. How do you usually communicate with your parents?\nMariam: We mostly talk at dinner or in the car. I try to be honest with them, even when it's hard. I think that helps us become closer. I've learned that listening is just as important as talking.\nHost: Great point. And what about your friends?\nMariam: We text a lot, but when something's serious, I always prefer to talk face-to-face. Last year, I had a misunderstanding with a friend over a group project. We kept messaging, and it got worse. But when we finally talked in person, it was easier to understand each other and solve the problem.\nHost: Sounds like you've learned some great lessons.\nMariam: Yeah, I think communication is really about respect, whether with family or friends. Listening, being honest, and staying calm really help.\nHost: Thank you, Mariam! That's great advice for all of us.",
-                  "note": "Audio script, Lesson 2 page 30 Exercise 2 (book appendix)."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "misunderstanding",
-                    "face-to-face",
-                    "calm"
-                  ]
+                  "note": "Audio script, Lesson 2 page 30 Exercise 2 (book Audioscripts, printed p104)."
                 },
                 {
                   "t": "think",
@@ -928,12 +912,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What caused the misunderstanding with Mariam's friend?",
+                  "q": "3.1 What caused the misunderstanding with Mariam's friend? a. They had different opinions. / b. They didn't talk face-to-face. / c. They forgot to turn in a project. / d. They were both late.",
                   "a": "✓ (إجابة مقترحة) b. They didn't talk face-to-face."
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What helps communication in Mariam's opinion?",
+                  "q": "3.2 What helps communication in Mariam's opinion? a. Speaking loudly / b. Arguing to win / c. Listening, being honest, and staying calm / d. Avoiding serious topics",
                   "a": "✓ (إجابة مقترحة) c. Listening, being honest, and staying calm"
                 },
                 {
@@ -1015,22 +999,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Model answers for 3",
-                  "a": "✓ (إجابة مقترحة) If I had woken up earlier, I would have caught the bus. If we had studied together, we would have passed. If she had listened to her parents, she would have avoided the problem."
-                },
-                {
-                  "t": "reveal",
-                  "q": "4.1 If he had driven carefully, he ___ the accident.",
+                  "q": "9.1 If he had driven carefully, he ___ the accident. a. would avoid / b. would have avoided / c. had avoided / d. will avoid",
                   "a": "✓ (إجابة مقترحة) b. would have avoided"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2 If we had gone to the museum, we ___ the new exhibition.",
+                  "q": "9.2 If we had gone to the museum, we ___ the new exhibition. a. would see / b. saw / c. would have seen / d. see",
                   "a": "✓ (إجابة مقترحة) c. would have seen"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3 If she ___ the instructions, she wouldn't have done it incorrectly.",
+                  "q": "9.3 If she ___ the instructions, she wouldn't have done it incorrectly. a. had read / b. hadn't done / c. reads / d. read",
                   "a": "✓ (إجابة مقترحة) a. had read"
                 }
               ]
@@ -1064,18 +1043,6 @@ window.richLessonData = {
                   "note": "What can families do to stay connected?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "awkward",
-                    "frustrated",
-                    "distraction",
-                    "gesture",
-                    "meaningful",
-                    "silence",
-                    "reconnect"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "What can families do to stay connected?",
                   "a": "✓ (إجابة مقترحة) Speak honestly and listen to each other, even with a few simple words."
@@ -1087,17 +1054,17 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. What is the best title of the passage?",
+                  "q": "3a.1 What is the best title of the passage? a. Food traditions / b. Family discipline / c. Reconnecting / d. School stress",
                   "a": "✓ (إجابة مقترحة) c. Reconnecting"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Why did Omar and his parents become distant?",
+                  "q": "3a.2 Why did Omar and his parents become distant? a. They were spending too much money. / b. They moved to a new house. / c. They were busy and distracted. / d. They didn't enjoy meals anymore.",
                   "a": "✓ (إجابة مقترحة) c. They were busy and distracted."
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What helped Omar's family start talking again?",
+                  "q": "3a.3 What helped Omar's family start talking again? a. A big family meeting / b. An honest and simple sentence / c. A written letter / d. A holiday trip",
                   "a": "✓ (إجابة مقترحة) b. An honest and simple sentence"
                 },
                 {
@@ -1112,8 +1079,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6. What lesson do you think this story teaches us about communication?",
-                  "a": "✓ (إجابة مقترحة) Speaking honestly and listening can fix distance between people, even with a few simple words (open answer)."
+                  "q": "3b.6 What lesson do you think this story teaches us about communication?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -1181,20 +1148,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "Zeina decided to take responsibility for her idea. She researched school gardens online and wrote a simple proposal. She explained both the good and the difficult sides. The next week, she showed courage by speaking at the student council meeting. Her hands were shaking, but she believed in her plan.\n\n\"I want to create a garden behind our school. It would be a beautiful place to eat lunch, and we could grow vegetables for the cafeteria. But I need help.\"\n\nSome students laughed.\n\n\"You're just a new student. Why should we listen to you?\"\n\none said. Zeina felt hurt, but she ignored the comment.\n\n\"This is my school too. Everyone deserves a nice place to learn and enjoy breaks.\"\n\nMs. Hoda, the biology teacher, liked Zeina's determination. She helped Zeina speak to different students. Zeina soon found that many students had special talents: Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized. Zeina helped everyone feel confident about their talents. The garden was no longer just her idea—it became their shared project.",
+                  "text": "Zeina decided to take responsibility for her idea. She researched school gardens online and wrote a simple proposal. She explained both the good and the difficult sides. The next week, she showed courage by speaking at the student council meeting. Her hands were shaking, but she believed in her plan.\n\n\"I want to create a garden behind our school. It would be a beautiful place to eat lunch, and we could grow vegetables for the cafeteria. But I need help.\"\n\nSome students laughed.\n\n\"You're just a new student,\" one said.\n\"Why should we listen to you?\" Zeina felt hurt, but she ignored the comment.\n\n\"This is my school too. Everyone deserves a nice place to learn and enjoy breaks.\"\n\nMs. Hoda, the biology teacher, liked Zeina's determination. She helped Zeina speak to different students. Zeina soon found that many students had special talents: Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized. Zeina helped everyone feel confident about their talents. The garden was no longer just her idea—it became their shared project.",
                   "note": "Why is teamwork important in a school project?"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "research",
-                    "courage",
-                    "talent",
-                    "proposal",
-                    "determination",
-                    "shared",
-                    "deserves"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -1298,16 +1253,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. What do you think made Zeina brave when she spoke?<br>2. Do you think Zeina's idea will succeed? Why/Why not? (open)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 1",
-                  "a": "✓ (إجابة مقترحة) She believed in her plan and thought everyone deserves a nice place to learn."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 2",
-                  "a": "✓ (إجابة مقترحة) Yes, because now she has a team with different talents and a teacher's support."
                 }
               ]
             }
@@ -1346,7 +1291,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "What do we need most to keep good relations?",
-                  "a": "✓ (إجابة مقترحة) Honest, open communication."
+                  "a": "✓ (إجابة مقترحة) Communication (Naglaa: \"Communication makes such a big difference.\")"
                 },
                 {
                   "t": "reveal",
@@ -1361,7 +1306,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Why is being honest important in communication?",
-                  "a": "✓ (إجابة مقترحة) It stops small things becoming big problems and helps rebuild the bond."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "think",
@@ -1493,11 +1438,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "Complete with the Third Conditional: 1. If you had missed the school bus last week, you ... 2. If he had gone to the party, he ... 3. If I had studied harder, I ... 4. If she had forgotten her homework, her teachers ... 5. If it had rained during our school trip, ... (open)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answers",
-                  "a": "✓ (إجابة مقترحة) 1. ...would have been late. 2. ...would have met his friends. 3. ...would have passed the exam. 4. ...would have been angry. 5. ...we would have stayed inside."
                 }
               ]
             },
