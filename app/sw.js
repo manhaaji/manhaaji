@@ -1,5 +1,5 @@
 // منهجي service worker: app shell cache-first, lesson data network-first (so GitHub updates show at once, offline still works)
-const V = 'mz-v4', SHELL = ['./', 'index.html', 'base.css', 'ui.css', 'gate.css', 'app.js', 'install.js', 'catalog.js', 'media.js', 'manifest.webmanifest',
+const V = 'mz-v5', SHELL = ['./', 'index.html', 'base.css', 'ui.css', 'gate.css', 'app.js', 'install.js', 'catalog.js', 'media.js', 'manifest.webmanifest',
   'fonts/Cairo.ttf', 'fonts/Poppins-Bold.ttf', 'fonts/Poppins-Medium.ttf', 'fonts/fa.woff2', 'img/logo.png', 'img/lg_mark.png', 'img/lg_word.png', 'icons/icon-192.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting() });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())) });

@@ -21,6 +21,6 @@ jobs:
         env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
       - name: commit if changed
         run: |
-          git diff --quiet app/catalog.js app/media.js && exit 0
+          git diff --quiet app/catalog.js app/media.js media/needed.json && exit 0
           git config user.name "manhaaji-bot"; git config user.email "bot@manhaaji.com"
-          git add app/catalog.js app/media.js && git commit -m "app: refresh catalog + media index" && git pull --rebase && git push
+          git add app/catalog.js app/media.js media/needed.json && git commit -m "app: refresh catalog + media index" && git pull --rebase && git push
