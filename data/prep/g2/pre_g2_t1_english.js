@@ -12,7 +12,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Meet Gen Alpha",
           "steps": [
             {
-              "title": "Before you start + Reading: Gen Alpha: The Young Digital Natives",
+              "title": "Before you start + Reading: Gen Alpha: The Young Digital Natives (book pp. 14-15)",
               "blocks": [
                 {
                   "t": "audio",
@@ -33,18 +33,6 @@ window.richLessonData = {
                   "html": "<b>Reading Tip:</b> To identify the main idea of a text: read fast, look for big clues, and pay attention to titles, headings, and the first and last sentences of paragraphs."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "digital natives",
-                    "trends",
-                    "emojis",
-                    "screen time",
-                    "balance",
-                    "generation"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "What does Gen Alpha rarely do?",
                   "a": "Gen Alpha rarely spends a day without using technology. ✓  (إجابة مقترحة)"
@@ -62,7 +50,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. According to the passage, why is Gen Alpha called \"digital natives\"?",
-                  "a": "Because they learn to use technology before they can read. ✓"
+                  "a": "Because they learn to use technology before they can read. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -73,19 +61,15 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "5. What are parents currently trying to balance for Gen Alpha regarding technology?",
                   "a": "They are trying to limit screen time while also encouraging useful digital skills. ✓  (إجابة مقترحة)"
-                },
-                {
-                  "t": "think",
-                  "html": "Opinion question: Are you a digital native? Give one reason."
                 }
               ]
             },
             {
-              "title": "Vocabulary + Speaking",
+              "title": "Vocabulary + Speaking (book p. 15)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Match the words with their meanings (Vocabulary, Ex. 6):</b><br>1. digital natives = individuals who have grown up with technology, such as computers, the internet, and mobile devices<br>2. trends = popular new developments, often seen in digital content or social behavior<br>3. emojis = small digital images or icons used to express ideas or emotions in electronic communication<br>4. screen time = the amount of time spent looking at a screen<br>5. balance = a situation in which different things are of equal or proper weight or amount<br>6. generation = a group of people born around the same time"
+                  "html": "<b>Match the words with their meanings (Vocabulary, Ex. 4):</b><br>1. digital natives = individuals who have grown up with technology, such as computers, the internet, and mobile devices<br>2. trends = popular new developments, often seen in digital content or social behavior<br>3. emojis = small digital images or icons used to express ideas or emotions in electronic communication<br>4. screen time = the amount of time spent looking at a screen<br>5. balance = a situation in which different things are of equal or proper weight or amount<br>6. generation = a group of people born around the same time"
                 },
                 {
                   "t": "reveal",
@@ -119,7 +103,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Digital Natives. 1. Think about your own life. 2. Ask your partner: What do you know about Gen Alpha? How often do you use technology? 3. Share two interesting things you learned about Gen Alpha today.<br>Model sentence from the book: <b>They're digital natives because they learn to use technology before they can read.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking, Ex. 5):</b> Topic: Digital Natives. 1. Think about your own life. 2. Ask your partner: What do you know about Gen Alpha? How often do you use technology? 3. Share two interesting things you learned about Gen Alpha today.<br>Model sentence from the book: <b>They're digital natives because they learn to use technology before they can read.</b>"
                 }
               ]
             }
@@ -129,7 +113,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Gen Alpha's Digital Life",
           "steps": [
             {
-              "title": "Listening: Gen Alpha's Digital Life (audioscript, Lesson 2 page 16 Ex. 2)",
+              "title": "Listening: Gen Alpha's Digital Life (book p. 16; audioscript book p. 103, Lesson 2 page 16 Ex. 2)",
               "blocks": [
                 {
                   "t": "audio",
@@ -192,12 +176,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Gen Alpha's Digital Life. Think: What does Gen Alpha use social media for? Ask your partner: Does Gen Alpha use social media wisely? How bad is too much screen time for them? What is the role of teachers and parents towards Gen Alpha? Then tell the class one thing your partner told you."
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Gen Alpha's Digital Life. Think: What does Gen Alpha use social media for? Ask your partner: Does Gen Alpha use social media wisely? How bad is too much screen time for them? What is the role of teachers and parents towards Gen Alpha? Then tell the class one thing your partner told you.<br>Speech bubbles in the book: «How much screen time do you usually have each day?» / «I spend more than 8 hours using technology devices.»"
                 }
               ]
             },
             {
-              "title": "Language in Use: present continuous",
+              "title": "Language in Use: present continuous (book p. 17)",
               "blocks": [
                 {
                   "t": "teach",
@@ -281,7 +265,7 @@ window.richLessonData = {
           "title": "🌉 Lesson 3: The Digital Bridge",
           "steps": [
             {
-              "title": "Reading: The Gen Z-Alpha Bridge",
+              "title": "Reading: The Gen Z-Alpha Bridge (book pp. 18-19)",
               "blocks": [
                 {
                   "t": "audio",
@@ -295,38 +279,27 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌉",
-                  "text": "The Gen Z-Alpha Bridge: How Digital Trends Unite Young Generations\nGeneration Z and Generation Alpha are two young generations in the world today. Gen Z includes people born between 1997 and 2012. Gen Alpha includes children born from 2010 till now. Even though they are different ages, they have some important things in common — they are growing up in a digital world.\nBoth generations use smartphones, tablets, and computers every day. They like watching videos on YouTube, using apps, and playing online games. Social media and online games help them connect, learn, and have fun with others — even if they live far apart.\nDigital trends like short videos, emojis, and memes are popular with both groups. Many Gen Z and Gen Alpha kids also care about the environment, being kind, and treating people with fairness. They often use technology to share their thoughts and support important cases.\nEven though Gen Z is older than Gen Alpha, both generations speak the same digital language. Technology helps them understand each other and work together to make the world a better place.",
-                  "note": "Book wording kept as printed: \"support important cases\"."
-                },
-                {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "connect",
-                    "include",
-                    "in common",
-                    "far apart"
-                  ]
+                  "text": "The Gen Z-Alpha Bridge: How Digital Trends Unite Young Generations\nGeneration Z and Generation Alpha are two young generations in the world today. Gen Z includes people born between 1997 and 2012. Gen Alpha includes children born from 2010 till now. Even though they are different ages, they have some important things in common — they are growing up in a digital world.\nBoth generations use smartphones, tablets, and computers every day. They like watching videos on YouTube, using apps, and playing online games. Social media and online games help them connect, learn, and have fun with others — even if they live far apart.\nDigital trends like short videos, emojis, and memes are popular with both groups. Many Gen Z and Gen Alpha kids also care about the environment, being kind, and treating people with fairness. They often use technology to share their thoughts and support important cases.\nEven though Gen Z is older than Gen Alpha, both generations speak the same digital language. Technology helps them understand each other and work together to make the world a better place."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is the passage mostly about?",
+                  "q": "1. What is the passage mostly about? (a. Playing sports  b. Digital trends connecting Gen Z and Gen Alpha  c. Traveling to different countries  d. How to use a computer)",
                   "a": "b. Digital trends connecting Gen Z and Gen Alpha ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. When were Gen Z people born?",
-                  "a": "c. 1997 to 2012 ✓"
+                  "q": "2. When were Gen Z people born? (a. 2000 to 2020  b. 1990 to 2000  c. 1997 to 2012  d. 2010 to 2025)",
+                  "a": "c. 1997 to 2012 ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What do Gen Z and Gen Alpha both enjoy?",
-                  "a": "b. Using digital devices and apps ✓"
+                  "q": "3. What do Gen Z and Gen Alpha both enjoy? (a. Riding bikes  b. Using digital devices and apps  c. Reading newspapers  d. Playing only board games)",
+                  "a": "b. Using digital devices and apps ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What do these generations care about?",
-                  "a": "c. The environment and fairness ✓"
+                  "q": "4. What do these generations care about? (a. Only video games  b. Pets and animals  c. The environment and fairness  d. Nothing at all)",
+                  "a": "c. The environment and fairness ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -350,7 +323,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: the activities that both Gen Z and Gen Alpha do a lot. Think: How do popular trends or online creators affect what young people like or do? What digital devices do you think both Gen Z and Gen Alpha use? Ask your partner: How do memes and emojis help people show their feelings? What are some good and bad sides of using a lot of screen time? Share one interesting point from your group with the whole class.<br>Model: <b>I think they both use smartphones, tablets, and computers every day.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: the activities that both Gen Z and Gen Alpha do a lot. Think: How do popular trends or online creators affect what young people like or do? Ask your partner: How do memes and emojis help people show their feelings? What are some good and bad sides of using a lot of screen time? Share one interesting point from your group with the whole class.<br>Speech bubbles in the book: «What digital devices do you think both generations Z and Alpha use?» / <b>I think they both use smartphones, tablets, and computers every day.</b>"
                 }
               ]
             }
@@ -360,7 +333,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Little Inventor (Chapter One: The Creative Fair)",
           "steps": [
             {
-              "title": "Reading: The Little Inventor",
+              "title": "Reading: The Little Inventor (book pp. 20-21)",
               "blocks": [
                 {
                   "t": "audio",
@@ -374,19 +347,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🤖",
-                  "text": "In a village, there lived a curious girl named Amal. Amal loved to build things. Her room was full of old toys, wires, and little machines she had created. Sometimes, the other children annoyed her and said, \"You are strange.\"\n\nBut Amal's parents always told her, \"Your identity is what makes you special. Never be afraid to express who you are.\"\n\nOne day, the teacher announced a \"Creative Fair.\" Each child had to present something they were passionate about. Amal decided to build a talking robot! She was excited but also worried. \"What if others laugh at me again?\" she thought.\n\nHer best friend, Yara, encouraged her,\n\nJust be yourself, Amal. We believe in you.\n\nAmal started working day and night. She also made sure to use the internet safely while looking for ideas, remembering her digital responsibility. She asked for permission before downloading anything and never shared her personal information."
-                },
-                {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "identity",
-                    "passionate",
-                    "permission",
-                    "curious",
-                    "fair",
-                    "special"
-                  ]
+                  "text": "In a village, there lived a curious girl named Amal. Amal loved to build things. Her room was full of old toys, wires, and little machines she had created. Sometimes, the other children annoyed her and said, \"You are strange.\"\n\nBut Amal's parents always told her, \"Your identity is what makes you special. Never be afraid to express who you are.\"\n\nOne day, the teacher announced a \"Creative Fair.\" Each child had to present something they were passionate about. Amal decided to build a talking robot! She was excited but also worried. \"What if others laugh at me again?\" she thought.\n\nHer best friend, Yara, encouraged her, \"Just be yourself, Amal. We believe in you.\"\n\nAmal started working day and night. She also made sure to use the internet safely while looking for ideas, remembering her digital responsibility. She asked for permission before downloading anything and never shared her personal information."
                 },
                 {
                   "t": "reveal",
@@ -471,7 +432,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. What do you think of Amal?",
-                  "a": "Open answer. Model: She is creative and brave. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -481,7 +442,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "8. What do you admire about Amal's actions and choices?",
-                  "a": "Open answer. Model: I admire that she is herself and uses the internet safely. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -491,7 +452,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Reading a dialog: Finding Balance - An Interview About Digital Habits",
+              "title": "Reading a dialog: Finding Balance - An Interview About Digital Habits (book p. 22)",
               "blocks": [
                 {
                   "t": "audio",
@@ -505,8 +466,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🎤",
-                  "text": "woman (Host): Today we're talking to Saja, a 14-year-old student, about how her generation, often called digital natives, is handling life with technology. Hi, Saja!\ngirl (Saja): Hi! Thanks for having me with you today.\nwoman (Host): So, how much screen time do you usually have each day?\ngirl (Saja): I think around 5 to 6 hours, including homework. I use my smartphone for doing my homework, researching, chatting, and sometimes watching memes or short videos.\nwoman (Host): Many students follow online trends or post using emojis. Do you think that's good or bad?\ngirl (Saja): I think that using emojis and memes can be funny and creative.\nwoman (Host): Do you ever try to find a balance between real life and screen time?\ngirl (Saja): Yes, I try. I put my phone away during meals. In my opinion, we should limit screen time before bed. I also try to spend more time outside with friends or do sports.\nwoman (Host): That's great advice! Any tips for other students?\ngirl (Saja): Just be carefull! It's okay to enjoy your screen, but don't let it control you.",
-                  "note": "Typed from the book as printed: \"carefull\" (sic). Proofread needed."
+                  "text": "Host: Today we're talking to Saja, a 14-year-old student, about how her generation, often called digital natives, is handling life with technology. Hi, Saja!\nSaja: Hi! Thanks for having me with you today.\nHost: So, how much screen time do you usually have each day?\nSaja: I think around 5 to 6 hours, including homework. I use my smartphone for doing my homework, researching, chatting, and sometimes watching memes or short videos.\nHost: Many students follow online trends or post using emojis. Do you think that's good or bad?\nSaja: I think that using emojis and memes can be funny and creative.\nHost: Do you ever try to find a balance between real life and screen time?\nSaja: Yes, I try. I put my phone away during meals. In my opinion, we should limit screen time before bed. I also try to spend more time outside with friends or do sports.\nHost: That's great advice! Any tips for other students?\nSaja: Just be careful! It's okay to enjoy your screen, but don't let it control you."
                 },
                 {
                   "t": "teach",
@@ -515,31 +475,40 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. How does Saja describe her daily screen time?",
-                  "a": "Around 5 to 6 hours, including homework. ✓"
+                  "a": "Around 5 to 6 hours, including homework. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. What does she use her smartphone for?",
-                  "a": "Homework, researching, chatting, and sometimes watching memes or short videos. ✓"
+                  "a": "Homework, researching, chatting, and sometimes watching memes or short videos. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Do you agree with Saja's tips about using phones carefully? Why or why not?",
-                  "a": "Open answer. Model: Yes, because too much screen time is unhealthy. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "4. What would you add to Saja's advice?",
-                  "a": "Open answer. Model: Do not use your phone while studying. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary",
+              "title": "Role-Play + Target Vocabulary (book p. 23)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Role-Play:</b> Read the short conversation below with a partner, switch roles, and create your own using the words in bold.<br>Student A: I think our screen time is fine. We're digital natives! It's how we learn, chat, and have fun.<br>Student B: That's true, but too much time on smartphones can be unhealthy. I think we need more balance in our day.<br>Student A: I love checking social media and sending emojis and funny memes.<br>Student B: I get it, but we should also enjoy life offline.<br><b>Real Talk Tip:</b> Use polite disagreement to express your opinion clearly and respectfully: \"That's true, but in my opinion...\", \"I understand, but I prefer...\""
+                  "html": "<b>Role-Play:</b> Read the short conversation below with a partner, switch roles, and create your own using the words in bold.<br>Student A: I think our screen time is fine. We're digital natives! It's how we learn, chat, and have fun.<br>Student B: That's true, but too much time on smartphones can be unhealthy. I think we need more balance in our day.<br>Student A: I love checking social media and sending emojis and funny memes.<br>Student B: I get it, but we should also enjoy life offline.<br><b>Real Talk Tip:</b> Use polite disagreement to express your opinion clearly and respectfully. Try phrases like: \"I think ...\", \"That's true, but in my opinion...\", \"I understand, but I prefer...\""
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary, Ex. 4 Practice:</b> Use the words and expressions in the box below to fill in the gaps in the following dialog.<br><i>balance – connect – digital habits – generation – smartphone – trends – That's true, but ... – I get it, but ... – I understand, but ...</i>"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💬",
+                  "text": "Zeinab: Hey Lujain, how many hours do you spend on screen every day?\nLujain: Hmm ... maybe four or five hours. I like watching videos and sending memes and emojis to my friends.\nZeinab: (1) ........ don't you think that's too much use of your (2) ........?\nLujain: Maybe! But we're digital natives. Our (3) ........ grew up with phones and tablets. It's normal!\nZeinab: (4) ........ we still need (5) ........ . Too much screen time isn't good for our health.\nLujain: (6) ........ it's also how I (7) ........ with people. I don't want to feel left out.\nZeinab: I know. I just think we should build better (8) ........ like putting the phone away during meals or before bed.\nLujain: Yeah, you're right. That's a good idea. Some (9) ........ online are fun, but we also need real-life time together."
                 },
                 {
                   "t": "reveal",
@@ -579,7 +548,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: Expressing Identity Online (Writing)",
           "steps": [
             {
-              "title": "Writing: a blog",
+              "title": "Writing: a blog (book p. 24)",
               "blocks": [
                 {
                   "t": "teach",
@@ -588,7 +557,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "📝",
-                  "text": "How wonderful the generation of today is! Gen Alpha refers to children born around 2010. They are true (1) ____ Natives because they grow up using technology from a very young age. They follow the latest (2) ____ like watching short videos, using (3) ____, and playing online (4) ____. They spend a lot of (5) ____ on their (6) ____, tablets, and computers. This makes them (7) ____ with others and learn new things. Many Gen Alpha kids have things (8) ____ with Generation Z, like caring about the environment and using technology in daily life. They are learning to find a (9) ____ between using screens and enjoying real-world activities."
+                  "text": "Sunday October 3rd\nHow wonderful the generation of today is! Gen Alpha refers to children born around 2010. They are true (1) ____ Natives because they grow up using technology from a very young age. They follow the latest (2) ____ like watching short videos, using (3) ____, and playing online (4) ____. They spend a lot of (5) ____ on their (6) ____, tablets, and computers. This makes them (7) ____ with others and learn new things. Many Gen Alpha kids have things (8) ____ with Generation Z, like caring about the environment and using technology in daily life. They are learning to find a (9) ____ between using screens and enjoying real-world activities."
                 },
                 {
                   "t": "reveal",
@@ -637,7 +606,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Your task: Write a blog of 90 - 100 words about \"A Day in the Life of a Gen-Alpha Teen\". Use at least 6 words from the target vocabulary. (The word \"include\" is not used in the blog gaps.)"
+                  "html": "Your Task: Write a blog of (90 - 100) words about \"A Day in the Life of a Gen-Alpha Teen\"."
                 }
               ]
             }
@@ -647,7 +616,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language",
+              "title": "A. Reading  B. Vocabulary  C. Language (book p. 25; Self-Reflection p. 26)",
               "blocks": [
                 {
                   "t": "story",
@@ -657,12 +626,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.1 What things does Gen Alpha like doing online? Name two.",
-                  "a": "Watching videos, creating content, chatting with friends (any two). ✓"
+                  "a": "Watching videos, creating content, chatting with friends (any two). ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "A.2 Why do you think parents want to limit screen time?",
-                  "a": "Open answer. Model: Too much screen time can affect health and relationships. ✓ (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -716,7 +685,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (I can...):</b> identify the main idea in a text about Gen Alpha's digital habits; find specific details about Gen Alpha and Gen Z; use key vocabulary (generation, digital native, trend, emoji, meme, screen time); understand a podcast about Gen Alpha and decide if statements are true or false; share opinions about digital habits and online trends; ask and answer questions about my digital life; use the present continuous correctly and for the arranged future; write a blog about \"A Day in the Life of a Gen Alpha Teen\". <b>Life Skills & Values:</b> explain why it is important to be safe and responsible online; think about how online influencers and trends can affect who I am."
+                  "html": "<b>My Self-Reflection (book p. 26):</b><br><b>Reading</b> - I can identify the main idea in a text about Gen Alpha's digital habits. / I can find specific details in a text to answer questions about Gen Alpha and Gen Z.<br><b>Vocabulary</b> - I can use key vocabulary words like generation, digital native, trend, emoji, meme, screen time. / I can identify the meanings of new words.<br><b>Listening</b> - I can understand the main topic of a podcast about Gen Alpha. / I can find and understand details from a podcast to decide if statements are true or false.<br><b>Speaking</b> - I can share my opinions about digital habits and online trends. / I can ask and answer questions about my digital life and my friends' digital lives.<br><b>Language</b> - I can use the present continuous tense correctly. / I can use the present continuous tense to express the arranged future.<br><b>Writing</b> - I can write a blog about \"A Day in the Life of a Gen Alpha Teen\". / I can use new words and correct grammar in my writing.<br><b>Life Skills & Values</b> - I can explain why it is important to be safe and responsible online. / I can think about how online influencers and trends can affect who I am. / I can use these new words in sentences about my digital life. / I can choose the correct word combinations (like \"screen time\" and \"online activities\") when talking about technology."
                 }
               ]
             }
