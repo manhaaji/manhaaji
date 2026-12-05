@@ -1365,7 +1365,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Overcoming Challenges",
           "steps": [
             {
-              "title": "Reading: Soha's challenge",
+              "title": "Reading: Soha's challenge (book pp. 42-43)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1374,7 +1374,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: Look at the pictures and decide what challenge is in each picture. 1. What challenge have you faced recently? 2. How did you feel before and after facing this challenge?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Look at these pictures and decide what challenge is in each picture. <b>Ex. 2:</b> Answer the following questions. 1. What challenge have you faced recently? 2. How did you feel before and after facing this challenge?"
                 },
                 {
                   "t": "teach",
@@ -1386,69 +1386,58 @@ window.richLessonData = {
                   "text": "Soha always enjoyed English, but this year she faced a new challenge — grammar lessons became very difficult. She especially struggled with the passive voice. Understanding the rules felt impossible, and after failing a quiz, she felt discouraged.\n\"This is too hard,\" Soha thought. But instead of giving up, she showed determination. Her teacher noticed her struggle and said, \"Take it step by step. Focus on one rule at a time. Don't be afraid to ask for help.\"\nWith determination, Soha started to work harder. She watched videos, practiced with a friend, and made grammar posters for her room. Each grammar rule felt like an obstacle, but she didn't stop.\nIt took time, but Soha slowly began to improve. She passed her next quiz and felt proud of herself.\n\"I'm not perfect yet, but I'm trying,\" she said. \"It takes courage to keep going, even when something feels difficult.\""
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "challenge",
-                    "courage",
-                    "determination",
-                    "obstacle",
-                    "discouraged"
-                  ]
+                  "t": "reveal",
+                  "q": "Ex. 4.1. What challenge did Soha face in her English class?",
+                  "a": "Grammar lessons became very difficult, especially the passive voice. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What challenge did Soha face in her English class?",
-                  "a": "Grammar lessons became very difficult, especially the passive voice. ✓"
+                  "q": "Ex. 4.2. How did Soha show determination?",
+                  "a": "She watched videos, practiced with a friend, and made grammar posters instead of giving up. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How did Soha show determination?",
-                  "a": "She watched videos, practiced with a friend, and made grammar posters instead of giving up. ✓"
+                  "q": "Ex. 4.3. What lesson can we learn from Soha's experience?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What lesson can we learn from Soha's experience?",
-                  "a": "Don't give up: take it step by step, ask for help and keep trying. ✓  (إجابة مقترحة)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. Which word best describes Soha's feeling after passing the quiz?",
+                  "q": "Ex. 5.1. Which word best describes Soha's feeling after passing the quiz? (a. Lazy  b. Determined  c. Sorry  d. Proud)",
                   "a": "d. Proud ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What was the main problem Soha faced?",
+                  "q": "Ex. 5.2. What was the main problem Soha faced? (a. Speaking English with others  b. Understanding grammar rules  c. Finding English videos  d. Remembering vocabulary)",
                   "a": "b. Understanding grammar rules ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What helped Soha overcome her challenge?",
+                  "q": "Ex. 5.3. What helped Soha overcome her challenge? (a. Giving up on English  b. Copying her friend's answers  c. Practicing regularly and asking for help  d. Changing subjects)",
                   "a": "c. Practicing regularly and asking for help ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: courage → ?",
+                  "q": "Ex. 6.Match: courage → ?",
                   "a": "being brave when facing difficulties ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: challenge → ?",
+                  "q": "Ex. 6.Match: challenge → ?",
                   "a": "a difficult situation or task ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: determination → ?",
+                  "q": "Ex. 6.Match: determination → ?",
                   "a": "not giving up easily ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: obstacle → ?",
+                  "q": "Ex. 6.Match: obstacle → ?",
                   "a": "something that blocks your path ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking:</b> In pairs, take turns to tell your challenge and listen to advice. <b>Expressing problems:</b> \"It's difficult to...\", \"I have trouble with...\", \"The problem is...\". <b>Suggesting solutions / making recommendations:</b> \"It might be a good idea to...\", \"How about...?\", \"Maybe we should...\", \"I suggest...\". Examples: I'm always late. - You should go to bed early."
+                  "html": "<b>Speaking, Ex. 7:</b> In pairs. Take turn to tell your challenge and listen to suggestions or advice to overcome it. Use the following tables to help do the task.<br><b>Expressing Problems:</b> \"It's difficult to...\", \"I have trouble with...\" \"The problem is...\"<br><b>Suggesting Solutions/ Making Recommendations:</b> \"It might be a good idea to...\", \"How about...?\", \"Maybe we should...\", \"I suggest...\"<br>Speech bubbles in the book: «I'm always late for school.» / «You should go to bed early.»"
                 }
               ]
             }
@@ -1458,7 +1447,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Advice for Facing Challenges",
           "steps": [
             {
-              "title": "Listening: Laila's story (Audioscripts, Lesson 2 page 44 Exercise 2)",
+              "title": "Listening: Laila's story (Audioscripts, Lesson 2 page 44 Exercise 2) (book p. 44; audioscript book p. 104)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1467,7 +1456,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. What is the most difficult thing you have ever faced? 2. What helped you stay strong and not give up?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Answer the following questions. 1. What is the most difficult thing you have ever faced? 2. What helped you stay strong and not give up?"
                 },
                 {
                   "t": "teach",
@@ -1481,110 +1470,120 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What challenge did Laila face at the beginning of the story?",
+                  "q": "Listening Ex. 2: How did Laila prepare for the race before the race day?",
+                  "a": "Every morning she went for a run in the park, practiced her breathing and tried to eat healthy food. ✓  (إجابة مقترحة)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 3.1. What challenge did Laila face at the beginning of the story?",
                   "a": "She was training to run a long race in her city. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How long had Laila been training for the long race?",
-                  "a": "Six months. ✓"
+                  "q": "Ex. 3.2. How long had Laila been training for the long race?",
+                  "a": "Six months. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How did Laila feel on the race day?",
-                  "a": "Excited, but also a little nervous. ✓"
+                  "q": "Ex. 3.3. How did Laila feel on the race day?",
+                  "a": "Excited, but also a little nervous. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What lesson does the story teach you?",
-                  "a": "Never give up; hard work and determination help you win against your fear. ✓  (إجابة مقترحة)"
+                  "q": "Ex. 3.4. What lesson does the story teach you?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Why was Laila proud after the race?",
-                  "a": "c. She won against her fear. ✓"
+                  "q": "Ex. 4.1. Why was Laila proud after the race? (a. She lost the race.  b. She won the race.  c. She won against her fear.  d. She forgot to train.)",
+                  "a": "c. She won against her fear. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Laila felt ____ when she fell down.",
-                  "a": "a. upset ✓"
+                  "q": "Ex. 4.2. Laila felt ____ when she fell down. (a. upset  b. strong  c. excited  d. confused)",
+                  "a": "a. upset ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Which word best describes Laila's attitude?",
+                  "q": "Ex. 4.3. Which word best describes Laila's attitude? (a. Lazy  b. Negative  c. Determined  d. Careless)",
                   "a": "c. Determined ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: a challenge you faced in class. Think: How can you overcome a challenge? Ask your partner: Do you think English is a difficult subject? What skills should you practice well? How could you speak English well? Share your ideas with the class."
+                  "html": "<b>Think-Pair-Share (Speaking), Ex. 5:</b> Ask and answer about a challenge you faced in class. Topic: A challenge you faced in class. 1. Think: How can you overcome a challenge? 2. Pair: Ask your partner: Do you think English is a difficult subject? / What skills should you practice well? / How could you speak English well? 3. Share: Discuss your ideas with the class. Speech bubbles in the book: «Did you face a challenge before?» / «Yes, I faced many challenges, but I stayed strong and determined.»"
                 }
               ]
             },
             {
-              "title": "Language in Use: past simple and past continuous",
+              "title": "Language in Use: past simple and past continuous (book p. 45)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Past Simple:</b> actions that started and finished in the past. Example: She fell during the race.<br><b>Past Continuous (was/were + verb-ing):</b> an action in progress at a specific moment in the past. Example: I was reading a story at 10:00 yesterday.<br>We use the past continuous for interrupted actions: She was running when she fell. / While she was running, she fell down."
+                  "html": "<b>Language in Use, Ex. 6:</b> Underline the correct verb form (past simple or past continuous) in each sentence. <b>Ex. 7:</b> Fill in the spaces with the correct form of the verb in past simple or past continuous.<br><b>Past Simple:</b> actions that started and finished in the past. Example: She fell during the race.<br><b>Past Continuous (was/were + verb-ing):</b> an action in progress at a specific moment in the past. Example: I was reading a story at 10:00 yesterday.<br>We use the past continuous for interrupted actions: She was running when she fell. / While she was running, she fell down."
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 1. While I (walked / was walking) to school, I (saw / was seeing) my friend.",
+                  "q": "Ex. 6.1. While I (walked / was walking) to school, I (saw / was seeing) my friend.",
                   "a": "was walking / saw ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 2. We (ate / were eating) dinner when the phone (rang / was ringing).",
+                  "q": "Ex. 6.2. We (ate / were eating) dinner when the phone (rang / was ringing).",
                   "a": "were eating / rang ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 3. My brother (arrived / was arriving) while I (did / was doing) my homework.",
+                  "q": "Ex. 6.3. My brother (arrived / was arriving) while I (did / was doing) my homework.",
                   "a": "arrived / was doing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 4. It (rained / was raining) when we (left / were leaving) the house.",
+                  "q": "Ex. 6.4. It (rained / was raining) when we (left / were leaving) the house.",
                   "a": "was raining / left ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 5. The students (worked / were working) quietly when the teacher (came / was coming) in.",
+                  "q": "Ex. 6.5. The students (worked / were working) quietly when the teacher (came / was coming) in.",
                   "a": "were working / came ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 1. As I (walk) to school, it (begin) to rain.",
+                  "q": "Ex. 7.1. As I (walk) to school, it (begin) to rain.",
                   "a": "was walking / began ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 2. She (cook) dinner when the phone (ring).",
+                  "q": "Ex. 7.2. She (cook) dinner when the phone (ring).",
                   "a": "was cooking / rang ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 3. They (play) football yesterday.",
+                  "q": "Ex. 7.3. They (play) football yesterday.",
                   "a": "played ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 4. I (break) my arm while I (ride) my bike.",
+                  "q": "Ex. 7.4. I (break) my arm while I (ride) my bike.",
                   "a": "broke / was riding ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 5. My dad (drive) to work when he (have) a flat tire.",
+                  "q": "Ex. 7.5. My dad (drive) to work when he (have) a flat tire.",
                   "a": "was driving / had ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 6. Zein (watch) a movie last night.",
+                  "q": "Ex. 7.6. Zein (watch) a movie last night.",
                   "a": "watched ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "Write 4 sentences about your weekend using past simple and past continuous. Example: While I was playing football, it started to rain."
+                  "html": "<b>Ex. 8:</b> Write 4 sentences about your weekend using past simple and past continuous. Example: While I was playing football, it started to rain."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Ex. 8 (4 sentences about your weekend)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1594,7 +1593,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: Facing Traffic Challenges",
           "steps": [
             {
-              "title": "Reading: Traffic Problems in Cairo and Their Solutions",
+              "title": "Reading: Traffic Problems in Cairo and Their Solutions (book pp. 46-47)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1611,105 +1610,93 @@ window.richLessonData = {
                   "text": "Traffic Problems in Cairo and Their Solutions\nCairo is a very busy city. Every day, there is a big traffic jam on streets and highways. Many people drive cars, and roads get blocked. This causes pollution, making the air dirty. It also makes people feel stressed and tired from waiting.\nEgypt is working to solve this problem. New metro lines like Line 3 and Line 4 were built. Projects such as Tahya Misr Bridge and 6th of October Bridge help cars move faster. The country is building an electric train and a monorail to give people more ways to travel. Egypt also made flyovers and tunnels. These plans make the roads better.\nNow, traffic is a little better. People use public transportation more. Egypt wants to build more roads, bridges, and train lines in the future. This will help Cairo become cleaner and easier to move around."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "flyover",
-                    "monorail",
-                    "move around",
-                    "stressed",
-                    "traffic jam",
-                    "tunnel"
-                  ]
-                },
-                {
                   "t": "reveal",
-                  "q": "1. What is one result of traffic jams in Cairo?",
+                  "q": "Ex. 3.1. What is one result of traffic jams in Cairo? (a. Clean air  b. Less travel  c. Pollution  d. Empty streets)",
                   "a": "c. Pollution ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Which one of these bridges helps solve traffic problems?",
+                  "q": "Ex. 3.2. Which one of these bridges helps solve traffic problems? (a. Nile River Bridge  b. Tahya Misr Bridge  c. Peace Bridge  d. Freedom Bridge)",
                   "a": "b. Tahya Misr Bridge ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What public transport projects are being built in Egypt now?",
+                  "q": "Ex. 3.3. What public transport projects are being built in Egypt now? (a. New airports  b. More taxis  c. Electric train and monorail  d. Highway cameras)",
                   "a": "c. Electric train and monorail ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Why does Egypt want more metro lines and roads?",
+                  "q": "Ex. 3.4. Why does Egypt want more metro lines and roads? (a. To sell more cars  b. To make travel easier and cleaner  c. To reduce walking  d. To stop people from driving)",
                   "a": "b. To make travel easier and cleaner ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. How do bridges and flyovers help solve traffic problems?",
+                  "q": "Ex. 4.1. How do bridges and flyovers help solve traffic problems?",
                   "a": "They help cars move faster. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What other ideas do you have for reducing traffic in Cairo?",
-                  "a": "Open answer. Model: Use public transport and carpool. ✓ (إجابة مقترحة)"
+                  "q": "Ex. 4.2. What other ideas do you have for reducing traffic in Cairo?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: flyover → ?",
+                  "q": "Ex. 5.Match: flyover → ?",
                   "a": "a road that passes over another road on a bridge ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: monorail → ?",
+                  "q": "Ex. 5.Match: monorail → ?",
                   "a": "a train that runs on a single rail, usually above the ground ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: move around → ?",
+                  "q": "Ex. 5.Match: move around → ?",
                   "a": "to travel or go from place to place ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: stressed → ?",
+                  "q": "Ex. 5.Match: stressed → ?",
                   "a": "feeling worried, nervous, or under pressure ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: traffic jam → ?",
+                  "q": "Ex. 5.Match: traffic jam → ?",
                   "a": "long lines of cars that cannot move or are moving very slowly ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: tunnel → ?",
+                  "q": "Ex. 5.Match: tunnel → ?",
                   "a": "a passage built under the ground or through a mountain ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. I was late for school because we got stuck in a ____.",
+                  "q": "Ex. 6 (box: flyover - monorail - move around - stressed - traffic jam - tunnel) 1. I was late for school because we got stuck in a ____.",
                   "a": "traffic jam ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. The train went through a dark ____ under the mountain.",
+                  "q": "Ex. 6.2. The train went through a dark ____ under the mountain.",
                   "a": "tunnel ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. A new ____ was built to help cars cross the busy road below.",
+                  "q": "Ex. 6.3. A new ____ was built to help cars cross the busy road below.",
                   "a": "flyover ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. The city uses a ____ to help people travel faster above the streets.",
+                  "q": "Ex. 6.4. The city uses a ____ to help people travel faster above the streets.",
                   "a": "monorail ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. During exams, I often feel very ____.",
+                  "q": "Ex. 6.5. During exams, I often feel very ____.",
                   "a": "stressed ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6. In big cities, it's easier to ____ using buses, bikes, or trains.",
+                  "q": "Ex. 6.6. In big cities, it's easier to ____ using buses, bikes, or trains.",
                   "a": "move around ✓  (إجابة مقترحة)"
                 }
               ]
@@ -1720,7 +1707,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Little Inventor, Chapter Three: Inspiring Success",
           "steps": [
             {
-              "title": "Reading: Inspiring Success",
+              "title": "Reading: Inspiring Success (book pp. 48-49)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1729,98 +1716,86 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read: Do you think Amal will win the competition? Guess what the words mean: creativity, display, honest, determination, inspire."
+                  "html": "<b>Before you read, discuss in pairs. Ex. 1:</b> Do you think Amal will win the competition? <b>Ex. 2:</b> Work in pairs to guess what the words in the box mean: creativity, display, honest, determination, inspire."
                 },
                 {
                   "t": "story",
                   "emoji": "🏆",
-                  "text": "On the day of the fair, all the children displayed their work. Amal stood proudly with her robot. When she presented it, the robot spoke: \"Be yourself. Never give up!\"\n\nEveryone clapped. The children who once laughed at her now admired Amal's hard work and creativity. The teacher smiled and said, \"Amal, you showed, determination, and honesty. You worked hard without giving up, and you stayed true to who you are.\"\n\nAmal felt proud, not because she won a prize, but because she had expressed herself honestly, used digital tools responsibly, and showed empathy to others.\n\nFrom that day on, Amal inspired others to follow their dreams, express themselves, and help one another.",
-                  "note": "Typed as printed: \"you showed, determination, and honesty\" (comma after showed in the book). Proofread needed."
-                },
-                {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "creativity",
-                    "display",
-                    "honest",
-                    "determination",
-                    "inspire"
-                  ]
+                  "text": "On the day of the fair, all the children displayed their work. Amal stood proudly with her robot. When she presented it, the robot spoke: \"Be yourself. Never give up!\"\n\nEveryone clapped. The children who once laughed at her now admired Amal's hard work and creativity. The teacher smiled and said, \"Amal, you showed, determination, and honesty. You worked hard without giving up, and you stayed true to who you are.\"\n\nAmal felt proud, not because she won a prize, but because she had expressed herself honestly, used digital tools responsibly, and showed empathy to others.\n\nFrom that day on, Amal inspired others to follow their dreams, express themselves, and help one another."
                 },
                 {
                   "t": "reveal",
-                  "q": "Why did Amal feel proud at the end of the fair?",
-                  "a": "Because she had expressed herself honestly, used digital tools responsibly, and showed empathy to others (not because she won a prize). ✓"
+                  "q": "Ex. 3.Why did Amal feel proud at the end of the fair?",
+                  "a": "Because she had expressed herself honestly, used digital tools responsibly, and showed empathy to others (not because she won a prize). ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. On the day of the fair, Amal presented her robot and the robot ____.",
+                  "q": "Ex. 4.1. On the day of the fair, Amal presented her robot and the robot ____. (a. sang a song  b. made a noise  c. spoke  d. fell over)",
                   "a": "c. spoke ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. The children who once laughed at Amal now ____ her hard work and creativity.",
+                  "q": "Ex. 4.2. The children who once laughed at Amal now ____ her hard work and creativity. (a. ignored  b. questioned  c. admired  d. criticized)",
                   "a": "c. admired ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. The teacher told Amal she showed determination and ____.",
+                  "q": "Ex. 4.3. The teacher told Amal she showed determination and ____. (a. a bad attitude  b. sadness  c. great humor  d. honesty)",
                   "a": "d. honesty ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Amal showed ____ to others.",
+                  "q": "Ex. 4.4. Amal showed ____ to others. (a. anger  b. indifference  c. empathy  d. fear)",
                   "a": "c. empathy ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What message did Amal's robot give at the fair?",
-                  "a": "\"Be yourself. Never give up!\" ✓"
+                  "q": "Ex. 5.1. What message did Amal's robot give at the fair?",
+                  "a": "\"Be yourself. Never give up!\" ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How did the children who once laughed at Amal react to her presentation?",
-                  "a": "Everyone clapped and admired her hard work and creativity. ✓"
+                  "q": "Ex. 5.2. How did the children who once laughed at Amal react to her presentation?",
+                  "a": "Everyone clapped and admired her hard work and creativity. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How did Amal inspire others to follow their dreams?",
-                  "a": "She inspired others to follow their dreams, express themselves, and help one another. ✓"
+                  "q": "Ex. 5.3. How did Amal inspire others to follow their dreams?",
+                  "a": "She inspired others to follow their dreams, express themselves, and help one another. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 1. What do you think changed the children's opinions of Amal?",
-                  "a": "Open answer. Model: They saw her hard work and the robot she built. ✓ (إجابة مقترحة)"
+                  "q": "Ex. 6.Critical thinking 1. What do you think changed the children's opinions of Amal?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 2. What lesson can we learn from Amal's story?",
-                  "a": "Open answer. Model: Be yourself and never give up. ✓ (إجابة مقترحة)"
+                  "q": "Ex. 6.Critical thinking 2. What lesson can we learn from Amal's story?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: creativity → ?",
+                  "q": "Ex. 7.Match: creativity → ?",
                   "a": "coming up with new and original ideas ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: display → ?",
+                  "q": "Ex. 7.Match: display → ?",
                   "a": "to show something so others see it ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: honestly → ?",
+                  "q": "Ex. 7.Match: honestly → ?",
                   "a": "in a trustful way; not lying or deceiving ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: inspire → ?",
+                  "q": "Ex. 7.Match: inspire → ?",
                   "a": "to be a role model for others in doing good things ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: determination → ?",
+                  "q": "Ex. 7.Match: determination → ?",
                   "a": "not giving up, even when there are difficulties ✓  (إجابة مقترحة)"
                 }
               ]
@@ -1831,7 +1806,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: When Things Get Hard",
+              "title": "Dialog: When Things Get Hard (book p. 50)",
               "blocks": [
                 {
                   "t": "audio",
@@ -1840,7 +1815,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read, ask a classmate: Is it good to give up when you face a problem? Why or why not? What do you think of Hany's way in facing his challenge?"
+                  "html": "<b>Before you read this conversation, ask a classmate:</b> Is it good to give up when you face a problem? Why or why not? <b>Reading, Ex. 1:</b> Read the following dialog. What do you think of Hany's way in facing his challenge?"
                 },
                 {
                   "t": "story",
@@ -1853,32 +1828,41 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What was Hany's challenge? How did he handle it?",
+                  "q": "Speaking Ex. 2.1. What was Hany's challenge? How did he handle it?",
                   "a": "He gave a short speech to his class; he stayed calm and kept going. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Why did Hany feel discouraged while giving his speech?",
-                  "a": "Because he made a mistake while he was speaking. ✓"
+                  "q": "Speaking Ex. 2.2. Why did Hany feel discouraged while giving his speech?",
+                  "a": "Because he made a mistake while he was speaking. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How did Hany show determination during the difficult moment?",
+                  "q": "Speaking Ex. 2.3. How did Hany show determination during the difficult moment?",
                   "a": "He told himself to stay calm and was sure he could do it; he did not give up. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. How can students use determination to overcome obstacles?",
-                  "a": "Open answer. Model: By trying again and asking for help. ✓ (إجابة مقترحة)"
+                  "q": "Speaking Ex. 2.4. How can students use determination to overcome obstacles?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary",
+              "title": "Role-Play + Target Vocabulary (book p. 51)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Role-Play:</b> Student A: I had a big challenge last week during the end of year school party. Student B: Really? Did you feel discouraged at any point? Student A: To be honest, I forgot what to say! But I was determined to keep going. Student B: That's great. It takes courage to stay calm like that. Student A: I didn't expect that to happen because I knew my part very well. But with determination, I was able to finish my part, even though there were many obstacles.<br><b>Real Talk Tip:</b> try phrases like \"To be honest...\" and \"I didn't expect that, but...\"."
+                  "html": "<b>Role-Play, Ex. 3:</b> Work with a partner. Read the short conversation below, then switch roles and create your own using the bold words.<br>Student A: I had a big <b>challenge</b> last week during the end of year school party.<br>Student B: <b>Really</b>? Did you feel discouraged at any point?<br>Student A: <b>To be honest</b>, I forgot what to say! But I was determined to keep going.<br>Student B: <b>That's great</b>. It takes courage to stay calm like that.<br>Student A: I <b>didn't expect</b> that to happen because I knew my part very well. But with determination, I was able to finish my part, even though there were many obstacles.<br><b>Real Talk Tip:</b> When talking about personal experiences, try using phrases like: \"To be honest...\" / \"I didn't expect that, but...\" These expressions make your story feel real and help others understand your feelings."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary, Ex. 4 Practice:</b> Work with a partner. Fill in the spaces in the following dialog between Mr. Shaker and his daughter Fatma using the words in the box.<br><i>Really - To be honest - I don't expect that - I agree</i>"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💬",
+                  "text": "Mr. Shaker: You look upset, Fatma. Is everything OK?\nFatma: (1) ........ , Dad. I have to stand in front of the whole class tomorrow, and I'm really nervous.\nMr. Shaker: (2) ........ ? Just take a deep breath and try to relax. You've prepared well.\nFatma: What if I make a mistake or forget what to say?\nMr. Shaker: (3) ........ . But anyway, the important thing is not to be scared.\nFatma: But this week has been so hard. I had to research for my science project, finish my homework, and now this!\nMr. Shaker: (4) ........ , that's not easy. But I'm proud of how you're handling everything.\nFatma: Thanks, Dad. Sometimes I just feel worried when things don't go as planned.\nMr. Shaker: That's when you need to remind yourself how strong you are. You're doing well - just keep trying."
                 },
                 {
                   "t": "reveal",
@@ -1893,7 +1877,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Gap (3) ____. But anyway, the important thing is not to be scared.",
-                  "a": "I don't expect that ✓ (low confidence, book box says \"I don't expect that\")  (إجابة مقترحة)"
+                  "a": "I don't expect that ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1908,11 +1892,11 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: The Power of Facing Challenges (Writing)",
           "steps": [
             {
-              "title": "Writing: a paragraph",
+              "title": "Writing: a paragraph (book p. 52)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Target Language:</b> Samir bought a bicycle yesterday. / Basma was watching TV at 6 yesterday. / While they were playing online games, the lights went out.<br><b>Target Vocabulary:</b> challenge, courage, discouraged, determination, obstacle, stressed, creativity, inspired (use at least 6).<br><b>Writing a paragraph:</b> 1. Topic sentence: a clear sentence that tells the reader what the paragraph is about. 2. Supporting sentences: 2-4 sentences with details, reasons or examples; use linking words like because, for example, then, also. 3. Concluding sentence: summarizes the idea or shares the writer's opinion. Extra tips: one main idea in each paragraph; simple, clear sentences; check spelling and punctuation; reread."
+                  "html": "<b>Before You Write, Let's Get Ready. Target Language:</b> - Samir bought a bicycle yesterday. - Basma was watching TV at 6 yesterday. - While they were playing online games, the lights went out.<br><b>Target Vocabulary:</b> Try to include at least 6 of these words in your paragraph: challenge - courage - discouraged - determination - obstacle - stressed - creativity - inspired<br><b>Writing Tip - Writing a paragraph:</b> 1. Topic Sentence: Start with a clear sentence that tells the reader what the paragraph is about. 2. Supporting Sentences: Add 2-4 sentences that give more information, details, or examples. Explain why, give reasons, or describe what happened. Use linking words like \"because,\" \"for example,\" \"then,\" or \"also.\" 3. Concluding Sentence: End the paragraph with a sentence that summarizes the idea or shares the writer's opinion or feeling. <b>Extra Tips:</b> - Stick to one main idea in each paragraph. - Use simple, clear sentences. - Check your spelling and punctuation. - Reread to make sure it makes sense.<br><b>Writing:</b> Read the following paragraph about \"Facing Challenges\". Then, answer the questions."
                 },
                 {
                   "t": "story",
@@ -1936,7 +1920,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Your task: Write a paragraph of (90 - 100) words on \"A challenge you faced and overcame.\" Start with a topic sentence, support your ideas, and give a conclusion."
+                  "html": "<b>Your Task:</b> - Write a paragraph of (90 - 100) words on \"A challenge you faced and overcame.\" - Start with a topic sentence, support your ideas, and give a conclusion. Targeted vocabulary in the unit can help."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your Task (paragraph of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1946,7 +1935,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language",
+              "title": "A. Reading  B. Vocabulary  C. Language (book pp. 53-54)",
               "blocks": [
                 {
                   "t": "story",
@@ -1955,57 +1944,57 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.1 What did Amina want to do?",
+                  "q": "A.Ex. 1. What did Amina want to do?",
                   "a": "She wanted to grow a small vegetable garden. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 What problem did she face first?",
+                  "q": "A.Ex. 1. What problem did she face first?",
                   "a": "The soil in her yard was very dry and the seeds did not grow. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 What did Amina do to solve the problem?",
+                  "q": "A.Ex. 1. What did Amina do to solve the problem?",
                   "a": "She watered the soil every day and moved the plants to a sunnier place. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.4 What lesson did Amina learn in the end?",
+                  "q": "A.Ex. 1. What lesson did Amina learn in the end?",
                   "a": "Hard work and patience can help her overcome challenges. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1 The company ____ that they would open a new office next year.",
+                  "q": "B.Ex. 2. The company ____ that they would open a new office next year. (a. guessed  b. whispered  c. announced  d. hid)",
                   "a": "c. announced ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 Many people experience a feeling of ____ when they stand on a very high place.",
+                  "q": "B.Ex. 2. Many people experience a feeling of ____ when they stand on a very high place. (a. fear  b. hunger  c. thirst  d. boredom)",
                   "a": "a. fear ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3 After practicing a lot, she felt ____ about giving her presentation.",
+                  "q": "B.Ex. 2. After practicing a lot, she felt ____ about giving her presentation. (a. nervous  b. confused  c. shy  d. confident)",
                   "a": "d. confident ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.4 She was ____ a big challenge.",
+                  "q": "B.Ex. 2. She was ____ a big challenge. (a. listening  b. reading  c. looking  d. facing)",
                   "a": "d. facing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.1 While I (walk) to school, I (see) an accident.",
+                  "q": "C.Ex. 3. While I (walk) to school, I (see) an accident.",
                   "a": "was walking / saw ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.2 I (read) a book when my friend (call) me.",
+                  "q": "C.Ex. 3. I (read) a book when my friend (call) me.",
                   "a": "was reading / called ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (I can...):</b> find the main idea and details in a text about challenges; understand new words using context clues and time expressions; talk about my own challenges and how I overcome them; give advice using the correct expressions; use the past simple and past continuous; connect ideas using because, so and although; write a paragraph with a topic sentence, supporting details and a concluding sentence. <b>Life Skills & Values:</b> have a positive mindset when facing challenges; explain why courage and determination help me overcome problems; respect other people's challenges and show empathy; learn from my failures."
+                  "html": "<b>My Self-Reflection (book p. 54):</b><br><b>Reading</b> - I can find the main idea and important details in a text about challenges. / I can understand new words using context clues and time expressions.<br><b>Vocabulary</b> - I can use new vocabulary words to talk about personal challenges and how to overcome them. / I can write sentences and short texts using target words correctly.<br><b>Listening</b> - I can understand the main idea and details in a spoken story about facing challenges. / I can describe the feelings and choices of speakers.<br><b>Speaking</b> - I can talk about my own challenges and how I overcome them. / I can give advice using the correct vocabulary and expressions.<br><b>Language</b> - I can use the Past Simple and Past Continuous to describe events. / I can connect ideas using because, so, and although. / I can use time expressions to show the order of events.<br><b>Writing</b> - I can write a paragraph containing a topic sentence, 2 or 3 supporting details, and a concluding sentence. / I can write a paragraph about a personal challenge using correct tenses and target vocabulary. / I can organize my ideas clearly using connectors and time expressions.<br><b>Life Skills & Values</b> - I can understand why it is important to have a positive mindset when facing challenges. / I can explain why courage and determination help me overcome problems. / I can respect other people's challenges and show empathy. / I can learn from my failures and see them as a chance to grow."
                 }
               ]
             }
@@ -2015,7 +2004,7 @@ window.richLessonData = {
           "title": "🔁 Review 1 (Units 1-3, book pages 55-57)",
           "steps": [
             {
-              "title": "Review 1, Lesson 1: listening and dialog",
+              "title": "Review 1, Lesson 1: listening and dialog (book p. 55; audioscript book p. 105)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2030,23 +2019,23 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What can Gen Alpha do before writing?",
-                  "a": "c. Scroll screens ✓"
+                  "q": "Ex. 1.1. What can Gen Alpha do before writing? (a. Drive cars  b. Swim professionally  c. Scroll screens  d. Cook meals)",
+                  "a": "c. Scroll screens ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How do Alphas prefer to communicate?",
-                  "a": "b. Using images and emojis ✓"
+                  "q": "Ex. 1.2. How do Alphas prefer to communicate? (a. Through long letters  b. Using images and emojis  c. By sending faxes  d. With radio messages)",
+                  "a": "b. Using images and emojis ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What do they need help with?",
-                  "a": "b. Balancing screen time ✓"
+                  "q": "Ex. 1.3. What do they need help with? (a. Using apps  b. Balancing screen time  c. Taking selfies  d. Finding Wi-Fi)",
+                  "a": "b. Balancing screen time ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What makes them \"digital natives\"?",
-                  "a": "c. They learn technology naturally. ✓"
+                  "q": "Ex. 1.4. What makes them \"digital natives\"? (a. They avoid technology.  b. They fear computers.  c. They learn technology naturally.  d. They prefer newspapers.)",
+                  "a": "c. They learn technology naturally. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "audio",
@@ -2056,136 +2045,136 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "💬",
-                  "text": "Mom: Ali, your Gen Alpha sister uses tablets differently than you did at her age!\nAli: I know! She's already editing videos at 7. Mrs. Noura told us in ICT class that Gen Alpha processes information faster.\nTeacher: That's correct. Research shows they can use 5 apps at the same time. But they mustn't neglect offline skills.\nLittle Sister: Look! I just made a reel about our cat... and did my math homework!"
+                  "text": "Mom: Ali, your Gen Alpha sister uses tablets differently than you did at her age!\nAli (Gen Z): I know! She's already editing videos at 7. Mrs. Noura told us in ICT class that Gen Alpha processes information faster.\nTeacher (on video call): That's correct. Research shows they can use 5 apps at the same time. But they mustn't neglect offline skills.\nLittle Sister: Look! I just made a reel about our cat... and did my math homework!"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What can Gen Alpha do well?",
+                  "q": "Ex. 2.1. What can Gen Alpha do well? (a. Read handwritten letters  b. use many apps  c. Use typewriters  d. Avoid social media)",
                   "a": "b. Use many apps ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What did the teacher warn about?",
+                  "q": "Ex. 2.2. What did the teacher warn about? (a. Using too many pencils  b. Neglecting offline skills  c. Watching TV  d. Eating while typing)",
                   "a": "b. Neglecting offline skills ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How is Ali's sister different at age 7?",
+                  "q": "Ex. 2.3. How is Ali's sister different at age 7? (a. She hates technology.  b. She edits videos.  c. She prefers board games.  d. She can't use smartphones.)",
                   "a": "b. She edits videos. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What subject is discussed in this topic?",
+                  "q": "Ex. 2.4. What subject is discussed in this topic? (a. History  b. ICT  c. Physical Education  d. Music)",
                   "a": "b. ICT ✓  (إجابة مقترحة)"
                 }
               ]
             },
             {
-              "title": "Review 1: vocabulary, grammar, the story",
+              "title": "Review 1: vocabulary, grammar, the story (book pp. 56-57)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Fill: Gen Alpha are true (1) ____ who follow online (2) ____. They (3) ____ differently from older generations. Every online action leaves a (4) ____, so always post (5) ____.",
+                  "q": "Lesson 1 Ex. 3 (box: trends - safely - digital natives - footprint - communicate) Fill: Gen Alpha are true (1) ____ who follow online (2) ____. They (3) ____ differently from older generations. Every online action leaves a (4) ____, so always post (5) ____.",
                   "a": "(1) digital natives (2) trends (3) communicate (4) footprint (5) safely ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "Write a paragraph of (90 - 100) words about staying safe online."
+                  "html": "<b>Lesson 1 Ex. 4:</b> Write a paragraph of (90 - 100) words about staying safe online."
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill: Your (1) ____ footprint includes posts you (2) ____ to share, while your (3) ____ footprint includes hidden data (4) ____ by websites.",
+                  "q": "Lesson 2 Ex. 1 (box: passive - active - choose - collected) Fill: Your (1) ____ footprint includes posts you (2) ____ to share, while your (3) ____ footprint includes hidden data (4) ____ by websites.",
                   "a": "(1) active (2) choose (3) passive (4) collected ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Grammar 1. While I ____, I fell down.",
+                  "q": "Lesson 2 Ex. 2.Grammar 1. While I ____, I fell down. (a. run  b. am running  c. was running  d. ran)",
                   "a": "c. was running ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. They ____ football when it started to rain.",
+                  "q": "Lesson 2 Ex. 2.2. They ____ football when it started to rain. (a. played  b. were playing  c. are playing  d. play)",
                   "a": "b. were playing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. She ____ her leg while she ____.",
+                  "q": "Lesson 2 Ex. 2.3. She ____ her leg while she ____. (a. broke / skated  b. was breaking / skated  c. broke / was skating  d. breaks / is skating)",
                   "a": "c. broke / was skating ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. When the teacher arrived, we ____ loudly.",
+                  "q": "Lesson 2 Ex. 2.4. When the teacher arrived, we ____ loudly. (a. talks  b. were talking  c. talk  d. are talking)",
                   "a": "b. were talking ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. I ____ a strange noise while I ____ to sleep.",
+                  "q": "Lesson 2 Ex. 2.5. I ____ a strange noise while I ____ to sleep. (a. hear / am trying  b. heard / was trying  c. was hearing / tried  d. heard / tried)",
                   "a": "b. heard / was trying ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6. The students ____ when the fire alarm ____.",
+                  "q": "Lesson 2 Ex. 2.6. The students ____ when the fire alarm ____. (a. studied / was going off  b. were studying / went off  c. studied / went off  d. study / goes off)",
                   "a": "b. were studying / went off ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Words 1. Gen Alpha are true ____ because they grew up with technology everywhere.",
+                  "q": "Lesson 2 Ex. 3.Words 1. Gen Alpha are true ____ because they grew up with technology everywhere. (a. digital natives  b. designers  c. experts  d. conflicts)",
                   "a": "a. digital natives ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Always think before you post online to protect your ____.",
+                  "q": "Lesson 2 Ex. 3.2. Always think before you post online to protect your ____. (a. creativity  b. digital footprint  c. point of view  d. schedule)",
                   "a": "b. digital footprint ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Many kids use apps to ____ with friends through short videos.",
+                  "q": "Lesson 2 Ex. 3.3. Many kids use apps to ____ with friends through short videos. (a. brainstorm  b. communicate  c. stress  d. disappoint)",
                   "a": "b. communicate ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. A good online ____ includes time for both learning and fun.",
+                  "q": "Lesson 2 Ex. 3.4. A good online ____ includes time for both learning and fun. (a. empathy  b. balance  c. notification  d. moral)",
                   "a": "b. balance ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Gen Alpha often ____ new trends faster than adults.",
+                  "q": "Lesson 2 Ex. 3.5. Gen Alpha often ____ new trends faster than adults. (a. misunderstand  b. discover  c. frustrate  d. limit)",
                   "a": "b. discover ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6. Showing ____ means understanding how others feel.",
+                  "q": "Lesson 2 Ex. 3.6. Showing ____ means understanding how others feel. (a. empathy  b. distraction  c. integrity  d. background)",
                   "a": "a. empathy ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "7. Your ____ includes everything you choose to share online.",
+                  "q": "Lesson 2 Ex. 3.7. Your ____ includes everything you choose to share online. (a. active footprint  b. passive footprint  c. entertainment  d. strength)",
                   "a": "a. active footprint ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "8. ____ like YouTube and Instagram are popular with Gen Z and Gen Alpha.",
+                  "q": "Lesson 2 Ex. 3.8. ____ like YouTube and Instagram are popular with Gen Z and Gen Alpha. (a. Conflicts  b. Social media  c. Moral values  d. Practical skills)",
                   "a": "b. Social media ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "The Story A.1 Yara helped her friend Amal by giving her ____.",
-                  "a": "d. ideas ✓"
+                  "q": "The Story Ex. 4 A.1 Yara helped her friend Amal by giving her ____. (a. tools  b. books  c. money  d. ideas)",
+                  "a": "d. ideas ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 Amal was a ____ girl living in a village.",
-                  "a": "b. curious (Chapter One: \"there lived a curious girl named Amal.\")"
+                  "q": "The Story Ex. 4 A.2 Amal was a ____ girl living in a village. (a. brave  b. curious  c. confident  d. a, b & c)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1 What did Amal decide to make for the Creative Fair?",
-                  "a": "A talking robot. ✓"
+                  "q": "The Story Ex. 4 B.1 What did Amal decide to make for the Creative Fair?",
+                  "a": "A talking robot. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 How did Amal use digital tools responsibly?",
-                  "a": "She used the internet safely, asked for permission before downloading, never shared personal information, and checked her sources. ✓  (إجابة مقترحة)"
+                  "q": "The Story Ex. 4 B.2 In your opinion, how did Amal use digital tools responsibly?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
