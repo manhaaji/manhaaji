@@ -2684,17 +2684,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>sunlight</b><br>• <b>fossil fuel</b><br>• <b>soil</b><br>• <b>minerals</b><br>• <b>water</b><br>• <b>wind</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "sunlight",
-                    "fossil fuel",
-                    "soil",
-                    "minerals",
-                    "water",
-                    "wind"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Match the words to their definitions.</b><br>1. natural resources 2. fertile 3. minerals 4. electricity 5. cotton<br>a. a soft, white plant that is used to make fabric<br>b. the energy used to power homes and machines<br>c. crystals and metals, like gold and copper<br>d. a land with rich soil to grow food<br>e. things from nature that help us live"
                 },
@@ -2764,6 +2753,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Look and write using the words in the box.</b> sunlight – fossil fuel – minerals – soil (picture exercise)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Pictures 1-4",
+                  "a": "1. soil  2. sunlight  3. minerals  4. fossil fuel (derived from the pictures) ✓"
                 },
                 {
                   "t": "teach",
@@ -2971,7 +2965,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "Copper is more useful than gold. (derived) ✓"
+                  "a": "Copper is more useful than gold. (the form 'more useful than' is derived; the book does not say which one is more useful: الكتاب لا يحدد) ✓"
                 }
               ]
             }
@@ -3214,6 +3208,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Read, look, and number.</b> minerals • wind • sunlight • fossil fuel • water • soil (picture exercise)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Numbers",
+                  "a": "minerals 1, wind 2, sunlight 3, fossil fuel 4, water 5, soil 6 are matched to the pictures: minerals = bottom left, wind = top right, sunlight = top middle, fossil fuel = bottom right, water = top left, soil = bottom middle (derived from the pictures) ✓"
                 },
                 {
                   "t": "teach",
