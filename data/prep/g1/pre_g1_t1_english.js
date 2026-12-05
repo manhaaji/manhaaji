@@ -1633,9 +1633,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3 Why is she inspiring for many girls? (إجابة مقترحة)",
-                  "a": "Because she was determined, studied physics, became one of the first Egyptian women to get a PhD, and used science to help people. ✓",
-                  "exp": "Open question."
+                  "q": "3.3 Why is she inspiring for many girls?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -1660,7 +1659,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Open task. Model: <i>My favorite scientist is Dr. Magdi Yacoub. He was born in Egypt. He studied medicine.</i> (إجابة مقترحة)"
+                  "html": "الكتاب لا يحدد (إجابة مفتوحة)"
                 }
               ]
             }
@@ -1707,24 +1706,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "False ✗",
-                  "exp": "Her role model is her mother."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "True ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "True ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4",
-                  "a": "False ✗",
-                  "exp": "\"She never gives up, even when things are difficult.\""
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -1750,12 +1747,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 What did the soldiers do during the attack?",
-                  "a": "They defended their camp bravely and did not give up. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.2 What lesson can we learn from this story?",
-                  "a": "We learn to love our country, be brave, and help others. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "bigex",
@@ -1823,9 +1820,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.4 (إجابة مقترحة)",
-                  "a": "She didn't visit her grandpa. ✓",
-                  "exp": "Past simple negative of \"visit\"."
+                  "q": "7.4",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -1925,9 +1921,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.6 Why do many people see Dr. Hemdan as a role model? (إجابة مقترحة)",
-                  "a": "Because he was a deep thinker with strong ideas, he explained why Egypt is special, won many awards, and his books still help students and scientists. ✓",
-                  "exp": "Open question."
+                  "q": "b.6 Why do many people see Dr. Hemdan as a role model?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -2048,9 +2043,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2 How did the children show honesty? (إجابة مقترحة)",
-                  "a": "By doing the right thing even when no one was watching. ✓",
-                  "exp": "Mr. Adam's words; the book gives no model answer."
+                  "q": "5.2 How did the children show honesty?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -2059,15 +2053,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 Critical thinking: How do you think the children helped Omar to change? (إجابة مقترحة)",
-                  "a": "They encouraged him and believed in him, so he gained courage. ✓",
-                  "exp": "Open question."
+                  "q": "6.1 Critical thinking: How do you think the children helped Omar to change?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2 Why do you think the teacher was proud of the children? (إجابة مقترحة)",
-                  "a": "Because they showed values like teamwork, respect, courage and honesty, not only solved puzzles. ✓",
-                  "exp": "Open question."
+                  "q": "6.2 Why do you think the teacher was proud of the children?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -2107,9 +2099,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Your task: sample biography (إجابة مقترحة)",
-                  "a": "My role model is Dr. Magdi Yacoub. He is a famous Egyptian doctor. He was born in Cairo in 1935. He studied medicine and became a heart surgeon. He helped many patients and built a hospital in Aswan. He is brave, kind and determined. He didn't stop when he faced problems. He inspires me to work hard and help my community. ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "Your task: sample biography",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -2324,34 +2315,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2a.1",
-                  "a": "Because it helps solve traffic problems and makes traveling easier for people in crowded cities like Cairo. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "2a.2",
-                  "a": "It will reduce travel time and reduce pollution (it uses electricity instead of fuel). ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "2a.3",
-                  "a": "It runs above the ground on a single rail so it doesn't get stuck in traffic; it is faster, quieter and more modern. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "2b.1",
-                  "a": "F ✗",
-                  "exp": "It also connects the New Administrative Capital."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "2b.2",
-                  "a": "F ✗",
-                  "exp": "It runs above the ground on a single rail."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "2b.3",
-                  "a": "T ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "audio",
@@ -2372,29 +2361,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "Tablets, smartboards and smartphones. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "Online learning needs focus and motivation. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "Through apps and group chats. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. In what way does digital learning improve communication skills? (إجابة مقترحة)",
-                  "a": "Students use apps and group chats to talk and work with others around the world. ✓",
-                  "exp": "Derived from the audioscript; the book gives no key."
+                  "q": "4. In what way does digital learning improve communication skills?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Why are people still important in education, even with technology? (إجابة مقترحة)",
-                  "a": "Because technology alone isn't enough: teachers and community support are still very important. ✓",
-                  "exp": "Derived from the audioscript."
+                  "q": "5. Why are people still important in education, even with technology?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -2500,9 +2487,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Complete the dialog (إجابة مقترحة، ثقة منخفضة)",
-                  "a": "(1) Can I help you with that? / Would you like some help?<br>(2) With mind maps I can see how the ideas connect, so it is easier to remember the details. ✓",
-                  "exp": "LOW confidence: open completion; the book gives no key."
+                  "q": "4. Complete the dialog",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -2531,9 +2517,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.5 (إجابة مقترحة)",
-                  "a": "on ✓",
-                  "exp": "Both fit grammatically; \"on the mat\" is the usual phrase."
+                  "q": "5.5",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
