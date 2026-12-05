@@ -1,5 +1,5 @@
 {
- "count": 6,
+ "count": 7,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -97,6 +97,22 @@
    "stepTitle": "أتحدث: أنشطتي المميزة",
    "description": "أتحدث وأعبر — أنا والكمبيوتر: ألاحظ الصور التالية، ثم أجيب عن الأسئلة التالية شفهيًا: (أ) صف الصور التي أمامك. (ب) بم يشعر حسام في الصورة الثانية؟ ولماذا؟ (جـ) كم دقيقة تجلس أمام الكمبيوتر؟ هل تلعب وتتحرك مع أصدقائك؟ (تحدث بصوت واضح، واستمع إلى صديقك في أثناء حديثه)",
    "prompt": "Clean educational illustration for an Egyptian primary grade 2 ar lesson. Show: أتحدث: أنشطتي المميزة — أتحدث وأعبر — أنا والكمبيوتر: ألاحظ الصور التالية، ثم أجيب عن الأسئلة التالية شفهيًا: (أ) صف الصور التي أمامك. (ب) بم يشعر حسام في الصورة الثانية؟ ولماذا؟ (جـ) كم دقيقة تجلس أمام الكمبيوتر؟ هل تلعب وتتحرك مع أصدقائك؟ (تحدث بصوت واضح، واستمع إلى صديقك في أثناء حديثه). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g4/pri_g4_t1_ar/u1-l3-s2.webp",
+   "key": "primary/g4/pri_g4_t1_ar",
+   "slot": "u1-l3-s2",
+   "subject": "ar",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "unit": 1,
+   "lesson": 3,
+   "step": 2,
+   "lessonTitle": "✏️ القواعد النحوية: أَنْوَاعُ الْكَلِمَةِ وَعَلَامَاتُ الِاسْمِ",
+   "stepTitle": "علامات الاسم",
+   "description": "(١) التِّلْمِيذُ مُجْتَهِدٌ. (٢) تَسَلَّمَ أَخِي جَائِزَةَ التَّفُوُّقِ. (٣) أَقْضِي الْإِجَازَةَ فِي بَيْتِ جَدِّي. (٤) اشْتَرَتْ أُخْتِي كِتَابًا. (٥) يَا طَالِبُ، اجْتَهِدْ.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 ar lesson. Show: علامات الاسم — (١) التِّلْمِيذُ مُجْتَهِدٌ. (٢) تَسَلَّمَ أَخِي جَائِزَةَ التَّفُوُّقِ. (٣) أَقْضِي الْإِجَازَةَ فِي بَيْتِ جَدِّي. (٤) اشْتَرَتْ أُخْتِي كِتَابًا. (٥) يَا طَالِبُ، اجْتَهِدْ.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   }
  ]
 }
