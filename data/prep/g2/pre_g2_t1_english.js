@@ -2270,7 +2270,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 6 (box: imagination - gallery - amazing - materials) 1. 1. The painting is so ____ and colorful.",
+                  "q": "Ex. 6 (box: imagination - gallery - amazing - materials) 1. The painting is so ____ and colorful.",
                   "a": "amazing ✓  (إجابة مقترحة)"
                 },
                 {
@@ -2870,7 +2870,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Have You Ever Explored the World?",
           "steps": [
             {
-              "title": "Reading: A Blogger's Journey (Japan and Morocco)",
+              "title": "Reading: A Blogger's Journey (Japan and Morocco) (book pp. 73-74)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2879,7 +2879,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. Which continent is Japan in? 2. Which continent is Morocco in? 3. Have you ever visited or wanted to travel to another country? Where? Why?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Answer the following questions. 1. Which continent is Japan in? 2. Which continent is Morocco in? 3. Have you ever visited or wanted to travel to another country? Where? Why?"
                 },
                 {
                   "t": "story",
@@ -2888,120 +2888,106 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Inference:</b> This is when you figure out something new by combining clues from the text with what you already know. Example: Rokaya describes Tokyo as \"organized\" and the people as \"polite\". Infer: she appreciates order and good manners.<br><b>Reading Tips - Be a Reading Detective!</b> Facts are clues directly stated in the text. Opinions are what someone thinks or feels (often words that show judgment or preference). Example opinion: \"Tokyo is one of the most organized places.\""
-                },
-                {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "continent",
-                    "capital",
-                    "landmark",
-                    "population",
-                    "tradition",
-                    "ceremony",
-                    "culture",
-                    "unforgettable"
-                  ]
+                  "html": "<b>Inference:</b> This is when you figure out something new by combining clues from the text with what you already know. The author doesn't say it directly, but gives you hints. <b>Example:</b> Rokaya describes Tokyo as \"organized\" and \"people are\" \"polite.\" Infer: She appreciates order and good manners. (She doesn't state this directly, but her words show this meaning.)<br><b>Reading Tips - Be a Reading Detective!</b> When you read, think like a detective to uncover hidden meanings and identify what's real. <b>Facts:</b> These are clues that are directly stated in the text. You can point right to the words. <b>Example:</b> \"Rokaya visited Japan.\" (The text tells you this.) <b>Opinions:</b> These are what someone thinks or feels. They often use words that show judgment or preference. <b>Example:</b> \"Tokyo is one of the most organized places.\" (This is Rokaya's personal view.)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Was Rokaya happy with her two visits?",
+                  "q": "Ex. 2. Was Rokaya happy with her two visits?",
                   "a": "Yes, she was. She called both countries full of rich culture and unforgettable experiences. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What two countries did Rokaya visit last year?",
-                  "a": "Japan and Morocco. ✓"
+                  "q": "Ex. 3. 1. What two countries did Rokaya visit last year?",
+                  "a": "Japan and Morocco. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. From the text, which city do you think was quieter, Tokyo or Marrakech?",
+                  "q": "Ex. 3. 2. From the text, which city do you think was quieter, Tokyo or Marrakech?",
                   "a": "Tokyo (Marrakech had stronger energy in the streets). ✓ (إجابة مقترحة: inference)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Which city has more population, Tokyo or Marrakech?",
-                  "a": "Tokyo. ✓"
+                  "q": "Ex. 3. 3. Which city has more population, Tokyo or Marrakech?",
+                  "a": "Tokyo. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What does Rokaya think of Mount Fuji?",
-                  "a": "She thinks it is quiet, powerful, and more impressive than any mountain she has visited before. ✓"
+                  "q": "Ex. 3. 4. What does Rokaya think of Mount Fuji?",
+                  "a": "She thinks it is quiet, powerful, and more impressive than any mountain she has visited before. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Rokaya visited ____.",
-                  "a": "a. Asia ✓ (she also visited Africa; Asia is the only correct option given)  (إجابة مقترحة)"
+                  "q": "Ex. 4. 1. Rokaya visited ____. (a. Asia  b. America  c. Europe  d. Australia)",
+                  "a": "a. Asia ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Rokaya said the people of Tokyo are ____.",
-                  "a": "d. respectful ✓"
+                  "q": "Ex. 4. 2. Rokaya said the people of Tokyo are ____. (a. noisy  b. impolite  c. lazy  d. respectful)",
+                  "a": "d. respectful ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What traditional food did Rokaya have in Morocco?",
-                  "a": "b. Tagine ✓"
+                  "q": "Ex. 4. 3. What traditional food did Rokaya have in Morocco? (a. Sushi  b. Tagine  c. Ramen  d. Pizza)",
+                  "a": "b. Tagine ✓  (إجابة مقترحة)"
                 }
               ]
             },
             {
-              "title": "Vocabulary + Speaking",
+              "title": "Vocabulary + Speaking (book p. 74)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: continent → ?",
+                  "q": "Ex. 5 (match column A with column B) Match: continent → ?",
                   "a": "a group of countries on one large land area ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: capital → ?",
+                  "q": "Ex. 5. Match: capital → ?",
                   "a": "the main city of a country ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: landmark → ?",
+                  "q": "Ex. 5. Match: landmark → ?",
                   "a": "a famous place or building people visit ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: population → ?",
+                  "q": "Ex. 5. Match: population → ?",
                   "a": "the number of people living in a place ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: tradition → ?",
+                  "q": "Ex. 5. Match: tradition → ?",
                   "a": "a custom that people do regularly ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. We ____ the old city and took many photos.",
+                  "q": "Ex. 6 (box: ceremony - explored - population - culture - unforgettable) 1. We ____ the old city and took many photos.",
                   "a": "explored ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Cairo has a large ____ of over 20 million people.",
+                  "q": "Ex. 6. 2. Cairo has a large ____ of over 20 million people.",
                   "a": "population ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Egyptian ____ includes ancient history, music, and food.",
+                  "q": "Ex. 6. 3. Egyptian ____ includes ancient history, music, and food.",
                   "a": "culture ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. The trip to Cairo was ____ because I saw the pyramids.",
+                  "q": "Ex. 6. 4. The trip to Cairo was ____ because I saw the pyramids.",
                   "a": "unforgettable ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. We watched a traditional wedding ____ during the festival.",
+                  "q": "Ex. 6. 5. We watched a traditional wedding ____ during the festival.",
                   "a": "ceremony ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: A visit to (a place). Think: What country did you visit before? Ask your partner: 1. When did you visit (...)? 2. Where is (...) located? 3. What about the (weather, food, people...) there? Share: tell your class about your visit to (...)."
+                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer questions about a visit to (a place). Topic: A visit to (a place). 1. Think: What country did you visit before? 2. Pair: Ask your partner: 1. When did you visit (...)? 2. Where is (...) located? 3. What about the (weather, food, people...) there? Share: Tell your class about your visit to (...)."
                 }
               ]
             }
@@ -3011,7 +2997,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: A Tour around Cairo",
           "steps": [
             {
-              "title": "Listening: A Tour around Cairo (Audioscripts, Lesson 2 page 75 Exercise 2)",
+              "title": "Listening: A Tour around Cairo (Audioscripts, Lesson 2 page 75 Exercise 2) (book pp. 75-76; audioscript: back matter)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3020,11 +3006,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. What does a tour guide usually say or do? 2. Have you ever been on a guided tour?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Answer the following questions. 1. What does a tour guide usually say or do? 2. Have you ever been on a guided-tour?"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Listening Tip:</b> Listen for the facts the guide says directly. Focus on numbers, names, and what he tells the group to do."
+                  "html": "<b>Tip:</b> Listen for the facts the guide says directly. Focus on numbers, names, and what he tells the group to do."
                 },
                 {
                   "t": "story",
@@ -3033,125 +3019,125 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Circle the words you hear: the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask.",
+                  "q": "Listening Ex. 2. Circle the words you hear: the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask. (the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask)",
                   "a": "All of them except \"hospital\". ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: treasure → ?",
+                  "q": "Ex. 3. Match: treasure → ?",
                   "a": "a collection of valuable things like gold, silver, or jewels ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: souvenirs → ?",
+                  "q": "Ex. 3. Match: souvenirs → ?",
                   "a": "small things people buy or keep to remember a place or trip ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: mysterious → ?",
+                  "q": "Ex. 3. Match: mysterious → ?",
                   "a": "something strange or unknown that makes you curious ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: mummies → ?",
+                  "q": "Ex. 3. Match: mummies → ?",
                   "a": "dead bodies that have been preserved for a long time, especially in ancient Egypt ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: mask → ?",
+                  "q": "Ex. 3. Match: mask → ?",
                   "a": "a cover for the face, often used in celebrations, shows, or for protection ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Where is the Grand Egyptian Museum located?",
+                  "q": "Ex. 4. 1. Where is the Grand Egyptian Museum located? (a. In the New Administrative Capital  b. Near the Pyramids of Giza  c. In Khan El-Khalili Bazaar  d. In Tahrir Square)",
                   "a": "b. Near the Pyramids of Giza ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What can visitors do at Khan El-Khalili Bazaar?",
+                  "q": "Ex. 4. 2. What can visitors do at Khan El-Khalili Bazaar? (a. See ancient mummies  b. Take photos of the Sphinx  c. Buy souvenirs  d. Visit government offices)",
                   "a": "c. Buy souvenirs ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What is the New Administrative Capital?",
+                  "q": "Ex. 4. 3. What is the New Administrative Capital? (a. A new museum near the pyramids  b. A modern city built to help with life in Cairo  c. The place where Tutankhamun's mask is kept  d. An old market in central Cairo)",
                   "a": "b. A modern city built to help with life in Cairo ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is the name of the tour guide?",
-                  "a": "Karim. ✓"
+                  "q": "Ex. 5. 1. What is the name of the tour guide?",
+                  "a": "Karim. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How old are the Pyramids of Giza?",
-                  "a": "Over 4500 years old. ✓"
+                  "q": "Ex. 5. 2. How old are the Pyramids of Giza?",
+                  "a": "Over 4500 years old. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What does the Sphinx look like?",
-                  "a": "It has the body of a lion and the head of a human. ✓"
+                  "q": "Ex. 5. 3. What does the Sphinx look like?",
+                  "a": "It has the body of a lion and the head of a human. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: A visit to Luxor. Think: Have you ever visited Luxor? Ask your partner: How is the weather in Luxor in winter? What can you see in Luxor? What can you do there? Share: tell your class about Luxor.<br>Model from the book: <b>Yes, I have. It is famous for its amazing landmarks.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking), Ex. 6:</b> Ask and answer about a visit to Luxor. Topic: A visit to Luxor. 1. Think: Have you ever visited Luxor? 2. Pair: Ask your partner: - How is the weather like in Luxor in winter? - What can you see in Luxor? - What can you do there? 3. Share: Tell your class about Luxor.<br>Speech bubbles in the book: «Have you ever visited Luxor ?» / «Yes, I have. It is famous for its amazing landmarks.»"
                 }
               ]
             },
             {
-              "title": "Language in Use: comparatives and superlatives",
+              "title": "Language in Use: comparatives and superlatives (book p. 76)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Comparatives:</b> adj + er + than, or more + adj + than (compare two things).<br><b>Superlatives:</b> the + adj + est, or the most + adj (the best or least among three or more)."
+                  "html": "<b>Tip - Comparatives and Superlatives:</b> We use \"adj + er + than\" or \"more + adj + than\" to compare two things. We use \"the adj + est\" or \"the most\" to show something is the best or least among three or more."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The population in Marrakech is (smaller / the smallest) than Tokyo's.",
+                  "q": "Ex. 7. 1. The population in Marrakech is (smaller / the smallest) than Tokyo's.",
                   "a": "smaller ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Tokyo is one of the (most / more) organized places I've ever seen.",
+                  "q": "Ex. 7. 2. Tokyo is one of the (most / more) organized places I've ever seen.",
                   "a": "most ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Cairo is the (bigger / biggest) city in Egypt.",
+                  "q": "Ex. 7. 3. Cairo is the (bigger / biggest) city in Egypt.",
                   "a": "biggest ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Mount Fuji is the (most / more) impressive than any mountain I've visited before.",
+                  "q": "Ex. 7. 4. Mount Fuji is the (most / more) impressive than any mountain I've visited before.",
                   "a": "more ✓ (\"more impressive than\")  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Salma is (more / the most) intelligent girl in the class.",
+                  "q": "Ex. 7. 5. Salma is (more / the most) intelligent girl in the class.",
                   "a": "the most ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 1. This museum is much ____ (interesting) than the one we visited last week.",
+                  "q": "Ex. 8. 1. This museum is much ____ (interesting) than the one we visited last week.",
                   "a": "more interesting ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. July is usually the ____ (hot) month of the year in Egypt.",
+                  "q": "Ex. 8. 2. July is usually the ____ (hot) month of the year in Egypt.",
                   "a": "hottest ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. My hometown is ____ (quiet) than Cairo.",
+                  "q": "Ex. 8. 3. My hometown is ____ (quiet) than Cairo.",
                   "a": "quieter ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. That was the ____ (expensive) meal I've ever had on a trip!",
+                  "q": "Ex. 8. 4. That was the ____ (expensive) meal I've ever had on a trip!",
                   "a": "most expensive ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. I think traveling by train is ____ (comfortable) than flying.",
+                  "q": "Ex. 8. 5. I think traveling by train is ____ (comfortable) than flying.",
                   "a": "more comfortable ✓  (إجابة مقترحة)"
                 }
               ]
@@ -3162,7 +3148,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: Around the World in Four Amazing Places",
           "steps": [
             {
-              "title": "Reading: WonderWander Tours",
+              "title": "Reading: WonderWander Tours (book pp. 77-78)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3171,7 +3157,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. Do you think it is exciting to travel abroad? Why? 2. What country would you want to visit? Why?"
+                  "html": "<b>Before you start. Ex. 1:</b> Answer the following questions. 1. Do you think it is exciting to travel abroad? Why? 2. What country would you want to visit? Why?"
                 },
                 {
                   "t": "story",
@@ -3179,87 +3165,73 @@ window.richLessonData = {
                   "text": "Around the World in Four Amazing Places\nWelcome to WonderWander Tours — Your Gateway to the World's Most Amazing Destinations! Are you ready to explore some of the most awesome and unforgettable places on Earth? In this guide, we'll take you on a tour to four very special destinations that will fill your heart with wonder and your camera with unforgettable memories. Let's begin your great adventure!\n1. Petra, Jordan: Petra is an ancient city carved into red rocks. It is over 2,000 years old and was once a rich trading city. The most famous building is the Treasury, which you may know from movies. Petra is very special and is one of the New Seven Wonders of the World.\n2. Machu Picchu, Peru: Machu Picchu is an old Inca city in the mountains. It is over 500 years old and sits high in the Andes. You can get there by train or by hiking the famous Inca Trail. The views are amazing, and it feels like a lost city in the clouds.\n3. Reykjavik, Iceland: Reykjavik is the capital of Iceland and the home of amazing nature. It is the northernmost capital in the world. From here, you can visit the Blue Lagoon, a warm and blue geothermal pool. You can also see volcanoes, glaciers, and maybe even the Northern Lights in winter.\n4. Chefchaouen, Morocco: Chefchaouen is a small city in the north of Morocco, high in the mountains. It is famous for its blue streets and houses. Walking there feels like being inside a painting. The color blue was believed to bring peace and happiness. It is a special place full of charm and culture."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "destinations",
-                    "memories",
-                    "lagoon",
-                    "carved",
-                    "trading",
-                    "trail",
-                    "charm",
-                    "glacier"
-                  ]
-                },
-                {
                   "t": "reveal",
-                  "q": "1. What is the main idea of the passage?",
+                  "q": "Ex. 3. 1. What is the main idea of the passage?",
                   "a": "It tells about four amazing places to visit around the world: Petra, Machu Picchu, Reykjavik and Chefchaouen. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How can visitors reach Machu Picchu?",
-                  "a": "By train or by hiking the famous Inca Trail. ✓"
+                  "q": "Ex. 3. 2. How can visitors reach Machu Picchu?",
+                  "a": "By train or by hiking the famous Inca Trail. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Why is the city of Chefchaouen special?",
-                  "a": "It is famous for its blue streets and houses; walking there feels like being inside a painting. ✓"
+                  "q": "Ex. 3. 3. Why is the city of Chefchaouen special?",
+                  "a": "It is famous for its blue streets and houses; walking there feels like being inside a painting. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Which of these places would you most like to visit and why?",
-                  "a": "Open answer. Model: Petra, because it is an ancient city carved into red rocks. ✓ (إجابة مقترحة)"
+                  "q": "Ex. 3. 4. Which of these places would you most like to visit and why?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Paris and Tokyo are popular travel ____ for tourists around the world.",
+                  "q": "Ex. 4 (box: memories - Lagoon - carved - trading - destinations) 1. Paris and Tokyo are popular travel ____ for tourists around the world.",
                   "a": "destinations ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. My trip to the mountains gave me great ____ that I will never forget.",
+                  "q": "Ex. 4. 2. My trip to the mountains gave me great ____ that I will never forget.",
                   "a": "memories ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Tourists enjoy the Blue ____ in Iceland.",
+                  "q": "Ex. 4. 3. Tourists enjoy the Blue ____ in Iceland.",
                   "a": "Lagoon ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. The ancient statue was ____ from a single piece of stone.",
+                  "q": "Ex. 4. 4. The ancient statue was ____ from a single piece of stone.",
                   "a": "carved ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Long ago, this city became rich by ____ spices and silk.",
+                  "q": "Ex. 4. 5. Long ago, this city became rich by ____ spices and silk.",
                   "a": "trading ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: trail → ?",
+                  "q": "Ex. 5. Match: trail → ?",
                   "a": "a path or way for walking ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: lagoon → ?",
+                  "q": "Ex. 5. Match: lagoon → ?",
                   "a": "a small lake near the sea ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: charm → ?",
+                  "q": "Ex. 5. Match: charm → ?",
                   "a": "a special beauty or attraction ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: glacier → ?",
+                  "q": "Ex. 5. Match: glacier → ?",
                   "a": "a large mass of ice that moves slowly ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking:</b> In pairs, choose one country you've learned about or would like to visit. Research or recall facts and fill in a chart: Food, Traditions, Famous Landmarks, Interesting Facts. Then talk: a. What's something special about the food in this country? b. What tradition would you like to try? c. Have you ever visited this country before?"
+                  "html": "<b>Speaking, Ex. 6:</b> In pairs, choose one country you've learned about or would like to visit. Research or recall facts and fill in the chart below (Country chosen / Category: Food, Traditions, Famous Landmarks, Interesting Facts / Examples). Use the questions below to talk together: a. What's something special about the food in this country? b. What tradition would you like to try? c. Have you ever visited this country before?"
                 }
               ]
             }
@@ -3269,7 +3241,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter Two: Freedom and Friendship)",
           "steps": [
             {
-              "title": "Reading: Freedom and Friendship",
+              "title": "Reading: Freedom and Friendship (book pp. 79-80)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3278,62 +3250,62 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read: What do you think you can find on a hidden island?"
+                  "html": "<b>Before you read, discuss in pairs. Ex. 1:</b> What do you think you can find on a hidden island? <b>Reading, Ex. 2:</b> Read the following text. Guess the meaning of the words in bold (strange, mysterious, split, shiny, waterfall, appreciate)."
                 },
                 {
                   "t": "story",
                   "emoji": "🏝️",
-                  "text": "When they reached the Hidden Island, they found strange plants, colorful birds, and mysterious caves. Hany suggested, \"Let's split into pairs and explore, but stay close and safe.\"\n\nThey discovered beautiful shells, shiny stones, and even a waterfall. Faris led his group carefully, making sure no one got hurt. Malik used his creativity to draw maps of the island, while Sami shared his discovery of a hidden cave.\n\nWhen they felt tired, they sat by the water and shared stories. \"I appreciate this day,\" said Sami. \"I feel free to be myself.\"\n\nThe friends smiled, knowing that freedom wasn't about doing anything they wanted, but about respecting one another, listening, and working together."
+                  "text": "The Adventure of the Hidden Island\nChapter Two: Freedom and Friendship\nWhen they reached the Hidden Island, they found strange plants, colorful birds, and mysterious caves. Hany suggested, \"Let's split into pairs and explore, but stay close and safe.\"\n\nThey discovered beautiful shells, shiny stones, and even a waterfall. Faris led his group carefully, making sure no one got hurt. Malik used his creativity to draw maps of the island, while Sami shared his discovery of a hidden cave.\n\nWhen they felt tired, they sat by the water and shared stories. \"I appreciate this day,\" said Sami. \"I feel free to be myself.\"\n\nThe friends smiled, knowing that freedom wasn't about doing anything they wanted, but about respecting one another, listening, and working together."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. They found strange plants, colorful birds, and mysterious ____.",
+                  "q": "Ex. 3. 1. They found strange plants, colorful birds, and mysterious ____. (a. houses  b. cars  c. caves  d. schools)",
                   "a": "c. caves ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Hany suggested they split into pairs to explore, but told them to stay close and ____.",
+                  "q": "Ex. 3. 2. Hany suggested they split into pairs to explore, but told them to stay close and ____. (a. quiet  b. safe  c. fast  d. noisy)",
                   "a": "b. safe ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Malik used his creativity to ____ maps of the island.",
+                  "q": "Ex. 3. 3. Malik used his creativity to ____ maps of the island. (a. buy  b. tear  c. draw  d. read)",
                   "a": "c. draw ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Sami said he felt free to ____ when they sat by the water.",
+                  "q": "Ex. 3. 4. Sami said he felt free to ____ when they sat by the water. (a. leave  b. be himself  c. argue  d. eat more)",
                   "a": "b. be himself ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Where did the friends find strange plants and mysterious caves?",
-                  "a": "On the Hidden Island. ✓"
+                  "q": "Ex. 4. 1. Where did the friends find strange plants and mysterious caves?",
+                  "a": "On the Hidden Island. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What did Hany discover on the island?",
-                  "a": "The text does not say what Hany discovered: they found shells, shiny stones and a waterfall, and Sami found a hidden cave. ✓ (low confidence: book question wording)  (إجابة مقترحة)"
+                  "q": "Ex. 4. 2. What did Hany discover on the island?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Why did the friends smile when Sami said he felt free to be himself?",
-                  "a": "Because they knew freedom isn't about doing anything you want, but about respecting one another, listening and working together. ✓"
+                  "q": "Ex. 4. 3. Why did the friends smile when Sami said he felt free to be himself?",
+                  "a": "Because they knew freedom isn't about doing anything you want, but about respecting one another, listening and working together. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What did Hany suggest doing?",
-                  "a": "To split into pairs and explore, but stay close and safe. ✓"
+                  "q": "Ex. 4. 4. What did Hany suggest doing?",
+                  "a": "To split into pairs and explore, but stay close and safe. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 1. Why do you think Hany asked the group to stay close and safe?",
-                  "a": "So nobody gets lost or hurt. ✓ (إجابة مقترحة: open answer)"
+                  "q": "Ex. 5 Critical Thinking. 1. Why do you think Hany asked the group to stay close and safe?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 2. What lesson did the friends learn at the end?",
-                  "a": "Freedom means respecting one another, listening and working together. ✓"
+                  "q": "Ex. 5 Critical Thinking. 2. What lesson did the friends learn at the end?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -3343,7 +3315,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: Around the World",
+              "title": "Dialog: Around the World (book pp. 81-82)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3352,45 +3324,54 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read, ask a classmate: Have you ever visited a place with special traditions or seen a famous landmark? What was it like?"
+                  "html": "<b>Before you read this conversation, ask a classmate:</b> Have you ever visited a place with special traditions or seen a famous landmark? What was it like? <b>Reading, Ex. 1:</b> Read the following text. Guess the meanings of the words in bold (impressive, local, souvenirs)."
                 },
                 {
                   "t": "story",
                   "emoji": "✈️",
-                  "text": "Nada: Hi Noura. I haven't seen you since we were in Prep 1.\nNoura: Yes, it's been a while. I'm really happy to see you.\nNada: What have you done? Have you traveled to another continent?\nNoura: Yes, I have. I've been to Europe! I visited Italy last summer.\nNada: That's amazing! What was the most impressive place you saw?\nNoura: I've visited the Colosseum. It's one of the oldest landmarks I've ever seen.\nNada: Wow! I've always wanted to see it. I heard their historical ceremonies were incredible.\nNoura: Yes! The history there is so rich. And I learned about many local traditions, too.\nNada: Well, I've visited London, and I think that Big Ben is even more impressive than the Colosseum!\nNoura: Wow! I haven't been there yet. Did you buy any souvenirs?\nNada: Yes, I bought a necklace. It's the most beautiful souvenir I've ever had.\nNoura: That sounds lovely. I think traveling is one of the best ways to learn about the world."
+                  "text": "Around the World\nNada: Hi Noura. I haven't seen you since we were in Prep 1.\nNoura: Yes, it's been a while. I'm really happy to see you.\nNada: What have you done? Have you traveled to another continent?\nNoura: Yes, I have. I've been to Europe! I visited Italy last summer.\nNada: That's amazing! What was the most impressive place you saw?\nNoura: I've visited the Colosseum. It's one of the oldest landmarks I've ever seen.\nNada: Wow! I've always wanted to see it. I heard their historical ceremonies were incredible.\nNoura: Yes! The history there is so rich. And I learned about many local traditions, too.\nNada: Well, I've visited London, and I think that Big Ben is even more impressive than the Colosseum!\nNoura: Wow! I haven't been there yet. Did you buy any souvenirs?\nNada: Yes, I bought a necklace. It's the most beautiful souvenir I've ever had.\nNoura: That sounds lovely. I think traveling is one of the best ways to learn about the world."
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Conversation Tip:</b> Use comparatives and superlatives to compare places or experiences. Examples: This is the most impressive place I've visited. This is the best souvenir I've ever bought!"
+                  "html": "<b>Conversation Tip:</b> Use comparatives and superlatives to compare places or experiences. This helps make your conversation more descriptive and fun! Examples: - This is the most impressive place I've visited. - This is the best souvenir I've ever bought!"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What continent has Noura visited?",
-                  "a": "Europe. ✓"
+                  "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 1. What continent has Noura visited?",
+                  "a": "Europe. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What is the most impressive landmark Noura has seen?",
-                  "a": "The Colosseum. ✓"
+                  "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 2. What is the most impressive landmark Noura has seen?",
+                  "a": "The Colosseum. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Why do people bring souvenirs from their travels?",
-                  "a": "To remember the place and the trip. ✓ (إجابة مقترحة)"
+                  "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 3. Why do people bring souvenirs from their travels?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. How is travel helpful for learning about different cultures?",
-                  "a": "You learn about the history and local traditions of other places. ✓  (إجابة مقترحة)"
+                  "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 4. How is travel helpful for learning about different cultures?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary",
+              "title": "Role-Play + Target Vocabulary (book p. 82)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Real Talk Tip:</b> In real conversations, we often mix tenses. Use the present perfect for experiences (I've seen the Citadel in Cairo.) and the past simple for specific details or history (It was built in 1176.)<br><b>Role-Play:</b> Student A: Have you ever seen a famous landmark? Student B: Yes! I've seen the Citadel in Cairo. It is one of the most impressive buildings I've ever seen. Student A: Is that the one built by Salah El Din? Student B: Yes, it was built in 1176 to protect Cairo from attacks. Student A: That's so cool. Did they have any special ceremonies? Student B: Not when I was there, but I learned a lot about its history. Student A: How about going there together one day? Student B: Sure, it will be so fun!"
+                  "html": "<b>Real Talk Tip:</b> In real conversations, we often mix tenses when talking. For example: I've seen the Citadel in Cairo. (present perfect: experience) - It was built in 1176. (past simple: historical fact) Use present perfect to talk about experiences. Use past simple to talk about specific details or history.<br><b>Role-Play, Ex. 3:</b> Read the short conversation below. Then switch roles with your partner and make your own conversation about any well-known landmark that you've visited or read about.<br>Student A: Have you ever seen a famous landmark? Student B: Yes! I've seen the Citadel in Cairo. It is one of the most impressive buildings I've ever seen. Student A: Is that the one built by Salah El Din? Student B: Yes, it was built in 1176 to protect Cairo from attacks. Student A: That's so cool. Did they have any special ceremonies? Student B: Not when I was there, but I learned a lot about its history. Student A: How about going there together one day? Student B: Sure, it will be so fun!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary, Ex. 4 Practice:</b> Work with a partner. Use the words in the box below to fill in the spaces in the following dialog between Mrs. Nadia, a supervisor, and students in a class she is visiting.<br><i>carved - colorful - impressive - local - memory - peace - souvenir - a while</i>"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🏛️",
+                  "text": "Mrs Nadia: Good morning, girls! I heard you visited the Temple of Horus in Edfu last weekend. How was the trip?\nRodayna: Good morning, Mrs Nadia! It was one of the most (1) ........ trips we've ever had!\nSama: Yes, the temple is huge and it has beautifully (2) ........ statues of ancient Egyptian kings.\nZeinab: I think it was even more impressive than the temples we saw in Luxor.\nMrs Nadia: That's wonderful to hear. How long did you stay at the site?\nJoury: We stayed for (3) ........ . There was so much to see and explore.\nMrs Nadia: Did you get anything to remind you of your visit?\nRodayna: I bought a small statue of Horus as a (4) ........ . It's made by a (5) ........ artist from Edfu.\nSama: I got some postcards. They were so (6) ........, with pictures of the temple at sunset.\nMrs Nadia: That sounds lovely. What did you feel while walking around the temple?\nZeinab: Honestly, I had a sense of (7) ........ . It was so calm and quiet inside.\nRodayna: I think this trip gave us the best (8) ........ we'll keep forever.\nMrs Nadia: I'm glad to hear that. You've seen one of the most important temples in Egypt!"
                 },
                 {
                   "t": "reveal",
@@ -3440,11 +3421,11 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: Come Explore with Us! (Writing a social media post)",
           "steps": [
             {
-              "title": "Writing: a social media post",
+              "title": "Writing: a social media post (book pp. 83-84)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Target Language:</b> Cairo is more crowded than Tanta. / Mona is the most intelligent girl in her classroom.<br><b>Target Vocabulary:</b> culture, landmark, souvenirs, traditional, impressive, treasures, organized, curious, trading city, ceremony, population (use at least 6).<br><b>A Social Media Post</b> is a short message people share online. It tells others about your ideas, feelings, or activities. To write one: 1. Start with a catchy intro. 2. Use clear and short sentences. 3. Use emojis and symbols (not too many). 4. Be positive and kind. 5. Check your spelling and grammar."
+                  "html": "<b>Before You Write, Let's Get Ready. Target Language:</b> - Cairo is more crowded than Tanta. - Mona is the most intelligent girl in her classroom.<br><b>Target Vocabulary:</b> Try to include at least 6 of these words in your social media post: culture - landmark - souvenirs - traditional - impressive - treasures - organized - curious - trading city - ceremony - population<br><b>Writing:</b> Read and complete with the suitable words from the box above:"
                 },
                 {
                   "t": "story",
@@ -3478,7 +3459,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Your task: Write a social media post of (90 - 100) words about a country you would like to visit."
+                  "html": "<b>Tip - A Social Media Post:</b> Is a short message people share online. It tells others about your ideas, feelings, or activities. Posts can be words, emojis, pictures, or hashtags. <b>To write a Social Media Post:</b> 1. Start with a catchy intro. Say something interesting, funny or exciting to catch attention. 2. Use clear and short sentences. 3. Use emojis and symbols. Emojis can add fun and feeling, but don't use too many. 4. Be positive and kind. Be respectful. Think before you post. 5. Check your post. Make sure your spelling and grammar are correct.<br><b>Your Task:</b> Write a social media post of (90 - 100) words about a country you would like to visit."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your Task (social media post of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -3488,7 +3474,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing",
+              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing (book pp. 85-86)",
               "blocks": [
                 {
                   "t": "story",
@@ -3497,81 +3483,86 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.1 Traveling helps you learn about other cultures.",
+                  "q": "A.Ex. 1 (T or F) 1 Traveling helps you learn about other cultures.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 Most people travel only to places they know.",
+                  "q": "A.Ex. 1 (T or F) 2 Most people travel only to places they know.",
                   "a": "False ✗  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 You can hear new languages when you travel.",
+                  "q": "A.Ex. 1 (T or F) 3 You can hear new languages when you travel.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.4 Traveling can help you understand people better.",
+                  "q": "A.Ex. 1 (T or F) 4 Traveling can help you understand people better.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1 Cairo is the ____ city of Egypt.",
+                  "q": "B.Ex. 2 (box: continent - capital - tradition - explore - population) 1 Cairo is the ____ city of Egypt.",
                   "a": "capital ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 Asia is the largest ____ in the world.",
+                  "q": "B.Ex. 2 2 Asia is the largest ____ in the world.",
                   "a": "continent ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3 We want to ____ different countries and cultures.",
+                  "q": "B.Ex. 2 3 We want to ____ different countries and cultures.",
                   "a": "explore ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.4 Giving gifts at Eid is an important ____ in many countries.",
+                  "q": "B.Ex. 2 4 Giving gifts at Eid is an important ____ in many countries.",
                   "a": "tradition ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.5 The ____ of China is more than one billion people.",
+                  "q": "B.Ex. 2 5 The ____ of China is more than one billion people.",
                   "a": "population ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.1 Alexandria is bigger than Tanta.",
+                  "q": "C.Ex. 3 (C comparative / S superlative) 1 Alexandria is bigger than Tanta.",
                   "a": "C (comparative) ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.2 Cairo is Africa's largest city.",
+                  "q": "C.Ex. 3 (C comparative / S superlative) 2 Cairo is Africa's largest city.",
                   "a": "S (superlative) ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.3 This is the biggest museum in the city.",
+                  "q": "C.Ex. 3 (C comparative / S superlative) 3 This is the biggest museum in the city.",
                   "a": "S (superlative) ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.4 Sama is tall, but Ahmed is taller.",
+                  "q": "C.Ex. 3 (C comparative / S superlative) 4 Sama is tall, but Ahmed is taller.",
                   "a": "C (comparative) ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.5 Canada is colder than Mexico.",
+                  "q": "C.Ex. 3 (C comparative / S superlative) 5 Canada is colder than Mexico.",
                   "a": "C (comparative) ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "D. Write a paragraph of (90 - 100) words about a country you like."
+                  "html": "<b>D. Writing, Ex. 4:</b> Write a paragraph of (90 - 100) words about a country you like."
+                },
+                {
+                  "t": "reveal",
+                  "q": "D. Writing Ex. 4 (paragraph of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (I can...):</b> find the main idea and key details in travel and culture texts; use new words like continent, capital, culture and population; match words to definitions about travel and geography; understand a guided tour; compare two countries or cultures; use comparatives and superlatives; use the present perfect; write a social media post about a place or country. <b>Life Skills & Values:</b> show curiosity and respect when learning about other cultures."
+                  "html": "<b>My Self-Reflection (book p. 86):</b><br><b>Reading</b> - I can find the main idea and key details in travel and culture texts. / I can understand texts about countries, landmarks, and traditions. / I can answer questions that show my understanding of a travel blog or article.<br><b>Vocabulary</b> - I can use new words like continent, capital, culture, and population correctly. / I can match words to definitions about travel and geography. / I can use comparatives and superlatives with travel and country words.<br><b>Listening</b> - I can understand a guided tour or travel podcast. / I can answer questions after listening to descriptions of places.<br><b>Speaking</b> - I can compare two countries or cultures in a short talk. / I can ask and answer questions about places around the world. / I can join discussions and give my opinions about travel and traditions.<br><b>Language</b> - I can use comparatives (e.g., bigger, more modern) in my sentences. / I can use superlatives (e.g., the most beautiful, the largest) correctly. / I can use the present perfect (e.g., I have never traveled abroad).<br><b>Writing</b> - I can write a social media post about a place or country. / I can use correct grammar and vocabulary when I write.<br><b>Life Skills & Values</b> - I show curiosity and respect when learning about other cultures. / I explore new ideas and express interest in different countries."
                 }
               ]
             }
