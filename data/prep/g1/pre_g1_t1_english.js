@@ -2587,8 +2587,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1 What is the main idea of the text? (إجابة مقترحة)",
-                  "a": "Thinking carefully about the positive and negative sides of a choice helps us make a responsible decision. ✓"
+                  "q": "3.1 What is the main idea of the text?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -2602,9 +2602,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4 What do you think of Youssef's decision? (إجابة مقترحة)",
-                  "a": "It was a good, polite and responsible decision because he explained his reasons and the party stayed small. ✓",
-                  "exp": "Open question."
+                  "q": "3.4 What do you think of Youssef's decision?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -2672,24 +2671,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "True ✓",
-                  "exp": "(إجابة مقترحة) The text says a smart choice can lead to good results while a poor choice might cause problems."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "True ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "False ✗",
-                  "exp": "The text says finishing homework before playing will benefit your grades."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4",
-                  "a": "True ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -2715,17 +2712,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1",
-                  "a": "c. To go to the park. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.2",
-                  "a": "b. He wanted to study for a test. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.3",
-                  "a": "d. He passed the test and felt proud. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -2748,9 +2745,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 (إجابة مقترحة، ثقة منخفضة)",
-                  "a": "will get ✓",
-                  "exp": "The book prints the cue \"(would)\" but the pattern is first conditional (if + present, will). LOW confidence: please check."
+                  "q": "6.1",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -2760,15 +2756,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3 (ثقة منخفضة)",
-                  "a": "should listen ✓",
-                  "exp": "The book's cue is \"(shouldn't)\" but \"shouldn't listen to your teacher carefully\" is not sensible advice. LOW confidence: the literal answer is \"shouldn't listen\"."
+                  "q": "6.3",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.4 (ثقة منخفضة)",
-                  "a": "doesn't do ✓",
-                  "exp": "First conditional needs the present simple. The book's cue \"(didn't)\" does not fit \"his teacher will be angry\"; if the cue is followed literally: \"didn't do\". LOW confidence."
+                  "q": "6.4",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -2859,8 +2853,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is the main idea of the text? (إجابة مقترحة)",
-                  "a": "Adam made a wise decision: he rested and recovered instead of taking a risk with his injured foot, and later won a gold medal. ✓"
+                  "q": "1. What is the main idea of the text?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -2956,8 +2950,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What role did Omar have in the team? (إجابة مقترحة)",
-                  "a": "At the start he wanted to take the lead and finish quickly; later he fixed the pipes. ✓"
+                  "q": "2. What role did Omar have in the team?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -3019,20 +3013,18 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3 What did all children agree to do at the end? (إجابة مقترحة)",
-                  "a": "To respect each other and give everyone a chance to speak (and to keep trying and not give up). ✓"
+                  "q": "6.3 What did all children agree to do at the end?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1 Critical thinking: Why do you think we should have honesty? (إجابة مقترحة)",
-                  "a": "Because honest choices build trust and help the team make good decisions. ✓",
-                  "exp": "Open question."
+                  "q": "7.1 Critical thinking: Why do you think we should have honesty?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2 What might happen if other children didn't refuse what Omar did? (إجابة مقترحة)",
-                  "a": "Lily and others would feel left out, the team would not work well and the machine might fail. ✓",
-                  "exp": "Open question. LOW confidence: the book's wording is unclear."
+                  "q": "7.2 What might happen if other children didn't refuse what Omar did?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -3055,28 +3047,28 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Advice 1 (إجابة مقترحة)",
-                  "a": "You should make a study schedule and review your notes every day. ✓"
+                  "q": "Advice 1",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Advice 2 (إجابة مقترحة)",
-                  "a": "You shouldn't play for too long. You should finish your homework first. ✓"
+                  "q": "Advice 2",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Advice 3 (إجابة مقترحة)",
-                  "a": "You should save some of it. If you save it, you will be able to buy something bigger later. ✓"
+                  "q": "Advice 3",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Advice 4 (إجابة مقترحة)",
-                  "a": "You should start early and make a plan, so you won't feel stressed. ✓"
+                  "q": "Advice 4",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Advice 5 (إجابة مقترحة)",
-                  "a": "You should try different activities, like sports, drawing or reading, and ask a friend to join you. ✓"
+                  "q": "Advice 5",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -3085,9 +3077,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Your task: sample blog post (إجابة مقترحة)",
-                  "a": "Title: Don't Leave It Until the Last Minute!<br>Last month I had a big problem. I left my science project until the last night and I felt very stressed. I made a careless decision, and the consequence was a low mark. You should make a plan and start early. If you plan your time, you will feel calmer. You shouldn't waste time on video games. What is your advice? Share it below! ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "Your task: sample blog post",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -3160,9 +3151,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 3: sample rules (إجابة مقترحة)",
-                  "a": "Students should listen carefully / should respect others / should do their homework. Students shouldn't talk while the teacher speaks / shouldn't use phones in class / shouldn't be careless with school things. ✓",
-                  "exp": "Open project."
+                  "q": "Activity 3: sample rules",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
