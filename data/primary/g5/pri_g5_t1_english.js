@@ -3530,7 +3530,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Read and number the pictures (p103)",
-                  "a": "Picture 1 (Billie standing near the water) = item 3; picture 4 (family in the tent) = item 2. Pictures 2 and 3 both show Billie fishing and making a fire near animals, so items 1 and 4 cannot be placed with certainty: الكتاب لا يحدد"
+                  "a": "Picture 4 (the family in the tent) = item 2. The other pictures show Billie by the water, with a paddle, and by a fire; the book gives no key for them: الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
