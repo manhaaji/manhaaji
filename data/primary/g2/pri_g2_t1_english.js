@@ -1847,23 +1847,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 4: Everyday Life</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple present tense sentences to describe family members and routines<br>• Use possessive adjectives correctly in speech<br>• Recognize and repeat phonics sounds for words with the \"th\" letter sound<br>• Recognize and repeat phonics sounds in long \"o\" and \"u\" words<br><br><b>Listening</b><br>• Understand when someone introduces family members<br>• Follow simple descriptions about daily activities<br><br><b>Reading</b><br>• Recognize family vocabulary words<br>• Read simple sentences describing family routines<br><br><b>Writing</b><br>• Label family members in diagrams<br>• Write family words and simple routine sentences accurately<br>• Write short descriptive sentences about family members"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "father",
-                    "mother",
-                    "sister",
-                    "brother",
-                    "grandmother",
-                    "grandfather",
-                    "wake up",
-                    "eat"
-                  ]
-                },
-                {
-                  "t": "think",
-                  "html": "من يعيش معك في بيتك؟ قدّم أفراد عائلتك بالإنجليزية: «This is my …»."
                 }
               ]
             }
@@ -1885,15 +1868,8 @@ window.richLessonData = {
                   "html": "<b>My Family</b><br>• This is my <b>father / dad</b>. = أبي<br>• This is my <b>mother / mom</b>. = أمي<br>• This is my <b>sister</b>. = أختي<br>• This is my <b>brother</b>. = أخي<br>• This is my <b>grandmother</b>. = جدتي<br>• This is my <b>grandfather</b>. = جدي<br><br><b>Look, listen, and repeat</b><br>Who is she? — This is my mother."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "father",
-                    "mother",
-                    "sister",
-                    "brother",
-                    "grandmother",
-                    "grandfather"
-                  ]
+                  "t": "teach",
+                  "html": "<b>Look, listen, and repeat</b> (ص50): Who is she? — <b>This is my mother.</b>"
                 }
               ]
             },
@@ -1945,6 +1921,10 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
+                  "html": "تتمة التمرين (ص52، الصور الثلاث الأخرى): <b>This is my ____.</b> — <b>This is your ____.</b> — <b>This is your ____.</b> (الكتاب لا يعطي مفتاحًا ولا يحدد الكلمة بوضوح من الصور؛ لا إجابة هنا)."
+                },
+                {
+                  "t": "teach",
                   "html": "<b>Ask and Answer:</b> Who is this? (ثلاث صور: أم تحمل طفلًا، ولد كبير مع طفل صغير، جدّ ينحني أمام ولد). أجب بـ <b>This is my … / This is your …</b>"
                 },
                 {
@@ -1965,6 +1945,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Read and match: This is my grandmother. (صورة الجدة)",
                   "a": "c ✓ This is my grandmother."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and match (العمود الثاني) — a) This is your mother. b) This is your sister. c) This is a pencil case. (صورة الأم تحمل طفلًا)",
+                  "a": "a ✓ This is your mother."
                 },
                 {
                   "t": "reveal",
@@ -2034,13 +2019,8 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Long \"o\" and \"u\" sounds</b><br>• <b>nose</b> = أنف<br>• <b>glue</b> = صمغ<br>• <b>rose</b> = وردة<br>• <b>cube</b> = مكعب"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "nose",
-                    "glue",
-                    "rose",
-                    "cube"
-                  ]
+                  "t": "teach",
+                  "html": "<b>Match the word to the picture</b> (ص55): rose – nose – cube – glue. وصّل كل كلمة بصورتها (مكعب أخضر، أنبوبة صمغ، أنف، وردة)."
                 },
                 {
                   "t": "reveal",
@@ -2079,7 +2059,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Write the missing letter: gl_e",
+                  "q": "Write the missing letter: g_ue",
                   "a": "glue ✓ (u)"
                 }
               ]
@@ -2133,19 +2113,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>My Life at Home</b><br>• <b>wake up</b> = أستيقظ<br>• <b>eat</b> = آكل<br>• <b>play</b> = ألعب<br>• <b>sleep</b> = أنام<br>• <b>brush</b> = أفرّش<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>walk</b> = أمشي<br><br>What do you do in the morning?<br>I <b>brush</b> my teeth.<br>I <b>play</b>."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "wake up",
-                    "eat",
-                    "play",
-                    "sleep",
-                    "brush",
-                    "read",
-                    "wash",
-                    "walk"
-                  ]
                 }
               ]
             },
@@ -2284,15 +2251,8 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Digraph \"th\" sound</b><br>• <b>thin</b> = نحيف<br>• <b>thick</b> = سميك<br>• <b>thumb</b> = إبهام<br>• <b>thunder</b> = رعد<br>• <b>math</b> = رياضيات<br>• <b>teeth</b> = أسنان"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "thin",
-                    "thick",
-                    "thumb",
-                    "thunder",
-                    "math",
-                    "teeth"
-                  ]
+                  "t": "teach",
+                  "html": "<b>Match the word to the picture</b> (ص61): thin – thick – thumb – thunder – math – teeth. وصّل كل كلمة بصورتها في الكتاب."
                 },
                 {
                   "t": "reveal",
@@ -2366,40 +2326,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can say what I do in the morning.<br>• I can say what I do at night.<br>• I can ask and answer questions using full sentences.<br>• I can say family words in English."
-                }
-              ]
-            },
-            {
-              "title": "4) مراجعة شفهية للوحدة",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "كيف تقدّم أمك بالإنجليزية؟",
-                  "a": "This is my mother. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تسأل عن شخص في الصورة؟",
-                  "a": "Who is this? / Who is she? ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "متى نستخدم 's؟",
-                  "a": "عندما يملك شخص شيئًا: It's Ahmed's car. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "ماذا تفعل في الصباح؟",
-                  "a": "I brush my teeth. / I play. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "اذكر كلمتين فيهما صوت th.",
-                  "a": "thin, thick, thumb, thunder, math, teeth ✓"
-                },
-                {
-                  "t": "think",
-                  "html": "اكتب جملتين عن عائلتك مثل: «This is my grandmother. She is kind.»"
                 }
               ]
             }
