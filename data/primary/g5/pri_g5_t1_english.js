@@ -2085,6 +2085,11 @@ window.richLessonData = {
                   "html": "<b>Look, read, and check the correct picture.</b> Where do we play sports?"
                 },
                 {
+                  "t": "reveal",
+                  "q": "Where do we play sports?",
+                  "a": "The picture of the sports field (derived from the pictures) ✓"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_english/u4/01-vocabulary.mp3",
                   "label": "🎧 Listen, look, and repeat"
@@ -2092,17 +2097,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>restaurant</b><br>• <b>coffee shop</b><br>• <b>bakery</b><br>• <b>supermarket</b><br>• <b>club</b><br>• <b>theme park</b>"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "restaurant",
-                    "coffee shop",
-                    "bakery",
-                    "supermarket",
-                    "club",
-                    "theme park"
-                  ]
                 },
                 {
                   "t": "teach",
@@ -2250,6 +2244,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen and write the word you hear under its picture.</b> field - cottage – community center – barn – main square"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Pictures 1-5",
+                  "a": "1. field  2. main square  3. barn  4. community center  5. cottage (derived from the pictures; item 1 is given in the book) ✓"
                 },
                 {
                   "t": "audio",
@@ -2532,6 +2531,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>On the next page, write a narrative text about a city/village that you like.</b><br>Title / Introduction / Paragraph 1 / Paragraph 2 / Conclusion (Write about why it's your favorite place in Egypt.)<br><br><b>Let's Draw!</b> Show us the city/village you chose to write about."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Lesson 5: Think and Create — Research (ص74)</b><br><b>Learn!</b> Why Do We Research Anything? That's easy! We research to learn something new, something we didn't know before.<br><b>Steps:</b> Look at the model, below. Here are four easy steps to get you started.<br>1. Pick a topic. (Example: The Pyramids.)<br>2. Ask a question (?) (Example: When were they built?)<br>3. Look for information. (Example: Built between 2600 and 2500 BC, in Giza. Khofu, Khafre, Menkaure.)<br>4. Organize what you find. (Example: List the information in complete sentences.)<br><b>1. Now, it's your turn. Research: The Platypus.</b><br><b>My Research</b><br>Topic: The Platypus<br>Ask a question: ....<br>Look for information: ....<br>Organize what you find: (What new thing did you learn?) ...."
                 }
               ]
             }
