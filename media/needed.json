@@ -1,5 +1,5 @@
 {
- "count": 5,
+ "count": 6,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -81,6 +81,22 @@
    "stepTitle": "قصة «في النادي»",
    "description": "هيا نتعلم كلمات جديدة — نشاط ١: أصل كل جملة بالصورة التي تدل عليها: أزور جدي وجدتي يوم العطلة. / أتناول الأطعمة المتنوعة. / أحرص على الاهتمام بقطتي. / اشترى لي أبي لعبتي المفضلة.",
    "prompt": "Clean educational illustration for an Egyptian primary grade 2 ar lesson. Show: قصة «في النادي» — هيا نتعلم كلمات جديدة — نشاط ١: أصل كل جملة بالصورة التي تدل عليها: أزور جدي وجدتي يوم العطلة. / أتناول الأطعمة المتنوعة. / أحرص على الاهتمام بقطتي. / اشترى لي أبي لعبتي المفضلة.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g2/pri_g2_t1_ar/u3-l6-s1.webp",
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u3-l6-s1",
+   "subject": "ar",
+   "stage": "ابتدائي",
+   "grade": 2,
+   "term": 1,
+   "unit": 3,
+   "lesson": 6,
+   "step": 1,
+   "lessonTitle": "🗣️ أتحدث وأكتب",
+   "stepTitle": "أتحدث: أنشطتي المميزة",
+   "description": "أتحدث وأعبر — أنا والكمبيوتر: ألاحظ الصور التالية، ثم أجيب عن الأسئلة التالية شفهيًا: (أ) صف الصور التي أمامك. (ب) بم يشعر حسام في الصورة الثانية؟ ولماذا؟ (جـ) كم دقيقة تجلس أمام الكمبيوتر؟ هل تلعب وتتحرك مع أصدقائك؟ (تحدث بصوت واضح، واستمع إلى صديقك في أثناء حديثه)",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 2 ar lesson. Show: أتحدث: أنشطتي المميزة — أتحدث وأعبر — أنا والكمبيوتر: ألاحظ الصور التالية، ثم أجيب عن الأسئلة التالية شفهيًا: (أ) صف الصور التي أمامك. (ب) بم يشعر حسام في الصورة الثانية؟ ولماذا؟ (جـ) كم دقيقة تجلس أمام الكمبيوتر؟ هل تلعب وتتحرك مع أصدقائك؟ (تحدث بصوت واضح، واستمع إلى صديقك في أثناء حديثه). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   }
  ]
 }
