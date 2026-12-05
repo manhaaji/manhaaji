@@ -3581,7 +3581,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Making Your Ideas Happen",
           "steps": [
             {
-              "title": "Reading: Making your Ideas Happen",
+              "title": "Reading: Making your Ideas Happen (book pp. 88-89)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3590,7 +3590,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. Why do you think people make new inventions? 2. What makes a new idea useful for people?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Answer the following questions. 1. Why do you think people make new inventions? 2. What makes a new idea useful for people?"
                 },
                 {
                   "t": "story",
@@ -3598,84 +3598,72 @@ window.richLessonData = {
                   "text": "Making your Ideas Happen\nHave you ever had a great idea and wondered how to make it real? Many inventions start with a simple thought. To turn that thought into something real and useful takes some work and a few easy steps. First, you need to find a problem. Inventors look at the world and ask, \"What could be better?\" Once they find a problem, they start thinking of ways to solve it.\nNext, you need to make a plan. This means you might draw pictures, list the things you need, and decide how your invention will work. Then, you build a model of your idea using simple stuff.\nAfter you build your model, you have to test it. You ask questions like, \"Does it do what I want it to? Is it safe? Can I make it better?\" If it doesn't work, you change it, and test it again.\nFinally, when your invention works well, you might show it to other people, build a real version, or even try to sell it.\nInventions don't have to be big or complex. What's important is the impact - how your invention helps people or solves a problem. With some imagination, patience, and effort, anyone can turn a simple idea into something that makes a difference."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "complex",
-                    "impact",
-                    "step",
-                    "thought",
-                    "version",
-                    "model"
-                  ]
+                  "t": "reveal",
+                  "q": "Ex. 3. 1. The first step in turning an idea into an invention is ____. (a. building a model  b. making a plan  c. finding a problem  d. showing it to other people)",
+                  "a": "c. finding a problem ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The first step in turning an idea into an invention is ____.",
-                  "a": "c. finding a problem ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. A \"model\" of an idea is used for ____.",
+                  "q": "Ex. 3. 2. A \"model\" of an idea is used for ____. (a. selling the invention  b. testing if the idea works  c. finding a problem to solve  d. drawing a picture of the invention)",
                   "a": "b. testing if the idea works ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. The final step mentioned in the text is ____.",
-                  "a": "d. showing or selling the invention ✓"
+                  "q": "Ex. 3. 3. The final step mentioned in the text is ____. (a. thinking of ways to solve the problem  b. testing the model  c. making a plan  d. showing or selling the invention)",
+                  "a": "d. showing or selling the invention ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. According to the text, the most important thing about an invention is ____.",
-                  "a": "d. the impact it has on people ✓"
+                  "q": "Ex. 3. 4. According to the text, the most important thing about an invention is ____. (a. how big it is  b. how difficult it is  c. the people who make it  d. the impact it has on people)",
+                  "a": "d. the impact it has on people ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. How do inventors start to think of ways to solve a problem?",
-                  "a": "They look at the world, ask \"What could be better?\", find a problem and then think of ways to solve it. ✓"
+                  "q": "Ex. 4. 1. How do inventors start to think of ways to solve a problem?",
+                  "a": "They look at the world, ask \"What could be better?\", find a problem and then think of ways to solve it. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Why is it important to test your model and make changes if it doesn't work well?",
+                  "q": "Ex. 4. 2. Why is it important to test your model and make changes if it doesn't work well?",
                   "a": "To check that it works, is safe and can be better; if it doesn't work, you change it and test it again. ✓  (إجابة مقترحة)"
                 }
               ]
             },
             {
-              "title": "Vocabulary + Speaking",
+              "title": "Vocabulary + Speaking (book p. 89)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: complex → ?",
+                  "q": "Ex. 5. Match: complex → ?",
                   "a": "something that has many parts and may be difficult to understand ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: impact → ?",
+                  "q": "Ex. 5. Match: impact → ?",
                   "a": "a strong effect that something has on someone or something ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: step → ?",
+                  "q": "Ex. 5. Match: step → ?",
                   "a": "an action in a series that is part of a process or procedure ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: thought → ?",
+                  "q": "Ex. 5. Match: thought → ?",
                   "a": "an idea, opinion, or something that comes to your mind ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: version → ?",
+                  "q": "Ex. 5. Match: version → ?",
                   "a": "a particular form of something that is different from others of the same type ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Use the words in sentences of your own.</b> Example from the book: Her speech made a strong impact on the audience."
+                  "html": "<b>Ex. 6:</b> In pairs, use the above words in sentences of your own. <b>Example:</b> Her speech made a strong impact on the audience."
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: The biggest problem in my daily life. Think: What is the biggest problem in your daily life? Ask your partner: How did you solve it? How did you feel before and after solving the problem? Share what you think about your biggest problem. Model: My biggest problem is managing time."
+                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer about the biggest problem in your daily life. Topic: The biggest problem in my daily life. 1. Think: What is the biggest problem in your daily life? 2. Pair: Ask your partner: - How did you solve it? - How did you feel before and after solving the problem? 3. Share: Tell your class what you think about your biggest problem.<br>Speech bubbles in the book: «What is the biggest problem in your daily life ?» / «My biggest problem is managing time.»"
                 }
               ]
             }
@@ -3685,7 +3673,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Inspiring Innovators",
           "steps": [
             {
-              "title": "Listening: Ahmed Zewail (Audioscripts, Lesson 2 page 90 Exercise 2)",
+              "title": "Listening: Ahmed Zewail (Audioscripts, Lesson 2 page 90 Exercise 2) (book p. 90-91; audioscript: back matter)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3694,11 +3682,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. Do you think hard work is important? 2. Why do you think Zewail is considered a role model?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Answer the following questions. 1. Do you think hard work is important? 2. Why do you think Zewail is considered a role model?"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Listening Tip:</b> Infer the speaker's tone, attitude or emotion. This includes recognizing how someone feels or what their attitude is, based on the way they speak and not just the words they say. The speaker might feel happy, bored, excited, cheerful, hopeful, etc."
+                  "html": "<b>Listening Tip - Identifying the speaker's tone, attitude, or emotion:</b> This includes recognizing how someone feels or what their attitude is based on the emotions in their voice - not just the words they say. The speaker might feel happy, bored, excited, cheerful, hopeful, etc."
                 },
                 {
                   "t": "story",
@@ -3708,135 +3696,135 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Ahmed Zewail was born in ____.",
-                  "a": "c. Damanhur ✓"
+                  "q": "Listening Ex. 2. 1. Ahmed Zewail was born in ____. (a. Cairo  b. Alexandria  c. Damanhur  d. Giza)",
+                  "a": "c. Damanhur ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Zewail became a professor of chemistry at ____.",
-                  "a": "d. California Institute of Technology ✓"
+                  "q": "Listening Ex. 2. 2. Zewail became a professor of chemistry at ____. (a. Harvard University  b. Cairo University  c. Oxford University  d. California Institute of Technology)",
+                  "a": "d. California Institute of Technology ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. The Nobel Prize Zewail received was in ____.",
-                  "a": "c. Chemistry ✓"
+                  "q": "Listening Ex. 2. 3. The Nobel Prize Zewail received was in ____. (a. Physics  b. Medicine  c. Chemistry  d. Literature)",
+                  "a": "c. Chemistry ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 1. Zewail's most famous discovery was in astronomy.",
-                  "a": "False ✗ (the femtosecond, in chemistry)  (إجابة مقترحة)"
+                  "q": "Ex. 3 (T or F). T/F 1. Zewail's most famous discovery was in astronomy.",
+                  "a": "False ✗  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. He studied first at Alexandria University.",
+                  "q": "Ex. 3 (T or F). T/F 2. He studied first at Alexandria University.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Zewail was the second Arab scientist to receive the Nobel Prize in Chemistry.",
-                  "a": "False ✗ (the first)  (إجابة مقترحة)"
+                  "q": "Ex. 3 (T or F). T/F 3. Zewail was the second Arab scientist to receive the Nobel Prize in Chemistry.",
+                  "a": "False ✗  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. In which year did Zewail win the Nobel Prize?",
-                  "a": "In 1999. ✓"
+                  "q": "Ex. 4. 1. In which year did Zewail win the Nobel Prize?",
+                  "a": "In 1999. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. If Zewail were alive, what would he do?",
-                  "a": "He would be proud of a lot of young inventors. ✓"
+                  "q": "Ex. 4. 2. If Zewail were alive, what would he do?",
+                  "a": "He would be proud of a lot of young inventors. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What did Zewail always believe in?",
+                  "q": "Ex. 4. 3. What did Zewail always believe in?",
                   "a": "The power of education. He always advised young people to work hard, read more and never give up. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 1. Zewail's ____ discovery opened the door for new research.",
+                  "q": "Ex. 5 (box: inventors - workhard - scientific - success) 1. Zewail's ____ discovery opened the door for new research.",
                   "a": "scientific ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. He always advised young people to ____.",
+                  "q": "Ex. 5. 2. He always advised young people to ____.",
                   "a": "work hard ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. If students work hard like Zewail, they will achieve great ____.",
+                  "q": "Ex. 5. 3. If students work hard like Zewail, they will achieve great ____.",
                   "a": "success ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Zewail inspired a lot of young scientists and ____.",
+                  "q": "Ex. 5. 4. Zewail inspired a lot of young scientists and ____.",
                   "a": "inventors ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: If I had a time machine. Think: What would you do if you had a time machine? Ask your partner: Who would you help? Why would you do that? Share your answers with the class."
+                  "html": "<b>Think-Pair-Share (Speaking), Ex. 6:</b> Ask and answer about if you had a time machine. Topic: If I had a time machine. 1. Think: What would you do if you had a time machine? 2. Pair: Ask your partner: - Who would you help? - Why would you do that? 3. Share: your answers with the class."
                 }
               ]
             },
             {
-              "title": "Language in Use: first and second conditionals",
+              "title": "Language in Use: first and second conditionals (book p. 91)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>First conditional:</b> If + present simple, will + infinitive. If it rains, we will stay home. Used for real or possible situations in the future.<br><b>Second conditional:</b> If + past simple, would + infinitive. If I had wings, I would fly. Used for unreal or imaginary situations in the present or future."
+                  "html": "<b>Tip - First conditional:</b> If + present simple, will + infinitive. If it rains, we will stay home. We use the first conditional to express real or possible situations in the future.<br><b>Second conditional:</b> If + past simple, would + infinitive. If I had wings, I would fly. We use the second conditional to express unreal or imaginary situations in present or future."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. If it rained tomorrow, we (stay) at home.",
+                  "q": "Ex. 7. 1. If it rained tomorrow, we (stay) at home.",
                   "a": "would stay ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. If I (have) a plane, I would fly around the world.",
+                  "q": "Ex. 7. 2. If I (have) a plane, I would fly around the world.",
                   "a": "had ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. If you study, you (pass) the test.",
+                  "q": "Ex. 7. 3. If you study, you (pass) the test.",
                   "a": "will pass ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. If I (get) up early, I would not be late.",
+                  "q": "Ex. 7. 4. If I (get) up early, I would not be late.",
                   "a": "got ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. If you help me, I (finish) faster.",
+                  "q": "Ex. 7. 5. If you help me, I (finish) faster.",
                   "a": "will finish ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6. If I finish my homework, I (play) video games.",
+                  "q": "Ex. 7. 6. If I finish my homework, I (play) video games.",
                   "a": "will play ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "7. If I (am) a bird, I would fly to school.",
+                  "q": "Ex. 7. 7. If I (am) a bird, I would fly to school.",
                   "a": "were ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 1. If it will rain tomorrow, we will cancel the picnic.",
+                  "q": "Ex. 8. 1. If it will rain tomorrow, we will cancel the picnic.",
                   "a": "If it rains tomorrow, we will cancel the picnic. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 2. If I had a car, I will drive to school.",
+                  "q": "Ex. 8. 2. If I had a car, I will drive to school.",
                   "a": "If I had a car, I would drive to school. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 3. If she study hard, she'll pass the exam.",
+                  "q": "Ex. 8. 3. If she study hard, she'll pass the exam.",
                   "a": "If she studies hard, she'll pass the exam. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 4. If I wins the race, I will be happy.",
+                  "q": "Ex. 8. 4. If I wins the race, I will be happy.",
                   "a": "If I win the race, I will be happy. ✓  (إجابة مقترحة)"
                 }
               ]
@@ -3847,7 +3835,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: A Man of Impact",
           "steps": [
             {
-              "title": "Reading: Hany Azer",
+              "title": "Reading: Hany Azer (book p. 92)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3856,7 +3844,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: Have you heard of Hany Azer before? What is he famous for?"
+                  "html": "<b>Before you start. Ex. 1:</b> Answer the following question. Have you heard of Hany Azer before? What is he famous for? <b>Reading, Ex. 2:</b> Read the following text. Who's the text about?"
                 },
                 {
                   "t": "story",
@@ -3868,59 +3856,48 @@ window.richLessonData = {
                   "html": "<b>Tip - Context Clues:</b> You can understand or guess the meaning of unknown words or phrases by reading the sentences before and after them."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "chief",
-                    "biomedical",
-                    "engineer",
-                    "sensors",
-                    "inventors"
-                  ]
+                  "t": "reveal",
+                  "q": "Ex. 2. Who is the text about?",
+                  "a": "Hany Azer, a famous Egyptian engineer. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Who is the text about?",
-                  "a": "Hany Azer, a famous Egyptian engineer. ✓"
+                  "q": "Ex. 3. 1. What big project did Hany Azer work on in Germany?",
+                  "a": "He was the chief engineer for the Berlin Main Station. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What big project did Hany Azer work on in Germany?",
-                  "a": "He was the chief engineer for the Berlin Main Station. ✓"
+                  "q": "Ex. 3. 2. What do Hany Azer and his relative believe in?",
+                  "a": "Using science and technology to help people live better lives. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What do Hany Azer and his relative believe in?",
-                  "a": "Using science and technology to help people live better lives. ✓"
+                  "q": "Ex. 3. 3. Why is Hany Azer considered a role model?",
+                  "a": "He supports science and young inventors, and he is a role model for many students. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Why is Hany Azer considered a role model?",
-                  "a": "He supports science and young inventors, and he is a role model for many students. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. Hany Azer is a famous Egyptian ____.",
+                  "q": "Ex. 4 (box: chief - biomedical - engineer - sensors - inventors) 1. Hany Azer is a famous Egyptian ____.",
                   "a": "engineer ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. He worked as the ____ engineer for the Berlin Main Station.",
+                  "q": "Ex. 4. 2. He worked as the ____ engineer for the Berlin Main Station.",
                   "a": "chief ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. His relative is a ____ engineer.",
+                  "q": "Ex. 4. 3. His relative is a ____ engineer.",
                   "a": "biomedical ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Biomedical engineers use tools like ____ to help patients.",
+                  "q": "Ex. 4. 4. Biomedical engineers use tools like ____ to help patients.",
                   "a": "sensors ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Hany Azer is a role model because he supports young ____.",
+                  "q": "Ex. 4. 5. Hany Azer is a role model because he supports young ____.",
                   "a": "inventors ✓  (إجابة مقترحة)"
                 }
               ]
@@ -3931,7 +3908,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter Three: Teamwork)",
           "steps": [
             {
-              "title": "Reading: Teamwork",
+              "title": "Reading: Teamwork (book pp. 93-94)",
               "blocks": [
                 {
                   "t": "audio",
@@ -3940,67 +3917,67 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read: 1. Did you work in a team before? What did you do? 2. What made the teamwork successful?"
+                  "html": "<b>Before you read, discuss in pairs. Ex. 1:</b> Answer the following questions. 1. Did you work in a team before? What did you do? 2. What made the teamwork successful? <b>Reading, Ex. 2:</b> Read the following text. Guess the meaning of the words in bold (gathered, leadership, shine, appreciation, teamwork, reminding)."
                 },
                 {
                   "t": "story",
                   "emoji": "⛵",
-                  "text": "As the sun set, the children gathered to leave the island. They agreed that their friendship grew stronger. Hany said, \"Leadership isn't about being the loudest, it's about caring for others and helping them shine.\"\n\nMalik added, \"And creativity makes every adventure more fun!\"\n\nThey sailed back home under the pink sky, their hearts full of joy and appreciation for the world and for each other.\n\nBack in the village, they shared their story, inspiring other children to explore, create, and lead with kindness, respect, and teamwork.\n\nFrom that day, the four friends became known as \"The Island Explorers,\" always reminding others to appreciate freedom, show respect, and let their creativity lead the way."
+                  "text": "The Adventure of the Hidden Island\nChapter Three: Teamwork\nAs the sun set, the children gathered to leave the island. They agreed that their friendship grew stronger. Hany said, \"Leadership isn't about being the loudest, it's about caring for others and helping them shine.\"\n\nMalik added, \"And creativity makes every adventure more fun!\"\n\nThey sailed back home under the pink sky, their hearts full of joy and appreciation for the world and for each other.\n\nBack in the village, they shared their story, inspiring other children to explore, create, and lead with kindness, respect, and teamwork.\n\nFrom that day, the four friends became known as \"The Island Explorers,\" always reminding others to appreciate freedom, show respect, and let their creativity lead the way."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The children agreed that their ____ grew stronger.",
-                  "a": "c. friendship ✓"
+                  "q": "Ex. 3. 1. The children agreed that their ____ grew stronger. (a. boat  b. hunger  c. friendship  d. map)",
+                  "a": "c. friendship ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Hany said that leadership is about caring for others and helping them ____.",
-                  "a": "b. shine ✓"
+                  "q": "Ex. 3. 2. Hany said that leadership is about caring for others and helping them ____. (a. disappear  b. shine  c. cry  d. hide)",
+                  "a": "b. shine ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. They sailed back home under the ____ sky.",
-                  "a": "d. pink ✓"
+                  "q": "Ex. 3. 3. They sailed back home under the ____ sky. (a. dark  b. gray  c. cloudy  d. pink)",
+                  "a": "d. pink ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. The four friends became known as \"The Island ____\".",
-                  "a": "c. Explorers ✓"
+                  "q": "Ex. 3. 4. The four friends became known as \"The Island ____\". (a. Teachers  b. Chiefs  c. Explorers  d. Builders)",
+                  "a": "c. Explorers ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What did the children agree on as they prepared to leave the island?",
-                  "a": "That their friendship grew stronger. ✓"
+                  "q": "Ex. 4. 1. What did the children agree on as they prepared to leave the island?",
+                  "a": "That their friendship grew stronger. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Who said, \"Creativity makes every adventure more fun!\"?",
-                  "a": "Malik. ✓"
+                  "q": "Ex. 4. 2. Who said, \"Creativity makes every adventure more fun!\"?",
+                  "a": "Malik. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How did the friends inspire other children back in the village?",
-                  "a": "They shared their story, inspiring them to explore, create, and lead with kindness, respect, and teamwork. ✓"
+                  "q": "Ex. 4. 3. How did the friends inspire other children back in the village?",
+                  "a": "They shared their story, inspiring them to explore, create, and lead with kindness, respect, and teamwork. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What important lesson did the friends share?",
+                  "q": "Ex. 4. 4. What important lesson did the friends share?",
                   "a": "Leadership is caring for others and helping them shine; appreciate freedom and show respect. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 1. Why is helping others important in leadership?",
-                  "a": "Because a leader cares for others and helps them shine. ✓ (إجابة مقترحة: open answer)"
+                  "q": "Ex. 5 Critical Thinking. 1. Why is helping others important in leadership?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 2. Why do group names make people kinder?",
-                  "a": "They make people feel they belong to a team. ✓ (إجابة مقترحة: open answer)"
+                  "q": "Ex. 5 Critical Thinking. 2. Why do group names make people kinder?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 3. What message would you share with the village?",
-                  "a": "Open answer. Model: Work together and respect everyone's ideas. ✓ (إجابة مقترحة)"
+                  "q": "Ex. 5 Critical Thinking. 3. What message would you share with the village?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -4010,7 +3987,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: Young Innovators",
+              "title": "Dialog: Young Innovators (book p. 95)",
               "blocks": [
                 {
                   "t": "audio",
@@ -4019,45 +3996,54 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read, ask a classmate: What does it mean to be an innovator?"
+                  "html": "<b>Before you read this conversation, ask a classmate:</b> What does it mean to be an innovator? <b>Reading, Ex. 1:</b> Read the following dialog."
                 },
                 {
                   "t": "story",
                   "emoji": "🧪",
-                  "text": "Zeina: Did you hear about that student competition for young inventors?\nLina: Yes! Our teacher said that if we brainstormed together, we might come up with a great idea.\nZeina: That's true. Last year, a student created a water-saving device. Her innovation made a big impact on her town.\nLina: Impressive! If I had more time, I would design a solar-powered backpack.\nZeina: That's a great idea. If we built a simple model, we could test how it works.\nLina: If we get honest feedback, we will know how to improve it.\nZeina: Exactly. Innovations don't have to be perfect at first—they just need to solve a real problem.\nLina: Right. If we keep trying, we might make something useful for lots of people."
+                  "text": "Young Innovators\nZeina: Did you hear about that student competition for young inventors?\nLina: Yes! Our teacher said that if we brainstormed together, we might come up with a great idea.\nZeina: That's true. Last year, a student created a water-saving device. Her innovation made a big impact on her town.\nLina: Impressive! If I had more time, I would design a solar-powered backpack.\nZeina: That's a great idea. If we built a simple model, we could test how it works.\nLina: If we get honest feedback, we will know how to improve it.\nZeina: Exactly. Innovations don't have to be perfect at first—they just need to solve a real problem.\nLina: Right. If we keep trying, we might make something useful for lots of people."
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Conversation Tip:</b> Use \"if\" sentences to share ideas clearly. They help you explore creative thoughts without sounding too direct. Examples: If we had more time, we could test more ideas. If we got good feedback, we might win the competition."
+                  "html": "<b>Conversation Tip:</b> Use \"if\" sentences to share ideas clearly. They help you explore creative thoughts without sounding too direct. Example: - If we had more time, we could test more ideas. - If we got good feedback, we might win the competition."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Why does Lina say it's important to brainstorm?",
-                  "a": "Because if they brainstormed together, they might come up with a great idea. ✓"
+                  "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 1. Why does Lina say it's important to brainstorm?",
+                  "a": "Because if they brainstormed together, they might come up with a great idea. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What kind of innovation helped a town in the past?",
-                  "a": "A water-saving device. ✓"
+                  "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 2. What kind of innovation helped a town in the past?",
+                  "a": "A water-saving device. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Why is feedback important when testing a model?",
-                  "a": "Because with honest feedback they will know how to improve it. ✓"
+                  "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 3. Why is feedback important when testing a model?",
+                  "a": "Because with honest feedback they will know how to improve it. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What kind of impact do you think young people can have if they innovate?",
-                  "a": "Open answer. Model: They can solve real problems and help their communities. ✓ (إجابة مقترحة)"
+                  "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 4. What kind of impact do you think young people can have if they innovate?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary",
+              "title": "Role-Play + Target Vocabulary (book p. 96)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Role-Play:</b> Student A: If we brainstorm before the deadline, we might finish in time. Student B: Great! If your model works, we could show it at school. Student A: Yes, and if people give us helpful feedback, we'll improve it. Student B: Imagine the impact it could have if others used this idea. Student A: That's the power of innovation—small ideas can make a big difference!"
+                  "html": "<b>Role-Play, Ex. 3:</b> 1. Read the role play below together once. 2. Take turns sharing the steps taken to invent something. 3. Switch roles and repeat.<br>Student A: If we brainstorm before the deadline, we might finish in time. Student B: Great! If your model works, we could show it at school. Student A: Yes, and if people give us helpful feedback, we'll improve it. Student B: Imagine the impact it could have if others used this idea. Student A: That's the power of innovation—small ideas can make a big difference!"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary, Ex. 4 Practice:</b> Work with a partner. Use the words in the box to fill in the spaces in the dialog between Mr. Nasser, a teacher, and his daughter Asmaa.<br><i>come up with / deadline / feedback / make a difference / solar-powered / water saving</i>"
+                },
+                {
+                  "t": "story",
+                  "emoji": "💡",
+                  "text": "Mr. Nasser: Asmaa, I heard you're working on a new project. What is it about?\nAsmaa: Yes, Dad! I'm designing a (1) ........ water pump for farms in dry areas.\nMr. Nasser: That sounds impressive! If you (2) ........ a good design, it can really help poor communities.\nAsmaa: That's what I'm hoping for. I want to (3) ........ by saving both water and energy.\nMr. Nasser: Did you test the (4) ........ system?\nAsmaa: No. I still need to get some (5) ........ from my science teacher before the final model.\nMr. Nasser: Well, if you don't manage your time carefully, you may miss the (6) ........ .\nAsmaa: Don't worry, Dad. I think this version will work just fine."
                 },
                 {
                   "t": "reveal",
@@ -4097,16 +4083,16 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: A biography about Ahmed Idris (Writing)",
           "steps": [
             {
-              "title": "Writing: a biography",
+              "title": "Writing: a biography (book p. 97)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Target Vocabulary:</b> victory, enemy, honored, army, secretly, smart (use at least 6 in your biography).<br><b>Tip:</b> A biography tells who they are, what they did, and why they are important."
+                  "html": "<b>Before You Write, Let's Get Ready. Target Language:</b> Use language correctly.<br><b>Target Vocabulary:</b> Try to use at least 6 of these words in your biography: victory - enemy - honored - army - secretly - smart<br><b>Tip:</b> A biography is the story of a person's life. It tells us who they are, what they did, and why they are important.<br><b>Writing:</b> Read a biography about Ahmed Idris."
                 },
                 {
                   "t": "story",
                   "emoji": "🎖️",
-                  "text": "Ahmed Idris was a brave Nubian soldier in the Egyptian (1) ____. He served in the Border Guard during the 1970s. In 1973, before the October War, he suggested using the Nubian language as a secret code for the army. His idea was very (2) ____ because the Nubian language was not written and was only known by Nubian people. The (3) ____ could not understand it. Thanks to his idea, the Egyptian army sent messages safely and (4) ____. In 2017, President Abdel Fattah El-Sisi officially (5) ____ Idris with the Order of the Sinai Star, for his great role in the (6) ____."
+                  "text": "A biography about Ahmed Idris\nAhmed Idris was a brave Nubian soldier in the Egyptian (1) ____. He served in the Border Guard during the 1970s. In 1973, before the October War, he suggested using the Nubian language as a secret code for the army. His idea was very (2) ____ because the Nubian language was not written and was only known by Nubian people. The (3) ____ could not understand it. Thanks to his idea, the Egyptian army sent messages safely and (4) ____. In 2017, President Abdel Fattah El-Sisi officially (5) ____ Idris with the Order of the Sinai Star, for his great role in the (6) ____."
                 },
                 {
                   "t": "reveal",
@@ -4141,6 +4127,11 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "Your task: Write a biography of (90-100) words about your role model. Use the vocabulary and grammar you learned in Unit 6."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your Task (biography of 90-100 words about your role model)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -4150,55 +4141,60 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Vocabulary  B. Language  C. Writing",
+              "title": "A. Vocabulary  B. Language  C. Writing (book pp. 98-99)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "A.1 We need to ____ the model before making the final product.",
+                  "q": "A.Ex. 1. We need to ____ the model before making the final product. (a. present  b. test  c. impact  d. think)",
                   "a": "b. test ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 An ____ is someone who creates new ideas, products, or ways of doing things.",
+                  "q": "A.Ex. 1. An ____ is someone who creates new ideas, products, or ways of doing things. (a. innovator  b. scientist  c. teacher  d. doctor)",
                   "a": "a. innovator ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 To ____ something means to make it better or more effective.",
+                  "q": "A.Ex. 1. To ____ something means to make it better or more effective. (a. improve  b. explain  c. decide  d. break)",
                   "a": "a. improve ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.4 The ____ of Yasmine's invention was that it cleaned water and produced biofuel at the same time.",
-                  "a": "c. impact ✓ (low confidence: \"solution\" also fits)  (إجابة مقترحة)"
+                  "q": "A.Ex. 1. The ____ of Yasmine's invention was that it cleaned water and produced biofuel at the same time. (a. challenge  b. solution  c. impact  d. risk)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1 If we (wins) the championship, we will take part in the FIFA World Cup.",
+                  "q": "B.Ex. 2. If we (wins) the championship, we will take part in the FIFA World Cup.",
                   "a": "win ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 If Hala studied more carefully, she (make) fewer mistakes.",
+                  "q": "B.Ex. 2. If Hala studied more carefully, she (make) fewer mistakes.",
                   "a": "would make ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3 If they (have) more time, they would finish the project.",
+                  "q": "B.Ex. 2. If they (have) more time, they would finish the project.",
                   "a": "had ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.4 If you combine effort with creativity, you (make) something amazing.",
+                  "q": "B.Ex. 2. If you combine effort with creativity, you (make) something amazing.",
                   "a": "will make ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "C. Write a biography of (90 - 100) words about a famous inventor."
+                  "html": "<b>C. Writing, Ex. 3:</b> Write a biography of (90 - 100) words about a famous inventor."
+                },
+                {
+                  "t": "reveal",
+                  "q": "C. Writing Ex. 3 (biography of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (I can...):</b> infer the writer's attitude toward innovation; find specific details in a text; identify the main idea in the profile of an Egyptian inventor; use key words (innovation, impact, prototype, challenge, invention, brainstorm); infer a young inventor's tone in a listening text; share my opinions about innovations; use the first and second conditional \"if\" correctly; write a biography about a famous inventor. <b>Life Skills & Values:</b> think of problems around me and find creative solutions; make a prototype as an important step in making an idea real; identify my social responsibility."
+                  "html": "<b>My Self-Reflection (book p. 99):</b><br><b>Reading</b> - I can infer the writer's attitude toward innovation. / I can find specific details in a text to answer different types of questions. / I can identify the main idea in the profile of an Egyptian inventor.<br><b>Vocabulary</b> - I can use key vocabulary words like 'innovation, impact, prototype, challenge, invention, and brainstorm.<br><b>Listening</b> - I can infer a young inventor's tone in a listening text. / I can find and understand specific information in a listening text to answer different types of questions.<br><b>Speaking</b> - I can share my opinions about innovations and young inventors. / I can ask and answer questions about innovations and inventors, and problems and solutions.<br><b>Language</b> - I can use first and second conditional \"If\" correctly.<br><b>Writing</b> - I can write a biography about \"A famous Inventor\". / I can use new words and correct grammar in my writing.<br><b>Life Skills & Values</b> - I can explain why it is important to think of problems around us and try to find creative solutions. / I can think of the importance of making a prototype as an important step in making an idea real. / I can identify my social responsibility by thinking of the problems around me and trying to find useful solutions."
                 }
               ]
             }
