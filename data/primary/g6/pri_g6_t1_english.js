@@ -2376,19 +2376,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>granite</b><br>• <b>colored stones</b><br>• <b>gold</b><br>• <b>clay</b><br>• <b>papyrus</b><br>• <b>bricks</b><br>• <b>temple</b><br>• <b>amulet</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "granite",
-                    "colored stones",
-                    "gold",
-                    "clay",
-                    "papyrus",
-                    "bricks",
-                    "temple",
-                    "amulet"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Read, think, and match.</b><br>1. material<br>2. survive<br>3. ancient<br>4. decorate<br>5. wrapped<br>6. modern<br><br>a. very old; from a long time ago<br>b. from recent times; not old<br>c. something used to make things<br>d. covered something by putting material or cloth around it<br>e. to make something look nice or beautiful<br>f. to continue to exist for a long time"
                 },
@@ -2839,18 +2826,6 @@ window.richLessonData = {
                   "html": "<b>/uː/ — Long “oo” sound</b> (in spoon, moon, school, ...)<br><b>/ʊ/ — Short “oo” sound</b> (in wood, book, look, good)"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "spoon",
-                    "moon",
-                    "school",
-                    "wood",
-                    "book",
-                    "look",
-                    "good"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Listen and sort.</b><br>spoon - moon - good - foot - book - look<br>Long /uː/ | Short oo /ʊ/"
                 },
@@ -3148,19 +3123,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>passport</b><br>• <b>luggage</b><br>• <b>souvenir</b><br>• <b>brochure</b><br>• <b>exhibition</b><br>• <b>travel plan</b><br>• <b>information desk</b><br>• <b>guided tour</b>"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "passport",
-                    "luggage",
-                    "souvenir",
-                    "brochure",
-                    "exhibition",
-                    "travel plan",
-                    "information desk",
-                    "guided tour"
-                  ]
                 },
                 {
                   "t": "teach",
@@ -4101,20 +4063,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Vocabulary</b><br>• <b>drip</b><br>• <b>overflow</b><br>• <b>puddle</b><br>• <b>leak</b><br>• <b>hallway</b><br>• <b>hose</b><br>• <b>tap</b><br>• <b>pipe</b><br>• <b>drop</b>"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "drip",
-                    "overflow",
-                    "puddle",
-                    "leak",
-                    "hallway",
-                    "hose",
-                    "tap",
-                    "pipe",
-                    "drop"
-                  ]
                 }
               ]
             },
