@@ -447,3 +447,6 @@ main{animation:fade .35s both}
 @keyframes tabp{40%{transform:translateY(-6px) scale(1.2)}}
 .sj .ic,.stg i.fa{transition:transform .35s cubic-bezier(.2,1.6,.4,1)}.sj:hover .ic,.stg:hover i.fa{transform:rotate(-8deg) scale(1.1)}
 @media(prefers-reduced-motion:reduce){.mo{opacity:1;transform:none}*{animation-duration:.01ms!important}}
+/* verse card inside lesson steps: .scard .blk made every block transparent, which left white text on white */
+.scard .blk.verse{background:linear-gradient(160deg,#071431,#0b2c74);color:#fff;padding:18px;border-radius:var(--r);border-bottom:0;box-shadow:var(--sh)}
+.scard .blk.verse b,.scard .blk.verse strong{color:#fff}

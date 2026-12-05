@@ -1,16 +1,18 @@
-// منهجي service worker: app shell cache-first, lesson data network-first (so GitHub updates show at once, offline still works)
-const V = 'mz-v5', SHELL = ['./', 'index.html', 'base.css', 'ui.css', 'gate.css', 'app.js', 'install.js', 'catalog.js', 'media.js', 'manifest.webmanifest',
-  'fonts/Cairo.ttf', 'fonts/Poppins-Bold.ttf', 'fonts/Poppins-Medium.ttf', 'fonts/fa.woff2', 'img/logo.png', 'img/lg_mark.png', 'img/lg_word.png', 'icons/icon-192.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting() });
+// منهجي service worker: small app shell, lesson data network-first with a short timeout (falls back to cache), everything else cache-first
+const V = 'mz-v6', SHELL = ['./', 'index.html', 'base.css', 'ui.css', 'gate.css', 'app.js', 'install.js', 'catalog.js', 'media.js', 'manifest.webmanifest', 'img/lg_mark.png'];
+self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => { }))))); self.skipWaiting() });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())) });
+const put = (r, res) => { if (res && res.status === 200) { const c = res.clone(); caches.open(V).then(x => x.put(r, c)).catch(() => { }) } return res };
+// network first, but if the network is slow and we have a cached copy, use the copy after `ms`
+const netFirst = (r, ms, fallbackNav) => caches.match(r).then(hit => {
+  const net = fetch(r).then(res => put(r, res));
+  const slow = hit ? new Promise(ok => setTimeout(() => ok(hit), ms)) : null;
+  return (slow ? Promise.race([net.catch(() => hit), slow]) : net).catch(() => hit || (fallbackNav ? caches.match('index.html') : Response.error()));
+});
 self.addEventListener('fetch', e => {
-  const r = e.request; if (r.method !== 'GET') return; const u = new URL(r.url);
-  if (u.pathname.endsWith('.apk')) return;                         // never cache the installer
+  const r = e.request; if (r.method !== 'GET' || r.headers.has('range')) return; const u = new URL(r.url);
+  if (u.pathname.endsWith('.apk') || /\.mp3$/.test(u.pathname)) return;
   const fresh = u.origin === location.origin && /\/(data|images)\//.test(u.pathname) || /catalog\.js$|media\.js$|config\.js$|\.css$|app\.js$/.test(u.pathname);
-  if (fresh || r.mode === 'navigate') {                            // network first
-    e.respondWith(fetch(r).then(res => { if (res.ok) { const c = res.clone(); caches.open(V).then(x => x.put(r, c)) } return res })
-      .catch(() => caches.match(r).then(m => m || (r.mode === 'navigate' ? caches.match('index.html') : Response.error()))));
-  } else {                                                         // cache first (fonts, icons, audio already heard)
-    e.respondWith(caches.match(r).then(m => m || fetch(r).then(res => { if (res.ok && (u.origin === location.origin || /fonts\.(googleapis|gstatic)/.test(u.host))) { const c = res.clone(); caches.open(V).then(x => x.put(r, c)) } return res })));
-  }
+  if (fresh || r.mode === 'navigate') e.respondWith(netFirst(r, 3500, r.mode === 'navigate'));
+  else e.respondWith(caches.match(r).then(m => m || fetch(r).then(res => (u.origin === location.origin || /fonts\.(googleapis|gstatic)/.test(u.host)) ? put(r, res) : res)));
 });
