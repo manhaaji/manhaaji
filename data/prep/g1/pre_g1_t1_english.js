@@ -98,27 +98,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.A.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "They like to play in the park (after school)."
                 },
                 {
                   "t": "reveal",
                   "q": "4.A.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "On weekends (she sometimes goes to the library)."
                 },
                 {
                   "t": "reveal",
                   "q": "4.A.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "A teacher."
                 },
                 {
                   "t": "reveal",
                   "q": "4.B.4",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "b. next door to the speaker"
                 },
                 {
                   "t": "reveal",
                   "q": "4.B.5",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "c. English"
                 },
                 {
                   "t": "bigex",
@@ -336,22 +336,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 Ayman is 13 years old.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2 Ayman spends five hours on his phone every day.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False (about three hours)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3 Ayman's mom says screen time affects his sleep.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4 Ayman never uses his tablet for homework.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False (he also uses his tablet for homework)"
                 }
               ]
             },
@@ -377,17 +377,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What kind of energy does the hybrid bus use?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "Electricity and diesel."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Where did Egypt launch the hybrid bus?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "In Aswan."
                 },
                 {
                   "t": "reveal",
                   "q": "3. How does the bus help the environment?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "It helps reduce pollution and protects the environment."
                 }
               ]
             },
@@ -992,22 +992,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 All students have the same learning style.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2 Good learners ask questions and review regularly.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3 Taking breaks is not helpful when studying is difficult.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4 The most successful students try to improve their learning techniques.",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 }
               ]
             },
@@ -1033,17 +1033,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 How does Ahmed organize his notes?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "He organizes his notes in folders."
                 },
                 {
                   "t": "reveal",
                   "q": "4.2 What does Ahmed do to avoid distractions while studying?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "He studies in a quiet room and turns off his phone."
                 },
                 {
                   "t": "reveal",
                   "q": "4.3 Why does Ahmed take short breaks?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "To relax (when it is hard to stay focused)."
                 }
               ]
             },
@@ -1706,22 +1706,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False"
                 }
               ]
             },
@@ -1747,12 +1747,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 What did the soldiers do during the attack?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "They defended their camp bravely and did not quit during the attack."
                 },
                 {
                   "t": "reveal",
                   "q": "4.2 What lesson can we learn from this story?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "We learn to love our country, be brave, and help others."
                 },
                 {
                   "t": "bigex",
@@ -2315,32 +2315,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2a.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "Because it helps reduce traffic problems and makes traveling easier for people in crowded cities like Cairo."
                 },
                 {
                   "t": "reveal",
                   "q": "2a.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "It will reduce travel time and help reduce pollution because it uses electricity instead of fuel."
                 },
                 {
                   "t": "reveal",
                   "q": "2a.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "It runs above the ground on a single rail, and it doesn't get stuck in traffic (it is also faster, quieter and more modern)."
                 },
                 {
                   "t": "reveal",
                   "q": "2b.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "F"
                 },
                 {
                   "t": "reveal",
                   "q": "2b.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "F"
                 },
                 {
                   "t": "reveal",
                   "q": "2b.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "T"
                 },
                 {
                   "t": "audio",
@@ -2361,27 +2361,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "Tablets, smartboards and smartphones."
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "Focused and motivated."
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "Through apps and group chats."
                 },
                 {
                   "t": "reveal",
                   "q": "4. In what way does digital learning improve communication skills?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "It builds important skills (through apps and group chats)."
                 },
                 {
                   "t": "reveal",
                   "q": "5. Why are people still important in education, even with technology?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because technology alone isn't enough: teachers and community support are still important."
                 },
                 {
                   "t": "bigex",
@@ -2671,22 +2671,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "True"
                 }
               ]
             },
@@ -2712,17 +2712,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "c. To go to the park."
                 },
                 {
                   "t": "reveal",
                   "q": "4.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "b. He wanted to study for a test."
                 },
                 {
                   "t": "reveal",
                   "q": "4.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "d. He passed the test and felt proud."
                 }
               ]
             },
@@ -3414,17 +3414,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "A graphic designer."
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "To design his own website."
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "A free art program in his city."
                 }
               ]
             },
@@ -3450,17 +3450,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 What did he study?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "He studied geology and chemistry (then got his PhD in geology)."
                 },
                 {
                   "t": "reveal",
                   "q": "4.2 How did he help astronauts?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "He helped astronauts select safe landing sites on the Moon and trained them to read maps and collect rocks."
                 },
                 {
                   "t": "reveal",
                   "q": "4.3 What can we learn from him?",
-                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
+                  "a": "Work hard, never give up, and always try to help your country and the world."
                 }
               ]
             },
@@ -3727,12 +3727,12 @@ window.richLessonData = {
                 {
                   "t": "bigex",
                   "g": "Read together again",
-                  "html": "4. Match column A with column B.<br>A: 1. Sara reminded her friends 2. The team's aspiration was 3. The team offered help<br>B: to save water. / when Karim made a mistake. / of their purpose. / to lose the competition. / not to lose."
+                  "html": "4. Match column A with column B.<br>A: 1. Sara reminded her friends 2. Their aspiration was 3. The team offered help<br>B: to save water. / when Karim made a mistake. / of their purpose. / to lose the competition. / not to lose."
                 },
                 {
                   "t": "reveal",
                   "q": "4. Match A with B",
-                  "a": "1 Sara reminded her friends → of their purpose.<br>2 The team's aspiration was → to save water.<br>3 The team offered help → when Karim made a mistake. ✓",
+                  "a": "1 Sara reminded her friends → of their purpose.<br>2 Their aspiration was → to save water.<br>3 The team offered help → when Karim made a mistake. ✓",
                   "exp": "Derived from the text."
                 },
                 {
@@ -3976,8 +3976,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How can you change the world? (إجابة مقترحة)",
-                  "a": "By making good choices and caring for others, and remembering that even small actions make a big difference. ✓"
+                  "q": "2. How can you change the world?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -4078,8 +4078,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1 (إجابة مقترحة)",
-                  "a": "They are planning a school project to help the community by cleaning the park and planting flowers, because global citizens must help others and care for the environment. ✓"
+                  "q": "4.1",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -4124,8 +4124,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3 (إجابة مقترحة)",
-                  "a": "Yes, because he respects people from all cultures and helps others and the environment. ✓"
+                  "q": "5.3",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -4178,9 +4178,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "9.4 (إجابة مقترحة، ثقة منخفضة)",
-                  "a": "play (mustn't play, if the book's sentence is meant as a rule) ✓",
-                  "exp": "The book prints \"They must ........ (playing) football in the street?\" with a mismatching cue. LOW confidence."
+                  "q": "9.4",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -4195,9 +4194,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "9.7 (ثقة منخفضة)",
-                  "a": "collected ✓",
-                  "exp": "Past simple, or had collected. LOW confidence."
+                  "q": "9.7",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -4237,8 +4235,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1 (إجابة مقترحة)",
-                  "a": "Our oceans are in danger because of rubbish and plastic, and we must act now to protect them. ✓"
+                  "q": "a.1",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -4409,15 +4407,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 (إجابة مقترحة)",
-                  "a": "Because they had created something meaningful and learned about honesty, cooperation and teamwork. ✓",
-                  "exp": "Open question."
+                  "q": "6.1",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2 (إجابة مقترحة)",
-                  "a": "Yes, because values stay with us and make us better people, while a trophy is only a prize. ✓",
-                  "exp": "Open question."
+                  "q": "6.2",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -4440,9 +4436,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete the post (إجابة مقترحة)",
-                  "a": "(1) world (2) proud (3) share (4) actions (5) respect ✓",
-                  "exp": "Derived from the target vocabulary list. LOW confidence on (1) (world / planet / community)."
+                  "q": "Complete the post",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -4451,9 +4446,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Your task: sample post (إجابة مقترحة)",
-                  "a": "Are You a Global Citizen? 🌍 A global citizen cares about the world and respects everyone. Last month, my class started a recycling project at school. We made posters and picked up rubbish in the playground. I felt proud because small actions make a big difference. We must protect the environment, we must be kind, and we mustn't waste water. Let's share this message and take responsibility for our planet. 💚 ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "Your task: sample post",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -4507,9 +4501,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 2: sample poster text (إجابة مقترحة)",
-                  "a": "Slogan: Save the Ocean! You must: use reusable bags / pick up rubbish / respect nature. You mustn't: throw plastic in the sea / waste water / be unkind. ✓",
-                  "exp": "Open project."
+                  "q": "Activity 2: sample poster text",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -4643,8 +4636,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.5 (إجابة مقترحة)",
-                  "a": "A small action can make a big impact, so we should think carefully and act responsibly. ✓"
+                  "q": "3b.5",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -4653,9 +4646,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Sample email (إجابة مقترحة)",
-                  "a": "Hi Omar, How are you? I want to tell you about my dream job. I want to be an engineer because I love building things and solving problems. I will need good math skills and training at university. I am going to study hard and practice every day. In the future, I am going to design smart buildings that help the environment. What is your dream job? Write back soon! ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "4. Sample email",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -4711,9 +4703,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3 Dialog (إجابة مقترحة، ثقة منخفضة)",
-                  "a": "(1) great (2) must ✓",
-                  "exp": "LOW confidence: the book gives no word list for these blanks. (1) could be wonderful / fantastic; (2) could be \"are going to\"."
+                  "q": "3 Dialog",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -4732,9 +4723,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Sample biography (إجابة مقترحة)",
-                  "a": "Dr. Farouq El-Baz is a famous Egyptian scientist. He studied geology and chemistry at Ain-Shams University and got his PhD in the United States. He loves science and he worked with NASA during the Apollo missions. He helped astronauts select safe landing sites on the Moon and trained them to read maps. He encourages students to study hard and never give up. He inspires me to work hard and help my country. ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "5. Sample biography",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
