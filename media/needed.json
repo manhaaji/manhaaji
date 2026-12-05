@@ -1,5 +1,5 @@
 {
- "count": 30,
+ "count": 31,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -465,6 +465,22 @@
    "stepTitle": "تدرب (ص٥٩)",
    "description": "(٢) املأ الفراغات بالأسماء الصحيحة للجزأين (أ) و(ب) في الصورة التي توضّح طريقة إعداد الشريحة المجهرية: أ: ( .......... ) ب: ( .......... )",
    "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: تدرب (ص٥٩) — (٢) املأ الفراغات بالأسماء الصحيحة للجزأين (أ) و(ب) في الصورة التي توضّح طريقة إعداد الشريحة المجهرية: أ: ( .......... ) ب: ( .......... ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g5/pri_g5_t1_science/u9-l4-s3.webp",
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u9-l4-s3",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "unit": 9,
+   "lesson": 4,
+   "step": 3,
+   "lessonTitle": "📝 حاول وتثبيت: أسئلة الكتاب",
+   "stepTitle": "حاول (ص١٠٠)",
+   "description": "(٢) اختر: عندما يصعد الماء من البحار والأنهار إلى السماء، فما الشكل الذي يكون عليه؟ أ: يبقى ماءً مرئيًّا. ب: يكون ثلجًا صلبًا. ج: يصبح بخار ماء غير مرئي.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: حاول (ص١٠٠) — (٢) اختر: عندما يصعد الماء من البحار والأنهار إلى السماء، فما الشكل الذي يكون عليه؟ أ: يبقى ماءً مرئيًّا. ب: يكون ثلجًا صلبًا. ج: يصبح بخار ماء غير مرئي.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g5/pri_g5_t1_science/u9-l6-s2.webp",
