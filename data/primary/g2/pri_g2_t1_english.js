@@ -2063,7 +2063,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Write the missing letter: g_ue",
+                  "q": "Write the missing letter: gl_e",
                   "a": "glue ✓ (u)"
                 }
               ]
