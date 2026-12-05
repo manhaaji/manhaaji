@@ -1467,19 +1467,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>paramedic</b><br>• <b>architect</b><br>• <b>water resources engineer</b><br>• <b>mechanic</b><br>• <b>tailor</b><br>• <b>delivery person</b><br>• <b>street cleaner</b><br>• <b>traffic officer</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "paramedic",
-                    "architect",
-                    "water resources engineer",
-                    "mechanic",
-                    "tailor",
-                    "delivery person",
-                    "street cleaner",
-                    "traffic officer"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Match.</b><br>1. community<br>2. research<br>3. vehicles<br>4. emergency<br>5. brave<br>6. control<br><br>a. to look for information to learn more about something<br>b. not afraid to do difficult or scary things<br>c. things that people use to travel, like cars, buses, and bikes<br>d. a group of people who live or work together in the same place<br>e. make something happen or stop<br>f. a sudden situation that needs quick help"
                 },
@@ -1973,17 +1960,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen and clap for each syllable.</b><br>tailor • mechanic • vehicle • architect • traffic • officer"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "tailor",
-                    "mechanic",
-                    "vehicle",
-                    "architect",
-                    "traffic",
-                    "officer"
-                  ]
                 },
                 {
                   "t": "teach",
