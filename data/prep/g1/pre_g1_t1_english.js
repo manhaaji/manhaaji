@@ -169,7 +169,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Open answers. Use full sentences: <i>I use my phone every day. I usually watch videos on my tablet.</i>"
+                  "html": "الكتاب لا يحدد (إجابة مفتوحة)"
                 }
               ]
             },
@@ -231,15 +231,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is the main idea of the blog? (إجابة مقترحة)",
-                  "a": "Tarek describes how he uses digital devices during his day and says he is learning to use technology wisely. ✓",
-                  "exp": "The book gives no model answer."
+                  "q": "1. What is the main idea of the blog?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Why do you think we should take breaks from screens? (إجابة مقترحة)",
-                  "a": "Breaks protect our eyes, help us sleep better and give us time for family, friends and outdoor activities. ✓",
-                  "exp": "Open question. The book gives no model answer."
+                  "q": "2. Why do you think we should take breaks from screens?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "teach",
@@ -259,9 +257,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website. (إجابة مقترحة)",
-                  "a": "Noun: screen, website. Verb: remind, search. Adjective: digital, amazing. ✓",
-                  "exp": "Note: <i>search</i> can also be a noun, and <i>screen</i> can be a verb. Here we use the meanings from the blog."
+                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website.",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -292,7 +289,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Open task. Model: <i>I usually wake up at 7. I always check my phone. After school I often do my homework on my laptop.</i> (إجابة مقترحة)"
+                  "html": "الكتاب لا يحدد (إجابة مفتوحة)"
                 }
               ]
             }
@@ -339,26 +336,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 Ayman is 13 years old.",
-                  "a": "T ✓",
-                  "exp": "\"I'm Ayman, a 13-year-old student.\""
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2 Ayman spends five hours on his phone every day.",
-                  "a": "F ✗",
-                  "exp": "He spends about three hours."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3 Ayman's mom says screen time affects his sleep.",
-                  "a": "T ✓",
-                  "exp": "\"My mom says I need to reduce my screen time because it affects my sleep.\""
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4 Ayman never uses his tablet for homework.",
-                  "a": "F ✗",
-                  "exp": "He uses his tablet for homework, like researching for projects."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -384,17 +377,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What kind of energy does the hybrid bus use?",
-                  "a": "It uses both electricity and diesel. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Where did Egypt launch the hybrid bus?",
-                  "a": "In Aswan. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. How does the bus help the environment?",
-                  "a": "It helps reduce pollution and protect the environment. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -464,9 +457,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8. (إجابة مقترحة)",
-                  "a": "My sister always checks her emails in the morning. She usually watches videos on her phone. She sometimes plays online games. ✓",
-                  "exp": "Open writing task. Sample answer."
+                  "q": "8.",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -501,9 +493,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2. How many digital devices does Joury use? (إجابة مقترحة، ثقة منخفضة)",
-                  "a": "Seven: keyboard, mouse, headphones/speakers, webcam, microphone, smartboard (her teacher uses it) and printer. ✓",
-                  "exp": "LOW CONFIDENCE: the book gives no key and the count depends on whether headphones/speakers and the smartboard are counted separately. Please review."
+                  "q": "2. How many digital devices does Joury use?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -542,15 +533,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5 How often does Joury use the digital devices? (إجابة مقترحة)",
-                  "a": "She uses them every day. ✓",
-                  "exp": "The email says: \"the digital devices I use every day\"."
+                  "q": "b.5 How often does Joury use the digital devices?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.6 Why is the smartboard an important device? (إجابة مقترحة)",
-                  "a": "Teachers use it to show pictures, videos and notes, so students learn better. ✓",
-                  "exp": "Open question."
+                  "q": "b.6 Why is the smartboard an important device?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -568,15 +557,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Complete the word families. (إجابة مقترحة)",
-                  "a": "phone: smartphone, headphones, telephone, phone call.<br>web: website, webcam, webpage, web browser. ✓",
-                  "exp": "Open task: the book leaves the diagram blank."
+                  "q": "4. Complete the word families.",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Create a word family for two more words. (إجابة مقترحة)",
-                  "a": "book: notebook, bookshop, ebook, bookmark. / school: schoolwork, schoolbag, schoolyard, school bus. ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "5. Create a word family for two more words.",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -669,15 +656,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 Critical thinking: Why do you think children were curious and excited about the Magic Classroom? (إجابة مقترحة)",
-                  "a": "Because it was a new, magical place with puzzles and clues, and they love discovering new things. ✓",
-                  "exp": "Open question."
+                  "q": "6.1 Critical thinking: Why do you think children were curious and excited about the Magic Classroom?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2 Why do you think sharing ideas is useful? (إجابة مقترحة)",
-                  "a": "Different ideas help us solve problems faster and learn from each other. ✓",
-                  "exp": "Open question."
+                  "q": "6.2 Why do you think sharing ideas is useful?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -706,9 +691,9 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete the email: blanks (1) to (8) (answers from the audioscript)",
-                  "a": "(1) digital (2) phone (3) messages (4) tablet (5) smartboard (6) websites (7) online (8) ebooks ✓",
-                  "exp": "From the audioscript: \"my digital day\", \"check my mobile phone\" is printed in the book Target language, while the audioscript says \"check my phone\". Blank (2) = phone."
+                  "q": "Complete the email: blanks (1) to (8)",
+                  "a": "(1) digital (2) phone (3) messages (4) tablet (5) smartboard (6) websites (7) online (8) ebooks (derived)",
+                  "exp": "الكتاب لا يحدد المفتاح؛ الإجابات مشتقة من سياق الرسالة وقائمة Target vocabulary."
                 },
                 {
                   "t": "bigex",
@@ -717,9 +702,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Your task: sample email (إجابة مقترحة)",
-                  "a": "Hi Sara,<br>How are you? I want to tell you about my digital day. When I get up, I always check my phone. I usually read messages from my friends. At school, we sometimes use a smartboard. After school, I often search for information on websites for my homework. In the evening, I rarely play online games. I never use my tablet at night. What about you?<br>Write back soon!<br>Omar ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "Your task: sample email",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -777,15 +761,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 2.1 Advice for a younger student (إجابة مقترحة)",
-                  "a": "Use technology wisely, take breaks from the screen, and ask an adult if you are not sure. ✓",
-                  "exp": "Open discussion."
+                  "q": "Activity 2.1 Advice for a younger student",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 2.2 Most important thing before going online (إجابة مقترحة)",
-                  "a": "Never share your personal information and only use websites you trust. ✓",
-                  "exp": "Open discussion."
+                  "q": "Activity 2.2 Most important thing before going online",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -794,9 +776,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 3: sample safety tips (إجابة مقترحة)",
-                  "a": "1. Don't share passwords. 2. Don't talk to strangers online. 3. Think before you click. 4. Use websites you trust. 5. Take breaks from the screen. ✓",
-                  "exp": "Open project. Sample tips."
+                  "q": "Activity 3: sample safety tips",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -836,9 +817,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 (إجابة مقترحة)",
-                  "a": "1. I always check my phone in the morning. 2. I usually do my homework on my laptop. 3. I often watch videos. 4. I sometimes play online games. 5. I never use my phone in class. ✓",
-                  "exp": "Open writing task. Sample answer."
+                  "q": "B.2",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -4805,5 +4785,6 @@ window.richLessonData = {
           ]
         }
       ]
-    }]
+    }
+  ]
 };
