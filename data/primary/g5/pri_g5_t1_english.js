@@ -42,16 +42,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>water weeds</b><br>• <b>insects</b><br>• <b>The Nile River</b><br>• <b>hunt</b><br>• <b>crocodile</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "water weeds",
-                    "insects",
-                    "The Nile River",
-                    "hunt",
-                    "crocodile"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Read and complete the text with the words in the box.</b><br>Crocodiles - Nile - hunt - insects - water weeds<br><br>There are many rivers around the world. The (1)____ is one of the longest rivers in the world. It is home to many different animals. (2)____ are strong and dangerous. They (3)____ large animals in or near the water. Small fish in the river eat (4)____ . Birds eat (5)____ , small fish, and plants near the river."
                 },
