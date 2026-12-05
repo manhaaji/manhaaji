@@ -1375,7 +1375,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Circle the correct word 5: (Play / Clean) with your friends.",
+                  "q": "Circle the correct word 5: (Play / Raise) with your friends.",
                   "a": "Play ✓"
                 },
                 {
@@ -1429,8 +1429,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Action word: dog — door / sun / crayons",
-                  "a": "door ✓ (/d/) — الكتاب يطبع dog في هذا البند"
+                  "q": "Action word: draw — door / sun / crayons",
+                  "a": "door ✓ (/d/)"
                 },
                 {
                   "t": "teach",
