@@ -2904,19 +2904,6 @@ window.richLessonData = {
                   "html": "<b>Listen, repeat, and say</b><br>1. clean<br>2. tidy up the bed<br>3. share<br>4. care<br>5. win<br>6. cheer<br>7. plant<br>8. donate"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "clean",
-                    "tidy up the bed",
-                    "share",
-                    "care",
-                    "win",
-                    "cheer",
-                    "plant",
-                    "donate"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>2. Read and number the sentences</b> (8 is given)<br>• Ahmed donates clothes. (8)<br>• The boys win the football match.<br>• Lina hugs her friend because she cares.<br>• The boys cheer for Omar in his football match.<br>• Sara shares food with her sister.<br>• You should tidy up your bed."
                 },
@@ -3021,17 +3008,6 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Hard “g” = /g/ sound</b><br>“g” has a hard sound when followed by (a, o, or u) or at the end of a word.<br>Example: game - dog"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "game",
-                    "dog",
-                    "gum",
-                    "good",
-                    "green",
-                    "big"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>1. Listen and fill in the missing letter</b> 1. _ u m • 2. d o _ • 3. _ o o d • 4. _ r e e n • 5. b i _<br><b>2. Rearrange the letters to make a word</b> 1. m g u • 2. g d o • 3. o g o d • 4. g n e e r • 5. g i b"
                 },
@@ -3107,18 +3083,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Action Verbs</b><br>Action verbs are words that show what someone does. They tell us about an action.<br>Example:<br>• Salma helps Youssef with the project.<br>• They solve the problem together.<br>• Youssef finds a good idea.<br>• They work as a team.<br>• They plan their project first.<br>• Salma fixes the poster.<br>• They agree on what to do."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "helps",
-                    "solve",
-                    "finds",
-                    "work",
-                    "plan",
-                    "fixes",
-                    "agree"
-                  ]
                 },
                 {
                   "t": "teach",
@@ -3280,15 +3244,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: Soft “g” = /dʒ/ sound</b><br>“g” usually makes a soft sound /dʒ/ when it is followed by (e, i, or y).<br>Examples: giraffe, Egypt, page, huge"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "giraffe",
-                    "Egypt",
-                    "page",
-                    "huge"
-                  ]
                 },
                 {
                   "t": "teach",
