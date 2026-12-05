@@ -1295,7 +1295,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. What animals did the students see near the lake?",
-                  "a": "Not stated directly. The text says they saw camels on the way, and whale skeletons at Wadi El-Hitan. (derived)"
+                  "a": "الكتاب لا يحدد. النص يذكر الجمال في الطريق وهياكل الحيتان في وادي الحيتان ✓"
                 },
                 {
                   "t": "teach",
