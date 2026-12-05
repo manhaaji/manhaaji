@@ -1126,7 +1126,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Two: Taking Initiative and Teamwork",
+          "title": "📗 Lesson 4: Story Time - The School Garden Project, Chapter Two: Taking Initiative and Building a Team",
           "steps": [
             {
               "title": "Before you read",
