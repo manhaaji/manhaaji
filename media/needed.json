@@ -1,5 +1,5 @@
 {
- "count": 19,
+ "count": 21,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -305,6 +305,38 @@
    "stepTitle": "علامات الاسم",
    "description": "(١) التِّلميذُ مُجتَهِدٌ. (٢) تسلَّمَ أخي جائزةَ التفوُّقِ. (٣) أقضي الإجازةَ في بيتِ جدِّي. (٤) اشتَرَتْ أُختي كِتابًا. (٥) يا طالبُ، اجتهدْ.",
    "prompt": "Clean educational illustration for an Egyptian primary grade 4 ar lesson. Show: علامات الاسم — (١) التِّلميذُ مُجتَهِدٌ. (٢) تسلَّمَ أخي جائزةَ التفوُّقِ. (٣) أقضي الإجازةَ في بيتِ جدِّي. (٤) اشتَرَتْ أُختي كِتابًا. (٥) يا طالبُ، اجتهدْ.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g4/pri_g4_t1_science/u1-l2-s3.webp",
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u1-l2-s3",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "unit": 1,
+   "lesson": 2,
+   "step": 3,
+   "lessonTitle": "📖 الدرس الثاني: كيف نلاحظ؟",
+   "stepTitle": "نشاط: لنلاحظ عن قرب! (ص١٠)",
+   "description": "١ هيا نستخدم العدسة المكبّرة. • الحشرات: انظر إلى شكل الحشرة وأجزائها (مثل الشعيرات الصغيرة أو مفاصل الأرجل). • النباتات: انظر إلى شكل النبات وأجزائه (مثل الورقة، والخطوط (العروق) الموجودة عليها). ٢ هيا نُعِدّ بطاقة تسجيل الملاحظات. (اذهب لصفحة ١٠٠)",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: نشاط: لنلاحظ عن قرب! (ص١٠) — ١ هيا نستخدم العدسة المكبّرة. • الحشرات: انظر إلى شكل الحشرة وأجزائها (مثل الشعيرات الصغيرة أو مفاصل الأرجل). • النباتات: انظر إلى شكل النبات وأجزائه (مثل الورقة، والخطوط (العروق) الموجودة عليها). ٢ هيا نُعِدّ بطاقة تسجيل الملاحظات. (اذهب لصفحة ١٠٠). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g4/pri_g4_t1_science/u1-l2-s4.webp",
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u1-l2-s4",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 4,
+   "term": 1,
+   "unit": 1,
+   "lesson": 2,
+   "step": 4,
+   "lessonTitle": "📖 الدرس الثاني: كيف نلاحظ؟",
+   "stepTitle": "حاول (ص١٠)",
+   "description": "(٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول (ص١٠) — (٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   }
  ]
 }
