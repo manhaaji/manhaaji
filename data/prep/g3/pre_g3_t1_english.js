@@ -4583,495 +4583,427 @@ window.richLessonData = {
       "pdf": "https://drive.google.com/uc?id=18T5dRa3sAWW7ZnYZKOeP4T5QZ1TlhoqY&export=download",
       "sections": [
         {
-          "title": "Review 1 - Lesson 1",
+          "title": "🔁 Review 1 (Units 1-3)",
           "steps": [
             {
-              "title": "Ex 1: Complete the dialog",
+              "title": "Complete the dialog (Sarah and Ahmed)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Sarah and her cousin Ahmed are discussing a school project about artificial intelligence and personal development.</b><br>Sarah: Hi Ahmed, how's your science project going?<br>Ahmed: (1) ...<br>Sarah: That's great! What exactly are you working on?<br>Ahmed: (2) ...<br>Sarah: (3) ...?<br>Ahmed: I've been researching how AI can help students learn better.<br>Sarah: That sounds really good. Do you think people will understand AI easily?<br>Ahmed: (4) ...<br>Sarah: (5) ...?<br>Ahmed: I hope to present it at the national science fair next month."
+                  "html": "Sarah: Hi Ahmed, how's your science project going?<br>Ahmed: (1) ______<br>Sarah: That's great! What exactly are you working on?<br>Ahmed: (2) ______<br>Sarah: (3) ______<br>Ahmed: I've been researching how AI can help students learn better.<br>Sarah: That sounds really good. Do you think people will understand AI easily?<br>Ahmed: (4) ______<br>Sarah: (5) ______?<br>Ahmed: I hope to present it at the national science fair next month."
                 },
                 {
                   "t": "reveal",
-                  "q": "(1) ...",
-                  "a": "It's going really well, thanks for asking. (suggested answer)"
+                  "q": "(1)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "(2) ...",
-                  "a": "I'm working on a project about artificial intelligence and how it helps us learn. (suggested answer)"
+                  "q": "(2)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "(3) ...?",
-                  "a": "What have you been researching? (suggested answer)"
+                  "q": "(3)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "(4) ...",
-                  "a": "Yes, I think so. AI is designed to be simple and helpful for everyone. (suggested answer)"
+                  "q": "(4)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "(5) ...?",
-                  "a": "Where and when will you present it? (suggested answer)"
+                  "q": "(5)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Ex 2: Match the words with their meanings",
+              "title": "Words and grammar",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. determination",
-                  "a": "= strong decision to achieve something"
+                  "q": "Match: 1. determination 2. misunderstood 3. customized",
+                  "a": "✓ (إجابة مقترحة) determination → strong decision to achieve something; misunderstood → not correctly interpreted; customized → made to suit a particular person's needs."
                 },
                 {
                   "t": "reveal",
-                  "q": "2. misunderstood",
-                  "a": "= not correctly interpreted"
+                  "q": "1. The teacher has already ___ (notice) the improvement in your work.",
+                  "a": "✓ (إجابة مقترحة) noticed"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. customized",
-                  "a": "= made to suit a particular person's needs"
+                  "q": "2. If students ___ (be) more respectful, classroom management would have been easier.",
+                  "a": "✓ (إجابة مقترحة) had been"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Many teenagers feel ___ (stress) during exam periods.",
+                  "a": "✓ (إجابة مقترحة) stressed"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. The school has ___ (initiative) several programs to support struggling students.",
+                  "a": "✓ (إجابة مقترحة) initiated"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. Students who show ___ (honest) are usually trusted more by their teachers.",
+                  "a": "✓ (إجابة مقترحة) honesty"
+                },
+                {
+                  "t": "teach",
+                  "html": "Complete with: different – confidence – determination – confused – customize. Modern education requires students to develop strong personal (1) ___. Many successful learners show great (2) ___ when facing challenges. When teachers (3) ___ students' learning experience, they achieve better results. However, some students still feel (4) ___ about new technologies. Each student has (5) ___ talents that should be developed."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Blanks",
+                  "a": "✓ (إجابة مقترحة) (1) confidence (2) determination (3) customize (4) confused (5) different"
                 }
               ]
             },
             {
-              "title": "Ex 3: Correct form of the word(s) in brackets",
+              "title": "Listening: Egypt — Where the Past Meets the Future",
               "blocks": [
                 {
-                  "t": "reveal",
-                  "q": "1. The teacher has already ........ (notice) the improvement in your work.",
-                  "a": "noticed (present perfect)"
+                  "t": "audio",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/08-review-listen-egypt.mp3",
+                  "label": "🎧 Listen to the text"
                 },
-                {
-                  "t": "reveal",
-                  "q": "2. If students ........ (be) more respectful, classroom management would have been easier.",
-                  "a": "had been (third conditional)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. Many teenagers feel ........ (stress) during exam periods.",
-                  "a": "stressed (adjective)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. The school has ........ (initiative) several programs to support struggling students.",
-                  "a": "initiated (verb, past participle)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. Students who show ........ (honest) are usually trusted more by their teachers.",
-                  "a": "honesty (noun)"
-                }
-              ]
-            },
-            {
-              "title": "Ex 4: Complete with words from the list (different - confidence - determination - confused - customize)",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "(1) Modern education requires students to develop strong personal ........",
-                  "a": "confidence"
-                },
-                {
-                  "t": "reveal",
-                  "q": "(2) Many successful learners show great ........ when facing challenges.",
-                  "a": "determination"
-                },
-                {
-                  "t": "reveal",
-                  "q": "(3) When teachers ........ students' learning experience, they achieve better results.",
-                  "a": "customize"
-                },
-                {
-                  "t": "reveal",
-                  "q": "(4) However, some students still feel ........ about new technologies.",
-                  "a": "confused"
-                },
-                {
-                  "t": "reveal",
-                  "q": "(5) Each student has ........ talents that should be developed.",
-                  "a": "different"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 1 - Lesson 2",
-          "steps": [
-            {
-              "title": "Ex 1: Listening - Egypt, Where the Past Meets the Future",
-              "blocks": [
                 {
                   "t": "story",
-                  "emoji": "🎧",
-                  "text": "Egypt - Where the Past Meets the Future\nEgypt is a country where the past meets the future. While it is famous for the pyramids, it is now making new wonders. It's changing quickly with the help of modern technology.\nImpressive new projects are creating a bright future for its people. One example is the New Administrative Capital, a modern city the uses smart technology.\nEgypt is also investing in solar power to produce clean energy. However, challenges such as overpopulation and pollution remain.\nThe country is developing rapidly with projects like high-speed electric trains and large solar farms.\nTourism plays an important role, as millions visit temples and Red Sea resorts, supporting the economy.\nYoung Egyptians are shaping the future through technology and social media businesses, making Egypt a land of both history and innovation.",
-                  "note": "Listening text verbatim from the Audioscripts appendix (printed p105)."
+                  "emoji": "🇪🇬",
+                  "text": "Egypt is a country where the past meets the future. While it is famous for the pyramids, it is now making new wonders. It's changing quickly with the help of modern technology.\n\nImpressive new projects are creating a bright future for its people. One example is the New Administrative Capital, a modern city that uses smart technology.\n\nEgypt is also investing in solar power to produce clean energy. However, challenges such as overpopulation and pollution remain.\n\nThe country is developing rapidly with projects like high-speed electric trains and large solar farms.\n\nTourism plays an important role, as millions visit temples and Red Sea resorts, supporting the economy.\n\nYoung Egyptians are shaping the future through technology and social media businesses, making Egypt a land of both history and innovation.",
+                  "note": "Audio script (book appendix, Review 1)."
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What's special about Egypt's new capital?",
-                  "a": "b. Smart technology"
+                  "q": "a.1 What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
+                  "a": "✓ (إجابة مقترحة) b. Smart technology"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What energy is Egypt developing?",
-                  "a": "b. Solar power"
+                  "q": "a.2 What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
+                  "a": "✓ (إجابة مقترحة) b. Solar power"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. One of the challenges in the text is ........",
-                  "a": "b. overpopulation"
+                  "q": "a.3 One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
+                  "a": "✓ (إجابة مقترحة) b. overpopulation"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Why is Egypt investing in solar power?",
-                  "a": "To produce clean energy. (suggested answer)"
+                  "a": "✓ (إجابة مقترحة) To produce clean energy."
                 },
                 {
                   "t": "reveal",
                   "q": "5. How are young Egyptians shaping the future?",
-                  "a": "Through technology and social media businesses. (suggested answer)"
+                  "a": "✓ (إجابة مقترحة) Through technology and social media businesses."
                 }
               ]
             },
             {
-              "title": "Ex 2: Reading text",
+              "title": "Reading: Innovation in education",
               "blocks": [
                 {
                   "t": "story",
-                  "emoji": "📖",
-                  "text": "In today's rapidly changing world, innovation plays an important role in education. Schools around the world are using advanced technologies to improve learning experiences. Artificial intelligence has gained popularity in classrooms, helping teachers customize lessons for individual students. This technology can identify students' strengths and weaknesses, providing personalized support.\nMany teachers believe that AI tools can support students' confidence and reduce stress. When students receive immediate feedback, they feel more motivated to continue learning. However, some parents worry that technology might replace human connection in education."
+                  "emoji": "📄",
+                  "text": "In today's rapidly changing world, innovation plays an important role in education. Schools around the world are using advanced technologies to improve learning experiences. Artificial intelligence has gained popularity in classrooms, helping teachers customize lessons for individual students. This technology can identify students' strengths and weaknesses, providing personalized support.\n\nMany teachers believe that AI tools can support students' confidence and reduce stress. When students receive immediate feedback, they feel more motivated to continue learning. However, some parents worry that technology might replace human connection in education."
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1 What is the main idea of the passage?",
-                  "a": "b. Technology in education has both benefits and downsides."
+                  "q": "2a.1 What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
+                  "a": "✓ (إجابة مقترحة) b. Technology in education has both benefits and downsides."
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 According to the passage, what can AI help teachers do?",
-                  "a": "b. Customize lessons for individual students."
+                  "q": "2a.2 According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
+                  "a": "✓ (إجابة مقترحة) b. Customize lessons for individual students."
                 },
                 {
                   "t": "reveal",
-                  "q": "b.3 How might parents feel about technology in education? Why?",
-                  "a": "They might feel worried because they think technology might replace human connection in education. (suggested answer)"
+                  "q": "3. How might parents feel about technology in education? Why?",
+                  "a": "✓ (إجابة مقترحة) Worried, because technology might replace human connection in education."
                 },
                 {
                   "t": "reveal",
-                  "q": "b.4 Summarize how schools are helping students develop strength.",
-                  "a": "Schools use advanced technologies like AI to customize lessons, identify strengths and weaknesses, and give personalized support and immediate feedback. (suggested answer)"
+                  "q": "4. Summarize how schools are helping students develop strength.",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "think",
+                  "html": "5. What do you think will happen to traditional classrooms in the next ten years? (open)"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5 What do you think will happen to traditional classrooms in the next ten years?",
-                  "a": "They will probably mix traditional teaching with technology, not disappear completely. (suggested answer)"
+                  "q": "Rewrite 1. If she had studied harder, she ___ (pass) the exam.",
+                  "a": "✓ (إجابة مقترحة) would have passed"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 2. The new library ___ (build) next year.",
+                  "a": "✓ (إجابة مقترحة) will be built"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Rewrite 3. Many books about AI have ___ (write).",
+                  "a": "✓ (إجابة مقترحة) been written"
                 }
               ]
             },
             {
-              "title": "Ex 3: Rewrite with the correct verb form",
+              "title": "Choose the correct answer",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. If she had studied harder, she ........ (pass) the exam.",
-                  "a": "would have passed"
+                  "q": "4.1 She has always been ___ about new technology. She always wants to learn more. a. frustrated / b. curious / c. disappointed / d. confusing",
+                  "a": "✓ (إجابة مقترحة) b. curious"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. The new library ........ (build) next year.",
-                  "a": "will be built (future passive)"
+                  "q": "4.2 If he ___ his limits, he wouldn't have got injured. a. knew / b. had known / c. knows / d. has known",
+                  "a": "✓ (إجابة مقترحة) b. had known"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Many books about artificial intelligence have ........ (write).",
-                  "a": "been written (present perfect passive)"
+                  "q": "4.3 The message ___ to everyone next week. a. will send / b. will be sent / c. has sent / d. sent",
+                  "a": "✓ (إجابة مقترحة) b. will be sent"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.4 His ___ helped him overcome many difficulties. a. distraction / b. strength / c. emotion / d. donation",
+                  "a": "✓ (إجابة مقترحة) b. strength"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.5 The ___ of this new app is that it can adapt to each user's needs. a. background / b. distraction / c. strength / d. curiosity",
+                  "a": "✓ (إجابة مقترحة) c. strength (derived; the best fit among the options)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.6 If I ___ more time, I would have finished the project earlier. a. have / b. had had / c. will have / d. would have",
+                  "a": "✓ (إجابة مقترحة) b. had had"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.7 She felt ___ when she couldn't understand the advanced mathematics. a. curious / b. confused / c. creative / d. confident",
+                  "a": "✓ (إجابة مقترحة) b. confused"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.8 The prefix \"dis-\" in \"disappointed\" means ___. a. again / b. not / c. very / d. together",
+                  "a": "✓ (إجابة مقترحة) b. not"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4.9 The students showed great ___ when they continued working despite difficulties. a. honesty / b. determination / c. curiosity / d. courage",
+                  "a": "✓ (إجابة مقترحة) b. determination"
                 }
               ]
             },
             {
-              "title": "Ex 4: Choose the correct answer",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "1. She has always been ........ about new technology. She always wants to learn more.",
-                  "a": "b. curious"
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. If he ........ his limits, he wouldn't have got injured.",
-                  "a": "b. had known"
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. The message ........ to everyone next week.",
-                  "a": "b. will be sent"
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. His ........ helped him overcome many difficulties.",
-                  "a": "b. strength"
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. The ........ of this new app is that it can adapt to each user's needs.",
-                  "a": "c. strength"
-                },
-                {
-                  "t": "reveal",
-                  "q": "6. If I ........ more time, I would have finished the project earlier.",
-                  "a": "b. had had"
-                },
-                {
-                  "t": "reveal",
-                  "q": "7. She felt ........ when she couldn't understand the advanced mathematics.",
-                  "a": "b. confused"
-                },
-                {
-                  "t": "reveal",
-                  "q": "8. The prefix 'dis-' in 'disappointed' means '........'.",
-                  "a": "b. not"
-                },
-                {
-                  "t": "reveal",
-                  "q": "9. The students showed great ........ when they continued working despite difficulties.",
-                  "a": "b. determination"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 1 - The Story",
-          "steps": [
-            {
-              "title": "Ex 5: Story questions",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "A.1 Why is it important to respect all opinions in a team?",
-                  "a": "Because every member may have a useful idea, and respecting opinions makes the team stronger and more creative. (suggested answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "A.2 How did Zeina try to get money for the project?",
-                  "a": "She asked the local community for donations, and was honest about how the money would be used. (Chapter Three: \"Zeina showed initiative by asking local community for donations. She was always honest about how the money would be used.\")"
-                },
-                {
-                  "t": "reveal",
-                  "q": "B.1 Zeina felt ........ when students laughed at her.",
-                  "a": "c. hurt"
-                },
-                {
-                  "t": "reveal",
-                  "q": "B.2 The team could build a better watering ........",
-                  "a": "a. system"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 2 - Lesson 1",
-          "steps": [
-            {
-              "title": "Ex 1: Listening - Sarah's screen time",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "🎧",
-                  "text": "Sarah spends six hours daily on her phone watching videos and playing games. Her grades have dropped, and she feels tired often. Her teacher suggests setting limits and balancing screen time with reading and sports. Sarah decides to use her phone only for one hour on weekdays and two hours on weekends. She plans to join the school library and play basketball after school.",
-                  "note": "Listening text verbatim from the Audioscripts appendix (printed p107)."
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. Sarah spends ........ on her phone daily.",
-                  "a": "b. 6 hours"
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. What does Sarah's teacher suggest?",
-                  "a": "c. Setting limits and balance activities"
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. What activities does Sarah plan to do?",
-                  "a": "b. Join the library and play basketball"
-                }
-              ]
-            },
-            {
-              "title": "Ex 2: Finish the dialog (Sandy and Basma)",
-              "blocks": [
-                {
-                  "t": "teach",
-                  "html": "<b>Two friends, Sandy and Basma, are discussing their school's new technology project.</b><br>Sandy: Hi Basma, I heard you're working on a technology project with your group.<br>Basma: (1) ...<br>Sandy: That sounds interesting! What exactly are you creating?<br>Basma: We're designing eco-friendly fertilizers for modern agriculture.<br>Sandy: Wow, that's really practical! But I noticed you're always on your phone. Isn't that a distraction?<br>Basma: (2) ... I've set a schedule.<br>Sandy: A schedule? (3) ...?<br>Basma: Yes, it's important because it would help me stay more focused."
-                },
-                {
-                  "t": "reveal",
-                  "q": "(1) ...",
-                  "a": "Yes, that's right. We're working on a very exciting project. (suggested answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "(2) ...",
-                  "a": "Not really. I control my screen time wisely. (suggested answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "(3) ...?",
-                  "a": "Is it really important? (suggested answer)"
-                }
-              ]
-            },
-            {
-              "title": "Ex 3: Reading text",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "📖",
-                  "text": "Today's teenagers are growing up in a world controlled by screens and digital technology. While this modern technology offers many benefits, it also presents significant challenges. Students spend hours scrolling through social media, often losing focus on their studies and physical activities.\nExperts warn that too much screen time can negatively impact mental health and sleep routines. Many teenagers spend so much time on their phones or computers that they forget to take part in real-life activities around them. This can cause health problems and lower their school results.\nHowever, technology also provides opportunities for learning and creativity. Students can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills. The key is learning to control technology rather than letting it control you."
-                },
-                {
-                  "t": "reveal",
-                  "q": "a.1 What is the main idea of the passage?",
-                  "a": "b. Digital technology has both positive and negative effects on teenagers."
-                },
-                {
-                  "t": "reveal",
-                  "q": "a.2 According to the passage, what do experts warn about too much screen time?",
-                  "a": "b. It can negatively impact mental health and sleep routines."
-                },
-                {
-                  "t": "reveal",
-                  "q": "b.3 What opportunities does technology provide for students according to the passage?",
-                  "a": "They can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills. (suggested answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "b.4 How might teenagers feel when they spend too much time on screens? Why?",
-                  "a": "They might feel tired and stressed, because they lose focus on their studies and physical activities. (suggested answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "b.5 What do you think will happen if students don't learn to control their technology use?",
-                  "a": "Technology will control them; their health, sleep and school results will get worse. (suggested answer)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 2 - Lesson 2",
-          "steps": [
-            {
-              "title": "Ex 1: Listening - Ahmed's study habits (True or False)",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "🎧",
-                  "text": "Ahmed wants to improve his study habits. He thinks carefully about his goals and creates a weekly schedule. He plans to study math for two hours, read English books for one hour, and exercise for thirty minutes daily. Ahmed believes good planning helps him stay focused and reduces stress. He writes down his tasks and checks them when completed. This method makes him feel proud and confident about his progress.",
-                  "note": "Listening text verbatim from the Audioscripts appendix (printed p107)."
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. Ahmed wants to improve his study habits.",
-                  "a": "T"
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. Ahmed plans to study math for three hours daily.",
-                  "a": "F (he plans two hours)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. Ahmed believes good planning increases his stress.",
-                  "a": "F (it reduces stress)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. Ahmed writes down his tasks and checks them off.",
-                  "a": "T"
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. Ahmed feels proud and confident about his progress.",
-                  "a": "T"
-                }
-              ]
-            },
-            {
-              "title": "Ex 2: Choose the correct answer",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "1. Students who show great ........ can overcome difficult challenges.",
-                  "a": "b. determination"
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. The opposite of 'fair' is '........'.",
-                  "a": "b. unfair"
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. The suffix '-ful' in 'helpful' means '........'.",
-                  "a": "b. full of"
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. Many ........ believe that technology can improve education.",
-                  "a": "a. experts"
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. You ........ turn off your phone during exams.",
-                  "a": "must (obligation: You must turn off your phone during exams.)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 2 - The Story and Writing",
-          "steps": [
-            {
-              "title": "Ex 3: Story questions",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "A.1 What happens when a leader makes people feel confident and important?",
-                  "a": "They do their best, work together happily, and the team succeeds. (suggested answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "A.2 What did Zeina understand about being honest as a leader?",
-                  "a": "She understood that being honest with others and with yourself helps people trust you; she talked about her limits and did not pretend to be perfect."
-                },
-                {
-                  "t": "reveal",
-                  "q": "B.1 Nancy enjoyed ........",
-                  "a": "c. growing food (Chapter Five: Nancy discovered a love for growing food and wanted to study agriculture.)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "B.2 Being ........ helped Zeina become a good leader.",
-                  "a": "d. honest"
-                }
-              ]
-            },
-            {
-              "title": "Ex 4: Writing",
+              "title": "The Story (School Garden Project)",
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write from ONE HUNDRED (100) to ONE HUNDRED and TEN (110) words on the following:<br><b>\"A Short Story: The Day I Learned to Balance Technology and Life\"</b><br>(Open writing task - no model answer in the book.)"
+                  "html": "A1. Why is it important to respect all opinions in a team? (open)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A2. How did Zeina try to get money for the project?",
+                  "a": "✓ (إجابة مقترحة) She asked the local community for donations."
+                },
+                {
+                  "t": "reveal",
+                  "q": "5B.1 Zeina felt ___ when students laughed at her. a. happy / b. tired / c. hurt / d. ignored",
+                  "a": "✓ (إجابة مقترحة) c. hurt"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5B.2 The team could build a better watering ___. a. system / b. fence / c. garden / d. tools",
+                  "a": "✓ (إجابة مقترحة) a. system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "🔁 Review 2 (Units 4-6)",
+          "steps": [
+            {
+              "title": "Lesson 1: Listening and dialog",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/06-review-listen-sarah.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎙️",
+                  "text": "Sarah spends six hours daily on her phone watching videos and playing games. Her grades have dropped, and she feels tired often. Her teacher suggests setting limits and balancing screen time with reading and sports. Sarah decides to use her phone only for one hour on weekdays and two hours on weekends. She plans to join the school library and play basketball after school.",
+                  "note": "Audio script, Review 2, Lesson 1 page 100 Exercise 1 (book appendix p108)."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.1 Sarah spends ___ on her phone daily. a. 4 minutes / b. 6 hours / c. 60 minutes / d. 10 hours",
+                  "a": "✓ (إجابة مقترحة) b. 6 hours"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.2 What does Sarah's teacher suggest? a. Using her phone only for one hour / b. Stopping using technology / c. Setting limits and balance activities / d. Playing more games",
+                  "a": "✓ (إجابة مقترحة) c. Setting limits and balance activities"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1.3 What activities does Sarah plan to do? a. Only watch movies / b. Join the library and play basketball / c. Buy new games till feeling tired / d. Sleep more and eat less",
+                  "a": "✓ (إجابة مقترحة) b. Join the library and play basketball"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Finish the dialog.</b> Two friends, Sandy and Basma, are discussing their school's new technology project.<br>Sandy: Hi Basma, I heard you're working on a technology project with your group.<br>Basma: (1) ___.<br>Sandy: That sounds interesting! What exactly are you creating?<br>Basma: We're designing eco-friendly fertilizers for modern agriculture.<br>Sandy: Wow, that's really practical! But I noticed you're always on your phone. Isn't that a distraction?<br>Basma: (2) ___. I've set a schedule.<br>Sandy: A schedule? (3) ___?<br>Basma: Yes, it's important because it would help me stay more focused."
+                },
+                {
+                  "t": "reveal",
+                  "q": "(1)",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(2)",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "reveal",
+                  "q": "(3)",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "story",
+                  "emoji": "📄",
+                  "text": "Today's teenagers are growing up in a world controlled by screens and digital technology. While this modern technology offers many benefits, it also presents significant challenges. Students spend hours scrolling through social media, often losing focus on their studies and physical activities.\n\nExperts warn that too much screen time can negatively impact mental health and sleep routines. Many teenagers spend so much time on their phones or computers that they forget to take part in real-life activities around them. This can cause health problems and lower their school results.\n\nHowever, technology also provides opportunities for learning and creativity. Students can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills. The key is learning to control technology rather than letting it control you.",
+                  "note": "Read the text, then answer the questions."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.1 What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
+                  "a": "✓ (إجابة مقترحة) b. Digital technology has both positive and negative effects on teenagers."
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.2 According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
+                  "a": "✓ (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. What opportunities does technology provide for students according to the passage?",
+                  "a": "✓ (إجابة مقترحة) They can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills."
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. How might teenagers feel when they spend too much time on screens? Why?",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "think",
+                  "html": "5. What do you think will happen if students don't learn to control their technology use? (open)"
+                }
+              ]
+            },
+            {
+              "title": "Lesson 2: Listening and language",
+              "blocks": [
+                {
+                  "t": "audio",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/07-review-listen-ahmed.mp3",
+                  "label": "🎧 Listen to the text"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🎙️",
+                  "text": "Ahmed wants to improve his study habits. He thinks carefully about his goals and creates a weekly schedule. He plans to study math for two hours, read English books for one hour, and exercise for thirty minutes daily. Ahmed believes good planning helps him stay focused and reduces stress. He writes down his tasks and checks them when completed. This method makes him feel proud and confident about his progress.",
+                  "note": "Audio script, Review 2, Lesson 2 page 101 Exercise 1 (book appendix p108)."
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 1. Ahmed wants to improve his study habits.",
+                  "a": "✓ (إجابة مقترحة) T"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 2. Ahmed plans to study math for three hours daily.",
+                  "a": "✓ (إجابة مقترحة) F (two hours)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 3. Ahmed believes good planning increases his stress.",
+                  "a": "✓ (إجابة مقترحة) F (it reduces stress)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 4. Ahmed writes down his tasks and checks them off.",
+                  "a": "✓ (إجابة مقترحة) T"
+                },
+                {
+                  "t": "reveal",
+                  "q": "T/F 5. Ahmed feels proud and confident about his progress.",
+                  "a": "✓ (إجابة مقترحة) T"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.1 Students who show great ___ can overcome difficult challenges. a. dishonesty / b. determination / c. irresponsibility / d. greed",
+                  "a": "✓ (إجابة مقترحة) b. determination"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.2 The opposite of \"fair\" is \"___\". a. confident / b. unfair / c. honest / d. practical",
+                  "a": "✓ (إجابة مقترحة) b. unfair"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.3 The suffix \"-ful\" in \"helpful\" means \"___\". a. without / b. full of / c. not / d. together",
+                  "a": "✓ (إجابة مقترحة) b. full of"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.4 Many ___ believe that technology can improve education. a. experts / b. projects / c. notifications / d. perspectives",
+                  "a": "✓ (إجابة مقترحة) a. experts"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2.5 You ___ turn off your phone during exams. a. must / b. can / c. shouldn't / d. mustn't",
+                  "a": "✓ (إجابة مقترحة) a. must"
+                }
+              ]
+            },
+            {
+              "title": "The Story and writing",
+              "blocks": [
+                {
+                  "t": "reveal",
+                  "q": "A1. What happens when a leader makes people feel confident and important?",
+                  "a": "الكتاب لا يحدد (the question is not answered in the printed texts)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "A2. What did Zeina understand about being honest as a leader?",
+                  "a": "✓ (إجابة مقترحة) Being honest with others and with yourself helps people trust you."
+                },
+                {
+                  "t": "reveal",
+                  "q": "B1. Nancy enjoyed ___. a. writing stories / b. drawing maps / c. growing food / d. painting walls",
+                  "a": "✓ (إجابة مقترحة) c. growing food"
+                },
+                {
+                  "t": "reveal",
+                  "q": "B2. Being ___ helped Zeina become a good leader. a. strong / b. perfect / c. strict / d. honest",
+                  "a": "✓ (إجابة مقترحة) d. honest"
+                },
+                {
+                  "t": "think",
+                  "html": "Write from 100 to 110 words: \"A Short Story: The Day I Learned to Balance Technology and Life\". (open)"
                 }
               ]
             }
