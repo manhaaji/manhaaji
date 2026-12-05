@@ -2138,10 +2138,6 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>الدرس الثاني: الدوائر الكهربية.</b>"
-                },
-                {
-                  "t": "teach",
                   "html": "<b>مصطلحات الدرس:</b> قانون أوم Ohm's Law · التوصيل على التوالي Series Connection · التوصيل على التوازي Parallel Connection · المقاومة المكافئة Equivalent Resistance · بطاقة كفاءة الطاقة Energy Efficiency Label · القدرة الكهربية Electric Power · الطاقة الكهربية Electric Energy · مصباح الفلورسنت المدمج Compact Fluorescent Lamp (CFL) · مصباح الليد Light - Emitting Diode (LED)."
                 },
                 {
@@ -2159,10 +2155,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "كيف يمكن تقدير التكلفة الشهرية للطاقة الكهربية المستهلكة في المنزل؟"
-                },
-                {
-                  "t": "teach",
-                  "html": "<b>مصطلحات الدرس:</b> قانون أوم · التوالي · التوازي · المقاومة المكافئة · القدرة الكهربية · الطاقة الكهربية · كيلووات.ساعة · بطاقة كفاءة الطاقة"
                 }
               ]
             },
