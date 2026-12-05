@@ -898,22 +898,12 @@ window.richLessonData = {
                   "html": "<b>Meet My Family</b><br>This is my family.<br>father<br>mother<br>sister<br>brother<br>grandmother<br>grandfather<br>uncle<br>aunt<br>cousin"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "father",
-                    "mother",
-                    "sister",
-                    "brother",
-                    "grandmother",
-                    "grandfather",
-                    "uncle",
-                    "aunt",
-                    "cousin"
-                  ]
+                  "t": "teach",
+                  "html": "<b>Ex.2 Match each word to the picture</b><br>grandmother • sister • father • mother • grandfather<br>(Picture exercise; teach-only, see the pictures in the book.)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.2 Match each word to the picture</b><br>grandmother • sister • father • mother • grandfather<br>(Picture exercise; teach-only, see the pictures in the book.)"
+                  "html": "<b>Ex.3 Write the correct word</b><br>sister • father • grandmother<br>(Look at the 3 pictures and write the word under each. The book does not print an answer key: الكتاب لا يحدد.)"
                 }
               ]
             },
@@ -1050,21 +1040,44 @@ window.richLessonData = {
                   "html": "<b>Talk about your favorite celebration</b><br>Eid Al-Fitr • Sham El-Nessim • Mother’s Day • 6th of October"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "Eid Al-Fitr",
-                    "Sham El-Nessim",
-                    "Mother’s Day",
-                    "6th of October"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Listen and discuss</b><br>• “My favorite celebration is 6th of October. It reminds us how brave the Egyptian soldiers are.”<br>• “I love Sham El-Nessim as we go to the garden all day, play, and eat salted fish.”"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Draw, write and present</b><br>Draw a celebration; write the name of each celebration under its picture; write about your own celebration. (Picture and open-writing exercises; teach-only.)"
+                  "html": "<b>Ex.3 Draw your favorite celebration</b><br>(Drawing activity; teach-only.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.4 Look at the pictures and write the celebrations</b><br>(Pictures of Eid Al-Fitr and Mother’s Day; write the name of each celebration. The book does not print an answer key: الكتاب لا يحدد.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.5 Write the correct answer</b><br>Look at the 4 pictures: Eid Al-Fitr • Mother’s Day • 6th of October • Sham El-Nessim"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 1",
+                  "a": "Eid Al-Fitr ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 2",
+                  "a": "Mother’s Day ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 3",
+                  "a": "6th of October ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Picture 4",
+                  "a": "Sham El-Nessim ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.6 Write 3-4 sentences about your favorite celebration, then present them.</b> (Open writing; teach-only.)"
                 }
               ]
             },
@@ -1079,16 +1092,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: the letter “x” : /gz/ sound</b><br>exam • exit • example • examine • exist"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "exam",
-                    "exit",
-                    "example",
-                    "examine",
-                    "exist"
-                  ]
                 },
                 {
                   "t": "teach",
@@ -1118,6 +1121,30 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "xiet",
                   "a": "exit (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.5 Read the sentences and circle the words with the sound /gz/</b><br>1. I have an exam today.<br>2. I see the exit sign.<br>3. She ran to the exit.<br>4. The exam was easy."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Sentence 1",
+                  "a": "exam (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Sentence 2",
+                  "a": "exit (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Sentence 3",
+                  "a": "exit (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Sentence 4",
+                  "a": "exam (derived) ✓"
                 },
                 {
                   "t": "teach",
@@ -1195,16 +1222,6 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Digraph “ph” : /f/ Sound</b><br>phone • photo • elephant • graph • alphabet"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "phone",
-                    "photo",
-                    "elephant",
-                    "graph",
-                    "alphabet"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Fill in the missing letters (ph)</b><br>1. __one • 2. __oto • 3. ele__ant • 4. gra__ • 5. al__abet<br><b>Reorder the letters</b><br>1. ophne • 2. hgapr • 3. hpoot • 4. ahelptne • 5. phhalebt"
                 },
@@ -1280,16 +1297,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Jobs</b><br>farmer • doctor • teacher • baker • pilot"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "farmer",
-                    "doctor",
-                    "teacher",
-                    "baker",
-                    "pilot"
-                  ]
                 },
                 {
                   "t": "teach",
