@@ -3099,19 +3099,6 @@ window.richLessonData = {
                   "note": "Read this text and underline the designer skills mentioned in the passage."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "stylish",
-                    "creativity",
-                    "point of view",
-                    "prototype",
-                    "schedule",
-                    "comfort",
-                    "relationship",
-                    "solution"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "Designer skills mentioned",
                   "a": "✓ (إجابة مقترحة) Creativity, listening, and curiosity."
@@ -3174,7 +3161,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. A way to solve a problem",
-                  "a": "✓ (إجابة مقترحة) solution (derived; the print of the word is unclear)"
+                  "a": "✓ (إجابة مقترحة) solution"
                 },
                 {
                   "t": "teach",
@@ -3208,6 +3195,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "Model: What does design thinking mean? — It means caring about people and imagining better solutions.<br><b>Topic: Think like a Designer</b><br>1. <b>Think:</b> What does it mean to think like a designer?<br>2. <b>Pair:</b> Why did you choose these words? How can thinking like a designer help people?<br>3. <b>Share:</b> Your opinions with your class."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"What does design thinking mean?\" — \"It means caring about people and imagining better solutions.\""
                 }
               ]
             }
@@ -3238,15 +3229,6 @@ window.richLessonData = {
                   "emoji": "🎙️",
                   "text": "Hi, everyone! I'm Sarah, and I just finished an amazing design sprint. A design sprint is when a team solves a big problem in just five days. It sounds impossible, right? But it works!\n\nOn Sunday, we defined our problem and our challenge was: How might we help students eat healthier lunches at school? We interviewed 20 students and found that healthy food takes too long to get.\n\nMonday was ideation day. We brainstormed over 50 ideas! Some were crazy, like a robot chef, but others were practical, like a healthy food express line.\n\nOn Tuesday and Wednesday, we built prototypes. We created a simple app design and a new cafeteria layout. Nothing fancy, just enough to test our ideas.\n\nFinally, on Thursday, we tested with real students. They loved the express line idea but weren't interested in the app. Now we know what to build next!\n\nThe best part about design thinking was when we solved a real problem in just five days by putting students first.",
                   "note": "Audio script, Lesson 2 page 75 Exercise 2 (book appendix p107)."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "practical",
-                    "sprint",
-                    "crazy",
-                    "ideation"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -3303,22 +3285,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Put the steps in order",
+                  "q": "6. Put the steps in order (printed lines, jumbled): 1. First, identify the problem by talking to users. 2. ___ brainstorm many different solutions. 3. ___ define the problem clearly. 4. ___ build a simple prototype to test. 5. ___ test the prototype with real users.",
                   "a": "✓ (إجابة مقترحة) 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users. (The printed lines are jumbled, order derived from the design thinking process.)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. ___ open the window. It's very cold outside.",
+                  "q": "7.1 ___ open the window. It's very cold outside. a. Do / b. Don't / c. Isn't / d. Haven't",
                   "a": "✓ (إجابة مقترحة) b. Don't (the sentence needs a negative imperative)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Never ___ smoking. It's harmful.",
+                  "q": "7.2 Never ___ smoking. It's harmful. a. tries / b. try / c. trying / d. tried",
                   "a": "✓ (إجابة مقترحة) b. try"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Don't ___ afraid of cats. They're cute.",
+                  "q": "7.3 Don't ___ afraid of cats. They're cute. a. being / b. been / c. is / d. be",
                   "a": "✓ (إجابة مقترحة) d. be"
                 },
                 {
@@ -3382,17 +3364,6 @@ window.richLessonData = {
                   "note": "What's the main idea of the text?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "challenge",
-                    "closely",
-                    "confused",
-                    "nervous",
-                    "welcome",
-                    "newcomers"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "What's the main idea of the text?",
                   "a": "✓ (إجابة مقترحة) Good design starts with understanding real people and their feelings."
@@ -3404,22 +3375,22 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. What was Omar's challenge?",
+                  "q": "a.1 What was Omar's challenge? a. To make the break time longer / b. To help new students feel welcome / c. To draw a school map / d. To ask new students questions",
                   "a": "✓ (إجابة مقترحة) b. To help new students feel welcome"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What did Omar do first?",
+                  "q": "a.2 What did Omar do first? a. He started designing solutions. / b. He spent time with a new student. / c. He asked the teacher. / c. He started talking to his friends. (the book prints \"c\" twice)",
                   "a": "✓ (إجابة مقترحة) b. He spent time with a new student."
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How did Karim feel?",
+                  "q": "a.3 How did Karim feel? a. Excited / b. Confident / c. Nervous and confused / d. Angry and curious",
                   "a": "✓ (إجابة مقترحة) c. Nervous and confused"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What did Omar learn at the end?",
+                  "q": "a.4 What did Omar learn at the end? a. Design is hard for some people. / b. People don't want help. / c. Good design starts with real people. / d. We can't design solutions.",
                   "a": "✓ (إجابة مقترحة) c. Good design starts with real people."
                 },
                 {
@@ -3462,16 +3433,6 @@ window.richLessonData = {
                   "note": "How was the garden project at the end?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "agriculture",
-                    "quit",
-                    "dedicated",
-                    "trust",
-                    "impact"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "How was the garden project at the end?",
                   "a": "✓ (إجابة مقترحة) A great success: the garden was full of green plants, colors and life, and it had changed the students."
@@ -3483,22 +3444,22 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. Farmers work in the field of ___ to grow food.",
+                  "q": "3.1 Farmers work in the field of ___ to grow food. a. agriculture / b. industry / c. trade / d. design",
                   "a": "✓ (إجابة مقترحة) a. agriculture"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. After a long day's work, he decided to ___ the job and find another one.",
+                  "q": "3.2 After a long day's work, he decided to ___ the job and find another one. a. join / b. quit / c. enjoy / d. build",
                   "a": "✓ (إجابة مقترحة) b. quit"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. She is ___ to her studies and does her homework on time.",
+                  "q": "3.3 She is ___ to her studies and does her homework on time. a. lazy / b. late / c. angry / d. dedicated",
                   "a": "✓ (إجابة مقترحة) d. dedicated"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. I ___ my friends. I always ask them for advice.",
+                  "q": "3.4 I ___ my friends. I always ask them for advice. a. teach / b. trust / c. copy / d. blame",
                   "a": "✓ (إجابة مقترحة) b. trust"
                 },
                 {
@@ -3557,7 +3518,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Life Skill — Self-Awareness:</b> Zeina understood her strengths and weaknesses and used them wisely. Think: What is one weakness you have, and one area where you could improve?<br><b>Value — Personal Growth Through Honesty:</b> Being honest with others helped Zeina connect with her team."
+                  "html": "<b>Life Skill — Self-Awareness:</b> Zeina understood her strengths and weaknesses and used them wisely. Think: What is one weakness you have, and one area where you could improve?<br><b>Value — Personal Growth Through Honesty:</b> Being honest with others helped Zeina connect with her team.<br>Printed quote under Value: \"She had always been honest about her feelings and limits, which helped others trust her.\""
                 }
               ]
             }
@@ -3605,7 +3566,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Why do you think being practical is important when designing something?",
-                  "a": "✓ (إجابة مقترحة) Because a design must be useful and work in real life (open answer)."
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -3625,7 +3586,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Real Talk Tip:</b> Repeat key words to show you're listening and learning. When someone teaches you something new, repeating important words like \"prototype\" in your reply helps you understand and remember. Example: A: \"We start by building a prototype.\" B: \"Ah, so the prototype is like a test model, right?\""
+                  "html": "<b>Real Talk Tip:</b> Repeat key words to show you're listening and learning. When someone teaches you something new, repeating important words like \"prototype\" in your reply helps you understand and remember. Example: A: \"We start by building a prototype.\" B: \"Oh, so the prototype is like a test model, right?\""
                 },
                 {
                   "t": "teach",
@@ -3668,7 +3629,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Tip — Writing about a problem-solving process:</b> Start with the problem: explain what issues your group wants to solve. State your idea or solution: use phrases like \"Our idea is to ...\" or \"We decided ...\". Explain how you will test the idea: \"We will test it by ...\" Telling the feedback / describing how you will improve it: \"If students like it, we will ...; if they don't like it, we can ...\""
+                  "html": "<b>Tip — Writing about a problem-solving process:</b> Start with the problem: explain what issues your group wants to solve. State your idea or solution: use phrases like \"Our idea is to ............\" / \"We decided ............\". Explain how you will test the idea: We will test by ............ Telling the feedback. Describing how you will improve it: If students like it, we will ............ If they don't like it, we can change ............"
                 }
               ]
             },
@@ -3678,12 +3639,12 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "📝",
-                  "text": "Helping Students Remember Homework\n(1) ___, our group wants to solve the problem of students forgetting their homework. Our idea is to make a colorful homework reminder chart that students can keep in their desks.\n(2) ___, we will test it by giving the chart to a group of students and ask them to use it for one week. (3) ___, we will ask for feedback from the students and teachers. If students like it, we will print more charts.\n(4) ___ if they don't, we can change the design or add space for parents' notes."
+                  "text": "Helping Students Remember Homework\n(1) ___, our group wants to solve the problem of students forgetting their homework. Our idea is to make a colorful homework reminder chart that students can keep in their desks.\n(2) ___, we will test it by giving the chart to a group of students and ask them to use it for one week. (3) ___, we will ask for feedback from the students and teachers. If students like it, we will print more charts.\n(4) ___, if they don't, we can change the design or add space for parents' notes."
                 },
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": "✓ (إجابة مقترحة) (1) First (2) Next (3) Then / After that (4) Finally (low confidence on (4), the book gives no key; \"Otherwise\" would also fit the sense)"
+                  "a": "✓ (إجابة مقترحة) (1) First (2) Next (3) Then / After that (4) Finally. The book gives no key; (4) is the least certain."
                 },
                 {
                   "t": "think",
@@ -3701,7 +3662,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. In my point of ___, Egypt is the best.",
+                  "q": "1. (box: define - practical - view) In my point of ___, Egypt is the best.",
                   "a": "✓ (إجابة مقترحة) view"
                 },
                 {
@@ -3721,18 +3682,18 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "1. ___ hesitate. Trust your abilities.",
+                  "q": "1. ___ hesitate. Trust your abilities. a. Aren't / b. Doesn't / c. Isn't / d. Don't",
                   "a": "✓ (إجابة مقترحة) d. Don't"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. ___ your time and effort.",
+                  "q": "2. ___ your time and effort. a. Saving / b. To save / c. Saves / d. Save",
                   "a": "✓ (إجابة مقترحة) d. Save"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. My grandpa ___ aged 82.",
-                  "a": "✓ (إجابة مقترحة) b. dies (derived; the book's blank is unclear, the only idiomatic fit is a verb; the sentence may be missing words)"
+                  "q": "3. My grandpa ___ aged 82. a. die / b. dies / c. dying / d. died",
+                  "a": "الكتاب لا يحدد (more than one option can fit; the book prints no key)"
                 }
               ]
             },
