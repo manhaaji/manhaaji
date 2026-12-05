@@ -1158,23 +1158,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 3: Classroom Actions &amp; Routines</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple present tense to talk about classroom activities.<br>• Ask and answer basic questions about classroom routines.<br>• Use action verbs correctly in short pair or group dialog.<br>• Recognize and repeat initial consonant sounds in classroom action words.<br><br><b>Listening</b><br>• Identify related classroom vocabulary in short spoken sentences.<br>• Follow simple classroom instructions given by the teacher.<br><br><b>Reading</b><br>• Recognize classroom action words.<br>• Read simple sentences describing routines.<br>• Recognize short classroom instructions in written form.<br><br><b>Writing</b><br>• Label pictures showing classroom actions and routines.<br>• Write simple descriptive sentences about their own classroom routines.<br>• Reorder words to form correct instructions or statements."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "read",
-                    "write",
-                    "clean",
-                    "draw",
-                    "sit",
-                    "stand",
-                    "play",
-                    "clap"
-                  ]
-                },
-                {
-                  "t": "think",
-                  "html": "ماذا تفعل في أول خمس دقائق من الحصة؟ اذكر ثلاثة أفعال بالإنجليزية."
                 }
               ]
             },
@@ -1203,19 +1186,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Classroom Actions</b><br>• <b>read</b> = أقرأ<br>• <b>write</b> = أكتب<br>• <b>clean</b> = أنظّف<br>• <b>draw</b> = أرسم<br>• <b>sit</b> = أجلس<br>• <b>stand</b> = أقف<br>• <b>play</b> = ألعب<br>• <b>color</b> = ألوّن"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "read",
-                    "write",
-                    "clean",
-                    "draw",
-                    "sit",
-                    "stand",
-                    "play",
-                    "color"
-                  ]
                 }
               ]
             },
@@ -1309,12 +1279,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose the correct answer — The children are ____. (صورة الأطفال يلعبون بالمكعبات) a) playing  b) writing  c) cleaning",
-                  "a": "a) playing ✓"
+                  "q": "Choose the correct answer — The girl is ____. (صورة البنت بين الألوان والأقلام) a) cleaning  b) standing  c) reading",
+                  "a": "الكتاب لا يحدد الإجابة بوضوح من الصورة (لا يوجد مفتاح)"
                 },
                 {
-                  "t": "think",
-                  "html": "انظر إلى صورة المدرسة في كتابك ص34 واسأل زميلك: «What is the girl doing?» وأجب بفعل مناسب من أفعال الدرس."
+                  "t": "reveal",
+                  "q": "Choose the correct answer — The children are ____. (صورة الأطفال يلعبون بالمكعبات) a) playing  b) writing  c) cleaning",
+                  "a": "a) playing ✓"
                 }
               ]
             }
@@ -1334,19 +1305,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Class Routines</b><br>• <b>stand up</b> = أقف<br>• <b>sit down</b> = أجلس<br>• <b>open your book</b> = افتح كتابك<br>• <b>close your book</b> = أغلق كتابك<br>• <b>raise your hand</b> = ارفع يدك<br>• <b>write your name</b> = اكتب اسمك<br>• <b>draw a circle</b> = ارسم دائرة<br>• <b>clap</b> = صفّق"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "stand up",
-                    "sit down",
-                    "open your book",
-                    "close your book",
-                    "raise your hand",
-                    "write your name",
-                    "draw a circle",
-                    "clap"
-                  ]
                 }
               ]
             },
@@ -1413,7 +1371,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Circle the correct word 5: (Play / Raise) with your friends.",
+                  "q": "Circle the correct word 5: (Play / Clean) with your friends.",
                   "a": "Play ✓"
                 },
                 {
@@ -1467,8 +1425,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Action word: draw — door / sun / crayons",
-                  "a": "door ✓ (/d/)"
+                  "q": "Action word: dog — door / sun / crayons",
+                  "a": "door ✓ (/d/) — الكتاب يطبع dog في هذا البند"
                 },
                 {
                   "t": "teach",
@@ -1524,9 +1482,8 @@ window.richLessonData = {
                   "a": "read ✓"
                 },
                 {
-                  "t": "reveal",
-                  "q": "Label the pictures — صورة البنت تلوّن على الطاولة",
-                  "a": "color ✓"
+                  "t": "teach",
+                  "html": "<b>Use the words below to label the pictures</b> (12 صورة): write, read, draw, color, clean, play, sit, stand, raise, open, close, sing.<br>الكتاب لا يعطي مفتاحًا؛ بعض الصور (color / draw / write) غير واضحة، فلا نحدد إجابتها هنا."
                 },
                 {
                   "t": "reveal",
@@ -1562,6 +1519,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Match the sentences with the correct pictures — c) I play with my friends. (صورة الأطفال بالمكعبات)",
                   "a": "c ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "تتمة التمرين في الكتاب: <b>d) I clean my desk.</b> — <b>f) I sit on my chair.</b> — <b>g) I stand up.</b> (الكتاب لا يحدد صورها بوضوح؛ لا مفتاح)."
                 },
                 {
                   "t": "reveal",
@@ -1696,40 +1657,6 @@ window.richLessonData = {
                   "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can write about what I do in my classroom.<br>• I can say and write action words.<br>• I can read classroom instructions and routines.<br>• I can understand and follow instructions.<br>• I can hear and find the first sound in words."
                 }
               ]
-            },
-            {
-              "title": "3) مراجعة شفهية للوحدة",
-              "blocks": [
-                {
-                  "t": "reveal",
-                  "q": "اذكر خمسة أفعال تفعلها في الفصل.",
-                  "a": "read, write, draw, play, clean ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تطلب من زميلك أن يقف بأدب؟",
-                  "a": "Stand up, please. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تطلب منه أن يجلس بأدب؟",
-                  "a": "Sit down, please. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "ماذا نقول عندما نريد أن نتكلم في الفصل؟",
-                  "a": "Raise your hand. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تسأل زميلك عما يفعله في الفصل؟",
-                  "a": "What do you do in the classroom? ✓"
-                },
-                {
-                  "t": "think",
-                  "html": "اكتب ثلاث جمل عن نفسك في الفصل تبدأ بـ «I …» مثل: «I read my book. I clean my desk. I play with my friends.»"
-                }
-              ]
             }
           ]
         },
@@ -1747,52 +1674,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Let's Review Units 1, 2, and 3</b><br><b>Greetings:</b> Hello, Goodbye. What's your name?<br><b>Classroom objects:</b> chair, desk, book, eraser, bag, ruler, door, window, board<br><b>Colors:</b> red, blue, green, yellow<br><b>Shapes:</b> circle, square, triangle<br><b>Numbers:</b> one, two, three, four, five, six, seven, eight, nine, ten<br><br><b>Language in use: a full sentence.</b> \"This is a red book.\" \"I have three pencils.\"<br><b>Question and answer practice:</b> \"How many chairs are there?\" \"There are four chairs.\"<br><b>Classroom phrases:</b> \"What is this?\" \"I have a ruler.\" \"I see a blue square.\""
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "chair",
-                    "desk",
-                    "book",
-                    "eraser",
-                    "bag",
-                    "ruler",
-                    "door",
-                    "window",
-                    "board"
-                  ]
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "red",
-                    "blue",
-                    "green",
-                    "yellow"
-                  ]
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "circle",
-                    "square",
-                    "triangle"
-                  ]
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "one",
-                    "two",
-                    "three",
-                    "four",
-                    "five",
-                    "six",
-                    "seven",
-                    "eight",
-                    "nine",
-                    "ten"
-                  ]
                 }
               ]
             },
