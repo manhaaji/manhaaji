@@ -2193,7 +2193,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: A Journey Through Art!",
           "steps": [
             {
-              "title": "Reading: A World of Imagination!",
+              "title": "Reading: A World of Imagination! (book pp. 59-60)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2202,7 +2202,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. Do you think everyone can be an artist? Why or why not? 2. Why is art considered a world language?"
+                  "html": "<b>Before you start - Think and discuss in pairs. Ex. 1:</b> Answer the following questions. 1. Do you think everyone can be an artist? Why or why not? 2. Why is art considered a world language?"
                 },
                 {
                   "t": "story",
@@ -2211,100 +2211,86 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Reading Tip - Scanning: Find Fast!</b> Purpose: find one specific thing quickly (like a name, date, or fact). How to: 1. Know what you're looking for. 2. Move your eyes fast down the page. 3. STOP when you see your keyword and read just around it."
-                },
-                {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "artwork",
-                    "sculpture",
-                    "special",
-                    "valuable",
-                    "original",
-                    "imagination",
-                    "gallery",
-                    "materials"
-                  ]
+                  "html": "<b>Reading Tip - Scanning: Find Fast!</b> Purpose: Find one specific thing quickly (like a name, date, or fact). How To: 1. Know what you're looking for: (e.g., \"Mohamed,\" \"1990,\" \"sky is blue\"). 2. Eyes Move Fast: Quickly slide your eyes down the page. 3. STOP! When you see your keyword, read just around it to check. Don't read everything!"
                 },
                 {
                   "t": "reveal",
-                  "q": "Where can you see different artworks?",
-                  "a": "In a gallery. ✓"
+                  "q": "Ex. 2. Where can you see different artworks?",
+                  "a": "In a gallery. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Which of the following best describes the main goal of an artwork?",
+                  "q": "Ex. 3. 1. Which of the following best describes the main goal of an artwork? (a. To match the colors in a room  b. To express personal thoughts and feelings  c. To follow artistic traditions and styles  d. To copy other famous artists' works)",
                   "a": "b. To express personal thoughts and feelings ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What message does the passage suggest every artwork carries?",
+                  "q": "Ex. 3. 2. What message does the passage suggest every artwork carries? (a. A copy of the artist's previous work  b. Instructions on how to make artwork  c. A hidden story or emotional meaning  d. A historical fact or date)",
                   "a": "c. A hidden story or emotional meaning ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Why is creativity considered an important life skill?",
-                  "a": "It helps us solve problems, think in new and original ways, and express ourselves. ✓"
+                  "q": "Ex. 4. 1. Why is creativity considered an important life skill?",
+                  "a": "It helps us solve problems, think in new and original ways, and express ourselves. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What can you discover when you look closely at a piece of art?",
+                  "q": "Ex. 4. 2. What can you discover when you look closely at a piece of art?",
                   "a": "New and interesting things, like the artist's hidden story or strong feeling. ✓  (إجابة مقترحة)"
                 }
               ]
             },
             {
-              "title": "Vocabulary + Speaking",
+              "title": "Vocabulary + Speaking (book p. 60)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: artwork → ?",
+                  "q": "Ex. 5. Match: artwork → ?",
                   "a": "a piece of creative work ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: sculpture → ?",
+                  "q": "Ex. 5. Match: sculpture → ?",
                   "a": "objects made by shaping materials like stone, wood, etc. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: special → ?",
+                  "q": "Ex. 5. Match: special → ?",
                   "a": "more important than usual ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: valuable → ?",
+                  "q": "Ex. 5. Match: valuable → ?",
                   "a": "worth a lot of money ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: original → ?",
+                  "q": "Ex. 5. Match: original → ?",
                   "a": "the first copy of its kind ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The painting is so ____ and colorful.",
+                  "q": "Ex. 6 (box: imagination - gallery - amazing - materials) 1. 1. The painting is so ____ and colorful.",
                   "a": "amazing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Artists can use different ____ in their artwork.",
+                  "q": "Ex. 6. 2. Artists can use different ____ in their artwork.",
                   "a": "materials ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. We went to the art ____ to see the new paintings.",
+                  "q": "Ex. 6. 3. We went to the art ____ to see the new paintings.",
                   "a": "gallery ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. With a little ____, you can change simple ideas into amazing works of art.",
+                  "q": "Ex. 6. 4. With a little ____, you can change simple ideas into amazing works of art.",
                   "a": "imagination ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking:</b> \"Why is art considered a world language?\" - Model from the book: <b>Because it expresses feelings and ideas that everyone can understand without words.</b><br>Think-Pair-Share, Topic: Art in our life. Think: What kind of art do you like? Ask your partner: Is art important in our life? What can we learn from it? How can art bring people together? Share your ideas with the class."
+                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer about art in our life. Topic: Art in our life. 1. Think: What kind of art do you like? 2. Pair: Is art important in our life? / What can we learn from it? / How can art bring people together? 3. Share: Tell the class your ideas about art.<br>Speech bubbles in the book: «Why is art considered a world language?» / «Because it expresses feelings and ideas that everyone can understand without words.»"
                 }
               ]
             }
@@ -2314,7 +2300,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Exploring Art - Listen up!",
           "steps": [
             {
-              "title": "Listening: interview with Youssef the artist (Audioscripts, Lesson 2 page 61 Exercise 1)",
+              "title": "Listening: interview with Youssef the artist (Audioscripts, Lesson 2 page 61 Exercise 1) (book p. 61; audioscript book p. 105)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2323,11 +2309,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: Imagine a painting of a busy city. What colors, people, or buildings might be in it?"
+                  "html": "<b>Before you start - Think and discuss in pairs:</b> Imagine a painting of a busy city. What colors, people, or buildings might be in it?"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking Tip:</b> Express your ideas clearly and with excitement. Be brave! Describe everything with descriptive adjectives. Explain your \"why\": say why you like or dislike something."
+                  "html": "<b>Speaking Tip:</b> When you talk, remember to express your ideas clearly and with excitement. - Be brave! Share your thoughts and feelings. - Describe everything! Use descriptive adjectives to make people \"see\" what you're talking about! - Explain your \"Why\"! Always try to explain why you think highly of something or why you like/dislike it. This helps you express your message!"
                 },
                 {
                   "t": "story",
@@ -2336,72 +2322,72 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "What challenging materials does the artist use?",
-                  "a": "Clay and metal. ✓"
+                  "q": "Listening Ex. 1. What challenging materials does the artist use?",
+                  "a": "Clay and metal. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: colorful → ?",
+                  "q": "Ex. 2. Match: colorful → ?",
                   "a": "made up of many bright or different colors ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: clay → ?",
+                  "q": "Ex. 2. Match: clay → ?",
                   "a": "a material used for making pottery and sculptures ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: engage with → ?",
+                  "q": "Ex. 2. Match: engage with → ?",
                   "a": "to take part in something or become involved ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: incredible → ?",
+                  "q": "Ex. 2. Match: incredible → ?",
                   "a": "very hard to believe; amazing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: interactive → ?",
+                  "q": "Ex. 2. Match: interactive → ?",
                   "a": "allowing people to take part or respond directly ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: message → ?",
+                  "q": "Ex. 2. Match: message → ?",
                   "a": "information that you send to or receive from someone ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 1. Youssef enjoys sharing his studio with others.",
+                  "q": "Ex. 3. T/F 1. Youssef enjoys sharing his studio with others.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. Youssef believes every artwork should have a clear and strong message.",
+                  "q": "Ex. 3. T/F 2. Youssef believes every artwork should have a clear and strong message.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Youssef only works with clay for his sculptures.",
+                  "q": "Ex. 3. T/F 3. Youssef only works with clay for his sculptures.",
                   "a": "False ✗ (clay, metal and paints)  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Youssef uses colorful paints to show different emotions.",
+                  "q": "Ex. 3. T/F 4. Youssef uses colorful paints to show different emotions.",
                   "a": "True ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 5. Youssef's next exhibit will not include interactive pieces.",
+                  "q": "Ex. 3. T/F 5. Youssef's next exhibit will not include interactive pieces.",
                   "a": "False ✗  (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Describing a painting. Think: What is your favorite painting? Ask your partner: What is the painting about? How does it make you feel? What colors are there? What story might it be telling? Share your ideas with the whole class."
+                  "html": "<b>Think-Pair-Share (Speaking), Ex. 4:</b> Ask and answer about a painting. Topic: Describing a painting. 1. Think: What is your favorite painting? 2. Pair: What is the painting about? / How does it make you feel? / What colors are there? / What story might it be telling? 3. Share: Share your ideas with the whole class."
                 }
               ]
             },
             {
-              "title": "Language in Use: connectors",
+              "title": "Language in Use: connectors (book p. 62)",
               "blocks": [
                 {
                   "t": "teach",
@@ -2409,67 +2395,67 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 1. I failed my first test, ____ I didn't give up.",
+                  "q": "Ex. 5 (use because, so, but, or although) 1. I failed my first test, ____ I didn't give up.",
                   "a": "but ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 2. ____ he was afraid of speaking, he still gave the presentation.",
+                  "q": "Ex. 5.2. ____ he was afraid of speaking, he still gave the presentation.",
                   "a": "Although ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 3. He showed great effort, ____ the teacher was proud of him.",
+                  "q": "Ex. 5.3. He showed great effort, ____ the teacher was proud of him.",
                   "a": "so ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 4. I was nervous ____ it was my first time on stage.",
+                  "q": "Ex. 5.4. I was nervous ____ it was my first time on stage.",
                   "a": "because ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 5. She got high marks ____ the exam was difficult.",
+                  "q": "Ex. 5.5. She got high marks ____ the exam was difficult.",
                   "a": "although ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose 1. I felt tired ____ I went to bed early.",
+                  "q": "Ex. 6.1. I felt tired ____ I went to bed early. (a. because  b. but  c. although  d. so)",
                   "a": "d. so ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Rahma was smiling ____ she wasn't feeling well.",
+                  "q": "Ex. 6.2. Rahma was smiling ____ she wasn't feeling well. (a. although  b. and  c. so  d. because)",
                   "a": "a. although ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Omar didn't study, ____ he failed the test.",
+                  "q": "Ex. 6.3. Omar didn't study, ____ he failed the test. (a. because  b. so  c. but  d. although)",
                   "a": "b. so ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Malik wanted to go out ____ it was raining.",
+                  "q": "Ex. 6.4. Malik wanted to go out ____ it was raining. (a. so  b. and  c. although  d. because)",
                   "a": "c. although ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Join 1. I was hungry. I made a sandwich.",
+                  "q": "Ex. 7 (box: but - Although - because - so) 1. I was hungry. I made a sandwich.",
                   "a": "I was hungry, so I made a sandwich. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Join 2. Basem felt sick. He went to school.",
+                  "q": "Ex. 7.2. Basem felt sick. He went to school.",
                   "a": "Basem felt sick, but he went to school. ✓ (or: Although Basem felt sick, he went to school.)  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Join 3. Rodayna stayed home. She was unwell.",
+                  "q": "Ex. 7.3. Rodayna stayed home. She was unwell.",
                   "a": "Rodayna stayed home because she was unwell. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Join 4. They were nervous. They behaved quietly.",
+                  "q": "Ex. 7.4. They were nervous. They behaved quietly.",
                   "a": "Although they were nervous, they behaved quietly. ✓  (إجابة مقترحة)"
                 }
               ]
@@ -2480,7 +2466,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: An article about an Artist",
           "steps": [
             {
-              "title": "Reading: Mahmoud Mokhtar",
+              "title": "Reading: Mahmoud Mokhtar (book pp. 63-64)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2489,7 +2475,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you start: 1. Have you ever heard of the word sculptor? What does a sculptor do? 2. If you could create a symbol for Egypt, what would it be? Why?"
+                  "html": "<b>Before you start. Ex. 1:</b> Answer the following questions. 1. Have you ever heard of the word sculptor? What does a sculptor do? 2. If you could create a symbol for Egypt, what would it be? Why?"
                 },
                 {
                   "t": "story",
@@ -2497,74 +2483,63 @@ window.richLessonData = {
                   "text": "Mahmoud Mokhtar\nMahmoud Mokhtar (born in 1891) was a very important national artist. He was one of the famous Egyptian sculptors. He mixed old Egyptian art with new European styles. Mokhtar learned to sculpt as a child. He later went to art schools in Egypt and Paris.\nHis most famous work is Nahdat Misr Statue. This sculpture shows a woman and a Sphinx, symbolizing Egypt's history and agriculture. It became a big symbol for Egypt and was put in a public square in Cairo in 1928.\nMokhtar actively participated in the art movement, using his art to promote Egyptian identity. He also wrote articles to encourage art appreciation. He gained international recognition, exhibiting his work in Paris. His piece, al-Khamaseen, shows a peasant woman battling sandstorms.\nHe died in 1934. Later, a museum was opened in Cairo to show his art. Mokhtar is still known as Egypt's most famous sculptor, and his art played a big part in modern Egyptian art history."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "promote",
-                    "national",
-                    "recognition",
-                    "participate",
-                    "sculptor"
-                  ]
+                  "t": "reveal",
+                  "q": "Ex. 2. When did Mahmoud Mokhtar die?",
+                  "a": "In 1934. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "When did Mahmoud Mokhtar die?",
-                  "a": "In 1934. ✓"
+                  "q": "Ex. 3. 1. Where did Mahmoud Mokhtar go to art schools?",
+                  "a": "In Egypt and Paris. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Where did Mahmoud Mokhtar go to art schools?",
-                  "a": "In Egypt and Paris. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. What were Mokhtar's most famous sculptures?",
+                  "q": "Ex. 3. 2. What were Mokhtar's most famous sculptures?",
                   "a": "Nahdat Misr Statue and al-Khamaseen. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Why was Mokhtar's art important to Egypt?",
+                  "q": "Ex. 3. 3. Why was Mokhtar's art important to Egypt?",
                   "a": "He mixed old Egyptian art with new European styles, promoted Egyptian identity, and his work became a big symbol of Egypt. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. When was Mahmoud Mokhtar born?",
-                  "a": "a. 1891 ✓"
+                  "q": "Ex. 4. 1. When was Mahmoud Mokhtar born? (a. 1891  b. 1991  c. 1881  d. 1189)",
+                  "a": "a. 1891 ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What does al-Khamaseen sculpture show?",
+                  "q": "Ex. 4. 2. What does al-Khamaseen sculpture show? (a. His trip to Paris  b. The opening of the art school  c. A woman and a storm  d. Meeting a famous singer)",
                   "a": "c. A woman and a storm ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What kind of art did Mokhtar mix together?",
-                  "a": "b. Ancient Egyptian and modern European art ✓"
+                  "q": "Ex. 4. 3. What kind of art did Mokhtar mix together? (a. Old Roman and Greek art  b. Ancient Egyptian and modern European art  c. African and Asian art  d. Only modern European art)",
+                  "a": "b. Ancient Egyptian and modern European art ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The museum held a ____ art competition to celebrate young artists.",
+                  "q": "Ex. 5 (box: promote - national - recognition - participate - sculptor) 1. The museum held a ____ art competition to celebrate young artists.",
                   "a": "national ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. The ____ used clay to create a statue that showed the life of ordinary people.",
+                  "q": "Ex. 5. 2. The ____ used clay to create a statue that showed the life of ordinary people.",
                   "a": "sculptor ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Many students ____ in the school's art fair.",
+                  "q": "Ex. 5. 3. Many students ____ in the school's art fair.",
                   "a": "participate ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. The artist received ____ for his work after it was displayed in a famous gallery.",
+                  "q": "Ex. 5. 4. The artist received ____ for his work after it was displayed in a famous gallery.",
                   "a": "recognition ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. The school organized an exhibition to ____ creativity and teamwork.",
+                  "q": "Ex. 5. 5. The school organized an exhibition to ____ creativity and teamwork.",
                   "a": "promote ✓  (إجابة مقترحة)"
                 }
               ]
@@ -2575,7 +2550,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter One: Different, but connected)",
           "steps": [
             {
-              "title": "Reading: Different, but connected",
+              "title": "Reading: Different, but connected (book pp. 65-67)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2584,7 +2559,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read: Can you tell the class about an adventure you have read or watched on TV? Guess what the words mean: appreciate, explore, freedom, compass, sky."
+                  "html": "<b>Before you read, discuss in pairs. Ex. 1:</b> Can you tell the class about an adventure you have read or watched on TV? <b>Ex. 2:</b> Guess what the words in the box mean: appreciate - explore - freedom - compass - sky."
                 },
                 {
                   "t": "story",
@@ -2592,74 +2567,64 @@ window.richLessonData = {
                   "text": "In a quiet coastal town, a group of friends—Hany, Faris, Malik, and Sami—loved to explore. One sunny morning, they found an old map that showed a \"Hidden Island\" across the sea.\n\nHany, the bravest, said, \"Let's go on an adventure!\"\n\nFaris added, \"We have the freedom to explore, but we must respect nature and each other.\"\n\nThey packed their things: food, water, a compass, and notebooks to draw what they discovered. They also agreed on one rule: \"No one is the boss. We work together and listen to everyone's ideas.\"\n\nAs they sailed, they sang songs and appreciated the beauty of the sea, the birds, and the fresh air. Malik, who loved drawing, sketched the scenery. Sami, who was shy, felt free to share his ideas for the first time.\n\nThey were all different, but they respected each other's thoughts."
                 },
                 {
-                  "t": "chips",
-                  "html": "",
-                  "items": [
-                    "appreciate",
-                    "explore",
-                    "freedom",
-                    "compass"
-                  ]
+                  "t": "reveal",
+                  "q": "Ex. 3. What did the friends find one sunny morning?",
+                  "a": "An old map that showed a \"Hidden Island\" across the sea. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "What did the friends find one sunny morning?",
-                  "a": "An old map that showed a \"Hidden Island\" across the sea. ✓"
+                  "q": "Ex. 4. 1. The friends found an old map that showed a \"Hidden Island\" across the ____. (a. mountain  b. forest  c. river  d. sea)",
+                  "a": "d. sea ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. The friends found an old map that showed a \"Hidden Island\" across the ____.",
-                  "a": "d. sea ✓"
+                  "q": "Ex. 4. 2. Before they left, the friends agreed that no one was the boss, and they would ____ together. (a. argue  b. work  c. eat  d. race)",
+                  "a": "b. work ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. They agreed that no one was the boss, and they would ____ together.",
-                  "a": "b. work ✓"
+                  "q": "Ex. 4. 3. Malik enjoyed ____ the scenery as they sailed to the island. (a. singing  b. eating  c. drawing  d. sleeping)",
+                  "a": "c. drawing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. Malik enjoyed ____ the scenery as they sailed.",
-                  "a": "c. drawing ✓"
+                  "q": "Ex. 4. 4. Although they were all different, the friends ____ each other's thoughts. (a. ignored  b. criticized  c. respected  d. forgot)",
+                  "a": "c. respected ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Although they were all different, the friends ____ each other's thoughts.",
-                  "a": "c. respected ✓"
+                  "q": "Ex. 5. 1. What did the group of friends find one sunny morning?",
+                  "a": "An old map of the Hidden Island. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What did the group of friends find one sunny morning?",
-                  "a": "An old map of the Hidden Island. ✓"
+                  "q": "Ex. 5. 2. Who was the bravest friend who suggested going on an adventure?",
+                  "a": "Hany. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Who was the bravest friend who suggested going on an adventure?",
-                  "a": "Hany. ✓"
+                  "q": "Ex. 5. 3. How did Sami feel when he shared his ideas for the first time?",
+                  "a": "He felt free. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. How did Sami feel when he shared his ideas for the first time?",
-                  "a": "He felt free. ✓"
+                  "q": "Ex. 6. Critical thinking 1. Why did they agree that \"no one is the boss\"?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 1. Why did they agree that \"no one is the boss\"?",
-                  "a": "So everyone's ideas would be heard and they would work together. ✓ (إجابة مقترحة: open answer)"
+                  "q": "Ex. 6. Critical thinking 2. How did having respect help the group?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 2. How did having respect help the group?",
-                  "a": "They worked together and everyone felt free to share ideas. ✓ (إجابة مقترحة: open answer)"
+                  "q": "Ex. 6. Critical thinking 3. Why did Sami feel free to share his ideas for the first time?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Critical thinking 3. Why did Sami feel free to share his ideas for the first time?",
-                  "a": "Because the group respected everyone's thoughts. ✓ (إجابة مقترحة: open answer)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Critical thinking 4. What would happen if someone refused to listen to others' ideas?",
-                  "a": "The group could argue and the adventure might fail. ✓ (إجابة مقترحة: open answer)"
+                  "q": "Ex. 6. Critical thinking 4. What would happen if someone refused to listen to others' ideas?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -2669,7 +2634,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog at the museum",
+              "title": "Dialog at the museum (book p. 67)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2678,46 +2643,54 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Before you read: 1. Why do people enjoy art? 2. How do they use art to show their feelings or ideas? Why do you think art is connected with creativity?"
+                  "html": "<b>Before you read this conversation, ask a classmate:</b> 1. Why do people enjoy art? 2. How do they use art to show their feelings or ideas? <b>Reading, Ex. 1:</b> Read the following dialog. Why do you think art is connected with creativity?"
                 },
                 {
                   "t": "story",
                   "emoji": "🖼️",
-                  "text": "Student: Wow! I just walked through that modern art section in this museum. Some of the pieces are really amazing!\nArt teacher: I'm glad you enjoyed it! Many artists here use different materials to create something original.\nStudent: I saw one sculpture made from paper and metal. It looked so special—I've never seen anything like it. Do you like this style of art?\nArt teacher: Yes, of course. I think it's a great example of creativity. Do you know that artists use their imagination to express ideas and emotions in new ways?\nStudent: Yes, of course. Some of this work might not be famous yet, but it's still beautiful and meaningful.\nArt teacher: Absolutely. Sometimes recognition comes much later, because it can take time for people to connect with an artist's style.\nStudent: That makes sense. I think even simple art can have a powerful message.\nArt teacher: You're right. Every piece is original in its own way, even if it isn't perfect. That's what makes art so special.",
-                  "note": "The book prints the title \"When Things Get Hard\" above this dialog (same as Unit 3). Likely a printing mistake, proofread needed. Speakers are \"Student\" and \"Art teacher\"."
+                  "text": "When Things Get Hard\nStudent: Wow! I just walked through that modern art section in this museum. Some of the pieces are really amazing!\nArt teacher: I'm glad you enjoyed it! Many artists here use different materials to create something original.\nStudent: I saw one sculpture made from paper and metal. It looked so special—I've never seen anything like it. Do you like this style of art?\nArt teacher: Yes, of course. I think it's a great example of creativity. Do you know that artists use their imagination to express ideas and emotions in new ways?\nStudent: Yes, of course. Some of this work might not be famous yet, but it's still beautiful and meaningful.\nArt teacher: Absolutely. Sometimes recognition comes much later, because it can take time for people to connect with an artist's style.\nStudent: That makes sense. I think even simple art can have a powerful message.\nArt teacher: You're right. Every piece is original in its own way, even if it isn't perfect. That's what makes art so special."
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Conversation Tip:</b> Share your opinion and ask for your speaker's to make the conversation more interesting! For example: \"This piece is so special. Do you like this style of art?\""
+                  "html": "<b>Conversation Tip:</b> Share your opinion and ask for your speaker's to make the conversation more interesting! In the museum, the tourist shared thoughts about the art. You can do the same-and then ask what the other person thinks! For example: \"This piece is so special. Do you like this style of art?\" Sharing your ideas and asking others makes the conversation more fun and helps you learn different points of view-just like in a real museum talk!"
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What kind of materials did the artist use to make the special sculpture?",
-                  "a": "Paper and metal. ✓"
+                  "q": "Speaking Ex. 2. 1. What kind of materials did the artist use to make the special sculpture?",
+                  "a": "Paper and metal. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Why doesn't all art receive recognition immediately?",
-                  "a": "Because it can take time for people to connect with an artist's style. ✓"
+                  "q": "Speaking Ex. 2. 2. Why doesn't all art receive recognition immediately?",
+                  "a": "Because it can take time for people to connect with an artist's style. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What does the tourist believe about simple art?",
-                  "a": "Even simple art can have a powerful message. ✓"
+                  "q": "Speaking Ex. 2. 3. What does the tourist believe about simple art?",
+                  "a": "Even simple art can have a powerful message. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. If you were an artist, what would you like to make? Why?",
-                  "a": "Open answer. Model: A painting, because I love colors. ✓ (إجابة مقترحة)"
+                  "q": "Speaking Ex. 2. 4. If you were an artist, what would you like to make? Why?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary",
+              "title": "Role-Play + Target Vocabulary (book pp. 68-69)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Role-Play:</b> Take turns being the Art teacher and the student. Switch roles and create your own using the bold words."
+                  "html": "<b>Role-Play, Ex. 3:</b> Take turns being the Art teacher and the student. Switch roles, and create your own using the bold words (the bold words are in the dialog on book p. 67)."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary, Ex. 4 Practice:</b> Work with a partner. Use the words and expressions in the table below to fill in the gaps in the following dialog.<br><i>deserves - fabric - creativity - materials - original - recognition - amazing</i>"
+                },
+                {
+                  "t": "story",
+                  "emoji": "🖼️",
+                  "text": "Tour Guide: Welcome to the museum! You might enjoy this section – it's full of modern art.\nTourist: Wow! This painting is so (1) ........ . I love its bright colors.\nTour Guide: The artist used different (2) ........ like (3) ........ and metal. His work is (4) ........ .\nTourist: It looks so special. I've never seen anything like this before!\nTour Guide: Yes, he used a lot of imagination and (5) ........ .\nTourist: He's not very famous yet, but I think he (6) ........ more (7) ........ . This visit really made me think about art in a new way."
                 },
                 {
                   "t": "reveal",
@@ -2732,7 +2705,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(4) His work is ____.",
-                  "a": "original ✓ (low confidence: could also be \"amazing\")  (إجابة مقترحة)"
+                  "a": "original ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -2752,11 +2725,11 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: My Performance Review (Writing an email)",
           "steps": [
             {
-              "title": "Writing: an email",
+              "title": "Writing: an email (book p. 69)",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Target Language:</b> 1. The exam was so easy, so all students succeeded. 2. I didn't go out because I was studying my lessons. 3. Although Omar is rich, he's wearing old clothes. 4. It's too hot, but I'll spend the day out.<br><b>Helpful hints:</b> Start your email with: Hi my friend / How are you? Say why you are writing. Use short and simple sentences. Finish with a closing phrase like: Write back soon! or Talk to you later!<br><b>Target Vocabulary:</b> artist, symbol, amazing, creativity, imagination, star, actress, original (use at least 6)."
+                  "html": "<b>Before You Write, Let's Get Ready. Target Language:</b> 1. The exam was so easy, so all students succeeded. 2. I didn't go out because I was studying my lessons. 3. Although Omar is rich, he's wearing old clothes. 4. It's too hot, but I'll spend the day out.<br><b>Helpful Hints:</b> - Start your email with: Hi [friend's name]. - Say why you are writing. - Use short and simple sentences. - Finish your email with a closing sentence/phrase like: Write back soon! or Talk to you later!<br><b>Target Vocabulary:</b> Try to include at least 6 of these words in your email: artist - symbol - amazing - creativity - imagination - star - actress - original<br><b>Writing:</b> Read and complete the following email with words from the box above."
                 },
                 {
                   "t": "story",
@@ -2776,12 +2749,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(4) acted in many ____ movies",
-                  "a": "original ✓ (low confidence: \"amazing\" also fits)  (إجابة مقترحة)"
+                  "a": "original ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) made him a ____ of Egyptian cinema",
-                  "a": "star ✓ (low confidence: \"symbol\" also fits)  (إجابة مقترحة)"
+                  "a": "star ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -2791,11 +2764,16 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(7) Her ____ roles as a kind mother",
-                  "a": "amazing ✓ (low confidence)  (إجابة مقترحة)"
+                  "a": "amazing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "Your task: Write an email to a friend of (90 - 100) words describing a kind of art you like most."
+                  "html": "<b>Your Task:</b> Write an email to a friend of (90 - 100) words describing a kind of art you like most."
+                },
+                {
+                  "t": "reveal",
+                  "q": "Your Task (email of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -2805,70 +2783,75 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Vocabulary  B. Language  C. Writing",
+              "title": "A. Vocabulary  B. Language  C. Writing (book pp. 70-71)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "A.1 The clever students ____ a plan for the school project.",
+                  "q": "A.Ex. 1. The clever students ____ a plan for the school project. (a. make  b. throw  c. point  d. neglect)",
                   "a": "a. make ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 Rodyna can ____ her thoughts through writing stories.",
+                  "q": "A.Ex. 1. Rodyna can ____ her thoughts through writing stories. (a. finish  b. paint  c. damage  d. express)",
                   "a": "d. express ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 Children have strong ____ to create stories.",
+                  "q": "A.Ex. 1. Children have strong ____ to create stories. (a. imagination  b. bag  c. pencil  d. picture)",
                   "a": "a. imagination ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.4 Their ____ allows them to invent new things.",
+                  "q": "A.Ex. 1. Their ____ allows them to invent new things. (a. model  b. creativity  c. routine  d. laziness)",
                   "a": "b. creativity ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B. a. The painting was so (amazing - boring) that everyone loved it.",
+                  "q": "B.Ex. 2. The painting was so (amazing - boring) that everyone loved it.",
                   "a": "amazing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B. b. The gallery was full of (heavy - creative) artwork.",
+                  "q": "B.Ex. 2. The gallery was full of (heavy - creative) artwork.",
                   "a": "creative ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B. c. ...to make her painting (colorful - quiet).",
+                  "q": "B.Ex. 2. ...to make her painting (colorful - quiet).",
                   "a": "colorful ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2 a. The painting was colorful, ____ it didn't win the competition.",
+                  "q": "B.Ex. 3 (use because - so - but - although).The painting was colorful, ____ it didn't win the competition.",
                   "a": "but (or although) ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2 b. She loves drawing, ____ she takes an art class every week.",
+                  "q": "B.Ex. 3 (use because - so - but - although).She loves drawing, ____ she takes an art class every week.",
                   "a": "so ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2 c. He didn't finish the sculpture ____ he ran out of time.",
+                  "q": "B.Ex. 3 (use because - so - but - although).He didn't finish the sculpture ____ he ran out of time.",
                   "a": "because ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2 d. ____ the painting is creative, some people don't like it.",
+                  "q": "B.Ex. 3 (use because - so - but - although).____ the painting is creative, some people don't like it.",
                   "a": "Although ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "C. Think about something interesting you learned in this unit. Write an email of (90 - 100) words about it."
+                  "html": "<b>C. Writing, Ex. 4:</b> Think about something interesting you learned in this unit. Your task is to write an email of (90 - 100) words about it."
+                },
+                {
+                  "t": "reveal",
+                  "q": "C. Writing Ex. 4 (email of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (I can...):</b> identify what an artwork is; find the main idea of a reading about art; name kinds of artwork; understand descriptive adjectives; use new words (artwork, creativity, express, imagination, performance, gallery, sculpture, emotion, message); understand an interview with an artist; talk about why art is important and describe a favorite artwork; use cause, result and contrast connectors; write an email about art. <b>Life Skills & Values:</b> appreciate art and creativity; understand how art helps me know myself better."
+                  "html": "<b>My Self-Reflection (book p. 71):</b><br><b>Reading</b> - I can identify what an artwork is according to the text. / I can find the main idea of a reading about art. / I can name different kinds of artwork mentioned in a text. / I can understand descriptive adjectives.<br><b>Vocabulary</b> - I can define and use new words like artwork, creativity, express, imagination, performance, gallery, sculpture, emotion, and message.<br><b>Listening</b> - I can understand the main idea from an interview with an artist. / I can find specific details when I listen to a text.<br><b>Speaking</b> - I can talk about why art is important. / I can talk about my favorite type of artwork and where to see art. / I can describe a favorite artwork using descriptive adjectives.<br><b>Language</b> - I can use cause, result, and contrast connectors to join sentences. / I can use descriptive adjectives to describe sentences.<br><b>Writing</b> - I can write an email about art.<br><b>Life Skills & Values</b> - I can appreciate art and creativity. / I can understand how art helps me know myself better."
                 }
               ]
             }
