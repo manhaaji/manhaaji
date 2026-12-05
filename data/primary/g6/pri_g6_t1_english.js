@@ -1963,6 +1963,49 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
+                  "html": "<b>2. From exercise 1, sort and write.</b><br>two syllables · three syllables"
+                },
+                {
+                  "t": "reveal",
+                  "q": "two syllables",
+                  "a": "tailor, traffic (derived by counting syllables; the book gives no key) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "three syllables",
+                  "a": "mechanic, vehicle, architect, officer (derived by counting syllables; the book gives no key) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Read the sentences. Write if the stress is on the first syllable or the second syllable of the bold words.</b><br>1. The <b>tailor</b> made a beautiful dress. →<br>2. A <b>mechanic</b> fixed our family car yesterday. →<br>3. The <b>architect</b> designed a new school building. →<br>4. A traffic <b>officer</b> helped the children cross the street safely. →<br>5. The <b>vehicle</b> was parked near the library. →"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. tailor",
+                  "a": "first syllable (TAI-lor, from the Tip on p.45) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. mechanic",
+                  "a": "second syllable (me-CHAN-ic, from the Tip on p.45) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. architect",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "reveal",
+                  "q": "4. officer",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "reveal",
+                  "q": "5. vehicle",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "teach",
                   "html": "<b>Tip:</b> Stress is the part of the word we say louder and stronger. In one-syllable words, the whole word is stressed. NURSE. In two-syllable words, stress is usually on the first syllable. tailor → TAI-lor. In some three-syllable words, stress is on the second syllable. mechanic → me-CHAN-ic."
                 },
                 {
