@@ -3297,21 +3297,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Story Vocabulary</b><br>• <b>canoe</b><br>• <b>The Earth</b><br>• <b>Everglades</b><br>• <b>alligator</b><br>• <b>owl</b><br>• <b>National Park</b><br>• <b>shell</b><br>• <b>scientist</b><br>• <b>swamp</b><br>• <b>splash</b>"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "canoe",
-                    "The Earth",
-                    "Everglades",
-                    "alligator",
-                    "owl",
-                    "National Park",
-                    "shell",
-                    "scientist",
-                    "swamp",
-                    "splash"
-                  ]
                 }
               ]
             },
@@ -3410,6 +3395,11 @@ window.richLessonData = {
                   "a": "The elders ✓"
                 },
                 {
+                  "t": "reveal",
+                  "q": "Look, read, and match (pictures 1-3)",
+                  "a": "1 = b. The elders, 2 = c. Billie Wind, 3 = a. Billie's family (derived from the pictures) ✓"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Crack the code to find the hidden message.</b> (A=1, B=2, C=3, ... Z=26)<br>9 16 18 15 13 9 19 5 20 15 11 5 5 16 13 25 19 3 8 15 15 12 3 12 5 1 14"
                 },
@@ -3430,6 +3420,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Look and write.</b> (six pictures)<br><br><b>Choose the correct answer from a, b, c or d.</b><br>1. Billie loved science and dreamed of becoming a ____ when she grew up. a. driver b. scientist c. firefighter d. police officer<br>2. Billie saw some ____ hooting in the trees. a. turtles b. dogs c. alligators d. owls<br>3. The turtles hid in their ____ when danger was near. a. seas b. lakes c. shells d. plants<br>4. Billie had no shelter in the Everglades, so she struggled to ____ . a. survive b. pack c. teach d. attack"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Look and write (pictures 1-6)",
+                  "a": "1. swamp  2. Everglades  3. alligator  4. splash  5. The Earth  6. shell (derived from the pictures and the story vocabulary) ✓"
                 },
                 {
                   "t": "reveal",
@@ -3531,6 +3526,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Read and number the pictures.</b><br>1. Billie saw alligators, turtles, and birds and learned how they survive.<br>2. Billie’s family believed that the wind, the water, and the animals all had something to teach.<br>3. The swamp was full of strange sounds, and Billie wished she was back home.<br>4. Billie learned how to catch fish and make a fire.<br><br><b>Answer questions about the story.</b><br>1. Where did Billie Wind live?<br>2. How did Billie feel when she was alone in the Everglades?<br>3. What lesson did Billie learn from nature?<br>4. Why did the elders send Billie into the Everglades?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Read and number the pictures (p103)",
+                  "a": "Picture 1 (Billie standing near the water) = item 3; picture 4 (family in the tent) = item 2. Pictures 2 and 3 both show Billie fishing and making a fire near animals, so items 1 and 4 cannot be placed with certainty: الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
