@@ -2328,19 +2328,6 @@ window.richLessonData = {
                   "html": "<b>Our Emotions</b><br>1. happy<br>2. sad<br>3. excited<br>4. angry<br>5. shy<br>6. tired<br>7. bored<br>8. scared"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "happy",
-                    "sad",
-                    "excited",
-                    "angry",
-                    "shy",
-                    "tired",
-                    "bored",
-                    "scared"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Ask and answer in pairs</b><br>• How do you feel?<br>• I feel so happy!<br>• How do you feel when you play with your friends?"
                 }
@@ -2479,15 +2466,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: Hard “c” = /k/ sound</b><br>“c” makes a hard /k/ sound when it is followed by (a, o or u) or at the end of a word as “ck”.<br>Examples: cat, came, cold, carry"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "cat",
-                    "came",
-                    "cold",
-                    "carry"
-                  ]
                 },
                 {
                   "t": "teach",
@@ -2659,13 +2637,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: Soft “c” = /s/ sound</b><br>“c” makes the soft /s/ sound when followed by (e, i, or y).<br>Example: face - nice"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "face",
-                    "nice"
-                  ]
                 },
                 {
                   "t": "teach",
