@@ -2916,23 +2916,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 6: Rooms at Home</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple sentences to describe rooms and their functions<br>• Answer and ask simple questions about room<br>• Recognize and repeat phonics sound: \"ch\" words<br><br><b>Listening</b><br>• Identify related vocabulary when someone talks about different rooms and what they do there<br>• Follow simple questions about location<br><br><b>Reading</b><br>• Recognize vocabulary for rooms and home-related words<br>• Read simple sentences describing objects and activities in each room<br><br><b>Writing</b><br>• Write words for rooms and furniture correctly<br>• Reorder sentences describing rooms and their contents<br>• Write short descriptive sentences about favorite rooms"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "kitchen",
-                    "living room",
-                    "bedroom",
-                    "bathroom",
-                    "dining room",
-                    "garden",
-                    "hall",
-                    "balcony"
-                  ]
-                },
-                {
-                  "t": "think",
-                  "html": "كم غرفة في بيتك؟ جرّب أن تقول: «There are three bedrooms in my home.»"
                 }
               ]
             }
@@ -2952,19 +2935,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>My Home</b><br>• <b>kitchen</b> = مطبخ<br>• <b>living room</b> = غرفة المعيشة<br>• <b>bedroom</b> = غرفة النوم<br>• <b>bathroom</b> = حمّام<br>• <b>dining room</b> = غرفة الطعام<br>• <b>garden</b> = حديقة<br>• <b>hall</b> = ردهة / صالة<br>• <b>balcony</b> = شرفة"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "kitchen",
-                    "living room",
-                    "bedroom",
-                    "bathroom",
-                    "dining room",
-                    "garden",
-                    "hall",
-                    "balcony"
-                  ]
                 }
               ]
             },
@@ -3226,16 +3196,6 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Digraph \"ch\" sound</b><br>• <b>cheese</b> = جبن<br>• <b>chicken</b> = دجاج<br>• <b>chin</b> = ذقن<br>• <b>lunch</b> = غداء<br>• <b>beach</b> = شاطئ"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "cheese",
-                    "chicken",
-                    "chin",
-                    "lunch",
-                    "beach"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "Match the word to the picture — الشاطئ",
                   "a": "beach ✓"
@@ -3340,25 +3300,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can name rooms in my house.<br>• I can draw and label a house.<br>• I can say what I do in each room."
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تسأل عن مكان الأكل؟",
-                  "a": "Where do you eat? ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تقول إن في بيتك ثلاث غرف نوم؟",
-                  "a": "There are three bedrooms. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "اذكر كلمتين فيهما صوت ch.",
-                  "a": "cheese, chicken, chin, lunch, beach ✓"
-                },
-                {
-                  "t": "think",
-                  "html": "اكتب جملتين عن غرفتك المفضلة مثل: «The kitchen is big. There is a table in the kitchen.»"
                 }
               ]
             }
@@ -3373,39 +3314,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Let's Review Units 4, 5, and 6</b><br><b>Family members:</b> father, mother, sister, brother, grandmother, grandfather<br><b>Daily routine:</b> cook, clean, eat, sleep, watch, read, wash, sit, help<br><b>Rooms in the house:</b> bathroom, kitchen, living room, bedroom, dining room, garden, hall, balcony<br><br><b>Grammar focus: there is / there are</b><br>\"There is a bed in the bedroom.\" \"There are four chairs at the table.\"<br><b>Daily routine</b><br>\"I wake up at 7 o'clock.\" \"My father cooks in the kitchen.\"<br><b>Classroom phrases</b><br>\"Where do you eat?\" \"Who washes the dishes?\" \"There is a lamp on the table.\""
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "father",
-                    "mother",
-                    "sister",
-                    "brother",
-                    "grandmother",
-                    "grandfather",
-                    "cook",
-                    "clean",
-                    "eat",
-                    "sleep",
-                    "watch",
-                    "read",
-                    "wash",
-                    "sit",
-                    "help"
-                  ]
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "bathroom",
-                    "kitchen",
-                    "living room",
-                    "bedroom",
-                    "dining room",
-                    "garden",
-                    "hall",
-                    "balcony"
-                  ]
                 }
               ]
             },
