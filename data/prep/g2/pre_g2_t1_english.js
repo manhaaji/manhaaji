@@ -4204,7 +4204,7 @@ window.richLessonData = {
           "title": "🔁 Review 2 (book pages 100-102)",
           "steps": [
             {
-              "title": "Review 2: listening, language, reading",
+              "title": "Review 2: listening, language, reading (Review 2, book pp. 100-102; Dina audioscript: back matter)",
               "blocks": [
                 {
                   "t": "audio",
@@ -4219,52 +4219,52 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.1 What did Dina dream of becoming?",
-                  "a": "b. A sculptor ✓"
+                  "q": "Lesson 1 Ex. 1 A. A.1 What did Dina dream of becoming? (a. A writer  b. A sculptor  c. A painter  d. A musician)",
+                  "a": "b. A sculptor ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 Where was Dina's final artwork displayed?",
-                  "a": "c. In the city gallery ✓"
+                  "q": "Lesson 1 Ex. 1 A. A.2 Where was Dina's final artwork displayed? (a. At school  b. In her home  c. In the city gallery  d. At a museum)",
+                  "a": "c. In the city gallery ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 What did Dina's final piece become a symbol of?",
-                  "a": "c. Hope ✓"
+                  "q": "Lesson 1 Ex. 1 A. A.3 What did Dina's final piece become a symbol of? (a. Nature  b. Building  c. Hope  d. Agriculture)",
+                  "a": "c. Hope ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B. Dina was always full of ____.",
-                  "a": "imagination ✓"
+                  "q": "Ex. 1 B. B. Dina was always full of ____.",
+                  "a": "imagination ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B. Her first ____ was not perfect.",
-                  "a": "model ✓"
+                  "q": "Ex. 1 B. B. Her first ____ was not perfect.",
+                  "a": "model ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B. She believes that with passion and ____, anyone can achieve their dreams.",
-                  "a": "innovation ✓"
+                  "q": "Ex. 1 B. B. She believes that with passion and ____, anyone can achieve their dreams.",
+                  "a": "innovation ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "My brother's artwork is ____ than mine.",
+                  "q": "Ex. 2. My brother's artwork is ____ than mine. (a. good  b. better  c. best  d. well)",
                   "a": "b. better ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "She decided to study biomedical engineering ____ she wanted to help people with new technology.",
+                  "q": "Ex. 2. She decided to study biomedical engineering ____ she wanted to help people with new technology. (a. but  b. although  c. so  d. because)",
                   "a": "d. because ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "The ancient Egyptians developed new methods for ____ in the fertile Nile Valley.",
+                  "q": "Ex. 2. The ancient Egyptians developed new methods for ____ in the fertile Nile Valley. (a. innovation  b. agriculture  c. tradition  d. recognition)",
                   "a": "b. agriculture ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "The Great Pyramids are an ____ example of ancient architecture.",
+                  "q": "Ex. 2. The Great Pyramids are an ____ example of ancient architecture. (a. hidden  b. curious  c. impressive  d. biomedical)",
                   "a": "c. impressive ✓  (إجابة مقترحة)"
                 },
                 {
@@ -4274,599 +4274,136 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.1 What did mother use to check if she was walking too much?",
+                  "q": "Ex. 3 A. A.1 What did mother use to check if she was walking too much? (a. A special phone  b. A map  c. A wristband  d. Pictures of Mt. Fuji)",
                   "a": "c. A wristband ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 What helped Amir get more energy when he was tired?",
+                  "q": "Ex. 3 A. A.2 What helped Amir get more energy when he was tired? (a. Drinking water  b. Seeing pictures of Mt. Fuji  c. The map on the phone  d. Mother's wristband)",
                   "a": "b. Seeing pictures of Mt. Fuji ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What did Father use to find his way to Mt. Fuji?",
-                  "a": "A special phone with a map. ✓"
+                  "q": "Ex. 3 B.3. What did Father use to find his way to Mt. Fuji?",
+                  "a": "A special phone with a map. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. What kind of technology was Mother's wristband?",
-                  "a": "Biomedical technology. ✓"
+                  "q": "Ex. 3 B.4. What kind of technology was Mother's wristband?",
+                  "a": "Biomedical technology. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. How did the special devices help the family on their trip?",
-                  "a": "They helped them stay safe and happy and made travel easy. ✓"
+                  "q": "Ex. 3 B.5. How did the special devices help the family on their trip?",
+                  "a": "They helped them stay safe and happy and made travel easy. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6. Why did the family feel like \"real explorers\"?",
+                  "q": "Ex. 3 B.6. Why did the family feel like \"real explorers\"?",
                   "a": "Because of all the new things that made their trip so much fun. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "Write a paragraph of (90 - 100) words on \"The Importance of Innovation in Modern Life\"."
+                  "html": "<b>Ex. 4:</b> Write a paragraph of (90 - 100) words on: \"The Importance of Innovation in Modern Life\""
+                },
+                {
+                  "t": "reveal",
+                  "q": "Lesson 1 Ex. 4 (paragraph of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
             {
-              "title": "Review 2: vocabulary, dialog, rewriting, story",
+              "title": "Review 2: vocabulary, dialog, rewriting, story (Review 2, book pp. 101-102)",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Ancient Egypt is famous for its rich culture. Many pharaohs built tombs full of amazing (1) ____. But their secrets often remain (2) ____. Today, efforts are made to (3) ____ understanding of this ancient civilization.",
+                  "q": "Lesson 2 Ex. 1 (box: treasures - mysterious - promote) Ancient Egypt is famous for its rich culture. Many pharaohs built tombs full of amazing (1) ____. But their secrets often remain (2) ____. Today, efforts are made to (3) ____ understanding of this ancient civilization.",
                   "a": "(1) treasures (2) mysterious (3) promote ✓  (إجابة مقترحة)"
                 },
                 {
+                  "t": "story",
+                  "emoji": "🖼️",
+                  "text": "Ayman: Hi, Nabil! How was your trip to the art gallery yesterday?\nNabil: It was amazing! The (1) ........ was truly amazing.\nAyman: Oh, really? What was the most (2) ........ piece you saw?\nNabil: There was a sculpture by a famous (3) ........ . It was so special.\nAyman: That sounds interesting."
+                },
+                {
                   "t": "reveal",
-                  "q": "Dialog (1) The ____ was truly amazing.",
-                  "a": "artwork / exhibition ✓ (open gap, low confidence)  (إجابة مقترحة)"
+                  "q": "Lesson 2 Ex. 2 (complete the dialog; two friends talking about a recent visit to an art gallery) Dialog (1) The ____ was truly amazing.",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (2) What was the most ____ piece you saw?",
-                  "a": "impressive ✓ (low confidence)  (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (3) a sculpture by a famous ____.",
-                  "a": "sculptor ✓  (إجابة مقترحة)"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 1. If she works harder, she will pass the exam. (lazily)",
-                  "a": "She will pass the exam if she doesn't work lazily. ✓ (low confidence)  (إجابة مقترحة)"
+                  "q": "Lesson 2 Ex. 3. Rewrite 1. If she works harder, she will pass the exam. (lazily)",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 2. Ahmed's project is more impressive than Yara's. (less)",
+                  "q": "Ex. 3. Rewrite 2. Ahmed's project is more impressive than Yara's. (less)",
                   "a": "Yara's project is less impressive than Ahmed's. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 3. I missed the bus because I woke up late. (so)",
+                  "q": "Ex. 3. Rewrite 3. I missed the bus because I woke up late. (so)",
                   "a": "I woke up late, so I missed the bus. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 4. I love the beach, but it gets very crowded in summer. (although)",
+                  "q": "Ex. 3. Rewrite 4. I love the beach, but it gets very crowded in summer. (although)",
                   "a": "Although I love the beach, it gets very crowded in summer. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 5. Give me enough time and I will finish the report. (If)",
+                  "q": "Ex. 3. Rewrite 5. Give me enough time and I will finish the report. (If)",
                   "a": "If you give me enough time, I will finish the report. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 6. Although it was raining, we went to the park. (but)",
+                  "q": "Ex. 3. Rewrite 6. Although it was raining, we went to the park. (but)",
                   "a": "It was raining, but we went to the park. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
-                  "html": "Write a short email about (90 - 100) words to a friend telling them about a recent visit to a museum or art exhibition. Mention something you found impressive or mysterious, and how it relates to culture or tradition."
+                  "html": "<b>Ex. 4:</b> Write a short email about (90 - 100) words to a friend telling them about a recent visit to a museum or art exhibition. Mention something you found impressive or mysterious, and how it relates to culture or tradition."
                 },
                 {
                   "t": "reveal",
-                  "q": "The Story A.1 They packed food, water, notebooks and a ____.",
+                  "q": "Lesson 2 Ex. 4 (email of 90-100 words)",
+                  "a": "الكتاب لا يحدد"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Story Ex. 5 A (box: island - boss - compass - leadership). 1. They packed food, water, notebooks and a ____.",
                   "a": "compass ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 Malik drew maps for the ____.",
+                  "q": "Ex. 5 A. 2. Malik drew maps for the ____.",
                   "a": "island ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 Hany thought that ____ means caring for others and helping them shine.",
+                  "q": "Ex. 5 A. 3. Hany thought that ____ means caring for others and helping them shine.",
                   "a": "leadership ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1 How did the Island Explorers' adventure affect the village children?",
+                  "q": "Ex. 5 B. 1. How did the Island Explorers' adventure affect the village children?",
                   "a": "It inspired them to explore, create, and lead with kindness, respect and teamwork. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 What did they find on the Hidden Island?",
+                  "q": "Ex. 5 B. 2. What did they find on the Hidden Island?",
                   "a": "Strange plants, colorful birds, mysterious caves, shells, shiny stones and a waterfall. ✓  (إجابة مقترحة)"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "title": "Review 1 and Review 2",
-      "description": "Term 1 review pages: Review 1 (Units 1 to 3: Gen Alpha, My Digital Footprint, Facing Challenges) and Review 2 (Units 4 to 6: Art and Expression, Around the World, Young Innovators), with the listening texts from the appendix, reading, grammar (Past Simple and Past Continuous, comparatives, connectors), vocabulary, writing tasks and story questions.",
-      "vid": "https://www.youtube.com/watch?v=SYzeh2Tu2pg",
-      "pdf": "https://drive.google.com/uc?id=1WG4GXu8coFbfZ0yYAYhYxSDmsH8wnuJ2&export=download",
-      "sections": [
-        {
-          "title": "Review 1 - Lesson 1",
-          "steps": [
-            {
-              "title": "1) Listen to the audio, then choose the correct answer",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "🎧",
-                  "text": "Generation Alpha, born since 2010, are true digital natives. These children learn to scroll before they can write. They naturally create content like short videos rather than just watching them. Unlike older generations, Alphas communicate more through images and emojis than text. They use technology for learning, playing, and talking with friends at the same time. Although they are good at using technology, they still need help to balance screen time and to learn real-life skills.",
-                  "note": "Listening text (Audioscripts, Review.1 Lesson 1 page 55). Printed in the book's appendix; the book has a QR code for the audio."
-                },
-                {
-                  "t": "bigex",
-                  "html": "<b>1. What can Gen Alpha do before writing?</b> a. Drive cars b. Swim professionally c. Scroll screens d. Cook meals<br><b>2. How do Alphas prefer to communicate?</b> a. Through long letters b. Using images and emojis c. By sending faxes d. With radio messages<br><b>3. What do they need help with?</b> a. Using apps b. Balancing screen time c. Taking selfies d. Finding Wi-Fi<br><b>4. What makes them \"digital natives\"?</b> a. They avoid technology. b. They fear computers. c. They learn technology naturally. d. They prefer newspapers."
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. What can Gen Alpha do before writing?",
-                  "a": "c. Scroll screens",
-                  "exp": "\"These children learn to scroll before they can write.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. How do Alphas prefer to communicate?",
-                  "a": "b. Using images and emojis",
-                  "exp": "\"Alphas communicate more through images and emojis than text.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. What do they need help with?",
-                  "a": "b. Balancing screen time",
-                  "exp": "\"They still need help to balance screen time.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. What makes them \"digital natives\"?",
-                  "a": "c. They learn technology naturally.",
-                  "exp": "They are called true digital natives because they learn technology naturally. (Suggested answer) "
-                }
-              ]
-            },
-            {
-              "title": "2) Read the following dialog",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "💬",
-                  "text": "Mom: Ali, your Gen Alpha sister uses tablets differently than you did at her age!\nAli (Gen Z): I know! She's already editing videos at 7. Mrs. Noura told us in ICT class that Gen Alpha processes information faster.\nTeacher (on video call): That's correct. Research shows they can use 5 apps at the same time. But they mustn't neglect offline skills.\nLittle Sister: Look! I just made a reel about our cat... and did my math homework!"
-                },
-                {
-                  "t": "bigex",
-                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. What can Gen Alpha do well? a. Read handwritten letters b. use many apps c. Use typewriters d. Avoid social media<br>2. What did the teacher warn about? a. Using too many pencils b. Neglecting offline skills c. Watching TV d. Eating while typing<br>3. How is Ali's sister different at age 7? a. She hates technology. b. She edits videos. c. She prefers board games. d. She can't use smartphones.<br>4. What subject is discussed in this topic? a. History b. ICT c. Physical Education d. Music"
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. What can Gen Alpha do well?",
-                  "a": "b. use many apps",
-                  "exp": "\"They can use 5 apps at the same time.\" (Suggested answer) "
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. What did the teacher warn about?",
-                  "a": "b. Neglecting offline skills",
-                  "exp": "\"They mustn't neglect offline skills.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. How is Ali's sister different at age 7?",
-                  "a": "b. She edits videos.",
-                  "exp": "\"She's already editing videos at 7.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. What subject is discussed in this topic?",
-                  "a": "b. ICT",
-                  "exp": "Mrs. Noura told them in ICT class."
-                }
-              ]
-            },
-            {
-              "title": "3) Fill in the spaces with words from the box",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>Box:</b> trends - safely - digital natives - footprint - communicate<br>Gen Alpha are true (1) ........ who follow online (2) ........ . They (3) ........ differently from older generations. Remember! Every online action leaves a (4) ........, so always post (5) ........ ."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Complete the paragraph.",
-                  "a": "(Suggested answer) (1) digital natives (2) trends (3) communicate (4) footprint (5) safely",
-                  "exp": "Gen Alpha are true digital natives who follow online trends. They communicate differently from older generations. Every online action leaves a footprint, so always post safely."
-                }
-              ]
-            },
-            {
-              "title": "4) Write a paragraph (90 - 100 words) about staying safe online",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>Writing task:</b> Write a paragraph of (90 - 100) words about staying safe online."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model plan for the paragraph.",
-                  "a": "(Suggested answer) Topic sentence: Staying safe online is important for everyone. Supporting ideas: use strong passwords, keep personal information private, think before you post because every action leaves a digital footprint, ask a trusted adult if something feels wrong. Concluding sentence: If we follow these rules, we can enjoy the internet safely."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 1 - Lesson 2",
-          "steps": [
-            {
-              "title": "1) Complete using words from the box",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>Box:</b> passive - active - choose - collected<br>Your (1) ........ footprint includes posts you (2) ........ to share, while your (3) ........ footprint includes hidden data (4) ........ by websites."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Complete the sentences.",
-                  "a": "(Suggested answer) (1) active (2) choose (3) passive (4) collected",
-                  "exp": "Active footprint: data you choose to share. Passive footprint: data collected without your action."
-                }
-              ]
-            },
-            {
-              "title": "2) Choose the correct answer from a, b, c or d (Past Simple and Past Continuous)",
-              "blocks": [
-                {
-                  "t": "teach",
-                  "html": "<b>Past Continuous (was / were + verb-ing)</b> is for a longer action in progress; <b>Past Simple</b> is for a shorter action that interrupts it or happens at the same moment. Example: While I was running, I fell down."
-                },
-                {
-                  "t": "bigex",
-                  "html": "1. While ........, I fell down. a. run b. am running c. was running d. ran<br>2. They ........ football when it started to rain. a. played b. were playing c. are playing d. play<br>3. She ........ her leg while she ........ . a. broke / skated b. was breaking / skated c. broke / was skating d. breaks / is skating<br>4. When the teacher arrived, we ........ loudly. a. talks b. were talking c. talk d. are talking<br>5. I ........ a strange noise while I ........ to sleep. a. hear / am trying b. heard / was trying c. was hearing / tried d. heard / tried<br>6. The students ........ when the fire alarm ........ . a. studied / was going off b. were studying / went off c. studied / went off d. study / goes off"
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. While ........, I fell down.",
-                  "a": "c. was running",
-                  "exp": "Past Continuous after While."
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. They ........ football when it started to rain.",
-                  "a": "b. were playing",
-                  "exp": "Longer action in progress, interrupted by the rain."
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. She ........ her leg while she ........ .",
-                  "a": "c. broke / was skating",
-                  "exp": "Past Simple for the interruption, Past Continuous for the action in progress."
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. When the teacher arrived, we ........ loudly.",
-                  "a": "b. were talking",
-                  "exp": "Action in progress when the teacher arrived."
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. I ........ a strange noise while I ........ to sleep.",
-                  "a": "b. heard / was trying",
-                  "exp": "Past Simple for the noise, Past Continuous for trying."
-                },
-                {
-                  "t": "reveal",
-                  "q": "6. The students ........ when the fire alarm ........ .",
-                  "a": "b. were studying / went off",
-                  "exp": "Studying was in progress, the alarm interrupted."
-                }
-              ]
-            },
-            {
-              "title": "3) Choose the correct word to complete each sentence",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "1. Gen Alpha are true ........ because they grew up with technology everywhere. a. digital natives b. designers c. experts d. conflicts<br>2. Always think before you post online to protect your ........ . a. creativity b. digital footprint c. point of view d. schedule<br>3. Many kids use apps to ........ with friends through short videos. a. brainstorm b. communicate c. stress d. disappoint<br>4. A good online ........ includes time for both learning and fun. a. empathy b. balance c. notification d. moral<br>5. Gen Alpha often ........ new trends faster than adults. a. misunderstand b. discover c. frustrate d. limit<br>6. Showing ........ means understanding how others feel. a. empathy b. distraction c. integrity d. background<br>7. Your ........ includes everything you choose to share online. a. active footprint b. passive footprint c. entertainment d. strength<br>8. ........ like YouTube and Instagram are popular with Gen Z and Gen Alpha. a. Conflicts b. Social media c. Moral values d. Practical skills"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Answers for 1 to 4.",
-                  "a": "(Suggested answer) 1. a. digital natives  2. b. digital footprint  3. b. communicate  4. b. balance"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Answers for 5 to 8.",
-                  "a": "(Suggested answer) 5. b. discover  6. a. empathy  7. a. active footprint  8. b. Social media"
-                }
-              ]
-            },
-            {
-              "title": "4) The Story: The Little Inventor",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>A. Choose the correct answer from a, b, c or d.</b><br>1. Yara helped her friend Amal by giving her ........ . a. tools b. books c. money d. ideas<br>2. Amal was a ........ girl living in village. a. brave b. curious c. confident d. a, b & c<br><b>B. Answer the following questions.</b><br>1. What did Amal decide to make for the Creative Fair?<br>2. In your opinion, how did Amal use digital tools responsibly?"
-                },
-                {
-                  "t": "reveal",
-                  "q": "A1. Yara helped her friend Amal by giving her ........ .",
-                  "a": "(Suggested answer) d. ideas",
-                  "exp": "Yara encouraged Amal: \"Just be yourself, Amal. We believe in you.\" (Chapter One). No choice says encouragement; ideas is the closest."
-                },
-                {
-                  "t": "reveal",
-                  "q": "A2. Amal was a ........ girl living in village.",
-                  "a": "b. curious",
-                  "exp": "Chapter One: \"there lived a curious girl named Amal.\" Only \"curious\" is stated in the story."
-                },
-                {
-                  "t": "reveal",
-                  "q": "B1. What did Amal decide to make for the Creative Fair?",
-                  "a": "A talking robot.",
-                  "exp": "Chapter One: \"Amal decided to build a talking robot!\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "B2. In your opinion, how did Amal use digital tools responsibly?",
-                  "a": "(Suggested answer) She used the internet safely while looking for ideas, asked for permission before downloading anything and never shared her personal information."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 2 - Lesson 1",
-          "steps": [
-            {
-              "title": "1) Listen and choose; listen again and complete",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "🎧",
-                  "text": "Dina was always full of imagination. She dreamed of becoming a sculptor and making special artwork. Last year, she participated in a local art competition. Although her first model was not perfect, she received positive feedback. Her teacher encouraged her to keep going. Dina worked hard, and her final piece, an amazing statue of a bird flying was displayed in the city gallery. It was so original that it became a symbol of hope for many young artists. Dina believes that with passion and innovation, anyone can achieve their dreams.",
-                  "note": "Listening text (Audioscripts, Review.2 Lesson 1 page 100). Printed in the book's appendix; the book has a QR code for the audio."
-                },
-                {
-                  "t": "bigex",
-                  "html": "<b>A. Listen and choose the correct answer.</b><br>1. What did Dina dream of becoming? a. A writer b. A sculptor c. A painter d. A musician<br>2. Where was Dina's final artwork displayed? a. At school b. In her home c. In the city gallery d. At a museum<br>3. What did Dina's final piece become a symbol of? a. Nature b. Building c. Hope d. Agriculture<br><b>B. Listen again and complete.</b><br>1. Dina was always full of ........ .<br>2. Her first ........ was not perfect.<br>3. She believes that with passion and ........, anyone can achieve their dreams."
-                },
-                {
-                  "t": "reveal",
-                  "q": "A1. What did Dina dream of becoming?",
-                  "a": "b. A sculptor",
-                  "exp": "\"She dreamed of becoming a sculptor.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "A2. Where was Dina's final artwork displayed?",
-                  "a": "c. In the city gallery",
-                  "exp": "\"...was displayed in the city gallery.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "A3. What did Dina's final piece become a symbol of?",
-                  "a": "c. Hope",
-                  "exp": "\"...it became a symbol of hope for many young artists.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "B. Listen again and complete.",
-                  "a": "1. imagination  2. model  3. innovation",
-                  "exp": "From the listening text."
-                }
-              ]
-            },
-            {
-              "title": "2) Choose the correct answer (grammar and vocabulary)",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "1. My brother's artwork is ........ than mine. a. good b. better c. best d. well<br>2. She decided to study biomedical engineering ........ she wanted to help people with new technology. a. but b. although c. so d. because<br>3. The ancient Egyptians developed new methods for ........ in the fertile Nile Valley. a. innovation b. agriculture c. tradition d. recognition<br>4. The Great Pyramids are an ........ example of ancient architecture and continue to amaze visitors. a. hidden b. curious c. impressive d. biomedical"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Answers.",
-                  "a": "(Suggested answer) 1. b. better  2. d. because  3. b. agriculture  4. c. impressive",
-                  "exp": "1: comparative with than. 2: because gives the reason. 3: farming in the Nile Valley. 4: impressive means causing great admiration."
-                }
-              ]
-            },
-            {
-              "title": "3) Read the following text, then answer the questions",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "🗻",
-                  "text": "Father, Mother, Amir, and Adam - were so excited! They were going on an adventure to see Mount Fuji, the famous volcano they had seen in pictures. Father had a special phone with a map that showed them exactly where to go. It was one of those latest innovations that made travel easy. Mother had a small band on her wrist, a piece of biomedical technology, that told her if she was walking too much and needed to rest.\nWhen they arrived in the big city of Tokyo, Amir felt a little tired. Father showed him pictures of the amazing Mt. Fuji on his phone, and suddenly Amir had lots of energy! Mother's wristband reminded her to drink water, keeping her feeling good in the city. Even though they were far from home, their special devices helped them stay safe and happy. They felt like real explorers, thanks to all the new things that made their trip so much fun!"
-                },
-                {
-                  "t": "bigex",
-                  "html": "<b>A. Choose the correct answer from a, b, c or d.</b><br>1. What did mother use to check if she was walking too much? a. A special phone b. A map c. A wristband d. Pictures of Mt. Fuji<br>2. What helped Amir get more energy when he was tired? a. Drinking water b. Seeing pictures of Mt. Fuji c. The map on the phone d. Mother's wristband<br><b>B. Answer the following questions</b><br>3. What did Father use to find his way to Mt. Fuji?<br>4. What kind of technology was Mother's wristband?<br>5. How did the special devices help the family on their trip?<br>6. Why did the family feel like \"real explorers\"?"
-                },
-                {
-                  "t": "reveal",
-                  "q": "A1. What did mother use to check if she was walking too much?",
-                  "a": "c. A wristband",
-                  "exp": "The small band on her wrist told her if she was walking too much."
-                },
-                {
-                  "t": "reveal",
-                  "q": "A2. What helped Amir get more energy?",
-                  "a": "b. Seeing pictures of Mt. Fuji",
-                  "exp": "\"Father showed him pictures of the amazing Mt. Fuji... and suddenly Amir had lots of energy!\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. What did Father use to find his way to Mt. Fuji?",
-                  "a": "A special phone with a map.",
-                  "exp": "\"Father had a special phone with a map that showed them exactly where to go.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. What kind of technology was Mother's wristband?",
-                  "a": "A piece of biomedical technology.",
-                  "exp": "\"...a piece of biomedical technology.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. How did the special devices help the family on their trip?",
-                  "a": "(Suggested answer) They helped them find their way, rest when needed and drink water, so the family stayed safe and happy."
-                },
-                {
-                  "t": "reveal",
-                  "q": "6. Why did the family feel like \"real explorers\"?",
-                  "a": "(Suggested answer) Because the new technology made their trip easy, safe and fun."
-                }
-              ]
-            },
-            {
-              "title": "4) Writing: The Importance of Innovation in Modern Life",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>Write a paragraph of (90 - 100) words on:</b> \"The Importance of Innovation in Modern Life\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model plan.",
-                  "a": "(Suggested answer) Topic sentence: Innovation makes modern life easier, safer and healthier. Supporting sentences: smartphones and maps help us travel; biomedical devices help people stay healthy; new inventions solve real problems. Concluding sentence: Without innovation, progress would stop."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Review 2 - Lesson 2",
-          "steps": [
-            {
-              "title": "1) Read and complete the text with the words in the box",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>Box:</b> treasures - mysterious - promote<br>Ancient Egypt is famous for its rich culture. Many pharaohs built tombs, full of amazing (1) ........ . But their secrets often remain (2) ........ . Today, efforts are made to (3) ........ understanding of this ancient civilization."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Complete the text.",
-                  "a": "(Suggested answer) (1) treasures (2) mysterious (3) promote"
-                }
-              ]
-            },
-            {
-              "title": "2) Complete the following dialog",
-              "blocks": [
-                {
-                  "t": "story",
-                  "emoji": "🖼️",
-                  "text": "Ayman: Hi, Nabil! How was your trip to the art gallery yesterday?\nNabil: It was amazing! The (1) ........ was truly amazing.\nAyman: Oh, really? What was the most (2) ........ piece you saw?\nNabil: There was a sculpture by a famous (3) ........ . It was so special.\nAyman: That sounds interesting.",
-                  "note": "The book gives no word box for this exercise."
-                },
-                {
-                  "t": "reveal",
-                  "q": "Complete the blanks.",
-                  "a": "(Suggested answer) (1) artwork (or exhibition / sculpture)  (2) impressive  (3) artist (or sculptor)",
-                  "exp": "Any word that fits the meaning is accepted: the blanks need a noun, an adjective and a person noun."
-                }
-              ]
-            },
-            {
-              "title": "3) Rewrite the sentences using the words in brackets",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "1. If she works harder, she will pass the exam. (lazily)<br>2. Ahmed's project is more impressive than Yara's. (less)<br>3. I missed the bus because I woke up late. (so)<br>4. I love the beach, but it gets very crowded in summer. (although)<br>5. Give me enough time and I will finish the report. (If)<br>6. Although it was raining, we went to the park. (but)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. (lazily)",
-                  "a": "(Suggested answer) If she works lazily, she will not pass the exam.",
-                  "exp": "Same meaning as the original, using the opposite idea."
-                },
-                {
-                  "t": "reveal",
-                  "q": "2. (less)",
-                  "a": "(Suggested answer) Yara's project is less impressive than Ahmed's."
-                },
-                {
-                  "t": "reveal",
-                  "q": "3. (so)",
-                  "a": "(Suggested answer) I woke up late, so I missed the bus."
-                },
-                {
-                  "t": "reveal",
-                  "q": "4. (although)",
-                  "a": "(Suggested answer) Although I love the beach, it gets very crowded in summer."
-                },
-                {
-                  "t": "reveal",
-                  "q": "5. (If)",
-                  "a": "(Suggested answer) If you give me enough time, I will finish the report."
-                },
-                {
-                  "t": "reveal",
-                  "q": "6. (but)",
-                  "a": "(Suggested answer) It was raining, but we went to the park."
-                }
-              ]
-            },
-            {
-              "title": "4) Write a short email (90 - 100 words)",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>Write a short email about (90 - 100) words to a friend telling them about a recent visit to a museum or art exhibition. Mention something you found impressive or mysterious, and how it relates to culture or tradition.</b>"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model plan.",
-                  "a": "(Suggested answer) Greeting: Dear ... Opening: I visited ... last week. Body: describe one impressive or mysterious piece (for example an ancient statue), say how it shows our culture or tradition. Closing: I hope we can go together next time. Best wishes, ..."
-                }
-              ]
-            },
-            {
-              "title": "5) The Story: The Adventure of the Hidden Island",
-              "blocks": [
-                {
-                  "t": "bigex",
-                  "html": "<b>A. Read and complete the sentences with the words from the box.</b> Box: island - boss - compass - leadership<br>1. They packed food, water, notebooks and a ........ .<br>2. Malik drew maps for the ........ .<br>3. Hany thought that ........ means caring for others and helping them shine.<br><b>B. Answer the following questions.</b><br>1. How did the Island Explorers' adventure affect the village children?<br>2. What did they find on the Hidden Island?"
-                },
-                {
-                  "t": "reveal",
-                  "q": "A. Complete the sentences.",
-                  "a": "1. compass  2. island  3. leadership",
-                  "exp": "Chapter One: they packed food, water, and a compass. Chapter Two: Malik drew maps of the island. Chapter Three: Hany said leadership is about caring for others and helping them shine."
-                },
-                {
-                  "t": "reveal",
-                  "q": "B1. How did the adventure affect the village children?",
-                  "a": "It inspired them to explore, create and lead with kindness, respect and teamwork.",
-                  "exp": "Chapter Three."
-                },
-                {
-                  "t": "reveal",
-                  "q": "B2. What did they find on the Hidden Island?",
-                  "a": "Strange plants, colorful birds, mysterious caves, beautiful shells, shiny stones, a waterfall and a hidden cave.",
-                  "exp": "Chapter Two."
                 }
               ]
             }
