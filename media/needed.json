@@ -1,5 +1,5 @@
 {
- "count": 27,
+ "count": 29,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -433,6 +433,38 @@
    "stepTitle": "إتقان بطاقة تسجيل الملاحظة (ص١٠٠)",
    "description": "العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على الأرض، أو بين الحشائش، أو بالقرب من النهر، أو حديقة بالقرب من المدرسة. ما لاحظته وأفكارك: اكتب ما تعلمته من الملاحظة، أو الأسئلة والأفكار التي خطرت لك أثناءها.",
    "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: إتقان بطاقة تسجيل الملاحظة (ص١٠٠) — العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على ا. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g5/pri_g5_t1_science/u5-l2-s5.webp",
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u5-l2-s5",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "unit": 5,
+   "lesson": 2,
+   "step": 5,
+   "lessonTitle": "📖 الدرس الثاني: كيف نستخدم المجهر؟",
+   "stepTitle": "حاول (ص٥٩)",
+   "description": "(١) املأ الفراغات بالأسماء الصحيحة للأجزاء من أ إلى هـ في الصورة الموجودة على اليمين: أ: ( .......... ) ب: ( .......... ) ج: ( .......... ) د: ( .......... ) هـ: ( .......... )",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: حاول (ص٥٩) — (١) املأ الفراغات بالأسماء الصحيحة للأجزاء من أ إلى هـ في الصورة الموجودة على اليمين: أ: ( .......... ) ب: ( .......... ) ج: ( .......... ) د: ( .......... ) هـ: ( .......... ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g5/pri_g5_t1_science/u5-l2-s6.webp",
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u5-l2-s6",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "unit": 5,
+   "lesson": 2,
+   "step": 6,
+   "lessonTitle": "📖 الدرس الثاني: كيف نستخدم المجهر؟",
+   "stepTitle": "تدرب (ص٥٩)",
+   "description": "(٢) املأ الفراغات بالأسماء الصحيحة للجزأين (أ) و(ب) في الصورة التي توضّح طريقة إعداد الشريحة المجهرية: أ: ( .......... ) ب: ( .......... )",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: تدرب (ص٥٩) — (٢) املأ الفراغات بالأسماء الصحيحة للجزأين (أ) و(ب) في الصورة التي توضّح طريقة إعداد الشريحة المجهرية: أ: ( .......... ) ب: ( .......... ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   }
  ]
 }
