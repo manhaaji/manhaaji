@@ -3301,8 +3301,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What is it about? (إجابة مقترحة)",
-                  "a": "It is about a career workshop that helps people find and plan their dream profession. ✓"
+                  "q": "2. What is it about?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -3414,17 +3414,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "A graphic designer. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "To design his own website. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "A free art program in his city. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -3450,17 +3450,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 What did he study?",
-                  "a": "Geology and chemistry at Ain-Shams University in Egypt, then a PhD in Geology in the United States. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.2 How did he help astronauts?",
-                  "a": "He helped them select safe landing sites on the Moon and trained them to read maps and collect rocks. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3 What can we learn from him? (إجابة مقترحة)",
-                  "a": "We should study science, work hard, never give up and always try to help our country and the world. ✓"
+                  "q": "4.3 What can we learn from him?",
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -3634,9 +3634,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.6 (إجابة مقترحة)",
-                  "a": "Yes, because he loves helping people and wants to make them smile. ✓",
-                  "exp": "Open question."
+                  "q": "b.6",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -3763,9 +3762,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 (إجابة مقترحة)",
-                  "a": "Because everyone makes mistakes; helping them fix the mistake is kinder and helps the team succeed. ✓",
-                  "exp": "Open question."
+                  "q": "6.1",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -3819,9 +3817,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Your task: sample review (إجابة مقترحة)",
-                  "a": "My dream job is to become an engineer. I want this job because I love building things and solving problems. I have a talent for math, and I am going to improve my skills. I am going to study hard at school and go to university. I'm going to practice every day and learn how to design buildings. The good side is that I can help people. The hard side is that I will need to study for many years. In my opinion, it is a great path to success. ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "Your task: sample review",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -3879,9 +3876,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 3: sample (إجابة مقترحة)",
-                  "a": "Center: My Dream Job: Engineer. Plans: I am going to study engineering. Skills: I am good at math. Predictions: I will design big buildings. Ambitions: I want to build a better city. ✓",
-                  "exp": "Open project."
+                  "q": "Activity 3: sample",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
