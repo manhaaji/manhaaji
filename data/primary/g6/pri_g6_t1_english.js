@@ -780,15 +780,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look, and repeat.</b><br>• <b>natural fertilizer</b><br>• <b>weeds</b><br>• <b>hibiscus</b><br>• <b>basil</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "natural fertilizer",
-                    "weeds",
-                    "hibiscus",
-                    "basil"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Listen again and complete.</b><br>pull out - water - plant<br>(Three pictures: pulling out weeds, planting a young tree, watering plants.)"
                 },
@@ -1091,14 +1082,6 @@ window.richLessonData = {
                   "html": "<b>Look and read</b><br>• kingfisher<br>• crocodile<br>• tilapia"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "kingfisher",
-                    "crocodile",
-                    "tilapia"
-                  ]
-                },
-                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g6/pri_g6_t1_english/u2/04-text-nile-river.mp3",
                   "label": "🎧 Read and listen: The Nile River"
@@ -1290,15 +1273,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Picture words (p.32):</b> waterfall · fossils · lake · skeleton (Wadi El-Hitan)"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "waterfall",
-                    "fossils",
-                    "lake",
-                    "skeleton"
-                  ]
                 },
                 {
                   "t": "teach",
