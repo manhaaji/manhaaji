@@ -2349,23 +2349,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 5: My Home</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use simple sentences to describe rooms and furniture<br>• Use \"there is\" and \"there are\" correctly to describe items at home<br>• Answer and ask questions about location<br>• Recognize and repeat phonics sounds for \"sh\" and \"th\" words clearly in context<br><br><b>Listening</b><br>• Recognize household items and their locations<br>• Follow simple questions and answers about home<br>• Recognize prepositions of place in context<br><br><b>Reading</b><br>• Recognize vocabulary for home items and rooms<br>• Match sentences or words to pictures of household items and rooms<br>• Identify information about home arrangements in simple sentences<br><br><b>Writing</b><br>• Label pictures of rooms and objects<br>• Reorder words or sentences describing home items<br>• Write short descriptive sentences about their favorite room or items in their house"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "table",
-                    "chair",
-                    "bed",
-                    "door",
-                    "window",
-                    "lamp",
-                    "cup",
-                    "plate"
-                  ]
-                },
-                {
-                  "t": "think",
-                  "html": "ما الأشياء الموجودة في غرفتك؟ جرّب أن تقول بالإنجليزية: «There is a bed in my room.»"
                 }
               ]
             }
@@ -2385,19 +2368,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Inside My Home</b><br>• <b>table</b> = طاولة<br>• <b>chair</b> = كرسي<br>• <b>bed</b> = سرير<br>• <b>door</b> = باب<br>• <b>window</b> = نافذة<br>• <b>lamp</b> = مصباح<br>• <b>cup</b> = كوب<br>• <b>plate</b> = طبق<br><br><b>Look around your classroom and talk with your friend</b><br>Where is the window?<br>The ball is under the table.<br>I see a pencil on the table."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "table",
-                    "chair",
-                    "bed",
-                    "door",
-                    "window",
-                    "lamp",
-                    "cup",
-                    "plate"
-                  ]
                 }
               ]
             },
@@ -2526,17 +2496,6 @@ window.richLessonData = {
                   "html": "<b>What's in the room? Label it!</b><br>Word box: table – chair – bed – window – lamp – desk<br>سمِّ ست قطع في صورة الغرفة: النافذة (window)، المصباح (lamp)، السرير (bed)، المكتب (desk)، الكرسي (chair)، الطاولة المستديرة (table)."
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "table",
-                    "chair",
-                    "bed",
-                    "window",
-                    "lamp",
-                    "desk"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "Reorder the words: in / is / the / bed / bedroom. / The",
                   "a": "The bed is in the bedroom. ✓"
@@ -2564,15 +2523,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Trace the words:</b> table – chair – bed – living room – window – lamp – cup – plate – kitchen – bathroom – bedroom – door."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "kitchen",
-                    "bathroom",
-                    "bedroom",
-                    "living room"
-                  ]
                 }
               ]
             }
@@ -2614,16 +2564,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Phonics Focus: \"th\" sound</b><br>• <b>mother</b> = أم<br>• <b>father</b> = أب<br>• <b>brother</b> = أخ<br>• <b>this</b> = هذا (قريب)<br>• <b>that</b> = ذاك (بعيد)"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "mother",
-                    "father",
-                    "brother",
-                    "this",
-                    "that"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -2701,21 +2641,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Actions At Home</b><br>• <b>cook</b> = أطبخ<br>• <b>clean</b> = أنظّف<br>• <b>eat</b> = آكل<br>• <b>sleep</b> = أنام<br>• <b>watch</b> = أشاهد<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>sit</b> = أجلس<br>• <b>help</b> = أساعد<br><br><b>Pair up and ask each other questions</b><br>What do you do at home?<br>I clean my room.<br>I help my mother cook."
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "cook",
-                    "clean",
-                    "eat",
-                    "sleep",
-                    "watch",
-                    "read",
-                    "wash",
-                    "sit",
-                    "help"
-                  ]
+                  "html": "<b>Actions At Home</b><br>• <b>cook</b> = أطبخ<br>• <b>clean</b> = أنظّف<br>• <b>eat</b> = آكل<br>• <b>sleep</b> = أنام<br>• <b>watch</b> = أشاهد<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>sit</b> = أجلس<br>• <b>help</b> = أساعد<br><br><b>Pair up and ask each other questions</b><br>What do you do at home?<br>I clean my room.<br>My father watches TV.<br>I help my mother cook."
                 }
               ]
             },
@@ -2872,17 +2798,6 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Digraph \"sh\" sound</b><br>• <b>sheep</b> = خروف<br>• <b>ship</b> = سفينة<br>• <b>shop</b> = متجر<br>• <b>fish</b> = سمكة<br>• <b>dish</b> = طبق<br>• <b>brush</b> = فرشاة"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "sheep",
-                    "ship",
-                    "shop",
-                    "fish",
-                    "dish",
-                    "brush"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "Match the word to the picture — الخروف",
                   "a": "sheep ✓"
@@ -2978,30 +2893,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Self-Assessment</b> — ضع نجومك:<br>• I can say the names of things in my house in English.<br>• I can draw a room and label things in it.<br>• I can say sentences like \"There is a lamp.\" and \"There are two chairs.\""
-                },
-                {
-                  "t": "reveal",
-                  "q": "أين الكرة؟ (تحت الطاولة)",
-                  "a": "The ball is under the table. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "كيف تقول إن السرير في غرفة النوم؟",
-                  "a": "The bed is in the bedroom. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "اذكر كلمتين فيهما صوت sh.",
-                  "a": "sheep, ship, shop, fish, dish, brush ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "اذكر كلمتين فيهما صوت th.",
-                  "a": "mother, father, brother, this, that ✓"
-                },
-                {
-                  "t": "think",
-                  "html": "صِف غرفتك بجملتين مثل: «There is a lamp on the table. The bed is in the bedroom.»"
                 }
               ]
             }
