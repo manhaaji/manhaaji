@@ -1390,15 +1390,8 @@ window.richLessonData = {
                   "html": "<b>Listen, repeat, and practice</b><br>1. house<br>2. library<br>3. supermarket<br>4. park<br>5. train station<br>6. museum"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "house",
-                    "library",
-                    "supermarket",
-                    "park",
-                    "train station",
-                    "museum"
-                  ]
+                  "t": "teach",
+                  "html": "<b>Ex.2 Look, listen, and number the picture</b><br>(Picture exercise: write numbers 1-6 on the pictures of the library, supermarket, museum, park, train station and house. Example given in the book: library = 2. The order depends on the audio, which is not printed: الكتاب لا يحدد.)"
                 },
                 {
                   "t": "teach",
@@ -1482,23 +1475,6 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Double Consonant Endings</b><br>If a short word has a short vowel sound, and it ends with (F, L, S, or Z), we often write two of those letters (double consonants).<br>ff: cuff, off, staff<br>ll: bell, pull, tell<br>ss: grass, less, miss<br>zz: buzz, fuzz, jazz"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "cuff",
-                    "off",
-                    "staff",
-                    "bell",
-                    "pull",
-                    "tell",
-                    "grass",
-                    "less",
-                    "miss",
-                    "buzz",
-                    "fuzz",
-                    "jazz"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Circle the double consonants</b> a. buzz • b. grass • c. off • d. well<br><b>Listen and fill in the missing letters</b> a. bu__ • b. te__ • c. mi__ • d. be__<br><b>Sort and write</b> buzz • less • tell • fuzz • class • well under zz, ss, ll"
                 },
@@ -1577,14 +1553,6 @@ window.richLessonData = {
                   "html": "<b>Listen, repeat, and practice</b><br>Cairo Tower<br>Alexandria Library<br>The Pyramids of Giza"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "Cairo Tower",
-                    "Alexandria Library",
-                    "The Pyramids of Giza"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Reorder and write the words to make sentences</b><br>1. the / visited / We / Pyramids of Giza.<br>2. books / read / Alexandria / at / Library. / the / I<br>3. Cairo / visited / the / They / Tower / yesterday."
                 },
@@ -1658,17 +1626,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Phonics Focus: Digraph “ck” = /k/ Sound</b><br>“ck” refers to a spelling rule for the /k/ sound, especially at the end of words. The letters “ck” together make one /k/ sound.<br>duck • sock • back • neck • truck"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "duck",
-                    "sock",
-                    "back",
-                    "neck",
-                    "truck"
-                  ]
+                  "html": "<b>Phonics Focus: Digraph “ck” = /k/ Sound</b><br>“ck” refers to a spelling rule for the /k/ sound, especially at the end of words. The letters “ck” together make one /k/ sound (like in “cat” or “kite”).<br>/ck/ sounds like k<br>duck • sock • back • neck • truck"
                 },
                 {
                   "t": "teach",
@@ -1723,6 +1681,30 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "e. tkcur",
                   "a": "truck (derived) ✓"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Ex.6 Circle the words that have the /k/ sound</b><br>a. rain – duck – pen<br>b. dog – broke – stick<br>c. man – sing – pack<br>d. line – log – lock"
+                },
+                {
+                  "t": "reveal",
+                  "q": "a.",
+                  "a": "duck (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "b.",
+                  "a": "broke, stick (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "c.",
+                  "a": "pack (derived) ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "d.",
+                  "a": "lock (derived) ✓"
                 }
               ]
             },
@@ -1809,17 +1791,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Prepositions of Place</b><br>They are words that tell you where something is found.<br>A. on the box<br>B. under the box<br>C. behind the box<br>D. between the boxes<br>E. in front of the box<br>F. in the box"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "on",
-                    "under",
-                    "behind",
-                    "between",
-                    "in front of",
-                    "in"
-                  ]
                 }
               ]
             },
@@ -1842,7 +1813,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Prepositions in the story",
-                  "a": "under, behind, in front of, between (derived) ✓"
+                  "a": "in (his room), under (the couch), behind (the curtain), in front of (the TV), between (the two chairs), under (the couch), on (the table) (derived from the story) ✓"
                 },
                 {
                   "t": "teach",
