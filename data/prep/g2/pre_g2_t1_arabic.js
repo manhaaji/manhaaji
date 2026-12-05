@@ -9,7 +9,7 @@ window.richLessonData = {
       "pdf": "https://drive.google.com/uc?id=1uDGKMiXQXkkOOUxNvEU-m5USlX6rPchz&export=download",
       "sections": [
         {
-          "title": "📖 الدرس الأول: الاستماع",
+          "title": "📖 الدرس الأول: سيدة المقاومة المصرية (آمنة دهشان)",
           "steps": [
             {
               "title": "الْوَحْدَةُ الْأُولَى: انْتِمَائِي قُوَّتِي (ص١٠)",
@@ -81,7 +81,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📖 الدرس الثاني: نص القراءة",
+          "title": "📖 الدرس الثاني: العبور إلى المستقبل (حرب أكتوبر)",
           "steps": [
             {
               "title": "الْعُبُورُ إِلَى الْمُسْتَقْبَلِ (حَرْبُ أُكْتُوبَر) (ص١٥-١٧)",
@@ -1025,7 +1025,7 @@ window.richLessonData = {
       "pdf": "https://drive.google.com/uc?id=1lIcRJHcL_VO0Bo_01WylsMXKrYTG5LOT&export=download",
       "sections": [
         {
-          "title": "🎧 الدرس الأول: الاستماع",
+          "title": "🎧 الدرس الأول: أقدم وديعة في يد المصري",
           "steps": [
             {
               "title": "«أقدم وديعة في يد المصري»",
@@ -1180,7 +1180,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📕 الدرس الثاني: القراءة",
+          "title": "📕 الدرس الثاني: من أجل غد",
           "steps": [
             {
               "title": "نص «من أجل غد»",
@@ -1614,7 +1614,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📗 الدرس الثالث: القراءة",
+          "title": "📗 الدرس الثالث: واحة مصرية صديقة للبيئة: مدينة الخارجة",
           "steps": [
             {
               "title": "«واحة مصرية صديقة للبيئة: مدينة الخارجة»",
@@ -1893,7 +1893,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "🎵 الدرس الرابع: النص الشعري",
+          "title": "🎵 الدرس الرابع: ريفنا المصري",
           "steps": [
             {
               "title": "«ريفنا المضيء» لمحمود غنيم",
