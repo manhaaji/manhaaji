@@ -3767,17 +3767,6 @@ window.richLessonData = {
                   "note": "How do stories help our imagination?"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "various",
-                    "moral",
-                    "empathy",
-                    "aware",
-                    "spark",
-                    "critically"
-                  ]
-                },
-                {
                   "t": "reveal",
                   "q": "How do stories help our imagination?",
                   "a": "✓ (إجابة مقترحة) They spark our imagination and make learning more enjoyable; we enter the minds of characters and explore different situations."
@@ -3818,7 +3807,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Words: various – moral – empathy – aware – spark – critically"
+                  "html": "Word box: various – Moral – empathy – aware – spark – critically"
                 },
                 {
                   "t": "reveal",
@@ -3857,7 +3846,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Model: What do you enjoy about reading stories? — I enjoy learning from characters' mistakes and lessons.<br><b>Topic: The importance of Reading Stories</b><br>1. <b>Think:</b> Is reading stories useful?<br>2. <b>Pair:</b> Why is reading stories important? How is reading stories important in learning, developing imagination and personality?<br>3. <b>Share:</b> Your ideas with the class."
+                  "html": "<b>Topic: The importance of Reading Stories</b><br>1. <b>Think:</b> Is reading stories useful?<br>2. <b>Pair:</b> Ask your partner: Why is reading stories important? How is reading stories important in learning, developing imagination and personality?<br>3. <b>Share:</b> Your ideas with the class."
+                },
+                {
+                  "t": "think",
+                  "html": "Speech bubbles on the page: \"What do you enjoy most about stories?\" — \"I enjoy learning from characters' mistakes and discovering new ideas.\""
                 }
               ]
             }
@@ -3945,7 +3938,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Omar said that you ___ (look) really calm during the class debate today.",
+                  "q": "5.1 Omar said that you ___ (look) really calm during the class debate today.",
                   "a": "✓ (إجابة مقترحة) looked"
                 },
                 {
@@ -4000,18 +3993,18 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Sama ___ Rody helped her understand the lessons.",
+                  "q": "8.1 Sama ___ Rody helped her understand the lessons. a. said / b. told / c. says / d. asks",
                   "a": "✓ (إجابة مقترحة) b. told"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. Abdulrahman said his father would buy a bike for ___",
-                  "a": "✓ (إجابة مقترحة) him (the answer options are unclear in the print; derived)"
+                  "q": "8.2 Abdulrahman said his father would buy a bike for ___. a. he / b. his / c. him / d. himself",
+                  "a": "✓ (إجابة مقترحة) c. him"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. \"___ can help you, mom,\" said Ahmed.",
-                  "a": "✓ (إجابة مقترحة) a. I (derived; options garbled in OCR)"
+                  "q": "8.3 \"___ can help you, mom,\" said Ahmed. a. I / b. me / c. my / d. myself",
+                  "a": "✓ (إجابة مقترحة) a. I"
                 }
               ]
             }
@@ -4089,6 +4082,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "In groups, choose a well-known story (e.g., Jack and the Beanstalk, Cinderella). Read it together. Then, take turns retelling the story using sequence words like: First,... Next,... Then,... After that,... Finally,...<br>In small groups, create a simple story map using a graphic organizer. Add details like: Who? Where? What happened? How did it end? Tell your group's story to the class and write it down."
+                },
+                {
+                  "t": "think",
+                  "html": "Story map on the page (ex.5): a graphic organizer with three columns, Beginning / Middle / End. Add details like: Who? Where? What happened? How did it end? Then take turns and tell the story your group made up to the class, and write it down."
                 }
               ]
             }
@@ -4119,15 +4116,6 @@ window.richLessonData = {
                   "emoji": "🌱",
                   "text": "The next year, Zeina was chosen president of the student council. She learned a lot from the garden project, especially about being a real leader. It didn't mean doing everything alone. It meant helping others and being honest when things were hard.\n\nNow, her ambition was bigger than just a garden. She wanted to help students believe they could change their school—and maybe the world.\n\n\"Everyone has something special to offer,\" she told new students. \"When we work together with respect and determination, we can solve any problem.\"\n\nThe garden continued to grow. Students added more plants, painted benches, and created quiet spaces for reading. It became a symbol of what students could do together.\n\nZeina had learned that growth doesn't happen only in plants. It also happens in people—especially when they show courage to try something new and strength when things go wrong. She knew she still had more to learn. But she also knew something very important: Small ideas can lead to big changes—when people believe in them.",
                   "note": "When can small ideas lead to big changes?"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "ambition",
-                    "special",
-                    "symbol",
-                    "courage"
-                  ]
                 },
                 {
                   "t": "reveal",
@@ -4187,7 +4175,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. What happens when a leader helps others feel strong and valuable?",
-                  "a": "✓ (إجابة مقترحة) Students believe in themselves and work together with respect and determination (open answer)."
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -4197,11 +4185,6 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. Why do you think Zeina's leadership helped other students?<br>2. What does the garden symbolize in the story, and how can that idea apply to real life?<br>3. Do you think small ideas really can lead to big changes? (open)"
-                },
-                {
-                  "t": "reveal",
-                  "q": "Model answer 2",
-                  "a": "✓ (إجابة مقترحة) The garden symbolizes what students can do together; in real life small projects can improve a community."
                 }
               ]
             }
@@ -4297,13 +4280,13 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Complete with: bridge – bone – greedy – mouth – barked – stream"
+                  "html": "Read and complete the following story with words from the box: bridge – bone – greedy – mouth – barked – stream"
                 },
                 {
                   "t": "story",
                   "emoji": "🐕",
-                  "text": "One sunny afternoon, a hungry dog was lucky to find a tasty bone. He proudly carried it in his mouth, tail wagging as he was walking across a wooden bridge over a sparkling stream. As he was walking, he looked down into the water and saw another dog in the water carrying a bone in its mouth. The bone seemed bigger. Being greedy, he wanted the other bone. He barked to frighten the other dog. The bone fell into the stream. The dog was sad when he discovered that it was himself not another dog or bone.",
-                  "note": "The Dog and his Shadow (completed; blanks derived from context)."
+                  "text": "The Dog and his Shadow / One sunny afternoon, a hungry dog was lucky to find a tasty (1) ___. He proudly carried it in his (2) ___, tail wagging as he was walking across a wooden (3) ___ over a sparkling (4) ___. As he was walking, he looked down into the water and saw another dog in the water carrying a bone in its mouth. The bone seemed bigger. Being (5) ___, he wanted the other bone. He (6) ___ to frighten the other dog. The bone fell into the stream. The dog was sad when he discovered that it was himself not another dog or bone.",
+                  "note": "Word box: bridge – bone – greedy – mouth – barked – stream. Answers are derived from context."
                 },
                 {
                   "t": "reveal",
@@ -4380,22 +4363,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "✓ (إجابة مقترحة) What are some of these benefits?"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "✓ (إجابة مقترحة) That's great / I agree, morals are very important"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "✓ (إجابة مقترحة) They help us see different points of view and think critically."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "✓ (إجابة مقترحة) Exactly / Well said"
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -4429,37 +4412,37 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Sarah spends ___ on her phone daily.",
+                  "q": "1.1 Sarah spends ___ on her phone daily. a. 4 minutes / b. 6 hours / c. 60 minutes / d. 10 hours",
                   "a": "✓ (إجابة مقترحة) b. 6 hours"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What does Sarah's teacher suggest?",
+                  "q": "1.2 What does Sarah's teacher suggest? a. Using her phone only for one hour / b. Stopping using technology / c. Setting limits and balance activities / d. Playing more games",
                   "a": "✓ (إجابة مقترحة) c. Setting limits and balance activities"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. What activities does Sarah plan to do?",
+                  "q": "1.3 What activities does Sarah plan to do? a. Only watch movies / b. Join the library and play basketball / c. Buy new games till feeling tired / d. Sleep more and eat less",
                   "a": "✓ (إجابة مقترحة) b. Join the library and play basketball"
                 },
                 {
                   "t": "teach",
-                  "html": "Finish the dialog. Sandy: Hi Basma, I heard you're working on a technology project with your group. Basma: (1) ___ Sandy: That sounds interesting! What exactly are you creating? Basma: We're designing eco-friendly fertilizers for modern agriculture. Sandy: Wow, that's really practical! But I noticed you're always on your phone. Isn't that a distraction? Basma: (2) ___. I've set a schedule. Sandy: A schedule? (3) ___? Basma: Yes, it's important because it would help me stay more focused."
+                  "html": "<b>Finish the dialog.</b> Two friends, Sandy and Basma, are discussing their school's new technology project.<br>Sandy: Hi Basma, I heard you're working on a technology project with your group.<br>Basma: (1) ___.<br>Sandy: That sounds interesting! What exactly are you creating?<br>Basma: We're designing eco-friendly fertilizers for modern agriculture.<br>Sandy: Wow, that's really practical! But I noticed you're always on your phone. Isn't that a distraction?<br>Basma: (2) ___. I've set a schedule.<br>Sandy: A schedule? (3) ___?<br>Basma: Yes, it's important because it would help me stay more focused."
                 },
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "✓ (إجابة مقترحة) Yes, we're working on it for the school science fair."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "✓ (إجابة مقترحة) Yes, it can be, but I try to control it"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "✓ (إجابة مقترحة) Do you think it will help you balance your screen time"
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "story",
@@ -4469,12 +4452,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. What is the main idea of the passage?",
+                  "q": "a.1 What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
                   "a": "✓ (إجابة مقترحة) b. Digital technology has both positive and negative effects on teenagers."
                 },
                 {
                   "t": "reveal",
-                  "q": "2. According to the passage, what do experts warn about too much screen time?",
+                  "q": "a.2 According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
                   "a": "✓ (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
                 },
                 {
@@ -4485,7 +4468,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. How might teenagers feel when they spend too much time on screens? Why?",
-                  "a": "✓ (إجابة مقترحة) Tired and unfocused, because it can affect mental health and sleep and make them lose focus."
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "think",
@@ -4534,28 +4517,28 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. Students who show great ___ can overcome difficult challenges.",
+                  "q": "2.1 Students who show great ___ can overcome difficult challenges. a. dishonesty / b. determination / c. irresponsibility / d. greed",
                   "a": "✓ (إجابة مقترحة) b. determination"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. The opposite of \"fair\" is \"___\".",
+                  "q": "2.2 The opposite of \"fair\" is \"___\". a. confident / b. unfair / c. honest / d. practical",
                   "a": "✓ (إجابة مقترحة) b. unfair"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. The suffix \"-ful\" in \"helpful\" means \"___\".",
+                  "q": "2.3 The suffix \"-ful\" in \"helpful\" means \"___\". a. without / b. full of / c. not / d. together",
                   "a": "✓ (إجابة مقترحة) b. full of"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Many ___ believe that technology can improve education.",
+                  "q": "2.4 Many ___ believe that technology can improve education. a. experts / b. projects / c. notifications / d. perspectives",
                   "a": "✓ (إجابة مقترحة) a. experts"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. You ___ turn off your phone during exams.",
-                  "a": "✓ (إجابة مقترحة) must (You must turn off your phone during exams.)"
+                  "q": "2.5 You ___ turn off your phone during exams. a. must / b. can / c. shouldn't / d. mustn't",
+                  "a": "✓ (إجابة مقترحة) a. must"
                 }
               ]
             },
@@ -4565,7 +4548,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A1. What happens when a leader makes people feel confident and important?",
-                  "a": "✓ (إجابة مقترحة) They believe in themselves and work together, so the group becomes stronger."
+                  "a": "الكتاب لا يحدد (the question is not answered in the printed texts)"
                 },
                 {
                   "t": "reveal",
@@ -4574,12 +4557,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B1. Nancy enjoyed ___",
+                  "q": "B1. Nancy enjoyed ___. a. writing stories / b. drawing maps / c. growing food / d. painting walls",
                   "a": "✓ (إجابة مقترحة) c. growing food"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2. Being ___ helped Zeina become a good leader.",
+                  "q": "B2. Being ___ helped Zeina become a good leader. a. strong / b. perfect / c. strict / d. honest",
                   "a": "✓ (إجابة مقترحة) d. honest"
                 },
                 {
