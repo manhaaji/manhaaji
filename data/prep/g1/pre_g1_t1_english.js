@@ -874,7 +874,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Personal task. The book colours the statements by style but the colours are not readable in text form, so we give no key for each statement. (إجابة مقترحة) By meaning: 4 and 7 = visual; 3, 5 and 9 hint at auditory (9 = prefers quiet); 2, 6 and 8 = kinesthetic; 1 = study habit. LOW confidence: please check the colours on book page 28."
+                  "html": "الكتاب لا يحدد (إجابة مفتوحة)"
                 }
               ]
             },
@@ -909,8 +909,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1 What is the main idea of this text? (إجابة مقترحة)",
-                  "a": "People learn in different ways (visual, auditory, kinesthetic), and knowing your style helps you learn better. ✓"
+                  "q": "3.1 What is the main idea of this text?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -945,7 +945,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Open task. Model: <i>I am a visual learner. I learn best when I use colorful notes and mind maps.</i> (إجابة مقترحة)"
+                  "html": "الكتاب لا يحدد (إجابة مفتوحة)"
                 }
               ]
             }
@@ -992,24 +992,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 All students have the same learning style.",
-                  "a": "False ✗",
-                  "exp": "\"Every person has a different learning style.\""
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2 Good learners ask questions and review regularly.",
-                  "a": "True ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3 Taking breaks is not helpful when studying is difficult.",
-                  "a": "False ✗",
-                  "exp": "Good learners take breaks and try different methods."
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4 The most successful students try to improve their learning techniques.",
-                  "a": "True ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -1035,17 +1033,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 How does Ahmed organize his notes?",
-                  "a": "He organizes his notes in folders. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.2 What does Ahmed do to avoid distractions while studying?",
-                  "a": "He studies in a quiet room and turns off his phone. ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.3 Why does Ahmed take short breaks?",
-                  "a": "To relax (because it is sometimes hard to stay focused). ✓"
+                  "a": "الكتاب لا يحدد (الإجابة في التسجيل)"
                 }
               ]
             },
@@ -1138,9 +1136,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.4 (إجابة مقترحة)",
-                  "a": "My favorite subject is English; I can speak it very well. ✓",
-                  "exp": "LOW confidence: the sentence is odd (favorite subject but can't speak well). The likely mistake is \"can't\": it should be \"can\", or change the first part to \"My favorite subject is English; I can't speak it very well yet.\""
+                  "q": "8.4",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1215,9 +1212,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5 (إجابة مقترحة)",
-                  "a": "Because they share opinions and learn to express themselves freely in a friendly group. ✓",
-                  "exp": "Open question."
+                  "q": "b.5",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
@@ -1240,15 +1236,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Complete the spidergram. (إجابة مقترحة)",
-                  "a": "My Favorite Learning App: name of the app / what it does / when I use it / why I like it. ✓",
-                  "exp": "Open task: the book leaves the legs blank."
+                  "q": "4. Complete the spidergram.",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. Write one thing you learned today in your group. (إجابة مقترحة)",
-                  "a": "I learned that sharing ideas helps us solve problems faster. ✓",
-                  "exp": "Open task."
+                  "q": "5. Write one thing you learned today in your group.",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1267,15 +1261,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.1 What does courage mean? (إجابة مقترحة)",
-                  "a": "Being confident and not afraid. ✓",
-                  "exp": "The book's vocabulary exercise defines it as \"being confident, not afraid\"."
+                  "q": "1.1 What does courage mean?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.2 How does courage help you pass hard situations? (إجابة مقترحة)",
-                  "a": "It helps us keep trying even when we are scared. ✓",
-                  "exp": "Open question."
+                  "q": "1.2 How does courage help you pass hard situations?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "audio",
@@ -1358,21 +1350,18 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 Critical thinking: How did the kind words help the children? (إجابة مقترحة)",
-                  "a": "They encouraged each other, so the bridge appeared and Omar felt he wasn't alone. ✓",
-                  "exp": "Open question."
+                  "q": "6.1 Critical thinking: How did the kind words help the children?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2 \"Maybe unity is the key.\" What does this sentence mean? (إجابة مقترحة)",
-                  "a": "Working together as one team is what solves the problem. ✓",
-                  "exp": "Open question."
+                  "q": "6.2 \"Maybe unity is the key.\" What does this sentence mean?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3 What message does Chapter Two give? (إجابة مقترحة)",
-                  "a": "Respect, courage, ambition and unity help us succeed, and we should never give up. ✓",
-                  "exp": "Open question."
+                  "q": "6.3 What message does Chapter Two give?",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
@@ -1396,9 +1385,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete My Learning Plan (إجابة مقترحة، ثقة متوسطة)",
-                  "a": "(1) sit (2) write (3) listen (4) watch (5) practicing (6) talk / speak ✓",
-                  "exp": "No key in the book. Derived from context. LOW confidence on (3) listen and (6) talk/speak."
+                  "q": "Complete My Learning Plan",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -1407,9 +1395,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Your task: sample paragraph (إجابة مقترحة)",
-                  "a": "I am a visual learner. To improve my English, I use colorful notes and mind maps to organize new words. In class, I try to sit at the front to see the board clearly. I can record my voice to listen and practice pronunciation. Sometimes I watch videos because I learn better when I listen and see at the same time. I make mistakes, but I try again and practice every day. ✓",
-                  "exp": "Open task. Sample answer."
+                  "q": "Your task: sample paragraph",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             },
@@ -1476,9 +1463,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 2.1 Why is thinking about our learning important? (إجابة مقترحة)",
-                  "a": "It helps us find the methods that work best for us and improve. ✓",
-                  "exp": "Open discussion."
+                  "q": "Activity 2.1 Why is thinking about our learning important?",
+                  "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "bigex",
@@ -1487,9 +1473,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Activity 3: sample goal (إجابة مقترحة)",
-                  "a": "Goal: improve my English vocabulary. Steps: 1. learn five new words every day; 2. make mind maps; 3. practice with a friend. ✓",
-                  "exp": "Open project."
+                  "q": "Activity 3: sample goal",
+                  "a": "الكتاب لا يحدد"
                 }
               ]
             }
