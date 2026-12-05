@@ -42,17 +42,6 @@ window.richLessonData = {
                   "html": "<b>Listen, look and repeat.</b><br>• <b>buy souvenirs</b><br>• <b>make furniture</b><br>• <b>play music</b><br>• <b>walk to a small museum</b><br>• <b>visit ancient sites</b><br>• <b>take photos</b>"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "buy souvenirs",
-                    "make furniture",
-                    "play music",
-                    "walk to a small museum",
-                    "visit ancient sites",
-                    "take photos"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>Read and complete from the box.</b><br>visit - make - buy<br>1. We ____ souvenirs from Khan El Khalili.<br>2. Tourists come to Egypt to ____ the ancient sites.<br>3. Carpenters ____ furniture in Damietta."
                 },
@@ -164,14 +153,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Look and read</b><br>• coral reefs<br>• snorkel<br>• landscape"
-                },
-                {
-                  "t": "chips",
-                  "items": [
-                    "coral reefs",
-                    "snorkel",
-                    "landscape"
-                  ]
                 },
                 {
                   "t": "audio",
