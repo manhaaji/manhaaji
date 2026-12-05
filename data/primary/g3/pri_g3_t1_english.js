@@ -3507,19 +3507,6 @@ window.richLessonData = {
                   "html": "<b>Listen, repeat, and say</b><br>1. goal<br>2. try<br>3. step<br>4. plan<br>5. practice<br>6. celebrate<br>7. success<br>8. reach"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "goal",
-                    "try",
-                    "step",
-                    "plan",
-                    "practice",
-                    "celebrate",
-                    "success",
-                    "reach"
-                  ]
-                },
-                {
                   "t": "teach",
                   "html": "<b>2. Read and number</b> (5 is given)<br>• Samer practices football. (5)<br>• Laila has a plan for the future.<br>• Karim has a goal to be a doctor.<br>• Mariam celebrates passing the exam.<br>• You should take a step to be a better student.<br>• Nour tries hard to be a great swimmer."
                 },
@@ -3637,17 +3624,8 @@ window.richLessonData = {
                   "html": "<b>Phonics Focus: Three-Consonant Clusters</b><br><b>Sound Pattern:</b> Words that begin with three consonants.<br>Example: spr-, spl-, str-, scr-"
                 },
                 {
-                  "t": "chips",
-                  "items": [
-                    "spring",
-                    "spray",
-                    "splash",
-                    "split",
-                    "screen",
-                    "scratch",
-                    "string",
-                    "street"
-                  ]
+                  "t": "teach",
+                  "html": "<b>4. Listen and repeat the following words</b><br>spring, spray, splash, split, screen, scratch, string, street"
                 },
                 {
                   "t": "teach",
@@ -3932,7 +3910,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Hard g",
-                  "a": "spring, good, dog, gum, go (derived) ✓"
+                  "a": "good, dog, gum, go (derived) ✓"
                 },
                 {
                   "t": "reveal",
