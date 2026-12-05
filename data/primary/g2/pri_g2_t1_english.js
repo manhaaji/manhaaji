@@ -626,7 +626,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Say and Write</b><br>• What color is this? <b>It is blue.</b><br>• What color is this? <b>It is red.</b><br>• What color is this? <b>It is green.</b><br><br>ونقول عن الشكل واللون: <b>This is a red triangle.</b>"
+                  "html": "<b>Say and Write</b><br>• What color is this? <b>It is blue.</b><br>• What color is this? <b>It is red.</b><br>• What color is this? It is ____. (the book leaves this one blank for the student)<br><br>ونقول عن الشكل واللون: <b>This is a red triangle.</b>"
                 },
                 {
                   "t": "reveal",
@@ -995,6 +995,10 @@ window.richLessonData = {
             {
               "title": "1) تدريبات الكتاب ص27",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Read and complete</b> — مثال من الكتاب: <b>There is one board.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "Read and complete 1: There are ____ chairs. (صورة كرسيين أحمرين)",
