@@ -1982,12 +1982,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "<span dir=\"ltr\" style=\"display:inline-block\">1. tailor</span>",
-                  "a": "first syllable (TAI-lor, from the Tip on p.45) ✓"
+                  "a": "first syllable (TAI-lor, from the Tip on p.45)"
                 },
                 {
                   "t": "reveal",
                   "q": "<span dir=\"ltr\" style=\"display:inline-block\">2. mechanic</span>",
-                  "a": "second syllable (me-CHAN-ic, from the Tip on p.45) ✓"
+                  "a": "second syllable (me-CHAN-ic, from the Tip on p.45)"
                 },
                 {
                   "t": "reveal",
