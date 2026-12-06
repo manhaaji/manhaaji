@@ -3711,17 +3711,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 1. The machine used .................. to water plants and clean small pathways.",
                   "a": "b. rainwater ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 2. Some members of the team felt .................. when they faced another problem.",
                   "a": "d. discouraged ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 3. When Karim made a mistake, no one .................. him.",
                   "a": "c. blamed ✓"
                 },
                 {
@@ -3742,17 +3742,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.1",
+                  "q": "5.1 1. What was the problem that faced the team?",
                   "a": "The machine worked, but not perfectly, and some members felt discouraged. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2",
+                  "q": "5.2 2. What happened when Karim made a mistake?",
                   "a": "No one blamed him. Instead, they helped him fix it. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3",
+                  "q": "5.3 3. How was the machine useful?",
                   "a": "It used rainwater to water plants and clean small pathways. ✓"
                 },
                 {
@@ -3767,7 +3767,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "6.2 2. What was the main purpose of the team?",
                   "a": "To help people (not just to win the competition). ✓"
                 },
                 {
@@ -3777,12 +3777,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1",
+                  "q": "7.1 1. \"Our purpose isn’t just to win the competition, it’s to help people.\"",
                   "a": "Sara. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2",
+                  "q": "7.2 2. \"We can make it better if we test it again and again.\"",
                   "a": "Lily. ✓"
                 }
               ]
