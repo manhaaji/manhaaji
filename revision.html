@@ -632,9 +632,10 @@
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => {
         const store = () => {
+            const subject = new URLSearchParams(location.search).get('subject') || '';
             caches.open('manhaaji-v2').then((cache) => {
                 cache.add(new Request(location.href)).catch(() => { });
-                cache.add(new Request('data/' + subject + '.js')).catch(() => { });
+                if (subject) cache.add(new Request('data/' + subject + '.js')).catch(() => { });
             }).catch(() => { });
         };
         store();
