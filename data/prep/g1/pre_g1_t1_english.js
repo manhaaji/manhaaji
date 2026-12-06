@@ -2971,23 +2971,23 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1",
+                  "q": "4.1 There was a science exam in the cheerful village.",
                   "a": "False ✗",
                   "exp": "There was an annual invention fair."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 The children decided to build a water-saving machine.",
                   "a": "True ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 Omar wanted to take the lead and finish quickly.",
                   "a": "True ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.4",
+                  "q": "4.4 Karim reminded the group about giving up after the first idea failed.",
                   "a": "False ✗",
                   "exp": "Sara reminded them: \"We can't give up.\""
                 },
