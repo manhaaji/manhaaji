@@ -4351,22 +4351,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 1. The school playground was filled with colorful .............. .",
                   "a": "a. tents ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 2. Sara and her team explained their .............. clearly and confidently.",
                   "a": "d. project ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 3. After the competition, the team became known as \"The .............. Team\".",
                   "a": "c. Dream ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "3.4 4. The word \"trophy\" means \"..............\".",
                   "a": "b. a prize awarded ✓"
                 },
                 {
@@ -4387,17 +4387,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.1",
+                  "q": "5.1 1. What was Sara and her team's project?",
                   "a": "A Water-Saving Machine. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2",
+                  "q": "5.2 2. Who were impressed by Sara and her team's project?",
                   "a": "The judges. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3",
+                  "q": "5.3 3. Who are the Dream Team?",
                   "a": "Sara and her friends: a team with heart, purpose, and unity. ✓"
                 },
                 {
@@ -4407,12 +4407,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
+                  "q": "6.1 1. Why do you think Sara and her team weren't sad when they lost?",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "6.2 2. Do you think values are more important than a trophy? Why?",
                   "a": "الكتاب لا يحدد"
                 }
               ]
