@@ -2792,7 +2792,7 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "6.3 You ………… (shouldn't) listen to your teacher carefully.",
                   "a": "shouldn't ✓",
-                  "exp": "Should / shouldn't takes the base verb, and the bracket gives shouldn't. Note: as printed, the sentence then advises the opposite of good advice; the sensible sentence is \"You should listen to your teacher carefully.\"",
+                  "exp": "Should / shouldn't takes the base verb, and the bracket gives shouldn't. The printed item is defective: with shouldn't the sentence tells the student NOT to listen to the teacher, which is bad advice, so the bracket in the book is a misprint and the correct sentence is \"You should listen to your teacher carefully.\"",
                 },
                 {
                   "t": "reveal",
@@ -4235,7 +4235,7 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "9.4 4. They must .............. (playing) football in the street.",
                   "a": "play ✓",
-                  "exp": "Must takes the base verb without to, so \"playing\" becomes \"play\". Note: as printed the sentence then says they must play in the street; the safety rule of the unit needs \"mustn't play\".",
+                  "exp": "Must takes the base verb without to, so \"playing\" becomes \"play\". The printed item is defective: it has no \"not\", so as printed it says they must play football in the street, while the safety rule of the unit needs \"mustn't play\". The answer the book's bracket asks for is \"play\".",
                 },
                 {
                   "t": "reveal",
