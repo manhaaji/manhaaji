@@ -1355,6 +1355,11 @@ window.richLessonData = {
        "title": "كيف يتغير الضوء عند تجميعه؟",
        "blocks": [
         {
+         "t": "audio",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_science/u4/02-lesson2.mp3",
+         "label": "🎧 استمع للدرس الثاني"
+        },
+        {
          "t": "teach",
          "html": "باستخدام <b>العدسة المكبّرة</b>، يمكن تجميع ضوء الشمس القادم من مساحة واسعة في <b>نقطة واحدة</b>."
         },
