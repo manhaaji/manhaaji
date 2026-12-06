@@ -4461,22 +4461,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1",
+                  "q": "1 do you have a pet",
                   "a": "Do you have a pet? ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2",
+                  "q": "2 what a wonderful picture",
                   "a": "What a wonderful picture! ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3",
+                  "q": "3 i studied english arabic and history",
                   "a": "I studied English, Arabic, and history. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4",
+                  "q": "4 let s build a better world for the future",
                   "a": "Let's build a better world for the future. ✓"
                 }
               ]
