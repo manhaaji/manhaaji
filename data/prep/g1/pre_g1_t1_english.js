@@ -2263,37 +2263,37 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.1",
+                  "q": "1.1 My main ………… for this year is to learn to search online.",
                   "a": "goal ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.2",
+                  "q": "1.2 The students used the ………… to share their ideas in the classroom.",
                   "a": "smartboard ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.3",
+                  "q": "1.3 She is always ………… , even when things are difficult.",
                   "a": "cheerful ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.4",
+                  "q": "1.4 Many people prefer ………… learning, where they learn by doing activities.",
                   "a": "kinesthetic ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.5",
+                  "q": "1.5 It's important to show ………… for different cultures.",
                   "a": "respect ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.6",
+                  "q": "1.6 Winning the championship was a huge ………… for the team.",
                   "a": "achievement ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.7",
+                  "q": "1.7 She looked ………… when she heard the bad news.",
                   "a": "sad ✓"
                 },
                 {
@@ -2314,32 +2314,32 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.1",
+                  "q": "2a.1 Why is the Cairo Monorail considered an important transportation project in Egypt?",
                   "a": "Because it helps reduce traffic problems and makes traveling easier for people in crowded cities like Cairo."
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.2",
+                  "q": "2a.2 In what ways will the Monorail improve the daily life of Egyptian citizens?",
                   "a": "It will reduce travel time and help reduce pollution because it uses electricity instead of fuel."
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.3",
+                  "q": "2a.3 What are the main differences between the Monorail and other types of public transportation in Cairo? Mention two.",
                   "a": "It runs above the ground on a single rail, and it doesn't get stuck in traffic (it is also faster, quieter and more modern)."
                 },
                 {
                   "t": "reveal",
-                  "q": "2b.1",
+                  "q": "2b.1 The Monorail will only connect downtown Cairo with Giza.",
                   "a": "F"
                 },
                 {
                   "t": "reveal",
-                  "q": "2b.2",
+                  "q": "2b.2 The Cairo Monorail is a traditional railway system that runs underground.",
                   "a": "F"
                 },
                 {
                   "t": "reveal",
-                  "q": "2b.3",
+                  "q": "2b.3 One of the aims of the project to encourage people to use public transportation instead of private cars.",
                   "a": "T"
                 },
                 {
@@ -2360,17 +2360,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 What are some digital devices used in modern learning?",
                   "a": "Tablets, smartboards and smartphones."
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 What does online learning need students to be?",
                   "a": "Focused and motivated."
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 How can technology help to improve communications?",
                   "a": "Through apps and group chats."
                 },
                 {
