@@ -19,6 +19,8 @@
         body { font-family: 'Cairo', sans-serif; background-color: var(--light); margin: 0; padding: 0; color: var(--dark); }
         .eng-text { font-family: 'Poppins', sans-serif; direction: ltr; text-align: left; }
         .ar-text { font-family: 'Cairo', sans-serif; direction: rtl; text-align: right; }
+        /* في كتب اللغة الإنجليزية: اتجاه النص من لغة الكتاب، لا من اسم الحقل */
+        #chapters-wrapper[dir="ltr"] .ar-text { direction: ltr; text-align: left; }
         
         /* ---------------- الهيدر الثابت الموحد ---------------- */
         header { background: var(--white); padding: 12px 5%; box-shadow: 0 4px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
@@ -436,6 +438,8 @@
 
         function buildAllChapters(subject) {
             const container = document.getElementById('chapters-wrapper');
+            /* اتجاه محتوى المراجعة من لغة الكتاب اللي الملف بتاعه، يتحدد مرة واحدة للصفحة */
+            container.setAttribute('dir', /_english(_revision)?$/.test(subject || '') ? 'ltr' : 'rtl');
             let html = '';
 
             for(let i = 1; i <= totalChapters; i++) {

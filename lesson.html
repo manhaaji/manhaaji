@@ -304,6 +304,7 @@
         let units = [];
         let currentUnitIndex = 0;
         let currentSubject = "";
+        let BOOK_DIR = "rtl";
 
         window.openLessonTab = function(tabId, btnElement) {
             const container = btnElement.closest('.custom-tabs-container');
@@ -336,6 +337,8 @@
         window.onload = function() {
             const urlParams = new URLSearchParams(window.location.search);
             currentSubject = urlParams.get('subject'); 
+            /* اتجاه محتوى الدرس من لغة الكتاب اللي الملف بتاعه، يتحدد مرة واحدة للصفحة */
+            BOOK_DIR = /_english(_revision)?$/.test(currentSubject || '') ? 'ltr' : 'rtl';
             const requestedUnit = parseInt(urlParams.get('unit'));
 
             if (!currentSubject) {
@@ -455,6 +458,7 @@
                 </div>
             </div>`;
 
+            document.getElementById('lessonContent').setAttribute('dir', BOOK_DIR);
             document.getElementById('lessonContent').innerHTML = html;
             document.getElementById('prevUnitBtn').disabled = (currentUnitIndex === 0);
             

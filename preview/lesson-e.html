@@ -154,6 +154,9 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 </div>
 <script src="../data/primary/g1/pri_g1_t1_math.js"></script>
 <script>
+/* اتجاه محتوى الدرس من لغة الكتاب اللي الصفحة دي بتعرضه، يتحدد مرة واحدة للصفحة */
+const BOOK = 'primary/g1/pri_g1_t1_math';
+const BOOK_DIR = /_english(_revision)?$/.test(BOOK) ? 'ltr' : 'rtl';
 const unit = window.lessonData.units[0];
 document.getElementById('pageTitle').innerText = window.lessonData.pageTitle;
 document.getElementById('unitTitle').innerText = unit.title;
@@ -299,7 +302,7 @@ function stepCard(title, inner){
   const d = document.createElement('div'); d.className='step-card'; d.id='step-'+step;
   d.innerHTML = `<div class="step-num">${ad(step)}</div>` +
     `<div class="step-head"><span class="step-ico">${ico()}</span><h3 class="step-title">${title}</h3><button class="done-btn">✓ خلصتها</button></div>` +
-    `<div class="step-body">${inner}</div>` +
+    `<div class="step-body" dir="${BOOK_DIR}">${inner}</div>` +
     `<div class="step-nav"><button class="sn prev">↑ الخطوة السابقة</button><button class="sn next">الخطوة التالية ↓</button></div>`;
   J.appendChild(d);
   steps.push({num:step, title:title, el:d});

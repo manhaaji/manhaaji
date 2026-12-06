@@ -195,6 +195,8 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 const SUBJ = new URLSearchParams(location.search).get('subject') || 'primary/g1/pri_g1_t1_ar';
 const CH = parseInt(new URLSearchParams(location.search).get('ch') || '0');
 const REV = new URLSearchParams(location.search).get('rev') || SUBJ + '_revision';
+/* اتجاه محتوى الدرس من لغة الكتاب اللي الملف بتاعه، يتحدد مرة واحدة للصفحة */
+const BOOK_DIR = /_english(_revision)?$/.test(SUBJ) ? 'ltr' : 'rtl';
 const s = document.createElement('script'); s.src = 'data/' + SUBJ + '.js';
 s.onload = init; document.head.appendChild(s);
 const AD='٠١٢٣٤٥٦٧٨٩'; const ad = n => String(n).split('').map(c=>AD[+c]).join('');
@@ -297,7 +299,7 @@ function stepCard(title, blocksHtml){
   const d = document.createElement('div'); d.className='step-card'; d.id='step-'+step;
   d.innerHTML = `<div class="step-num">${ad(step)}</div>` +
     `<div class="step-head"><span class="step-ico">${ico()}</span><h3 class="step-title">${title}</h3><button class="done-btn">✓ خلصتها</button></div>` +
-    `<div class="step-body">${blocksHtml}</div>` +
+    `<div class="step-body" dir="${BOOK_DIR}">${blocksHtml}</div>` +
     `<div class="step-nav"><button class="sn prev">↑ الخطوة السابقة</button><button class="sn next">الخطوة التالية ↓</button></div>`;
   J.appendChild(d);
   steps.push({num:step, title:title, el:d});
