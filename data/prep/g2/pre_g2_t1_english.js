@@ -432,7 +432,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. What do you think of Amal?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "She is curious, hard-working and true to herself. Other children laughed at her, but she kept building her talking robot, and she also used the internet responsibly: she asked for permission before downloading anything and never shared her personal information. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -442,7 +442,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "8. What do you admire about Amal's actions and choices?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "I admire that she did not give up when the other children laughed at her, that she worked day and night on her robot, and that she stayed responsible online by asking for permission before downloading anything and by never sharing her personal information. (إجابة مقترحة)"
                 }
               ]
             }
@@ -485,12 +485,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Do you agree with Saja's tips about using phones carefully? Why or why not?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Yes, I agree. Saja puts her phone away during meals, limits her screen time before bed, and spends more time outside with friends or doing sports. These tips keep the screen from controlling her, which is exactly her own advice at the end: it is okay to enjoy your screen, but you should not let it control you. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. What would you add to Saja's advice?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "I would add three tips: turn off notifications while you study, keep the phone out of the bedroom at night, and agree with your family on a fixed time for screens every day. (إجابة مقترحة)"
                 }
               ]
             },
@@ -631,7 +631,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.2 Why do you think parents want to limit screen time?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because too much screen time can affect children's health, sleep and schoolwork, and because they also need real-life time for sport, family and friends. Limiting it helps them build a balance between their online life and their real life. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1055,7 +1055,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 7 Use online dictionaries to find synonyms and antonyms for: active, adult, forever, private, secure, trace, trusted (the book gives an empty table)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The book gives an empty table, so the pairs below are a model answer taken from a dictionary; other correct pairs are accepted. active - synonym: energetic, antonym: inactive | adult - synonym: grown-up, antonym: child | forever - synonym: always, antonym: never | private - synonym: personal, antonym: public | secure - synonym: safe, antonym: unsafe | trace - synonym: track, antonym: lose track of | trusted - synonym: reliable, antonym: unreliable. (إجابة مقترحة)"
                 }
               ]
             }
@@ -1119,12 +1119,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Critical thinking 1. \"It's okay to make mistakes.\" Why was this an important thing for Yara to say?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because Amal felt like giving up after the robot would not talk and the wires kept breaking, so she needed to hear that a mistake does not mean failure. Yara's words helped her persevere and try again instead of stopping. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Critical thinking 2. What does it tell us about Amal that she didn't give up?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "It tells us that she is determined and that she perseveres. She remembered her parents' words, kept fixing the robot little by little, and stayed true to her values until the robot said \"Hello!\" on the night before the fair. (إجابة مقترحة)"
                 }
               ]
             }
@@ -1162,12 +1162,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Do you agree with Hana's advice? Why or why not?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Yes, I agree. Hana uses strong passwords, does not share her personal data online, and says you should think before you post because once something is online it stays online forever. Salma adds checking your privacy settings and keeping your apps updated, and both tips protect your digital footprint. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. What would you add to Hana's tips?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "I would add: use a different password for each account, never accept requests from people you do not know, and look at your account from time to time to check for strange activity. (إجابة مقترحة)"
                 }
               ]
             },
@@ -1252,7 +1252,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Complete the list of dangers and tips (empty table in the book)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The book gives the first line only (Danger: sharing personal information - Tip: your full name, address or school should not be shared online). A model completion of the table: weak passwords - use a strong password of letters, numbers and symbols and never share it; posting private or angry words - think before you post, because what is online stays online; strange links and messages - do not click a link from someone you do not know; old apps without updates - keep your device and your apps updated; public Wi-Fi - avoid opening your important accounts on it. (إجابة مقترحة)"
                 }
               ]
             }
@@ -1342,7 +1342,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "D. Write 3 tips to stay safe online.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "1. Use a strong password and keep it secret. 2. Do not share your personal information, such as your address or your school, with strangers. 3. Think before you post, because everything you put online becomes part of your digital footprint. (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
