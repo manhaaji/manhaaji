@@ -1066,12 +1066,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
+                  "q": "6.1 I ………… (revise) my vocabulary notes right now.",
                   "a": "I am revising my vocabulary notes right now. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "6.2 Layla ………… (use) an app to learn words at the moment.",
                   "a": "Layla is using an app to learn words at the moment. ✓"
                 },
                 {
@@ -1093,22 +1093,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1",
+                  "q": "7.1 We do experiments in the lab.",
                   "a": "We are doing experiments in the lab. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2",
+                  "q": "7.2 I get better step by step.",
                   "a": "I am getting better step by step. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.3",
+                  "q": "7.3 The students revise for the exams.",
                   "a": "The students are revising for the exams. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.4",
+                  "q": "7.4 He researches information on the internet.",
                   "a": "He is researching information on the internet. ✓"
                 },
                 {
@@ -1118,19 +1118,19 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.1",
+                  "q": "8.1 I'm learn new vocabulary for the English class at the moment.",
                   "a": "I'm learning new vocabulary for the English class at the moment. ✓",
                   "exp": "After am/is/are use verb + -ing."
                 },
                 {
                   "t": "reveal",
-                  "q": "8.2",
+                  "q": "8.2 She can swims very well.",
                   "a": "She can swim very well. ✓",
                   "exp": "After can use the base verb."
                 },
                 {
                   "t": "reveal",
-                  "q": "8.3",
+                  "q": "8.3 They were playing football in the playground right now.",
                   "a": "They are playing football in the playground right now. ✓",
                   "exp": "Right now needs the present continuous, not the past."
                 },
