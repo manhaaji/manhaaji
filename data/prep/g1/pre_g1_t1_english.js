@@ -703,7 +703,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your task: sample email",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Hi Nour,<br>How are you? I want to tell you about my daily routine with technology. I always check my phone in the morning, and I use my tablet to read the news. At school, I take notes on my laptop. In the evening, I call my grandmother by video call and we talk for a while. Before I sleep, I turn off my devices to rest my eyes. Write back soon!<br>Your friend,<br>Youssef",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -777,7 +778,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 3: sample safety tips",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>Top tips to stay safe online:</b><br>1. Keep your password secret and change it often.<br>2. Never share your address, school or phone number with strangers.<br>3. Think before you post: once it is online, it stays there.<br>4. Do not open links or files from people you do not know.<br>5. Tell an adult if something makes you feel uncomfortable.<br>6. Take a break from screens and protect your eyes.<br>Stay smart, stay safe!",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             }
@@ -1396,7 +1398,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your task: sample paragraph",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>My Learning Habits</b><br>I am a visual learner, so I learn best when I watch videos and look at pictures. Every evening, I revise my notes for twenty minutes, and I make a small spidergram for each new lesson. When a word is difficult, I write it on a card and look at it again the next day. I also study with my sister, because explaining ideas to someone else helps me understand them. These habits make my study time shorter and more useful.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -1474,7 +1477,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 3: sample goal",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>My Learning Journal</b><br>Today I learned three new words about learning styles, and I understood the difference between visual and auditory learners. My goal for this week is to make a spidergram for every new lesson and to revise my notes for fifteen minutes each evening. I also want to ask more questions in class, because asking helps me understand. Next week I will check my goal and decide if I need to change it.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             }
@@ -2100,7 +2104,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your task: sample biography",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>A Person I Admire</b><br>I admire my grandmother, Fatma. She was born in a small village in 1950 and could not finish school, but she taught herself to read and write. She worked hard to raise five children and helped them all finish their education. She always says that knowledge is the only treasure that stays with you. Her courage and patience taught me to keep going when life is difficult, and she is the reason I love learning.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -3078,7 +3083,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your task: sample blog post",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>Learning to Say No</b><br>Last month, I had a big problem. My friends wanted me to go out every evening, and I could not say no. My schoolwork became worse, and I felt tired and worried. I decided to make a smart choice: I talked to my friends honestly and told them I needed time to study. I also made a plan for my week. My advice is simple: think before you agree, and remember that every choice has a consequence.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -3152,7 +3158,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 3: sample rules",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>Classroom Rules</b><br>We should listen when the teacher is speaking. We should raise our hand before we answer. We should help our classmates and share our ideas politely. We should keep our books and desks tidy.<br>We shouldn't talk loudly during the lesson. We shouldn't use our phones in class. We shouldn't laugh at other students' mistakes. We shouldn't leave the classroom without permission. Following these rules makes our lesson calm, fair and useful for everyone.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             }
@@ -3818,7 +3825,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your task: sample review",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>A Review of My Dream Job</b><br>My dream job is to be a dentist. I have always been interested in science, and I like helping people feel better. A dentist needs patience, steady hands and good communication, so I am going to study hard and focus on biology and chemistry. After school, I am going to apply to the faculty of dentistry. The work is not easy, but it gives people a beautiful smile, and that makes it worth it.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -3877,7 +3885,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 3: sample",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>Dream Job Mind Map</b><br>Centre: ENGINEER.<br>Branches: skills (maths, drawing, problem solving); school subjects (physics, maths, English); training (university, summer courses); people who help me (my father, my teacher); first step (study harder this year); future plan (design bridges that help my city).<br>My dream job is to be an engineer because I love building things, and I am going to work hard to reach this goal.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             }
@@ -4447,7 +4456,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your task: sample post",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Are you a global citizen? 🌍 Being a global citizen means caring about others and helping them. Last month, my school started a clean-up project in the park. We picked up trash and planted flowers. I felt proud to help my community. We also made posters to teach people about recycling. We share one planet, and small actions can make a big difference. Show respect, take responsibility, and be kind. Let's build a world where everyone feels included. 💚",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -4502,7 +4512,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 2: sample poster text",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>Do's:</b> respect people from other countries, save water and electricity, recycle your rubbish, help your neighbours, and learn about the world.<br><b>Don'ts:</b> don't waste food, don't throw rubbish in the street, don't judge people by their language or religion, and don't ignore problems in your community.<br>Being a global citizen starts at home. Small actions every day can make our world better and kinder for everyone.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             }
@@ -4647,7 +4658,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Sample email",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Hi Sara,<br>I hope you are well. I want to tell you about my dream job. I want to be a pilot because I love travelling and I am good at maths and geography. To be a pilot, I need to study hard, learn English well and train for many hours. Next year, I am going to apply to a flying school. My future plan is to fly to new countries and meet people from all over the world. What about you?<br>Best wishes,<br>Mariam",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             },
@@ -4724,7 +4736,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. Sample biography",
-                  "a": "الكتاب لا يحدد"
+                  "a": "<b>A Person Who Changed My Life</b><br>My teacher, Mr. Hany, made a great impact on my life. He was born in a small town and studied science at Cairo University. He was patient, honest and full of passion for his subject. He gave extra lessons to students who were weak and never asked for money. His greatest achievement was starting a science club at our school. He taught me that a kind teacher can change a child's future, and I want to be like him one day.",
+                  "exp": "(Model answer - the book prints the task only, with no sample. This is a model for the student, not the book's own text.)",
                 }
               ]
             }
