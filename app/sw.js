@@ -1,5 +1,5 @@
 // منهجي service worker: small app shell, lesson data network-first with a short timeout (falls back to cache), everything else cache-first
-const V = 'mz-v9', SHELL = ['./', 'index.html', 'base.css', 'ui.css', 'gate.css', 'app.js', 'install.js', 'catalog.js', 'media.js', 'manifest.webmanifest', 'img/lg_mark.png'];
+const V = 'mz-v10', SHELL = ['./', 'index.html', 'base.css', 'ui.css', 'gate.css', 'app.js', 'install.js', 'catalog.js', 'media.js', 'manifest.webmanifest', 'img/lg_mark.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => { }))))); self.skipWaiting() });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())) });
 const put = (r, res) => { if (res && res.status === 200) { const c = res.clone(); caches.open(V).then(x => x.put(r, c)).catch(() => { }) } return res };
