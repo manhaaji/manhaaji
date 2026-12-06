@@ -4063,12 +4063,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 1. What are Mariam and Ziad planning to do for their project?",
                   "a": "b. clean the park and plant flowers ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 2. Why does Mariam say the project is important?",
                   "a": "c. It teaches them about global citizenship. ✓"
                 },
                 {
@@ -4078,17 +4078,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1",
+                  "q": "4.1 1. What is the main idea of the conversation between Mariam and Ziad?",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 2. What are the posters about?",
                   "a": "Keeping places clean. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 3. What did Mariam ask Ziad not to forget?",
                   "a": "His gloves. ✓"
                 }
               ]
@@ -4114,17 +4114,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.1",
+                  "q": "5.1 1. What community project did Hani join?",
                   "a": "A project to plant trees in his town. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2",
+                  "q": "5.2 2. What does Hani collect to help others?",
                   "a": "Clothes (to give to people in need). ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3",
+                  "q": "5.3 3. Do you think Hani is a good citizen?",
                   "a": "الكتاب لا يحدد"
                 },
                 {
@@ -4153,7 +4153,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8",
+                  "q": "8 Fill in the blank with must/mustn't.<br>1. We .............. be kind to each other every day.<br>2. We .............. respect different cultures.<br>3. We .............. waste water or electricity.<br>4. We .............. plant trees to help the environment.<br>5. We .............. throw rubbish on the ground.",
                   "a": "1 must 2 must 3 mustn't 4 must 5 mustn't ✓"
                 },
                 {
@@ -4163,33 +4163,33 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "9.1",
+                  "q": "9.1 1. He always .............. (go) to school by bus.",
                   "a": "goes ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "9.2",
+                  "q": "9.2 2. Yesterday, she .............. (be) at the cinema with her sister.",
                   "a": "was ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "9.3",
+                  "q": "9.3 3. Marwa .............. (read) an interesting book at the moment.",
                   "a": "is reading ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "9.4",
+                  "q": "9.4 4. They must .............. (playing) football in the street.",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "9.5",
+                  "q": "9.5 5. They .............. (travel) in a tour around the world. It's their plan.",
                   "a": "are going to travel ✓",
                   "exp": "Plan, so going to (are traveling also possible). LOW confidence."
                 },
                 {
                   "t": "reveal",
-                  "q": "9.6",
+                  "q": "9.6 6. He .............. (not go) to school yesterday.",
                   "a": "didn't go ✓"
                 },
                 {
