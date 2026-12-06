@@ -2670,22 +2670,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 If you think carefully before you decide, you will avoid problems.",
                   "a": "True"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 All choices have consequences.",
                   "a": "True"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 Finishing homework before playing isn't a good decision.",
                   "a": "False"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "3.4 Our decisions affect our future.",
                   "a": "True"
                 }
               ]
@@ -2745,28 +2745,28 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
+                  "q": "6.1 If I have a school trip, I ………… (would) get up very early.",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "6.2 You'll ………… (won) the competition if you train well.",
                   "a": "win ✓",
                   "exp": "You'll + base verb."
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3",
+                  "q": "6.3 You ………… (shouldn't) listen to your teacher carefully.",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.4",
+                  "q": "6.4 If he ………… (didn't) do his homework, his teacher will be angry.",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.5",
+                  "q": "6.5 What should I ………… (did) to stay healthy?",
                   "a": "do ✓",
                   "exp": "What should I do to stay healthy?"
                 },
@@ -2777,17 +2777,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1",
+                  "q": "7.1 Listen to the coach to avoid injury.",
                   "a": "You should listen to the coach to avoid injury. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2",
+                  "q": "7.2 Eat healthy food to feel strong.",
                   "a": "You should eat healthy food to feel strong. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.3",
+                  "q": "7.3 Don’t waste time on computer games.",
                   "a": "You shouldn't waste time on computer games. ✓"
                 },
                 {
@@ -2797,17 +2797,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.1",
+                  "q": "8.1 If Nawal didn't get to school early, she'll skip the first lesson.",
                   "a": "If Nawal doesn't get to school early, she'll skip the first lesson. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.2",
+                  "q": "8.2 We should be careless when we cross the road.",
                   "a": "We shouldn't be careless when we cross the road. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.3",
+                  "q": "8.3 If you eat less sugar, you will being healthy and strong.",
                   "a": "If you eat less sugar, you will be healthy and strong. ✓"
                 }
               ]
