@@ -1,5 +1,5 @@
 // Manhaaji PWA Service Worker - Offline Caching Implementation
-const CACHE_NAME = 'manhaaji-v1';
+const CACHE_NAME = 'manhaaji-v2';
 
 // Install event - cache resources and skip waiting
 self.addEventListener('install', (event) => {
@@ -34,8 +34,12 @@ self.addEventListener('fetch', (event) => {
     // Skip cross-origin requests
     if (!event.request.url.startsWith(self.location.origin)) return;
 
+    // Lesson data changes on every deploy: revalidate it with the server, bypassing the
+    // browser's HTTP cache, so a returning visitor gets the current answers.
+    const isData = new URL(event.request.url).pathname.startsWith('/data/');
+
     event.respondWith(
-        fetch(event.request)
+        fetch(event.request, isData ? { cache: 'reload' } : undefined)
             .then((response) => {
                 // If network request succeeds, cache the response and return it
                 if (response.status === 200) {
