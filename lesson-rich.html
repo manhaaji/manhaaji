@@ -397,8 +397,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
                 cache.add(new Request('data/' + SUBJ + '.js')).catch(() => { });
             }).catch(() => { });
         };
-        if (navigator.serviceWorker.controller) store();
-        else navigator.serviceWorker.addEventListener('controllerchange', store, { once: true });
+        store();
     }).catch(() => { });
 }
 </script></body>
