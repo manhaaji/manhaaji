@@ -161,7 +161,7 @@ function blk(b, st, ctx) {
     default: return b.html || b.text ? `<div class="blk">${math(verse(b.html || b.text))}</div>` : ''
   }
 }
-const AUDV = '20261205d'; // bump when audio files change so browsers re-download them
+const AUDV = '20261206a'; // bump when audio files change so browsers re-download them
 const player = src => `<div class="pl" data-src="${src}${src.startsWith(AUDIO_BASE) ? '?v=' + AUDV : ''}"><button class="pbt" onclick="play(this)">${I('f04b')}</button><div class="wv" onclick="seek(event,this)">${[...Array(34)].map((_, i) => `<u style="height:${22 + 70 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * .63))}%"></u>`).join('')}</div><small>0:00</small></div>`;
 window.play = btn => { const pl = btn.parentNode, src = pl.dataset.src; if (AUD && AUD.pl === pl) { if (AUD.paused) AUD.play(); else AUD.pause(); return } if (AUD) { AUD.pause(); AUD.pl.querySelector('.pbt').innerHTML = I('f04b') } AUD = new Audio(src); AUD.pl = pl; const U = $$('u', pl), T = $('small', pl), f = s => `${s / 60 | 0}:${String(Math.floor(s % 60)).padStart(2, '0')}`; AUD.ontimeupdate = () => { const p = AUD.currentTime / (AUD.duration || 1); U.forEach((u, i) => u.classList.toggle('on', i / U.length < p)); T.textContent = `${f(AUD.currentTime)} / ${f(AUD.duration || 0)}` }; AUD.onplay = () => btn.innerHTML = I('f04c'); AUD.onpause = AUD.onended = () => btn.innerHTML = I('f04b'); AUD.onerror = () => { T.textContent = 'الصوت مش متاح'; btn.innerHTML = I('f6a9') }; AUD.play().catch(() => { }) };
 window.seek = (e, wv) => { const pl = wv.parentNode; if (!AUD || AUD.pl !== pl) return play($('.pbt', pl)); const r = wv.getBoundingClientRect(); AUD.currentTime = (AUD.duration || 0) * (e.clientX - r.left) / r.width };
