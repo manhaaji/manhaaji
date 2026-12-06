@@ -1705,22 +1705,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 Noha's role model is her father.",
                   "a": "False"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 Noha's mother works hard and helps others.",
                   "a": "True"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 Noha wants to be like her mother when she grows up.",
                   "a": "True"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "3.4 Noha’s mother sometimes gives up when things are difficult.",
                   "a": "False"
                 }
               ]
@@ -1998,22 +1998,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 Noha's role model is her father.",
                   "a": "Nod ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 Noha's mother works hard and helps others.",
                   "a": "curious ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 Noha wants to be like her mother when she grows up.",
                   "a": "Grin ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "3.4 Noha’s mother sometimes gives up when things are difficult.",
                   "a": "Determination ✓"
                 },
                 {
@@ -2360,17 +2360,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 Noha's role model is her father.",
                   "a": "Tablets, smartboards and smartphones."
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 Noha's mother works hard and helps others.",
                   "a": "Focused and motivated."
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 Noha wants to be like her mother when she grows up.",
                   "a": "Through apps and group chats."
                 },
                 {
