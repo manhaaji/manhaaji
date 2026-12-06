@@ -3413,17 +3413,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 What’s Malek’s dream job?",
                   "a": "A graphic designer."
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 What’s Malek’s new goal?",
                   "a": "To design his own website."
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 What program did Malek join last summer?",
                   "a": "A free art program in his city."
                 }
               ]
@@ -3483,27 +3483,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
+                  "q": "6.1 He <u>going</u> to watch a movie.",
                   "a": "He is going to watch a movie. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "6.2 I am <u>going visit</u> my friend.",
                   "a": "I am going to visit my friend. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3",
+                  "q": "6.3 Are you going to <u>plays</u> football?",
                   "a": "Are you going to play football? ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.4",
+                  "q": "6.4 We <u>is</u> going to visit the zoo.",
                   "a": "We are going to visit the zoo. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.5",
+                  "q": "6.5 They <u>not</u> going to do their homework.",
                   "a": "They are not going to do their homework. ✓"
                 },
                 {
@@ -3513,27 +3513,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1",
+                  "q": "7.1 I ............ (visit) my uncle this weekend.",
                   "a": "am going to visit ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2",
+                  "q": "7.2 Mom ............ (bake) delicious cookies for us.",
                   "a": "is going to bake ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.3",
+                  "q": "7.3 They ............ (join) the basketball team.",
                   "a": "are going to join ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.4",
+                  "q": "7.4 Hana ............ (travel) to Paris next month.",
                   "a": "is going to travel ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.5",
+                  "q": "7.5 The twins ............ (participate) in the art competition.",
                   "a": "are going to participate ✓"
                 },
                 {
@@ -3543,22 +3543,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.1",
+                  "q": "8.1 I’m visiting my grandmother.",
                   "a": "I'm going to visit my grandmother. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.2",
+                  "q": "8.2 They study medicine.",
                   "a": "They are going to study medicine. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.3",
+                  "q": "8.3 We’ll travel to Luxor.",
                   "a": "We are going to travel to Luxor. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.4",
+                  "q": "8.4 He eats pizza for dinner.",
                   "a": "He is going to eat pizza for dinner. ✓"
                 }
               ]
