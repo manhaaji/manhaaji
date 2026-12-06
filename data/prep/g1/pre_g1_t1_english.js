@@ -1493,27 +1493,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.1",
+                  "q": "A.1 ………… learners learn best when they watch videos.",
                   "a": "d. Visual ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2",
+                  "q": "A.2 Teachers have a strong ………… skills to organize work in classrooms.",
                   "a": "a. leadership ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3",
+                  "q": "A.3 ………… is exchanging information through speaking, writing, or using other signals.",
                   "a": "b. Communication ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.4",
+                  "q": "A.4 To think ………… means to think in a new and unusual way.",
                   "a": "b. creatively ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.5",
+                  "q": "A.5 You should ………… your time to succeed.",
                   "a": "c. organize ✓",
                   "exp": "\"Organize your time\" is the best fit. (derived, no key in the book)"
                 },
@@ -1524,22 +1524,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1",
+                  "q": "B.1 Listen! The girls ………… (sing).",
                   "a": "are singing ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2",
+                  "q": "B.2 She ………… (study) for her math test right now.",
                   "a": "is studying ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3",
+                  "q": "B.3 We ………… (practice) pronunciation in the class at the moment.",
                   "a": "are practicing ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.4",
+                  "q": "B.4 They ………… (do) their homework this evening.",
                   "a": "are doing ✓"
                 },
                 {
