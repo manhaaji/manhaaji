@@ -3986,7 +3986,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 1. What are two things you must do as a global citizen according to the text?",
                   "a": "Follow each rule and law; be kind and help each other (also: keep the school clean, save water and electricity). ✓"
                 },
                 {
@@ -3996,7 +3996,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 3. What does the word \"encourage\" in the second paragraph mean?",
                   "a": "c. Give them support to do something ✓"
                 }
               ]
