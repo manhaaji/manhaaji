@@ -3896,7 +3896,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.1",
+                  "q": "A.1 Read and complete the sentences with words from the box.<br>plan, career, succeed, talent, ambition<br>1. I have a strong ............ to become a doctor.<br>2. She has a special ............ for music.<br>3. It’s important to make a good ............ for your future.<br>4. You will ............ if you work hard and stay focused.",
                   "a": "1 ambition 2 talent 3 plan 4 succeed ✓",
                   "exp": "Item 3 could also fit \"career\"; \"plan\" chosen. LOW confidence."
                 },
