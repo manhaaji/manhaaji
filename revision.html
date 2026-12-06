@@ -612,6 +612,21 @@
             }
         }
     </script>
-</body>
+<script>
+// Keep this page reachable offline. The worker revalidates lesson data from the
+// network whenever it is online; this only stores a copy for when it is not.
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => {
+        const store = () => {
+            caches.open('manhaaji-v2').then((cache) => {
+                cache.add(new Request(location.href)).catch(() => { });
+                cache.add(new Request('data/' + subject + '.js')).catch(() => { });
+            }).catch(() => { });
+        };
+        if (navigator.serviceWorker.controller) store();
+        else navigator.serviceWorker.addEventListener('controllerchange', store, { once: true });
+    }).catch(() => { });
+}
+</script></body>
 </html>
 
