@@ -232,12 +232,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of the blog?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The blog shows how Tarek uses technology all through his day: his phone in the morning, his tablet at breakfast and before bed, the smartboard and computers at school, his laptop for homework, and online games in the evening. Its main idea is that technology is part of every hour of his day, and he is learning to use it wisely. ✓",
+                  "exp": "The writer ends with: \"I think technology is amazing, but I'm learning to use it wisely.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "2. Why do you think we should take breaks from screens?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Because looking at a screen for a long time hurts your eyes and makes you tired. Tarek's parents remind him to take a break, and he uses the night mode so the screen does not hurt his eyes. A short break rests your eyes and your mind, and then you can go back to your work with more focus.",
+                  "exp": "The blog says: \"My parents always remind me to take breaks from the screen\" and he uses the night mode \"so the screen doesn't hurt my eyes\".",
                 },
                 {
                   "t": "teach",
@@ -494,7 +496,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. How many digital devices does Joury use?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) The email names eight: the computer, the keyboard, the mouse, the headphones or speakers, the webcam, the microphone and the printer, and the smartboard her teacher uses at school.",
+                  "exp": "Joury writes: \"Today I want to tell you about the digital devices I use every day to achieve my tasks.\" The email lists them one by one; it does not print a number, so the count is made from the list.",
                 }
               ]
             },
@@ -534,12 +537,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "b.5 How often does Joury use the digital devices?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Every day. ✓",
+                  "exp": "Joury writes: \"the digital devices I use every day to achieve my tasks\", and then \"I always do my homework on the computer\".",
                 },
                 {
                   "t": "reveal",
                   "q": "b.6 Why is the smartboard an important device?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because the teacher uses it in class to show pictures, videos and notes, so the lesson is clearer and the students can see and understand it better. ✓",
+                  "exp": "Joury writes: \"At school, my teacher uses a smartboard to show us pictures, videos, and notes.\"",
                 }
               ]
             },
@@ -563,7 +568,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. Create a word family for two more words.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) book: notebook, textbook, bookshelf, bookmark.<br>teach: teacher, teaching, taught.",
+                  "exp": "The book's example families are board (keyboard, board game, smartboard, noticeboard) and work (worker, homework, workbook, schoolwork); the words are taken from the student's own knowledge, so other correct families are accepted.",
                 }
               ]
             }
@@ -657,12 +663,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.1 Critical thinking: Why do you think children were curious and excited about the Magic Classroom?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because Mr. Adam told them they would enter the Magic Classroom and asked them to show responsibility and work together. When the day came they walked through a glowing door into a room full of floating puzzles, shining books and magical clues, and a message on the wall said that only those who collaborate and stay curious can unlock the mysteries. ✓",
+                  "exp": "The text says: \"The children were curious and excited. When the day came, they walked through a glowing door and found themselves in a room filled with floating puzzles, shining books, and magical clues.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "6.2 Why do you think sharing ideas is useful?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Because one child alone may not find the answer, but when everyone shares an idea the group can put the ideas together and solve the problem. In the story the children \"shared ideas and solved the challenge by working as a team\", and the locked box opened.",
+                  "exp": "The text says: \"They shared ideas and solved the challenge by working as a team.\" The question asks what the student thinks, so there is no single correct answer; this one is built on the story's own words.",
                 }
               ]
             }
@@ -763,12 +771,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 2.1 Advice for a younger student",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Use technology to learn, not only to play. Ask an adult before you download a new game or app. Keep your password secret, and do not give your name, school or address to anyone online. Take a break every twenty minutes so your eyes can rest. And if something on the screen frightens you or makes you feel uncomfortable, tell your teacher or your parents at once.",
+                  "exp": "A group-discussion question: the book asks the group to give advice and prints no single answer, so this is a model. It uses the safety points of the unit (passwords, personal information, screen breaks, telling an adult).",
                 },
                 {
                   "t": "reveal",
                   "q": "Activity 2.2 Most important thing before going online",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) The most important thing is to think before you click or share. Do not give your personal information to anyone, do not open a link from someone you do not know, and remember that anything you post can stay online for a long time.",
+                  "exp": "A group-discussion question with no printed answer; this model answer follows the online-safety advice of the unit.",
                 },
                 {
                   "t": "bigex",
@@ -912,7 +922,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 What is the main idea of this text?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Every person learns differently. The text describes three learning styles: visual learners learn best by seeing, auditory learners by hearing, and kinesthetic learners by moving and touching. Knowing your own style helps you choose the right way to study. ✓",
+                  "exp": "The text says: \"Understanding your learning style helps you study better. When you know how you learn best, you can choose the right methods for yourself.\"",
                 },
                 {
                   "t": "reveal",
@@ -1215,7 +1226,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "b.5 Why do you think working in a group can help students feel more confident when learning a new language? Give one reason.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because in a group the student shares opinions and practises expressing themselves freely in their own words, and the group supports them, so they are less afraid of making mistakes. ✓",
+                  "exp": "The text says: \"When a student shares their opinion about a topic, they learn how to express themselves freely using their own words\", and \"Teamwork helps students develop their skills and be confident.\"",
                 },
                 {
                   "t": "reveal",
@@ -1239,12 +1251,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Complete the spidergram.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Centre: My Favorite Learning App. Legs: 1. It is free. 2. It is easy to use. 3. It has short videos and pictures. 4. It works without the internet.",
+                  "exp": "The spidergram is personal: each student fills the four legs about their own favourite app, so other sensible legs are accepted. The book's own model spidergram puts the main idea in the middle and supporting ideas on the legs.",
                 },
                 {
                   "t": "reveal",
                   "q": "5. Write one thing you learned today in your group.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Today I learned that I understand a lesson better when I explain it to a classmate, because I have to put the idea in my own words.",
+                  "exp": "A personal reflection question; the book prints no answer. The speaking tip gives sentence starters such as \"I learned that... because...\".",
                 }
               ]
             }
@@ -1264,12 +1278,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.1 What does courage mean?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Courage means we try even when we are scared. ✓",
+                  "exp": "Omar says it in the story: \"Courage means we try even when we are scared.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "1.2 How does courage help you pass hard situations?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Because courage makes you take the first step even when you are afraid. In the story the children stepped onto the invisible bridge although they were scared, and every brave step made the bridge appear under their feet, so they reached the other side.",
+                  "exp": "The story says: \"Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet.\" The question asks for the student's own view, so this is a model built on the story.",
                 },
                 {
                   "t": "audio",
@@ -1353,17 +1369,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.1 Critical thinking: How did the kind words help the children?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The kind words made the invisible bridge appear under their feet and gave them the courage to cross. When Omar hesitated, his friends cheered him on and reminded him that he was not alone, so he kept walking. ✓",
+                  "exp": "The text says: \"Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet. When Omar hesitated, his friends cheered him on, reminding him he wasn't alone.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "6.2 \"Maybe unity is the key.\" What does this sentence mean?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "It means that working together as one team, not one person alone, was what opened the golden door. The children had tried many ideas for hours and failed; when they sang together the door opened. ✓",
+                  "exp": "The story says: \"The team tried many ideas but nothing worked. Hours passed. They refused to quit. Finally, Omar whispered, 'Let's sing together. Maybe unity is the key.' They sang, and slowly, the golden door opened.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "6.3 What message does Chapter Two give?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "That respect, ambition and courage let you cross the hardest bridge, and that determination and unity open every door: the children succeeded when they encouraged each other and worked as one team. ✓",
+                  "exp": "The glowing sign reads: \"Only those with respect, ambition, and courage can cross\", and the golden door carries the message \"Determination opens every door. Never give up.\"",
                 }
               ]
             }
@@ -1467,7 +1486,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 2.1 Why is thinking about our learning important?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Because when you know how you learn best, you can choose the right methods and study in a way that works for you. You can also see what is difficult and ask for help early, so you learn faster and with less stress.",
+                  "exp": "A group-discussion question with no printed answer. This model answer follows the unit's reading: \"When you know how you learn best, you can choose the right methods for yourself.\"",
                 },
                 {
                   "t": "bigex",
@@ -1638,7 +1658,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.3 Why is she inspiring for many girls?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because she was one of the first Egyptian women to get a PhD in Atomic Radiation, her achievement in science and her moving spirit made her a symbol of hope for many Egyptian girls, and her story still teaches girls to be brave, caring and determined. ✓",
+                  "exp": "The text says: \"Her achievement in science and her moving spirit made her a symbol of hope for many Egyptian girls\", and \"Dr. Samira Moussa's story teaches us to be brave, caring, and determined in helping our community.\"",
                 }
               ]
             },
@@ -1926,7 +1947,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "b.6 Why do many people see Dr. Hemdan as a role model?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because he was a deep thinker who combined geography, history and politics to explain why Egypt is a special country, he wrote \"The Personality of Egypt\" and books about the Suez Canal, and he won the State Appreciation Award in 1986 and a top medal in science and arts. His works still help students and scientists understand Egypt today. ✓",
+                  "exp": "The text says: \"Dr. Hemdan was not only a scientist, but also a deep thinker. He combined geography, history, and politics to explain why Egypt is a very special country\", and \"His works still help students and scientists understand Egypt better.\"",
                 }
               ]
             },
@@ -2048,7 +2070,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.2 How did the children show honesty?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "They did the right thing even when no one was watching: they kept the values of the Magic Classroom, responsibility, curiosity, teamwork, respect, determination and courage, and they promised to use them in everything they did at school, at home and online. ✓",
+                  "exp": "Mr. Adam says: \"You also showed honesty—doing the right thing even when no one was watching.\"",
                 },
                 {
                   "t": "reveal",
@@ -2058,12 +2081,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.1 Critical thinking: How do you think the children helped Omar to change?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) They encouraged him and believed in him. Zain told him \"We'll do it together\", his friends cheered him on when he hesitated on the bridge, and he learned to try even when he was scared. In the final room he says, \"I had courage because my friends believed in me.\"",
+                  "exp": "The text says: \"When Omar hesitated, his friends cheered him on, reminding him he wasn't alone\", and Omar says: \"I had courage because my friends believed in me.\" The question asks what the student thinks, so this is a model answer built on those words.",
                 },
                 {
                   "t": "reveal",
                   "q": "6.2 Why do you think the teacher was proud of the children?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because they completed every challenge of the Magic Classroom by working together, respecting each other and staying curious, and because they understood that the real magic was in the values they showed, not in the puzzles. ✓",
+                  "exp": "Mr. Adam says: \"You have completed the Magic Classroom. But remember, the real magic is not in the puzzles, it is in the values you showed.\"",
                 }
               ]
             }
@@ -2493,7 +2518,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Complete the dialog",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) (1) Can I help you?<br>(2) You should try a mind-map app; it helps you see the connections visually.",
+                  "exp": "Mariam answers \"Oh, thank you!\", so Ahmed's first line offers help. Ahmed says he just writes everything down, and after Mariam's second line he says \"Wow, that's smart! I often find it hard to remember all the details\", so her line recommends the app she is using. Other suitable lines are accepted.",
                 },
                 {
                   "t": "bigex",
