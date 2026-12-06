@@ -1,5 +1,5 @@
 {
- "count": 32,
+ "count": 34,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -433,6 +433,38 @@
    "stepTitle": "إتقان بطاقة تسجيل الملاحظة (ص١٠٠)",
    "description": "العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على الأرض، أو بين الحشائش، أو بالقرب من النهر، أو حديقة بالقرب من المدرسة. ما لاحظته وأفكارك: اكتب ما تعلمته من الملاحظة، أو الأسئلة والأفكار التي خطرت لك أثناءها.",
    "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: إتقان بطاقة تسجيل الملاحظة (ص١٠٠) — العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على ا. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g5/pri_g5_t1_science/u1-l6-s1.webp",
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u1-l6-s1",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "unit": 1,
+   "lesson": 6,
+   "step": 1,
+   "lessonTitle": "🔎 ركن إثرائي: الميكانيكا الحيوية (كيف يتحرك الجسم) لعدّاء الصحراء (الجمل)",
+   "stepTitle": "سرّ (سفينة الصحراء): العظام والعضلات",
+   "description": "يمكن للجمل حمل أمتعة ثقيلة والاستمرار في المشي عشرات الكيلومترات في الصحراء شديدة الحرارة، ويكمن سرُّ قدرته المدهشة على التحمّل في الشكل الخاص لعظامه وعضلاته ، وهو ما تعلمناه في الفصل الأول.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: سرّ (سفينة الصحراء): العظام والعضلات — يمكن للجمل حمل أمتعة ثقيلة والاستمرار في المشي عشرات الكيلومترات في الصحراء شديدة الحرارة، ويكمن سرُّ قدرته المدهشة على التحمّل في الشكل الخاص لعظامه وعضلاته ، وهو ما تعلمناه في الفصل الأول.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g5/pri_g5_t1_science/u1-l6-s2.webp",
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u1-l6-s2",
+   "subject": "العلوم",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "unit": 1,
+   "lesson": 6,
+   "step": 2,
+   "lessonTitle": "🔎 ركن إثرائي: الميكانيكا الحيوية (كيف يتحرك الجسم) لعدّاء الصحراء (الجمل)",
+   "stepTitle": "السنام في الحقيقة دهون",
+   "description": "انظر إلى السنام الموجود على ظهر الجمل، كان الناس قديمًا يعتقدون أنه ممتلئ بالماء، لكن عندما ننظر إليه بعين علمية نجد أن له وظيفة مهمة جدًا وهي المساعدة على تحريك عضلات الجمل .",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: السنام في الحقيقة دهون — انظر إلى السنام الموجود على ظهر الجمل، كان الناس قديمًا يعتقدون أنه ممتلئ بالماء، لكن عندما ننظر إليه بعين علمية نجد أن له وظيفة مهمة جدًا وهي المساعدة على تحريك عضلات الجمل .. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g5/pri_g5_t1_science/u5-l2-s5.webp",
