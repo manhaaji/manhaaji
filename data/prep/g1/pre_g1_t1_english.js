@@ -437,17 +437,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1",
+                  "q": "7.1 I ………… use my tablet to do homework. (70%)",
                   "a": "I often use my tablet to do homework. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2",
+                  "q": "7.2 I ………… watch videos on my phone. (90%)",
                   "a": "I usually watch videos on my phone. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.3",
+                  "q": "7.3 I ………… take my mobile phone to school. (0%)",
                   "a": "I never take my mobile phone to school. ✓"
                 },
                 {
