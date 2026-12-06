@@ -70,7 +70,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "What message is Ahmed trying to give from this text?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) That identity is not what others see but who you really are inside, and that being real is more important than being popular. Ahmed accepts his simple background and his quiet strength as a listener, and he grows through self-discovery instead of changing himself to fit in."
                 }
               ]
             },
@@ -152,7 +152,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 What challenges do you think Leila faced?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Two challenges come from her own words: when she was younger she thought being quiet was a weakness and she had to learn to see it as a strength, and she had to keep her own interests (reading, problem solving, volunteering) while growing up in a big family that values traditions. She also needed the confidence to believe her voice matters."
                 },
                 {
                   "t": "reveal",
@@ -475,7 +475,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. What are some small actions students can take to improve their school environment?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Small actions like Zeina's: notice what is wrong with the place, suggest one clear idea to a teacher or the student council, say honestly what you do not know yet and offer to learn it, ask classmates to join, and keep caring for what you started, for example watering the plants and keeping the garden clean."
                 },
                 {
                   "t": "reveal",
@@ -595,7 +595,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Blank 3 (Mariam, after \"True.\")",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) I agree, everyone should be proud of who they are. Any suitable sentence is accepted, because the page gives this conversation with blank lines and no word box, and this line has to lead into Salma's \"Being yourself is more important than trying to copy others.\""
                 },
                 {
                   "t": "reveal",
@@ -1080,7 +1080,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3b.6 What lesson do you think this story teaches us about communication?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) That silence can grow between people who love each other, and one honest, simple sentence is enough to break it. Omar said he missed how they used to talk, and from that moment the family started talking again. The lesson is to say what you feel instead of staying silent."
                 }
               ]
             },
@@ -1306,7 +1306,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Why is being honest important in communication?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Because honesty stops a small problem from turning into a big one. Naglaa says that if they had communicated better they would not have argued at all, and that talking openly made it easier to rebuild the bond. People trust each other and understand each other when they say what they really feel."
                 },
                 {
                   "t": "think",
@@ -1793,12 +1793,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6. Why do you think robots can't replace humans?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Because a robot can give information and follow instructions, but it cannot give the care and the connection a real teacher gives. In the story the students missed their teacher, and the unit's own text says technology can help but it cannot replace the care and connection of a human. A machine has no feelings and does not notice how a student feels."
                 },
                 {
                   "t": "reveal",
                   "q": "7. In your opinion, who is smarter: humans or AI? Why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) This is an opinion question and both answers can be argued if a reason is given. The stronger answer is humans: AI can store and process far more information and answer instantly, but it only does what people designed it to do, while a human has imagination, feelings and judgement, and a person decides how the AI is used."
                 },
                 {
                   "t": "reveal",
@@ -2136,27 +2136,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) It's going really well, thank you. The page prints this conversation with blank lines only, so any suitable friendly opening is accepted; it must fit Sarah's next line, \"That's great! What exactly are you working on?\""
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) I'm working on a project about how AI can help students learn better. Any suitable sentence naming the project is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) How did you choose this topic? A question is needed here, because the line ends with a question mark and Ahmed answers it next."
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Yes, I think they will, because students already use AI in their phones and apps every day. Any suitable answer to \"Do you think people will understand AI easily?\" is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(5)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) And where would you like to present it? A question is needed, because Ahmed answers with his plan to present at the national science fair."
                 }
               ]
             },
@@ -2271,7 +2271,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Summarize how schools are helping students develop strength.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) According to the passage, schools use advanced technologies and AI to find each student's strengths and weaknesses and to give personalized support and immediate feedback, which supports confidence, reduces stress and keeps students motivated. The passage names no other method."
                 },
                 {
                   "t": "think",
@@ -3571,7 +3571,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Why do you think being practical is important when designing something?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Because the design has to work in real life. Amir says you make a prototype, test it, ask people what they think, then fix it and keep it practical and useful. A design that only looks good but cannot be used helps nobody."
                 }
               ]
             },
@@ -3698,7 +3698,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. My grandpa ___ aged 82. a. die / b. dies / c. dying / d. died",
-                  "a": "الكتاب لا يحدد (more than one option can fit; the book prints no key)"
+                  "a": "✓ (إجابة مقترحة) d. died. The sentence reports a finished event in the past and the subject is singular, so the past simple fits. The book prints no answer key, and \"dies\" would only fit a story told in the present tense."
                 }
               ]
             },
@@ -4180,7 +4180,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. What happens when a leader helps others feel strong and valuable?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) The others grow with the leader. When Zeina led by helping students believe they could change their school, more of them joined the garden project, added plants, painted benches and made quiet spaces. Helping people feel valuable turns them into helpers."
                 }
               ]
             },
@@ -4368,22 +4368,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) What benefits do stories have? A question is needed here, because Laila answers with \"First, they teach us important morals in life...\""
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) That's true. (\"I agree\" also fits.) It comes before Omar adds \"And we can read stories about various places and people, right?\""
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) They help us learn new words and improve our language. Any suitable benefit is accepted; Laila then adds that stories show how to solve problems."
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Exactly! (\"I completely agree\" also fits.) The line closes the dialog after Omar's summary."
                 }
               ]
             },
@@ -4437,17 +4437,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Yes, that's right. We started working on it last week. The page prints this dialog with blank lines only, so any suitable confirmation is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Not really. I only use the phone at fixed times. Any suitable answer to \"Isn't that a distraction?\" is accepted; it must fit Basma's next words, \"I've set a schedule.\""
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Why did you make a schedule? A question is needed, because Basma answers \"Yes, it's important because it would help me stay more focused.\""
                 },
                 {
                   "t": "story",
@@ -4473,7 +4473,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. How might teenagers feel when they spend too much time on screens? Why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) They may feel tired, stressed and cut off from real life. The passage says too much screen time can negatively affect mental health and sleep routines, and that teenagers forget to take part in the activities around them, which can cause health problems and lower their school results."
                 },
                 {
                   "t": "think",
@@ -4553,7 +4553,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A1. What happens when a leader makes people feel confident and important?",
-                  "a": "الكتاب لا يحدد (the question is not answered in the printed texts)"
+                  "a": "✓ (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches. The book prints no answer key, so this answer is built from the chapter itself."
                 },
                 {
                   "t": "reveal",
@@ -4600,27 +4600,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) It's going really well, thank you. The page prints this conversation with blank lines only, so any suitable friendly opening is accepted; it must fit Sarah's next line, \"That's great! What exactly are you working on?\""
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) I'm working on a project about how AI can help students learn better. Any suitable sentence naming the project is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) How did you choose this topic? A question is needed here, because the line ends with a question mark and Ahmed answers it next."
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Yes, I think they will, because students already use AI in their phones and apps every day. Any suitable answer to \"Do you think people will understand AI easily?\" is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(5)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) And where would you like to present it? A question is needed, because Ahmed answers with his plan to present at the national science fair."
                 }
               ]
             },
@@ -4735,7 +4735,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Summarize how schools are helping students develop strength.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) According to the passage, schools use advanced technologies and AI to find each student's strengths and weaknesses and to give personalized support and immediate feedback, which supports confidence, reduces stress and keeps students motivated. The passage names no other method."
                 },
                 {
                   "t": "think",
@@ -4873,17 +4873,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Yes, that's right. We started working on it last week. The page prints this dialog with blank lines only, so any suitable confirmation is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Not really. I only use the phone at fixed times. Any suitable answer to \"Isn't that a distraction?\" is accepted; it must fit Basma's next words, \"I've set a schedule.\""
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) Why did you make a schedule? A question is needed, because Basma answers \"Yes, it's important because it would help me stay more focused.\""
                 },
                 {
                   "t": "story",
@@ -4909,7 +4909,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. How might teenagers feel when they spend too much time on screens? Why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "✓ (إجابة مقترحة) They may feel tired, stressed and cut off from real life. The passage says too much screen time can negatively affect mental health and sleep routines, and that teenagers forget to take part in the activities around them, which can cause health problems and lower their school results."
                 },
                 {
                   "t": "think",
@@ -4989,7 +4989,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A1. What happens when a leader makes people feel confident and important?",
-                  "a": "الكتاب لا يحدد (the question is not answered in the printed texts)"
+                  "a": "✓ (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches. The book prints no answer key, so this answer is built from the chapter itself."
                 },
                 {
                   "t": "reveal",
