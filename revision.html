@@ -224,6 +224,7 @@
             <div style="text-align: right;" class="ar-text">
                 <h2 id="chapterTitle"><i class="fas fa-book-open"></i> جاري التحميل...</h2>
                 <p id="pageSubtitle">المراجعة الذكية</p>
+                <p id="bankNote" style="display: none; margin-top: 8px; font-size: 0.85rem; line-height: 1.8; color: rgba(255, 255, 255, 0.92);"></p>
             </div>
             <div class="nav-controls">
                 <button id="prevBtn" onclick="changeChapter(-1)"><i class="fas fa-chevron-right"></i> السابق</button>
@@ -284,6 +285,12 @@
             { key: 'list', label: 'List' }
         ];
         let currentTabs = defaultTabs;
+
+        // Bank provenance line, per subject. Add a subject here once its review bank has
+        // been checked against the printed book; nothing else needs to change.
+        const BANK_NOTES = {
+            'primary/g6/pri_g6_t1_social': 'أسئلة هذه المراجعة من إعداد منصة منهجي على محتوى الكتاب المطبوع، وبعضها صياغة أخرى لأسئلة موجودة في الكتاب.'
+        };
 
         /* Formatter for explanation text with letter points */
         window.formatExplanation = function(expText) {
@@ -400,6 +407,13 @@
                     }
                     
                     document.getElementById('pageSubtitle').innerText = window.revisionData.pageTitle;
+
+                    const bankNote = BANK_NOTES[subject];
+                    if (bankNote) {
+                        const bankNoteEl = document.getElementById('bankNote');
+                        bankNoteEl.innerText = bankNote;
+                        bankNoteEl.style.display = 'block';
+                    }
 
                     if(requestedCh && requestedCh >= 1 && requestedCh <= totalChapters) {
                         currentChapter = requestedCh;
