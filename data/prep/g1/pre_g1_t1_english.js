@@ -1891,22 +1891,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1",
+                  "q": "a.1 Dr. Gamal Hemdan was interested in ………… .",
                   "a": "a. geography ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2",
+                  "q": "a.2 Dr. Gamal Hemdan was not only a scientist but also a/an ………… .",
                   "a": "b. thinker ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3",
+                  "q": "a.3 Dr. Gamal Hemdan ………… the State Appreciation Award in 1986.",
                   "a": "b. won ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.4",
+                  "q": "a.4 He believed that Egypt’s ………… made it strong and powerful.",
                   "a": "d. location ✓"
                 },
                 {
