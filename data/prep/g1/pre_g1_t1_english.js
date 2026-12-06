@@ -2619,7 +2619,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.1 What is the main idea of the text?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The text is about Youssef, who had to decide whether to let two classmates join his birthday party. He thought about the positive and negative sides of each choice and made a responsible, polite decision. The main idea is that we should think well before we take a decision. ✓",
+                  "exp": "Youssef says at the end: \"If everyone thinks well before taking a decision, they won't make mistakes.\"",
                 },
                 {
                   "t": "reveal",
@@ -2634,7 +2635,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.4 What do you think of Youssef's decision?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) I think it was a wise and fair decision. He was polite, he explained his reasons, and he encouraged the two boys to be more responsible in the future. They understood and respected him, and one even promised to improve, so nobody felt hurt.",
+                  "exp": "The question asks for the student's own opinion and the book prints no answer. The text says: \"Youssef made a responsible and polite decision ... To his surprise, they understood and respected his decision.\"",
                 }
               ]
             },
@@ -2777,7 +2779,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.1 If I have a school trip, I ………… (would) get up very early.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "will get up ✓",
+                  "exp": "The first conditional: if + present simple (I have), then will + base verb. The bracketed word \"would\" is there to be changed into \"will\".",
                 },
                 {
                   "t": "reveal",
@@ -2788,12 +2791,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.3 You ………… (shouldn't) listen to your teacher carefully.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "shouldn't ✓",
+                  "exp": "Should / shouldn't takes the base verb, and the bracket gives shouldn't. Note: as printed, the sentence then advises the opposite of good advice; the sensible sentence is \"You should listen to your teacher carefully.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "6.4 If he ………… (didn't) do his homework, his teacher will be angry.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "doesn't ✓",
+                  "exp": "The first conditional takes the present simple after if, and the negative of \"do\" in the present simple is \"doesn't\"; the bracketed \"didn't\" is the past form that has to be changed.",
                 },
                 {
                   "t": "reveal",
@@ -2885,7 +2890,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of the text?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The text is an interview with a young athlete, Adam, who injured his foot before a big race. He talked to his coach, weighed the consequences and decided not to run, so he recovered and won a gold medal in the next race. The main idea is that we should think carefully and ask for advice before taking a risk. ✓",
+                  "exp": "Adam says: \"You should think carefully and ask for advice before taking a risk. If you make a wise decision, you will have a better future in sports.\"",
                 },
                 {
                   "t": "reveal",
@@ -2982,7 +2988,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. What role did Omar have in the team?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Omar fixed the pipes. ✓",
+                  "exp": "The text says: \"Each member of the team had a role. Zain designed the model. Omar fixed the pipes.\"",
                 },
                 {
                   "t": "bigex",
@@ -3045,17 +3052,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.3 What did all children agree to do at the end?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "They agreed to respect each other and to give everyone a chance to speak. ✓",
+                  "exp": "The text says: \"They all agreed to respect each other and give everyone a chance to speak.\"",
                 },
                 {
                   "t": "reveal",
                   "q": "7.1 Critical thinking: Why do you think we should have honesty?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Because honesty makes the team trust each other. If everyone says honestly what worked and what did not, the team can fix the problem instead of hiding it, and nobody is treated unfairly.",
+                  "exp": "Karim says in the story: \"We must have honesty. Let's make honest choices and think carefully.\" The question asks what the student thinks, so there is no single printed answer.",
                 },
                 {
                   "t": "reveal",
                   "q": "7.2 What might happen if other children didn't refuse what Omar did?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) If the others had not stopped Omar, he would have finished quickly and taken the lead, and Lily's ideas would have been ignored. Lily would have stayed left out, the team would have lost her eco-friendly materials, and they would not have worked together to improve the machine.",
+                  "exp": "The text says: \"Omar wanted to finish quickly and take the lead. Lily felt left out because her ideas were ignored. Sara stopped and said gently, 'We need to be fair.'\" The question asks what might happen, so this is a model answer.",
                 }
               ]
             }
@@ -3079,27 +3089,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Advice 1",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(Model answer - the book prints the situation and no sample advice. This is a model, not the book's text.)<br>Rodina, you should make a study plan and divide the work into small parts. Study for twenty minutes, then take a short break, and ask your teacher about anything you do not understand. You shouldn't study all night before the test, because you will be tired.",
+                  "exp": "Situation 1 in the book: Rodina is nervous about a big test and does not know how to study effectively.",
                 },
                 {
                   "t": "reveal",
                   "q": "Advice 2",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(Model answer - the book prints the situation and no sample advice. This is a model, not the book's text.)<br>Roqia, you should set a time limit, for example one hour a day, and finish your homework first. Think about the consequences of playing for a long time: you get tired and your schoolwork gets worse. You shouldn't play during the school week.",
+                  "exp": "Situation 2 in the book: Roqia spends a lot of time playing video games and is worried about her schoolwork.",
                 },
                 {
                   "t": "reveal",
                   "q": "Advice 3",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(Model answer - the book prints the situation and no sample advice. This is a model, not the book's text.)<br>You should save most of the money for something bigger later, and spend only a small part now. Evaluate the positive and negative sides of each option before you decide, and be responsible with your money.",
+                  "exp": "Situation 3 in the book: your friend received money for their birthday and wants advice on spending it now or saving it.",
                 },
                 {
                   "t": "reveal",
                   "q": "Advice 4",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(Model answer - the book prints the situation and no sample advice. This is a model, not the book's text.)<br>You should start your project on the first day and divide it into small steps, one step every day. You shouldn't leave it until the last minute, because that is when you become stressed and careless.",
+                  "exp": "Situation 4 in the book: your friend always leaves school projects until the last minute and ends up stressed.",
                 },
                 {
                   "t": "reveal",
                   "q": "Advice 5",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(Model answer - the book prints the situation and no sample advice. This is a model, not the book's text.)<br>You should try one new hobby each month: drawing, football, reading or coding. Ask your friends what they do in their free time, and join a school club. You shouldn't be afraid of trying something new, because you may discover something you love.",
+                  "exp": "Situation 5 in the book: your friend is not sure what to do in his or her free time and wants to explore new hobbies.",
                 },
                 {
                   "t": "bigex",
@@ -3335,7 +3350,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. What is it about?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "It is an advertisement for Future Career Path, a place that helps students find their ambition, develop the skills they need and choose their dream profession. It invites the reader to join its workshop and start planning today. ✓",
+                  "exp": "The advertisement says: \"At Future Career Path, we help you find your ambition and develop every skill you need to succeed\", and \"If you join our workshop, you will discover your passion.\"",
                 },
                 {
                   "t": "bigex",
@@ -3668,7 +3684,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "b.6 6. Do you think Omar is a kind person? Why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Yes. He says he loves helping people, and his biggest dream is to become a doctor so that he can help people feel better and make them smile. ✓",
+                  "exp": "Omar says: \"I love helping people, so I want to become a doctor one day\", and \"My biggest dream is to help people feel better and to make them smile.\"",
                 }
               ]
             },
@@ -4012,7 +4029,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. How can you change the world?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "By small actions: we can plant trees, share with others, volunteer to help people in need, protect animals and nature, save water and electricity, keep our school clean and not waste food or throw rubbish on the ground. The handbook says that even small actions can make a big difference. ✓",
+                  "exp": "The text says: \"We must remember that even small actions can make a big difference. We can plant trees, share with others, and help keep our community safe and clean.\"",
                 },
                 {
                   "t": "bigex",
@@ -4114,7 +4132,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.1 1. What is the main idea of the conversation between Mariam and Ziad?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Mariam and Ziad are planning their school project: they will clean the park and plant flowers, and they will make posters about keeping places clean. The main idea is that volunteering is their responsibility as students, and the project teaches them about global citizenship, helping others and taking care of the environment. ✓",
+                  "exp": "Mariam says: \"We're planning to clean the park and plant flowers\", and \"Because we are learning about global citizenship. It means we must help others and take care of the environment.\"",
                 },
                 {
                   "t": "reveal",
@@ -4160,7 +4179,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.3 3. Do you think Hani is a good citizen?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Yes. He respects people from all cultures, he joined a community project to plant trees in his town, and he collects clothes to give to people in need. His actions show how to care for others and for the environment. ✓",
+                  "exp": "The text says: \"He respects people from all cultures and loves learning about the world\", and Hani says: \"Everyone can contribute to a better planet.\"",
                 },
                 {
                   "t": "bigex",
@@ -4214,7 +4234,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "9.4 4. They must .............. (playing) football in the street.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "play ✓",
+                  "exp": "Must takes the base verb without to, so \"playing\" becomes \"play\". Note: as printed the sentence then says they must play in the street; the safety rule of the unit needs \"mustn't play\".",
                 },
                 {
                   "t": "reveal",
@@ -4271,7 +4292,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.1 1. What is the main problem the text talks about?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The main problem is that our oceans are in danger: rubbish thrown into the sea and plastic left on the beach harm sea animals and plants and spoil the water quality. ✓",
+                  "exp": "The text says: \"Our oceans are in danger, and we must act now to protect them\", and \"we mustn't throw rubbish into the sea or leave plastic on the beach because they have a terrible impact on sea life and water quality.\"",
                 },
                 {
                   "t": "reveal",
@@ -4443,12 +4465,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.1 1. Why do you think Sara and her team weren't sad when they lost?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because their teacher told them they were the real winners: they showed honesty, cooperation and teamwork, and those values are more important than any trophy. They also knew they had made something meaningful for their village, not just for the competition. ✓",
+                  "exp": "The text says: \"Though another team won first prize, Sara and her friends didn't feel sad. Their teacher clapped proudly and said, 'You are the real winners. You showed honesty, cooperation, and teamwork. These values are more important than any trophy.'\"",
                 },
                 {
                   "t": "reveal",
                   "q": "6.2 2. Do you think values are more important than a trophy? Why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "(إجابة مقترحة) Yes, because a trophy stays on a shelf, but the values stay with you for life. Honesty, cooperation and teamwork help you in school, at work and with your friends, and they make people trust you. A prize can be lost or forgotten; good values make you a better person.",
+                  "exp": "The question asks for the student's own opinion, so the book prints no answer. The teacher in the story says: \"These values are more important than any trophy.\"",
                 }
               ]
             }
@@ -4674,7 +4698,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3b.5 5. What lesson can we learn from Sara's story?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The lesson is that we should think about the consequences before we choose, and choose the responsible option even when something easier is more fun. Sara joined the beach cleanup instead of staying home to relax, and in the end she felt proud and made new friends. ✓",
+                  "exp": "The questions before it say Sara had to choose \"between joining the beach cleanup and staying home to relax\", that her choice was influenced by \"her sense of responsibility\", and that the result was \"She felt proud and made friends\".",
                 },
                 {
                   "t": "bigex",
