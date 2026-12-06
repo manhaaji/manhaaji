@@ -97,27 +97,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.A.1",
+                  "q": "4.A.1 What does Mona like to do after school?",
                   "a": "They like to play in the park (after school)."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.A.2",
+                  "q": "4.A.2 When does Mona go to the library ?",
                   "a": "On weekends (she sometimes goes to the library)."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.A.3",
+                  "q": "4.A.3 What does Mona want to be when she grows up?",
                   "a": "A teacher."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.B.4",
+                  "q": "4.B.4 Mona lives ………… .",
                   "a": "b. next door to the speaker"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.B.5",
+                  "q": "4.B.5 Mona likes her ………… class.",
                   "a": "c. English"
                 },
                 {
@@ -126,22 +126,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.1",
+                  "q": "5.1 goes / every / school / She / day / to.",
                   "a": "She goes to school every day. (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2",
+                  "q": "5.2 would / like / I / orange / some / juice.",
                   "a": "I would like some orange juice. (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3",
+                  "q": "5.3 playing / park / in / are / football / They / the.",
                   "a": "They are playing football in the park. (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.4",
+                  "q": "5.4 What / you / do / time / up / wake?",
                   "a": "What time do you wake up? (derived)"
                 },
                 {
