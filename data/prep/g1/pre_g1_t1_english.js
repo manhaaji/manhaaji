@@ -1187,22 +1187,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1",
+                  "q": "a.1 The text is about ………… .",
                   "a": "c. Learning with others has many benefits. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2",
+                  "q": "a.2 According to the text, how does group learning help students?",
                   "a": "b. It helps them make new friends. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3",
+                  "q": "a.3 What life skills does the text say students can learn from working in teams?",
                   "a": "c. Cooperation and leadership ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.4",
+                  "q": "a.4 The underlined word “apps” most likely means ………… .",
                   "a": "d. computer programs ✓"
                 },
                 {
@@ -1212,12 +1212,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5",
+                  "q": "b.5 Why do you think working in a group can help students feel more confident when learning a new language? Give one reason.",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.6",
+                  "q": "b.6 How can students use technology to work together?",
                   "a": "They can use apps and websites on the internet to find information about their work, and digital devices to create learning experiences. ✓"
                 }
               ]
