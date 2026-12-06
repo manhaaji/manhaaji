@@ -4657,11 +4657,11 @@ window.richLessonData = {
                 {
                   "t": "bigex",
                   "g": "Review 2 - Lesson 2",
-                  "html": "1. Read and complete the text with words in the box: impact – smart – make – negative – skill<br>Making decisions is an important skill we all need. To make a (1) ........ choice, we need to study the available options carefully. Focusing on the positive or (2) ........ side only, will lead to an irresponsible decision. If you can't (3) ........ a decision on your own, ask an adult: your parents, teacher for help. Keep in mind that every smart choice you make has an (4) ........ on your life."
+                  "html": "1. Read and complete the text with words in the box: impact – smart – make – negative – skill<br>Making decisions is an important skill we all need. To make a (1) ........ choice, we need to study the available options carefully. Focusing on the positive or (2) ........ side only, will lead to an irresponsible decision. If you can't (3) ........ a decision on your own, ask an adult: your parents, teacher for help. Keep in your mind that every smart choice you make has an (4) ........ on your life."
                 },
                 {
                   "t": "reveal",
-                  "q": "1 Read and complete the text with words in the box: impact – smart – make – negative – skill<br>Making decisions is an important skill we all need. To make a (1) ........ choice, we need to study the available options carefully. Focusing on the positive or (2) ........ side only, will lead to an irresponsible decision. If you can't (3) ........ a decision on your own, ask an adult: your parents, teacher for help. Keep in mind that every smart choice you make has an (4) ........ on your life.",
+                  "q": "1 Read and complete the text with words in the box: impact – smart – make – negative – skill<br>Making decisions is an important skill we all need. To make a (1) ........ choice, we need to study the available options carefully. Focusing on the positive or (2) ........ side only, will lead to an irresponsible decision. If you can't (3) ........ a decision on your own, ask an adult: your parents, teacher for help. Keep in your mind that every smart choice you make has an (4) ........ on your life.",
                   "a": "(1) smart (2) negative (3) make (4) impact ✓",
                   "exp": "\"skill\" is unused (the book lists five words for four blanks)."
                 },
