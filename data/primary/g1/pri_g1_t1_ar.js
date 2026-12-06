@@ -121,7 +121,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📖 قصة الاستماع والنشيد",
+          "title": "📖 قصة «أميرة وأسرتها السعيدة»",
           "steps": [
             {
               "title": "قصة «أميرة وأسرتها السعيدة»",
@@ -170,7 +170,12 @@ window.richLessonData = {
                   "a": "الكتاب لا يحدد"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "🎵 نشيد «أسرتي»",
+          "steps": [
             {
               "title": "نشيد «أسرتي»",
               "blocks": [
@@ -1043,7 +1048,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📖 قصة القارئ الصغير ومراجعة الوحدة",
+          "title": "📖 قصة «أحب أسرتي»",
           "steps": [
             {
               "title": "قصة «أحب أسرتي»",
@@ -1078,7 +1083,12 @@ window.richLessonData = {
                   "a": "أنا <b>أحب</b> أبي ✓ (إجابة مقترحة)"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "📖 مراجعة الوحدة الأولى",
+          "steps": [
             {
               "title": "مراجعة الوحدة الأولى",
               "blocks": [
@@ -1361,7 +1371,7 @@ window.richLessonData = {
       "pdf": "https://drive.google.com/uc?id=1nqXh25h-8BvLxx2whSn3VkBNEb2p1M6m&export=download",
       "sections": [
         {
-          "title": "📖 قصة الاستماع والنشيد",
+          "title": "📖 قصة «عالم الحيوان»",
           "steps": [
             {
               "title": "قصة «عالم الحيوان»",
@@ -1398,7 +1408,12 @@ window.richLessonData = {
                   "a": "والده ✓ (إجابة مقترحة) "
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "🎵 نشيد «لوحتي الجديدة»",
+          "steps": [
             {
               "title": "نشيد «لوحتي الجديدة»",
               "blocks": [
@@ -2302,7 +2317,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📖 قصة القارئ الصغير ومراجعة الوحدة",
+          "title": "📖 قصة «ماذا تأكل؟»",
           "steps": [
             {
               "title": "قصة «ماذا تأكل؟»",
@@ -2334,7 +2349,12 @@ window.richLessonData = {
                   "a": "السَّمَكَ ✓ (إجابة مقترحة) "
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "📖 مراجعة الوحدة الثانية",
+          "steps": [
             {
               "title": "مراجعة الوحدة الثانية",
               "blocks": [
@@ -2479,7 +2499,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📖 قصة الاستماع والنشيد",
+          "title": "📖 قصة «صندوق جدتي»",
           "steps": [
             {
               "title": "قصة «صندوق جدتي»",
@@ -2506,7 +2526,12 @@ window.richLessonData = {
                   "a": "هَذِهِ ✓ (إجابة مقترحة) "
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "🎵 نشيد «أحب جسمي»",
+          "steps": [
             {
               "title": "نشيد «أحب جسمي»",
               "blocks": [
@@ -3620,7 +3645,7 @@ window.richLessonData = {
       "pdf": "https://drive.google.com/uc?id=1Tw4uhiP7bzOYdYgrRCJ-6fJ0xjvgeATC&export=download",
       "sections": [
         {
-          "title": "📖 قصة الاستماع والنشيد",
+          "title": "📖 قصة «يوم في المدرسة»",
           "steps": [
             {
               "title": "قصة «يوم في المدرسة»",
@@ -3658,7 +3683,12 @@ window.richLessonData = {
                   "a": "«أَحْسَنْتَ! إِنَّهَا رَسْمَةٌ جَمِيلَةٌ» ✓ (إجابة مقترحة) "
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "🎵 نشيد «أحب مدرستي»",
+          "steps": [
             {
               "title": "نشيد «أحب مدرستي»",
               "blocks": [
