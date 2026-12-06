@@ -3326,12 +3326,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 What is the purpose of this advertisement?",
                   "a": "c. To encourage readers to join a career workshop ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 What does the word path mean in this text?",
                   "a": "b. A way to your dream or future ✓"
                 },
                 {
