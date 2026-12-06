@@ -1775,27 +1775,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
+                  "q": "6.1 What ………… (do) you do last Friday?",
                   "a": "did ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "6.2 I ………… (spend) two hours studying English yesterday.",
                   "a": "spent ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3",
+                  "q": "6.3 We ………… (be) happy because my brother ………… (buy) a new car last week.",
                   "a": "were ... bought ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.4",
+                  "q": "6.4 She ………… (visit) her grandma two days ago.",
                   "a": "visited ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.5",
+                  "q": "6.5 My friend ………… (is) absent yesterday.",
                   "a": "was ✓"
                 },
                 {
@@ -1805,17 +1805,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.1",
+                  "q": "7.1 When does your dad travel for work?",
                   "a": "When did your dad travel for work? ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.2",
+                  "q": "7.2 Where does Aziz go on vacation?",
                   "a": "Where did Aziz go on vacation? ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "7.3",
+                  "q": "7.3 I help my brother with his homework.",
                   "a": "I helped my brother with his homework. ✓"
                 },
                 {
@@ -1825,7 +1825,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.5",
+                  "q": "7.5 He isn't late for school.",
                   "a": "He wasn't late for school. ✓"
                 },
                 {
@@ -1835,27 +1835,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.1",
+                  "q": "8.1 I help my mom in the kitchen yesterday.",
                   "a": "I helped my mom in the kitchen yesterday. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.2",
+                  "q": "8.2 They don't go on a trip last week.",
                   "a": "They didn't go on a trip last week. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.3",
+                  "q": "8.3 Last year, my dad get a new job and moved to Dubai.",
                   "a": "Last year, my dad got a new job and moved to Dubai. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.4",
+                  "q": "8.4 They are at the park last week .",
                   "a": "They were at the park last week. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "8.5",
+                  "q": "8.5 Were Adel late for school yesterday?",
                   "a": "Was Adel late for school yesterday? ✓",
                   "exp": "Adel is singular: was."
                 }
