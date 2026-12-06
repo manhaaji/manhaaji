@@ -1998,22 +1998,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 ………… means to move the head up and down to show agreement.",
                   "a": "Nod ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 To be keen to learn or know more about something means………… .",
                   "a": "curious ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 ………… is to smile.",
                   "a": "Grin ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "3.4 ………… means not giving up, even when things are hard.",
                   "a": "Determination ✓"
                 },
                 {
@@ -2023,17 +2023,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1",
+                  "q": "4.1 The children found a ………… in the final room.",
                   "a": "a. glowing book ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 Sara said that they ………… so they solved every problem.",
                   "a": "b. worked together ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 The children promised to ………… after leaving the room.",
                   "a": "c. use values they learned in life ✓"
                 },
                 {
