@@ -4376,7 +4376,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Order",
+                  "q": "4. Order <br>1. The children promised to carry the values into the future.<br>2. The teacher called them the \"real winners\".<br>3. Another team won first prize.<br>4. The team became known as \"The Dream Team\".",
                   "a": "3. Another team won first prize. (1st)<br>2. The teacher called them the \"real winners\". (2nd)<br>1. The children promised to carry the values into the future. (3rd)<br>4. The team became known as \"The Dream Team\". (4th) ✓",
                   "exp": "Numbers to write in the circles: sentence 1 = 3, sentence 2 = 2, sentence 3 = 1, sentence 4 = 4."
                 },
@@ -4531,7 +4531,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2",
+                  "q": "B.2 Read and complete the sentences with (must / mustn't):<br>1. Students ........ be quiet in the library.<br>2. You ........ shout in the hospital.<br>3. Drivers ........ stop at red light.<br>4. We ........ wear gloves when we clean the park.",
                   "a": "1 must 2 mustn't 3 must 4 must ✓"
                 },
                 {
@@ -4576,27 +4576,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1a.1",
+                  "q": "1a.1 1. New Alamein City is described as ........ . a. third-generation city b. fourth-generation city c. historical town d. small coastal village",
                   "a": "b. fourth-generation city ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1a.2",
+                  "q": "1a.2 2. The city aims to ........ with the most famous tourist destinations. a. compete b. lose c. damage d. forget",
                   "a": "a. compete ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1a.3",
+                  "q": "1a.3 3. Which of the following is NOT mentioned as part of the city's facilities? a. Sandy beaches b. Luxury resorts c. A space station d. International restaurants",
                   "a": "c. A space station ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1b.1",
+                  "q": "1b.1 1. Why does New Alamein have a strong impact on tourism?",
                   "a": "Because it attracts thousands of visitors every year. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "1b.2",
+                  "q": "1b.2 2. What do the culture centers show in New Alamein?",
                   "a": "Egypt's rich history. ✓"
                 },
                 {
@@ -4606,7 +4606,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2",
+                  "q": "2 Complete the sentences with words from the list below: ignore – impact – injury – opportunities – passion – reduce – consequences<br>1. It's important to think about the ........ of your actions before you choose.<br>2. She has a real ........ for art; she paints every day.<br>3. We need to ........ the amount of waste we produce.<br>4. His ........ on the local community was very positive.<br>5. Learning new skills can open up many ........ .<br>6. He received an ........ while playing football yesterday.<br>7. Don't ........ the advice of your parents; they know what's best.",
                   "a": "1 consequences 2 passion 3 reduce 4 impact 5 opportunities 6 injury 7 ignore ✓"
                 },
                 {
@@ -4616,27 +4616,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.1",
+                  "q": "3a.1 1. What was Sara's problem? a. Going shopping or reading b. Cleaning the beach or relaxing at home c. Posting pictures or studying d. Going to school or helping her friend",
                   "a": "b. Cleaning the beach or relaxing at home ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.2",
+                  "q": "3a.2 2. What influenced Sara's final choice? a. The weather b. Her new friends c. Her sense of responsibility d. A school project",
                   "a": "c. Her sense of responsibility ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.3",
+                  "q": "3a.3 3. What was the result of Sara's choice? a. She felt sad b. She stayed home. c. She made no impact d. She felt proud and made friends",
                   "a": "d. She felt proud and made friends ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.4",
+                  "q": "3b.4 4. Why was it difficult for Sara to make a decision?",
                   "a": "Because she had to choose between joining the beach cleanup and staying home to relax, and her friends were going and posting pictures online. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.5",
+                  "q": "3b.5 5. What lesson can we learn from Sara's story?",
                   "a": "الكتاب لا يحدد"
                 },
                 {
@@ -4661,7 +4661,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1",
+                  "q": "1 Read and complete the text with words in the box: impact – smart – make – negative – skill<br>Making decisions is an important skill we all need. To make a (1) ........ choice, we need to study the available options carefully. Focusing on the positive or (2) ........ side only, will lead to an irresponsible decision. If you can't (3) ........ a decision on your own, ask an adult: your parents, teacher for help. Keep in mind that every smart choice you make has an (4) ........ on your life.",
                   "a": "(1) smart (2) negative (3) make (4) impact ✓",
                   "exp": "\"skill\" is unused (the book lists five words for four blanks)."
                 },
@@ -4683,17 +4683,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2.1",
+                  "q": "2.1 1. What is the first step in planning your future career?",
                   "a": "Knowing your talents and interests. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.2",
+                  "q": "2.2 2. What does it mean to be a global citizen?",
                   "a": "Thinking about how your actions affect the world (respecting others and helping with global problems like climate change). ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.3",
+                  "q": "2.3 3. How can reducing plastic help the environment?",
                   "a": "It helps protect oceans and marine animals. ✓"
                 },
                 {
@@ -4713,7 +4713,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4",
+                  "q": "4 Circle the correct answer.<br>1. If it rains tomorrow, we (will stay / stay) indoors.<br>2. You (must / mustn't) forget your passport if you want to travel.<br>3. They (are going to visit / visit) their grandparents next month.<br>4. You (must / mustn't) make noise in the library.<br>5. What (do you do / are you doing) right now?<br>6. If you (study / studies) hard, you will pass the exam.",
                   "a": "1 will stay 2 mustn't 3 are going to visit 4 mustn't 5 are you doing 6 study ✓"
                 },
                 {
