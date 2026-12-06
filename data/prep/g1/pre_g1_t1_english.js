@@ -2711,17 +2711,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1",
+                  "q": "4.1 1. What did Akmal’s friends want to do?",
                   "a": "c. To go to the park."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 2. Why did Akmal stay home?",
                   "a": "b. He wanted to study for a test."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 3. What happened after Akmal had made a smart choice?",
                   "a": "d. He passed the test and felt proud."
                 }
               ]
