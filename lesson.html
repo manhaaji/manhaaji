@@ -337,6 +337,23 @@
         window.onload = function() {
             const urlParams = new URLSearchParams(window.location.search);
             currentSubject = urlParams.get('subject'); 
+
+            /* صفحتان كانتا تُعرضان فارغتين هنا: مادة ترم أول عربي لها ملف في النظام الجديد،
+               ومادة تمريض ملفها ملف مراجعات لا ملف شرح. تُحوَّلان إلى الصفحة التي تعرضهما فعلاً. */
+            const LESSON_REDIRECTS = {
+                'arabic_g1_t1': 'lesson-rich.html?subject=primary/g1/pri_g1_t1_ar',
+                'nursing_g2_t2': 'revision.html?subject=nursing_g2_t2'
+            };
+            if (currentSubject && LESSON_REDIRECTS[currentSubject]) {
+                const target = new URL(LESSON_REDIRECTS[currentSubject], window.location.href);
+                const carry = new URLSearchParams(window.location.search);
+                carry.delete('subject');
+                /* lesson-rich و revision يقرآن ch، وهذه الصفحة كانت تقرأ unit */
+                if (carry.has('unit') && !carry.has('ch')) { carry.set('ch', carry.get('unit')); carry.delete('unit'); }
+                carry.forEach((v, k) => target.searchParams.set(k, v));
+                window.location.replace(target.href);
+                return;
+            }
             /* اتجاه محتوى الدرس من لغة الكتاب اللي الملف بتاعه، يتحدد مرة واحدة للصفحة */
             BOOK_DIR = /_english(_revision)?$/.test(currentSubject || '') ? 'ltr' : 'rtl';
             const requestedUnit = parseInt(urlParams.get('unit'));
