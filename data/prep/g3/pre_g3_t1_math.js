@@ -4916,12 +4916,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "الخطوة 3: لاحظ المثلثات ABC و ACD و CBD ثم أثبت أن ΔABC ~ ΔCBD و ΔABC ~ ΔACD.",
+                  "q": "الخطوة 3: لاحظ المثلثات ABC و ACD و CBD ثم أثبت أن:<div dir=\"ltr\" style=\"text-align:center\">ΔABC ~ ΔCBD</div><div dir=\"ltr\" style=\"text-align:center\">ΔABC ~ ΔACD</div>",
                   "a": "في المثلثين ABC و CDB: الزاوية ACB = الزاوية CDB = 90°، والزاوية B مشتركة، فالمثلثان متشابهان بالحالة الأولى (زاويتان) (ص 57).<br>وفي المثلثين ABC و ACD: الزاوية ACB = الزاوية ADC = 90°، والزاوية A مشتركة، فالمثلثان متشابهان أيضًا.<br>وهذا هو استنتاج الكتاب نفسه على ص 57:<div dir=\"ltr\" style=\"text-align:center\">ΔACB ~ ΔADC ~ ΔCDB</div> (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
-                  "q": "الخطوة 4: باستخدام تشابه المثلثات استنتج أن (CD)² = AD × BD و (BC)² = AB × BD و (AC)² = AB × AD.",
+                  "q": "الخطوة 4: باستخدام تشابه المثلثات استنتج أن:<div dir=\"ltr\" style=\"text-align:center\">(CD)² = AD × BD</div><div dir=\"ltr\" style=\"text-align:center\">(BC)² = AB × BD</div><div dir=\"ltr\" style=\"text-align:center\">(AC)² = AB × AD</div>",
                   "a": "من تشابه المثلثات نحصل على النسب (ص 94، الخطوة 4):<div dir=\"ltr\" style=\"text-align:center\">ΔABC ~ ΔCDB : AB / CB = BC / BD</div><div dir=\"ltr\" style=\"text-align:center\">(BC)² = AB × BD</div><div dir=\"ltr\" style=\"text-align:center\">ΔABC ~ ΔACD : AB / AC = AC / AD</div><div dir=\"ltr\" style=\"text-align:center\">(AC)² = AB × AD</div><div dir=\"ltr\" style=\"text-align:center\">ΔACD ~ ΔCDB : AD / CD = CD / DB</div><div dir=\"ltr\" style=\"text-align:center\">(CD)² = AD × BD</div> (إجابة مقترحة)"
                 },
                 {
