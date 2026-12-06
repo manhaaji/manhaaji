@@ -48,22 +48,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Good morning!",
-                  "a": "D (derived) ✓"
+                  "a": "D (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. How are you?",
-                  "a": "A (derived) ✓"
+                  "a": "A (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Nice to meet you.",
-                  "a": "B (derived) ✓"
+                  "a": "B (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. See you later!",
-                  "a": "C (derived) ✓"
+                  "a": "C (derived)"
                 }
               ]
             },
@@ -95,37 +95,37 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Student A: ______, my ______ is Mariam.",
-                  "a": "Hello, name (derived) ✓"
+                  "a": "Hello, name (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Student B: Good ______, my name is Adam.",
-                  "a": "morning (derived) ✓"
+                  "a": "morning (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Student B: I am ______, thank you.",
-                  "a": "fine (derived) ✓"
+                  "a": "fine (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Student B: I am 8 ______ old.",
-                  "a": "years (derived) ✓"
+                  "a": "years (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Student A: Nice to ______ you.",
-                  "a": "meet (derived) ✓"
+                  "a": "meet (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Student B: See you ______!",
-                  "a": "later (derived) ✓"
+                  "a": "later (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Student A: ______!",
-                  "a": "Goodbye (derived) ✓"
+                  "a": "Goodbye (derived)"
                 },
                 {
                   "t": "teach",
@@ -143,22 +143,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A",
-                  "a": "3. I’m fine, thank you. (derived) ✓"
+                  "a": "3. I’m fine, thank you. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "B",
-                  "a": "2. Good morning! (derived) ✓"
+                  "a": "2. Good morning! (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "C",
-                  "a": "2. Nice to meet you, too. (derived) ✓"
+                  "a": "2. Nice to meet you, too. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "D",
-                  "a": "1. Goodbye! (derived) ✓"
+                  "a": "1. Goodbye! (derived)"
                 }
               ]
             }
@@ -199,27 +199,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "listen carefully (derived) ✓"
+                  "a": "listen carefully (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "raise your hand (derived) ✓"
+                  "a": "raise your hand (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "open your book (derived) ✓"
+                  "a": "open your book (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "sit down (derived) ✓"
+                  "a": "sit down (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "may I go to the bathroom (derived) ✓"
+                  "a": "may I go to the bathroom (derived)"
                 },
                 {
                   "t": "teach",
@@ -246,62 +246,62 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a. __at",
-                  "a": "what (wh) (derived) ✓"
+                  "a": "what (wh) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. __en",
-                  "a": "when (wh) (derived) ✓"
+                  "a": "when (wh) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c. __ere",
-                  "a": "where (wh) (derived) ✓"
+                  "a": "where (wh) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. __ale",
-                  "a": "whale (wh) (derived) ✓"
+                  "a": "whale (wh) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e. __eel",
-                  "a": "wheel (wh) (derived) ✓"
+                  "a": "wheel (wh) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "f. __ite",
-                  "a": "white (wh) (derived) ✓"
+                  "a": "white (wh) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "a. thwa",
-                  "a": "what (derived) ✓"
+                  "a": "what (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. nhwe",
-                  "a": "when (derived) ✓"
+                  "a": "when (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c. ewhre",
-                  "a": "where (derived) ✓"
+                  "a": "where (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. lhwae",
-                  "a": "whale (derived) ✓"
+                  "a": "whale (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e. elhwe",
-                  "a": "wheel (derived) ✓"
+                  "a": "wheel (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "f. ewhit",
-                  "a": "white (derived) ✓"
+                  "a": "white (derived)"
                 },
                 {
                   "t": "teach",
@@ -310,27 +310,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Where (derived) ✓"
+                  "a": "Where (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "whale (derived) ✓"
+                  "a": "whale (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "white (derived) ✓"
+                  "a": "white (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "What (derived) ✓"
+                  "a": "What (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "Why (derived) ✓"
+                  "a": "Why (derived)"
                 }
               ]
             }
@@ -371,27 +371,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "kind (derived) ✓"
+                  "a": "kind (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "polite (derived) ✓"
+                  "a": "polite (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "friendly (derived) ✓"
+                  "a": "friendly (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "funny (derived) ✓"
+                  "a": "funny (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "shy (derived) ✓"
+                  "a": "shy (derived)"
                 },
                 {
                   "t": "teach",
@@ -400,27 +400,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "kind (derived) ✓"
+                  "a": "kind (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "funny (derived) ✓"
+                  "a": "funny (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "tall (derived) ✓"
+                  "a": "tall (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "shy (derived) ✓"
+                  "a": "shy (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "happy (derived) ✓"
+                  "a": "happy (derived)"
                 },
                 {
                   "t": "teach",
@@ -429,22 +429,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "curly (derived) ✓"
+                  "a": "curly (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "tall (derived) ✓"
+                  "a": "tall (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "helpful (derived) ✓"
+                  "a": "helpful (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "kind (derived) ✓"
+                  "a": "kind (derived)"
                 },
                 {
                   "t": "teach",
@@ -453,17 +453,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "First blank",
-                  "a": "friendly (derived) ✓"
+                  "a": "friendly (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Second blank",
-                  "a": "curly hair (derived) ✓"
+                  "a": "curly hair (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Third blank",
-                  "a": "tall (derived) ✓"
+                  "a": "tall (derived)"
                 },
                 {
                   "t": "teach",
@@ -489,27 +489,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "is (derived) ✓"
+                  "a": "is (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "am (derived) ✓"
+                  "a": "am (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "are (derived) ✓"
+                  "a": "are (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "is (derived) ✓"
+                  "a": "is (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "are (derived) ✓"
+                  "a": "are (derived)"
                 },
                 {
                   "t": "teach",
@@ -518,22 +518,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "am (derived) ✓"
+                  "a": "am (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "is (derived) ✓"
+                  "a": "is (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "are (derived) ✓"
+                  "a": "are (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "is (derived) ✓"
+                  "a": "is (derived)"
                 },
                 {
                   "t": "teach",
@@ -589,12 +589,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "c. kind (derived) ✓"
+                  "a": "c. kind (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "b. help (derived) ✓"
+                  "a": "b. help (derived)"
                 },
                 {
                   "t": "teach",
@@ -603,27 +603,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "I am Egyptian. (derived) ✓"
+                  "a": "I am Egyptian. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "You are my friend. (derived) ✓"
+                  "a": "You are my friend. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "They have brown eyes. (derived) ✓"
+                  "a": "They have brown eyes. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "He is from Egypt. (derived) ✓"
+                  "a": "He is from Egypt. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "I have brown hair. (derived) ✓"
+                  "a": "I have brown hair. (derived)"
                 }
               ]
             }
@@ -710,27 +710,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "wake (derived) ✓"
+                  "a": "wake (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "school (derived) ✓"
+                  "a": "school (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "brush (derived) ✓"
+                  "a": "brush (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "homework (derived) ✓"
+                  "a": "homework (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "bed (derived) ✓"
+                  "a": "bed (derived)"
                 },
                 {
                   "t": "teach",
@@ -739,17 +739,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "What time do you ______?",
-                  "a": "wake up (derived) ✓"
+                  "a": "wake up (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "I eat ______ and ______.",
-                  "a": "my breakfast and go to school (derived) ✓"
+                  "a": "my breakfast and go to school (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "I ______, and go to sleep.",
-                  "a": "do my homework (derived) ✓"
+                  "a": "do my homework (derived)"
                 },
                 {
                   "t": "teach",
@@ -758,27 +758,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "plays (derived) ✓"
+                  "a": "plays (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "brush (derived) ✓"
+                  "a": "brush (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "go (derived) ✓"
+                  "a": "go (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "wakes (derived) ✓"
+                  "a": "wakes (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "study (derived) ✓"
+                  "a": "study (derived)"
                 },
                 {
                   "t": "teach",
@@ -787,27 +787,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "wake (derived) ✓"
+                  "a": "wake (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "brushes (derived) ✓"
+                  "a": "brushes (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "go (derived) ✓"
+                  "a": "go (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "eats (derived) ✓"
+                  "a": "eats (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "watch (derived) ✓"
+                  "a": "watch (derived)"
                 },
                 {
                   "t": "teach",
@@ -941,7 +941,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "My (derived) ✓"
+                  "a": "My (derived)"
                 },
                 {
                   "t": "teach",
@@ -950,27 +950,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "my (derived) ✓"
+                  "a": "my (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "His (derived) ✓"
+                  "a": "His (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "Her (derived) ✓"
+                  "a": "Her (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "Her (derived) ✓"
+                  "a": "Her (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "Her (derived) ✓"
+                  "a": "Her (derived)"
                 },
                 {
                   "t": "teach",
@@ -979,27 +979,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "His name is Ahmed. (derived) ✓"
+                  "a": "His name is Ahmed. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "My sister is kind. (derived) ✓"
+                  "a": "My sister is kind. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "My uncle is a police officer. (derived) ✓"
+                  "a": "My uncle is a police officer. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "His car is black. (derived) ✓"
+                  "a": "His car is black. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "Her cousin is tall. (derived) ✓"
+                  "a": "Her cousin is tall. (derived)"
                 },
                 {
                   "t": "teach",
@@ -1008,17 +1008,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "grandfather (derived) ✓"
+                  "a": "grandfather (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "father and mother (derived) ✓"
+                  "a": "father and mother (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "cousin (derived) ✓"
+                  "a": "cousin (derived)"
                 }
               ]
             }
@@ -1100,27 +1100,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "e_am",
-                  "a": "x: exam (derived) ✓"
+                  "a": "x: exam (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e_ample",
-                  "a": "x: example (derived) ✓"
+                  "a": "x: example (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e_it",
-                  "a": "x: exit (derived) ✓"
+                  "a": "x: exit (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "xeam",
-                  "a": "exam (derived) ✓"
+                  "a": "exam (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "xiet",
-                  "a": "exit (derived) ✓"
+                  "a": "exit (derived)"
                 },
                 {
                   "t": "teach",
@@ -1129,22 +1129,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Sentence 1",
-                  "a": "exam (derived) ✓"
+                  "a": "exam (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Sentence 2",
-                  "a": "exit (derived) ✓"
+                  "a": "exit (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Sentence 3",
-                  "a": "exit (derived) ✓"
+                  "a": "exit (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Sentence 4",
-                  "a": "exam (derived) ✓"
+                  "a": "exam (derived)"
                 },
                 {
                   "t": "teach",
@@ -1153,12 +1153,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Riddle 1",
-                  "a": "exit (derived) ✓"
+                  "a": "exit (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Riddle 2",
-                  "a": "exam (derived) ✓"
+                  "a": "exam (derived)"
                 }
               ]
             }
@@ -1201,7 +1201,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "family (derived) ✓"
+                  "a": "family (derived)"
                 },
                 {
                   "t": "teach",
@@ -1228,52 +1228,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. __one",
-                  "a": "ph: phone (derived) ✓"
+                  "a": "ph: phone (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. __oto",
-                  "a": "ph: photo (derived) ✓"
+                  "a": "ph: photo (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. ele__ant",
-                  "a": "ph: elephant (derived) ✓"
+                  "a": "ph: elephant (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. gra__",
-                  "a": "ph: graph (derived) ✓"
+                  "a": "ph: graph (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5. al__abet",
-                  "a": "ph: alphabet (derived) ✓"
+                  "a": "ph: alphabet (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "ophne",
-                  "a": "phone (derived) ✓"
+                  "a": "phone (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "hgapr",
-                  "a": "graph (derived) ✓"
+                  "a": "graph (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "hpoot",
-                  "a": "photo (derived) ✓"
+                  "a": "photo (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "ahelptne",
-                  "a": "elephant (derived) ✓"
+                  "a": "elephant (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "phhalebt",
-                  "a": "alphabet (derived) ✓"
+                  "a": "alphabet (derived)"
                 },
                 {
                   "t": "teach",
@@ -1326,22 +1326,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "My cousin is a doctor. (derived) ✓"
+                  "a": "My cousin is a doctor. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "His grandfather is a farmer. (derived) ✓"
+                  "a": "His grandfather is a farmer. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "She is a teacher. (derived) ✓"
+                  "a": "She is a teacher. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "He wants to be a doctor. (derived) ✓"
+                  "a": "He wants to be a doctor. (derived)"
                 },
                 {
                   "t": "teach",
@@ -1405,17 +1405,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Where do you read books?",
-                  "a": "library (derived) ✓"
+                  "a": "library (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Where do you play with friends?",
-                  "a": "park (derived) ✓"
+                  "a": "park (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Where do you live?",
-                  "a": "house (derived) ✓"
+                  "a": "house (derived)"
                 }
               ]
             },
@@ -1458,7 +1458,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "busy (derived) ✓"
+                  "a": "busy (derived)"
                 }
               ]
             },
@@ -1481,57 +1481,57 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a. buzz",
-                  "a": "zz (derived) ✓"
+                  "a": "zz (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. grass",
-                  "a": "ss (derived) ✓"
+                  "a": "ss (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c. off",
-                  "a": "ff (derived) ✓"
+                  "a": "ff (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. well",
-                  "a": "ll (derived) ✓"
+                  "a": "ll (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "a. bu__",
-                  "a": "zz: buzz (derived) ✓"
+                  "a": "zz: buzz (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. te__",
-                  "a": "ll: tell (derived) ✓"
+                  "a": "ll: tell (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c. mi__",
-                  "a": "ss: miss (derived) ✓"
+                  "a": "ss: miss (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. be__",
-                  "a": "ll: bell (derived) ✓"
+                  "a": "ll: bell (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "zz",
-                  "a": "buzz, fuzz (derived) ✓"
+                  "a": "buzz, fuzz (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "ss",
-                  "a": "less, class (derived) ✓"
+                  "a": "less, class (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "ll",
-                  "a": "tell, well (derived) ✓"
+                  "a": "tell, well (derived)"
                 }
               ]
             }
@@ -1559,17 +1559,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "We visited the Pyramids of Giza. (derived) ✓"
+                  "a": "We visited the Pyramids of Giza. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "I read books at the Alexandria Library. (derived) ✓"
+                  "a": "I read books at the Alexandria Library. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "They visited the Cairo Tower yesterday. (derived) ✓"
+                  "a": "They visited the Cairo Tower yesterday. (derived)"
                 }
               ]
             },
@@ -1612,7 +1612,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "It was the best holiday she ever had. (derived) ✓"
+                  "a": "It was the best holiday she ever had. (derived)"
                 }
               ]
             },
@@ -1635,52 +1635,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a. du__",
-                  "a": "ck: duck (derived) ✓"
+                  "a": "ck: duck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. so__",
-                  "a": "ck: sock (derived) ✓"
+                  "a": "ck: sock (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c. ba__",
-                  "a": "ck: back (derived) ✓"
+                  "a": "ck: back (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. ne__",
-                  "a": "ck: neck (derived) ✓"
+                  "a": "ck: neck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e. tru__",
-                  "a": "ck: truck (derived) ✓"
+                  "a": "ck: truck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "a. uckd",
-                  "a": "duck (derived) ✓"
+                  "a": "duck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. kosc",
-                  "a": "sock (derived) ✓"
+                  "a": "sock (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c. bkac",
-                  "a": "back (derived) ✓"
+                  "a": "back (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. knec",
-                  "a": "neck (derived) ✓"
+                  "a": "neck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e. tkcur",
-                  "a": "truck (derived) ✓"
+                  "a": "truck (derived)"
                 },
                 {
                   "t": "teach",
@@ -1689,22 +1689,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "duck (derived) ✓"
+                  "a": "duck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "broke, stick (derived) ✓"
+                  "a": "broke, stick (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "pack (derived) ✓"
+                  "a": "pack (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "lock (derived) ✓"
+                  "a": "lock (derived)"
                 }
               ]
             },
@@ -1722,27 +1722,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": ". (derived) ✓"
+                  "a": ". (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": ". (derived) ✓"
+                  "a": ". (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 },
                 {
                   "t": "teach",
@@ -1751,27 +1751,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "We went to the amusement park. (derived) ✓"
+                  "a": "We went to the amusement park. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "My house is next to the hospital. (derived) ✓"
+                  "a": "My house is next to the hospital. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "Cairo Tower is very tall. (derived) ✓"
+                  "a": "Cairo Tower is very tall. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "Is the shopping mall open today? (derived) ✓"
+                  "a": "Is the shopping mall open today? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "We walked to the supermarket after school. (derived) ✓"
+                  "a": "We walked to the supermarket after school. (derived)"
                 }
               ]
             }
@@ -1813,7 +1813,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Prepositions in the story",
-                  "a": "in (his room), under (the couch), behind (the curtain), in front of (the TV), between (the two chairs), under (the couch), on (the table) (derived from the story) ✓"
+                  "a": "in (his room), under (the couch), behind (the curtain), in front of (the TV), between (the two chairs), under (the couch), on (the table) (derived from the story)"
                 },
                 {
                   "t": "teach",
@@ -1940,27 +1940,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "cousin (derived) ✓"
+                  "a": "cousin (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "museum (derived) ✓"
+                  "a": "museum (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "pilot (derived) ✓"
+                  "a": "pilot (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "Goodbye (derived) ✓"
+                  "a": "Goodbye (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "farmer (derived) ✓"
+                  "a": "farmer (derived)"
                 },
                 {
                   "t": "teach",
@@ -1969,22 +1969,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Sister (derived) ✓"
+                  "a": "Sister (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "Hospital (derived) ✓"
+                  "a": "Hospital (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "House (derived) ✓"
+                  "a": "House (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "Thank you (derived) ✓"
+                  "a": "Thank you (derived)"
                 },
                 {
                   "t": "teach",
@@ -1993,42 +1993,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "is (derived) ✓"
+                  "a": "is (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "walked (derived) ✓"
+                  "a": "walked (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "eats (derived) ✓"
+                  "a": "eats (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "my (derived) ✓"
+                  "a": "my (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "her (derived) ✓"
+                  "a": "her (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "f.",
-                  "a": "are (derived) ✓"
+                  "a": "are (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "g.",
-                  "a": "played (derived) ✓"
+                  "a": "played (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "h.",
-                  "a": "drives (derived) ✓"
+                  "a": "drives (derived)"
                 },
                 {
                   "t": "teach",
@@ -2037,22 +2037,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "a. My name is Salma. (derived) ✓"
+                  "a": "a. My name is Salma. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "b. The supermarket is near my house. (derived) ✓"
+                  "a": "b. The supermarket is near my house. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "b. She is kind. (derived) ✓"
+                  "a": "b. She is kind. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "b. I play with my cousin. (derived) ✓"
+                  "a": "b. I play with my cousin. (derived)"
                 },
                 {
                   "t": "teach",
@@ -2061,42 +2061,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1-opne",
-                  "a": "open (derived) ✓"
+                  "a": "open (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2-itex",
-                  "a": "exit (derived) ✓"
+                  "a": "exit (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3-ocsk",
-                  "a": "sock (derived) ✓"
+                  "a": "sock (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4-lebl",
-                  "a": "bell (derived) ✓"
+                  "a": "bell (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5-itwhe",
-                  "a": "white (derived) ✓"
+                  "a": "white (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6-hargp",
-                  "a": "graph (derived) ✓"
+                  "a": "graph (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "7-uzbz",
-                  "a": "buzz (derived) ✓"
+                  "a": "buzz (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "8-ehewl",
-                  "a": "wheel (derived) ✓"
+                  "a": "wheel (derived)"
                 },
                 {
                   "t": "teach",
@@ -2105,32 +2105,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1- __oto",
-                  "a": "ph: photo (derived) ✓"
+                  "a": "ph: photo (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2- __ale",
-                  "a": "wh: whale (derived) ✓"
+                  "a": "wh: whale (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3- e__am",
-                  "a": "x: exam (derived) ✓"
+                  "a": "x: exam (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4- tru__",
-                  "a": "ck: truck (derived) ✓"
+                  "a": "ck: truck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5- al__abet",
-                  "a": "ph: alphabet (derived) ✓"
+                  "a": "ph: alphabet (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6- mi__",
-                  "a": "ss: miss (derived) ✓"
+                  "a": "ss: miss (derived)"
                 }
               ]
             },
@@ -2144,22 +2144,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "What (derived) ✓"
+                  "a": "What (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "duck (derived) ✓"
+                  "a": "duck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "exam (derived) ✓"
+                  "a": "exam (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "elephant (derived) ✓"
+                  "a": "elephant (derived)"
                 },
                 {
                   "t": "teach",
@@ -2168,22 +2168,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "on (derived) ✓"
+                  "a": "on (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "under (derived) ✓"
+                  "a": "under (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "in (derived) ✓"
+                  "a": "in (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "next to (derived) ✓"
+                  "a": "next to (derived)"
                 },
                 {
                   "t": "teach",
@@ -2205,27 +2205,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "worried (derived) ✓"
+                  "a": "worried (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "happy (derived) ✓"
+                  "a": "happy (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "helpful (derived) ✓"
+                  "a": "helpful (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "polite (derived) ✓"
+                  "a": "polite (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "sad (derived) ✓"
+                  "a": "sad (derived)"
                 },
                 {
                   "t": "teach",
@@ -2234,27 +2234,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "You help your little brother tie his shoes.",
-                  "a": "e. Helpful (derived) ✓"
+                  "a": "e. Helpful (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "You retry after making a mistake.",
-                  "a": "c. Try again (derived) ✓"
+                  "a": "c. Try again (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "You share your pencils with a classmate.",
-                  "a": "a. Kind (derived) ✓"
+                  "a": "a. Kind (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "You listen quietly when someone is talking.",
-                  "a": "d. Polite (derived) ✓"
+                  "a": "d. Polite (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "You clean your table after lunch.",
-                  "a": "b. Clean (derived) ✓"
+                  "a": "b. Clean (derived)"
                 },
                 {
                   "t": "teach",
@@ -2263,27 +2263,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "rock (derived) ✓"
+                  "a": "rock (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "helped (derived) ✓"
+                  "a": "helped (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "found (derived) ✓"
+                  "a": "found (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "stuck (derived) ✓"
+                  "a": "stuck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "happy (derived) ✓"
+                  "a": "happy (derived)"
                 }
               ]
             }
@@ -2356,12 +2356,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Then (derived) ✓"
+                  "a": "Then (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "Finally (derived) ✓"
+                  "a": "Finally (derived)"
                 }
               ]
             },
@@ -2413,7 +2413,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "They were ___ and ___.",
-                  "a": "happy and proud (derived from the story) ✓"
+                  "a": "happy and proud (derived from the story)"
                 }
               ]
             },
@@ -2431,27 +2431,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": ". (derived) ✓"
+                  "a": ". (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": ". (derived) ✓"
+                  "a": ". (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 }
               ]
             },
@@ -2478,42 +2478,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4a. _ at",
-                  "a": "c: cat (derived) ✓"
+                  "a": "c: cat (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4b. _ ry",
-                  "a": "c: cry (derived) ✓"
+                  "a": "c: cry (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4c. li_ked",
-                  "a": "c: licked (derived) ✓"
+                  "a": "c: licked (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4d. _ arefully",
-                  "a": "c: carefully (derived) ✓"
+                  "a": "c: carefully (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5a. t a c",
-                  "a": "cat (derived) ✓"
+                  "a": "cat (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5b. y c r",
-                  "a": "cry (derived) ✓"
+                  "a": "cry (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5c. s c k t u",
-                  "a": "stuck (derived) ✓"
+                  "a": "stuck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5d. i k c l d e",
-                  "a": "licked (derived) ✓"
+                  "a": "licked (derived)"
                 }
               ]
             }
@@ -2593,17 +2593,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Then (derived) ✓"
+                  "a": "Then (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "but (derived) ✓"
+                  "a": "but (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "and (derived) ✓"
+                  "a": "and (derived)"
                 },
                 {
                   "t": "teach",
@@ -2612,17 +2612,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "One sunny day, Sara went to the city park. (derived) ✓"
+                  "a": "One sunny day, Sara went to the city park. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "She drew a picture with her pencil. (derived) ✓"
+                  "a": "She drew a picture with her pencil. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "She smiled at her friend’s nice face. (derived) ✓"
+                  "a": "She smiled at her friend’s nice face. (derived)"
                 }
               ]
             },
@@ -2645,52 +2645,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1a. _ i t y",
-                  "a": "c: city (derived) ✓"
+                  "a": "c: city (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "1b. _ a c e",
-                  "a": "f: face (derived) ✓"
+                  "a": "f: face (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "1c. _ i c e",
-                  "a": "n: nice (derived) ✓"
+                  "a": "n: nice (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "1d. _ e n c i l",
-                  "a": "p: pencil (derived) ✓"
+                  "a": "p: pencil (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2a. y t i c",
-                  "a": "city (derived) ✓"
+                  "a": "city (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2b. e f a c",
-                  "a": "face (derived) ✓"
+                  "a": "face (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2c. c i e n",
-                  "a": "nice (derived) ✓"
+                  "a": "nice (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2d. l i c n e p",
-                  "a": "pencil (derived) ✓"
+                  "a": "pencil (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Soft “c” sound /s/",
-                  "a": "city, ice, pencil, nice, face, cent (derived) ✓"
+                  "a": "city, ice, pencil, nice, face, cent (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Hard “c” sound /k/",
-                  "a": "cat, cold, coat, cup (derived) ✓"
+                  "a": "cat, cold, coat, cup (derived)"
                 }
               ]
             },
@@ -2821,22 +2821,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Omar was nervous before his first football match. (derived) ✓"
+                  "a": "Omar was nervous before his first football match. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "When the match started, he was worried about making mistakes. (derived) ✓"
+                  "a": "When the match started, he was worried about making mistakes. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "He scored a goal and felt proud. (derived) ✓"
+                  "a": "He scored a goal and felt proud. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "He was happy when his team won the game. (derived) ✓"
+                  "a": "He was happy when his team won the game. (derived)"
                 }
               ]
             },
@@ -2910,27 +2910,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "The boys win the football match.",
-                  "a": "5 (derived) ✓"
+                  "a": "5 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Lina hugs her friend because she cares.",
-                  "a": "4 (derived) ✓"
+                  "a": "4 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "The boys cheer for Omar in his football match.",
-                  "a": "6 (derived) ✓"
+                  "a": "6 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Sara shares food with her sister.",
-                  "a": "3 (derived) ✓"
+                  "a": "3 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "You should tidy up your bed.",
-                  "a": "2 (derived) ✓"
+                  "a": "2 (derived)"
                 }
               ]
             },
@@ -3014,52 +3014,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. _ u m",
-                  "a": "g: gum (derived) ✓"
+                  "a": "g: gum (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. d o _",
-                  "a": "g: dog (derived) ✓"
+                  "a": "g: dog (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. _ o o d",
-                  "a": "g: good (derived) ✓"
+                  "a": "g: good (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. _ r e e n",
-                  "a": "g: green (derived) ✓"
+                  "a": "g: green (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5. b i _",
-                  "a": "g: big (derived) ✓"
+                  "a": "g: big (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.1 m g u",
-                  "a": "gum (derived) ✓"
+                  "a": "gum (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.2 g d o",
-                  "a": "dog (derived) ✓"
+                  "a": "dog (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.3 o g o d",
-                  "a": "good (derived) ✓"
+                  "a": "good (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.4 g n e e r",
-                  "a": "green (derived) ✓"
+                  "a": "green (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.5 g i b",
-                  "a": "big (derived) ✓"
+                  "a": "big (derived)"
                 }
               ]
             },
@@ -3128,27 +3128,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Salma and Youssef had a project at school. (derived) ✓"
+                  "a": "Salma and Youssef had a project at school. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "At first, they didn’t agree. (derived) ✓"
+                  "a": "At first, they didn’t agree. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "Then, they started to share ideas. (derived) ✓"
+                  "a": "Then, they started to share ideas. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "Salma wrote and Youssef drew. (derived) ✓"
+                  "a": "Salma wrote and Youssef drew. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "They showed care and worked well together. (derived) ✓"
+                  "a": "They showed care and worked well together. (derived)"
                 }
               ]
             }
@@ -3195,17 +3195,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Omar and his friends played football at school. (derived) ✓"
+                  "a": "Omar and his friends played football at school. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "They all wanted to score. (derived) ✓"
+                  "a": "They all wanted to score. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "Everyone cheered when Karim scored. (derived) ✓"
+                  "a": "Everyone cheered when Karim scored. (derived)"
                 },
                 {
                   "t": "teach",
@@ -3214,22 +3214,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "They started to pass the ball and help each other.",
-                  "a": "3 (derived) ✓"
+                  "a": "3 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Omar passed to Karim, and Karim scored.",
-                  "a": "4 (derived) ✓"
+                  "a": "4 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Omar and his friends played football at school.",
-                  "a": "1 (derived) ✓"
+                  "a": "1 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Their coach said, “Work as a team!”",
-                  "a": "2 (derived) ✓"
+                  "a": "2 (derived)"
                 }
               ]
             },
@@ -3252,67 +3252,67 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.1",
-                  "a": "g: giraffe (derived) ✓"
+                  "a": "g: giraffe (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "1.2",
-                  "a": "g: Egypt (derived) ✓"
+                  "a": "g: Egypt (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "1.3",
-                  "a": "g: page (derived) ✓"
+                  "a": "g: page (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "1.4",
-                  "a": "g: huge (derived) ✓"
+                  "a": "g: huge (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.1",
-                  "a": "giraffe (derived) ✓"
+                  "a": "giraffe (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.2",
-                  "a": "Egypt (derived) ✓"
+                  "a": "Egypt (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.3",
-                  "a": "page (derived) ✓"
+                  "a": "page (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.4",
-                  "a": "huge (derived) ✓"
+                  "a": "huge (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.1",
-                  "a": "giraffe (derived) ✓"
+                  "a": "giraffe (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.2",
-                  "a": "Egypt (derived) ✓"
+                  "a": "Egypt (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.3",
-                  "a": "page (derived) ✓"
+                  "a": "page (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.4",
-                  "a": "huge (derived) ✓"
+                  "a": "huge (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.5",
-                  "a": "magic (derived) ✓"
+                  "a": "magic (derived)"
                 }
               ]
             }
@@ -3390,27 +3390,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Hady and Salma want to help their neighborhood.",
-                  "a": "1 (derived) ✓"
+                  "a": "1 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "First, they clean the street.",
-                  "a": "2 (derived) ✓"
+                  "a": "2 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "They plant trees near the school.",
-                  "a": "3 (derived) ✓"
+                  "a": "3 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "They donate clothes and toys to children.",
-                  "a": "4 (derived) ✓"
+                  "a": "4 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "They are proud to help.",
-                  "a": "5 (derived) ✓"
+                  "a": "5 (derived)"
                 },
                 {
                   "t": "teach",
@@ -3419,27 +3419,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Hady and Salma want to help their neighborhood. (derived) ✓"
+                  "a": "Hady and Salma want to help their neighborhood. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "First, they clean the street. (derived) ✓"
+                  "a": "First, they clean the street. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "They plant trees near the school. (derived) ✓"
+                  "a": "They plant trees near the school. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "Finally, everyone is happy. (derived) ✓"
+                  "a": "Finally, everyone is happy. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "They are proud to help. (derived) ✓"
+                  "a": "They are proud to help. (derived)"
                 }
               ]
             },
@@ -3513,27 +3513,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Laila has a plan for the future.",
-                  "a": "4 (derived) ✓"
+                  "a": "4 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Karim has a goal to be a doctor.",
-                  "a": "1 (derived) ✓"
+                  "a": "1 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Mariam celebrates passing the exam.",
-                  "a": "6 (derived) ✓"
+                  "a": "6 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "You should take a step to be a better student.",
-                  "a": "3 (derived) ✓"
+                  "a": "3 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Nour tries hard to be a great swimmer.",
-                  "a": "2 (derived) ✓"
+                  "a": "2 (derived)"
                 }
               ]
             },
@@ -3588,12 +3588,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "? (derived) ✓"
+                  "a": "? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": ". (derived) ✓"
+                  "a": ". (derived)"
                 },
                 {
                   "t": "teach",
@@ -3602,12 +3602,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "She is spraying water everywhere. (derived; the book prints “every where” as two words) ✓"
+                  "a": "She is spraying water everywhere. (derived; the book prints “every where” as two words)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "The car spins fast. (derived) ✓"
+                  "a": "The car spins fast. (derived)"
                 }
               ]
             },
@@ -3634,42 +3634,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.1",
-                  "a": "spr (derived) ✓"
+                  "a": "spr (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.2",
-                  "a": "spl (derived) ✓"
+                  "a": "spl (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.3",
-                  "a": "str (derived) ✓"
+                  "a": "str (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.4",
-                  "a": "scr (derived) ✓"
+                  "a": "scr (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6.1",
-                  "a": "spring (derived) ✓"
+                  "a": "spring (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6.2",
-                  "a": "street (derived) ✓"
+                  "a": "street (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6.3",
-                  "a": "splash (derived) ✓"
+                  "a": "splash (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6.4",
-                  "a": "screen (derived) ✓"
+                  "a": "screen (derived)"
                 }
               ]
             },
@@ -3696,32 +3696,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "c. Mona is learning how to ride her red bike.",
-                  "a": "1 (derived) ✓"
+                  "a": "1 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d. She is practicing every day in the garden after school.",
-                  "a": "2 (derived) ✓"
+                  "a": "2 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e. She is holding the bike and walking with it.",
-                  "a": "3 (derived) ✓"
+                  "a": "3 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "a. She is pushing her feet on the pedals.",
-                  "a": "4 (derived) ✓"
+                  "a": "4 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b. Mona is riding around the garden path.",
-                  "a": "5 (derived) ✓"
+                  "a": "5 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "f. She is feeling proud.",
-                  "a": "6 (derived) ✓"
+                  "a": "6 (derived)"
                 }
               ]
             }
@@ -3749,17 +3749,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "his math exam (derived) ✓"
+                  "a": "his math exam (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "very proud and happy (derived) ✓"
+                  "a": "very proud and happy (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "his family (derived) ✓"
+                  "a": "his family (derived)"
                 },
                 {
                   "t": "teach",
@@ -3795,22 +3795,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Yara is a fast runner. (derived) ✓"
+                  "a": "Yara is a fast runner. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "They ran every day at the school field. (derived) ✓"
+                  "a": "They ran every day at the school field. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "Her friend smiled on race day. (derived) ✓"
+                  "a": "Her friend smiled on race day. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "She felt happy and celebrated. (derived) ✓"
+                  "a": "She felt happy and celebrated. (derived)"
                 },
                 {
                   "t": "teach",
@@ -3847,42 +3847,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "proud (derived) ✓"
+                  "a": "proud (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "team (derived) ✓"
+                  "a": "team (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "goal (derived) ✓"
+                  "a": "goal (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "nervous (derived) ✓"
+                  "a": "nervous (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "solution (derived) ✓"
+                  "a": "solution (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "f.",
-                  "a": "plan (derived) ✓"
+                  "a": "plan (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "g.",
-                  "a": "celebrate (derived) ✓"
+                  "a": "celebrate (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "h.",
-                  "a": "excited (derived) ✓"
+                  "a": "excited (derived)"
                 }
               ]
             },
@@ -3900,82 +3900,82 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Hard c",
-                  "a": "cat, cake, screen, come, scratch, cook, car (derived) ✓"
+                  "a": "cat, cake, screen, come, scratch, cook, car (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Soft c",
-                  "a": "pencil, city, rice, face (derived) ✓"
+                  "a": "pencil, city, rice, face (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Hard g",
-                  "a": "good, dog, gum, go (derived) ✓"
+                  "a": "good, dog, gum, go (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Soft g",
-                  "a": "giraffe, page, Egypt, huge (derived) ✓"
+                  "a": "giraffe, page, Egypt, huge (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3a",
-                  "a": "cake (derived) ✓"
+                  "a": "cake (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3b",
-                  "a": "city (derived) ✓"
+                  "a": "city (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3c",
-                  "a": "good (derived) ✓"
+                  "a": "good (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3d",
-                  "a": "giraffe (derived) ✓"
+                  "a": "giraffe (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3e",
-                  "a": "screen (derived) ✓"
+                  "a": "screen (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3f",
-                  "a": "split (derived) ✓"
+                  "a": "split (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4a",
-                  "a": "street (derived) ✓"
+                  "a": "street (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4b",
-                  "a": "screen (derived) ✓"
+                  "a": "screen (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4c",
-                  "a": "cake (derived) ✓"
+                  "a": "cake (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4d",
-                  "a": "face (derived) ✓"
+                  "a": "face (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4e",
-                  "a": "city (derived) ✓"
+                  "a": "city (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4f",
-                  "a": "splash (derived) ✓"
+                  "a": "splash (derived)"
                 }
               ]
             },
@@ -3989,27 +3989,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "tired (derived) ✓"
+                  "a": "tired (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "shy (derived) ✓"
+                  "a": "shy (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "scared (derived) ✓"
+                  "a": "scared (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "excited (derived) ✓"
+                  "a": "excited (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "happy (derived) ✓"
+                  "a": "happy (derived)"
                 },
                 {
                   "t": "teach",
@@ -4042,27 +4042,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Then (derived) ✓"
+                  "a": "Then (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "because (derived) ✓"
+                  "a": "because (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "so (derived) ✓"
+                  "a": "so (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "After (derived) ✓"
+                  "a": "After (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "e.",
-                  "a": "First (derived) ✓"
+                  "a": "First (derived)"
                 },
                 {
                   "t": "teach",
@@ -4071,17 +4071,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "Kareem studied for his exam. (derived) ✓"
+                  "a": "Kareem studied for his exam. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "What did Basel do every day? (derived) ✓"
+                  "a": "What did Basel do every day? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "He felt proud after the speech. (derived) ✓"
+                  "a": "He felt proud after the speech. (derived)"
                 },
                 {
                   "t": "teach",
@@ -4090,42 +4090,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "played (derived) ✓"
+                  "a": "played (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "is eating (derived) ✓"
+                  "a": "is eating (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "visited (derived) ✓"
+                  "a": "visited (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "are running (derived) ✓"
+                  "a": "are running (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "is reading (derived) ✓"
+                  "a": "is reading (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6.",
-                  "a": "watched (derived) ✓"
+                  "a": "watched (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "7.",
-                  "a": "is jumping (derived) ✓"
+                  "a": "is jumping (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "8.",
-                  "a": "cooked (derived) ✓"
+                  "a": "cooked (derived)"
                 }
               ]
             }

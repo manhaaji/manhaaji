@@ -48,27 +48,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "Nile (derived) ✓"
+                  "a": "Nile (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "Crocodiles (derived) ✓"
+                  "a": "Crocodiles (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "hunt (derived) ✓"
+                  "a": "hunt (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "water weeds (derived) ✓"
+                  "a": "water weeds (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(5)",
-                  "a": "insects (derived) ✓"
+                  "a": "insects (derived)"
                 }
               ]
             },
@@ -101,7 +101,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "Birds (they eat small fish, insects, and plants near the river) (derived) ✓"
+                  "a": "Birds (they eat small fish, insects, and plants near the river) (derived)"
                 },
                 {
                   "t": "reveal",
@@ -124,12 +124,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "F (derived: “Not really—they are the kings of the Nile!”) ✓"
+                  "a": "F (derived: “Not really—they are the kings of the Nile!”)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "F (derived) ✓"
+                  "a": "F (derived)"
                 },
                 {
                   "t": "reveal",
@@ -144,7 +144,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "F (derived: big fish eat smaller fish, insects, and tiny creatures) ✓"
+                  "a": "F (derived: big fish eat smaller fish, insects, and tiny creatures)"
                 },
                 {
                   "t": "teach",
@@ -175,7 +175,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Read and check",
-                  "a": "b. Camels, snakes, and foxes (derived) ✓"
+                  "a": "b. Camels, snakes, and foxes (derived)"
                 },
                 {
                   "t": "reveal",
@@ -217,12 +217,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Desert animals rarely find food. (derived) ✓"
+                  "a": "Desert animals rarely find food. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "Camels always store water in their bodies. (derived) ✓"
+                  "a": "Camels always store water in their bodies. (derived)"
                 },
                 {
                   "t": "teach",
@@ -336,7 +336,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "T (derived) ✓"
+                  "a": "T (derived)"
                 },
                 {
                   "t": "reveal",
@@ -355,7 +355,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "The moral",
-                  "a": "a. We should appreciate those who care for us. (derived) ✓"
+                  "a": "a. We should appreciate those who care for us. (derived)"
                 },
                 {
                   "t": "teach",
@@ -364,22 +364,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": "apples (derived) ✓"
+                  "a": "apples (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "weak (derived) ✓"
+                  "a": "weak (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "selfish (derived) ✓"
+                  "a": "selfish (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "strong (derived) ✓"
+                  "a": "strong (derived)"
                 },
                 {
                   "t": "teach",
@@ -410,27 +410,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "__ink",
-                  "a": "bl (blink) (derived) ✓"
+                  "a": "bl (blink) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "__ack",
-                  "a": "cr (crack) (derived) ✓"
+                  "a": "cr (crack) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "__uck",
-                  "a": "tr (truck) (derived) ✓"
+                  "a": "tr (truck) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "__ant",
-                  "a": "pl (plant) (derived) ✓"
+                  "a": "pl (plant) (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "__ops",
-                  "a": "dr (drops) (derived) ✓"
+                  "a": "dr (drops) (derived)"
                 },
                 {
                   "t": "teach",
@@ -475,7 +475,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "The numbers",
-                  "a": "c = 1 (printed), f = 2, a = 3, e = 4, b = 5, d = 6 (derived from the recipe text) ✓"
+                  "a": "c = 1 (printed), f = 2, a = 3, e = 4, b = 5, d = 6 (derived from the recipe text)"
                 },
                 {
                   "t": "teach",
@@ -545,7 +545,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Nile River (derived) ✓"
+                  "a": "Nile River (derived)"
                 },
                 {
                   "t": "reveal",
@@ -560,12 +560,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "Crocodiles (derived) ✓"
+                  "a": "Crocodiles (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "hunt (derived) ✓"
+                  "a": "hunt (derived)"
                 },
                 {
                   "t": "teach",
@@ -719,7 +719,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Read and check",
-                  "a": "c. Doing some sports. (derived) ✓"
+                  "a": "c. Doing some sports. (derived)"
                 }
               ]
             },
@@ -772,7 +772,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "bodies (derived) ✓"
+                  "a": "bodies (derived)"
                 },
                 {
                   "t": "teach",
@@ -884,7 +884,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. organ",
-                  "a": "c. a body part that does a job (derived from the definitions) ✓"
+                  "a": "c. a body part that does a job (derived from the definitions)"
                 },
                 {
                   "t": "reveal",
@@ -913,12 +913,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "T (derived from the text) ✓"
+                  "a": "T (derived from the text)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "T (derived) ✓"
+                  "a": "T (derived)"
                 },
                 {
                   "t": "reveal",
@@ -959,27 +959,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "run (derived) ✓"
+                  "a": "run (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "tree (derived) ✓"
+                  "a": "tree (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "fish (derived) ✓"
+                  "a": "fish (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "jump (derived) ✓"
+                  "a": "jump (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "hat (derived) ✓"
+                  "a": "hat (derived)"
                 },
                 {
                   "t": "teach",
@@ -988,17 +988,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "d – ee – f",
-                  "a": "feed (derived) ✓"
+                  "a": "feed (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "t – o – p",
-                  "a": "pot (derived) ✓"
+                  "a": "pot (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "f – l – g – a",
-                  "a": "flag (derived) ✓"
+                  "a": "flag (derived)"
                 }
               ]
             }
@@ -1069,7 +1069,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "Because they work long hours with kindness and are really our everyday heroes (derived) ✓"
+                  "a": "Because they work long hours with kindness and are really our everyday heroes (derived)"
                 }
               ]
             },
@@ -1130,7 +1130,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "b. active (derived) ✓"
+                  "a": "b. active (derived)"
                 },
                 {
                   "t": "reveal",
@@ -1310,7 +1310,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "Open answer. In the dialog they say they will learn more about how to stay safe and help the planet. (derived) ✓"
+                  "a": "Open answer. In the dialog they say they will learn more about how to stay safe and help the planet. (derived)"
                 }
               ]
             },
@@ -1442,7 +1442,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "(derived) It made farming possible, but it also brought floods, droughts, and hot sandstorms (Khamsin). ✓"
+                  "a": "(derived) It made farming possible, but it also brought floods, droughts, and hot sandstorms (Khamsin)."
                 },
                 {
                   "t": "teach",
@@ -1527,7 +1527,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Pictures (a well, b pond/lake, c flies)",
-                  "a": "1 = b (pond), 2 = a (well), 3 = c (flies) (derived from the pictures) ✓"
+                  "a": "1 = b (pond), 2 = a (well), 3 = c (flies) (derived from the pictures)"
                 }
               ]
             },
@@ -1575,7 +1575,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "T (derived) ✓"
+                  "a": "T (derived)"
                 },
                 {
                   "t": "teach",
@@ -1640,7 +1640,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "The words with vowel digraphs",
-                  "a": "read, book, goat, feet, hear, foot (derived) ✓"
+                  "a": "read, book, goat, feet, hear, foot (derived)"
                 },
                 {
                   "t": "teach",
@@ -1663,7 +1663,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "floods ... weak (derived) ✓"
+                  "a": "floods ... weak (derived)"
                 }
               ]
             }
@@ -1752,32 +1752,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1",
-                  "a": "drought (derived from the picture) ✓"
+                  "a": "drought (derived from the picture)"
                 },
                 {
                   "t": "reveal",
                   "q": "2",
-                  "a": "flood (derived) ✓"
+                  "a": "flood (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3",
-                  "a": "wildfire (derived) ✓"
+                  "a": "wildfire (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4",
-                  "a": "thunderstorm (derived) ✓"
+                  "a": "thunderstorm (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5",
-                  "a": "heat wave (derived) ✓"
+                  "a": "heat wave (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "6",
-                  "a": "sandstorm (derived) ✓"
+                  "a": "sandstorm (derived)"
                 },
                 {
                   "t": "teach",
@@ -1820,12 +1820,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "In a small village, in the summer (derived from the story) ✓"
+                  "a": "In a small village, in the summer (derived from the story)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "unhappy or afraid that something bad may happen (derived) ✓"
+                  "a": "unhappy or afraid that something bad may happen (derived)"
                 },
                 {
                   "t": "reveal",
@@ -1863,17 +1863,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "My Body",
-                  "a": "lungs, muscles (derived) ✓"
+                  "a": "lungs, muscles (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Extreme Weather",
-                  "a": "storm, heat wave (derived) ✓"
+                  "a": "storm, heat wave (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "The Nile River",
-                  "a": "crocodile, water weeds (derived) ✓"
+                  "a": "crocodile, water weeds (derived)"
                 },
                 {
                   "t": "teach",
@@ -1906,22 +1906,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "truck (derived) ✓"
+                  "a": "truck (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "flag (derived) ✓"
+                  "a": "flag (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "bread (derived) ✓"
+                  "a": "bread (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "plant (derived) ✓"
+                  "a": "plant (derived)"
                 }
               ]
             },
@@ -1940,7 +1940,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "never (derived; the item is printed this way) ✓"
+                  "a": "never (derived; the item is printed this way)"
                 },
                 {
                   "t": "reveal",
@@ -1950,7 +1950,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "always (derived; the item is printed this way) ✓"
+                  "a": "always (derived; the item is printed this way)"
                 },
                 {
                   "t": "reveal",
@@ -1969,27 +1969,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "He never watches TV at night. (derived) ✓"
+                  "a": "He never watches TV at night. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "I didn’t drink any milk yesterday. (derived) ✓"
+                  "a": "I didn’t drink any milk yesterday. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "Was there a new city built in Egypt last year? (derived) ✓"
+                  "a": "Was there a new city built in Egypt last year? (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. He never sleeps early. (use \"always\")",
-                  "a": "He always sleeps early. (derived) ✓"
+                  "a": "He always sleeps early. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "5.",
-                  "a": "Bananas are good for my health. (derived) ✓"
+                  "a": "Bananas are good for my health. (derived)"
                 }
               ]
             },
@@ -2087,7 +2087,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Where do we play sports?",
-                  "a": "The picture of the sports field (derived from the pictures) ✓"
+                  "a": "The picture of the sports field (derived from the pictures)"
                 },
                 {
                   "t": "audio",
@@ -2182,12 +2182,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Places for Food and Drink",
-                  "a": "restaurant, coffee shop (derived) ✓"
+                  "a": "restaurant, coffee shop (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Places for Play",
-                  "a": "theme park, club (derived) ✓"
+                  "a": "theme park, club (derived)"
                 },
                 {
                   "t": "teach",
@@ -2248,7 +2248,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Pictures 1-5",
-                  "a": "1. field  2. main square  3. barn  4. community center  5. cottage (derived from the pictures; item 1 is given in the book) ✓"
+                  "a": "1. field 2. main square 3. barn 4. community center 5. cottage (derived from the pictures; item 1 is given in the book)"
                 },
                 {
                   "t": "audio",
@@ -2310,7 +2310,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "animals (the word “meeting” is not needed; derived) ✓"
+                  "a": "animals (the word “meeting” is not needed; derived)"
                 },
                 {
                   "t": "teach",
@@ -2394,12 +2394,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Solution",
-                  "a": "22 x 3 = 66 (derived) ✓"
+                  "a": "22 x 3 = 66 (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "Answer",
-                  "a": "66 oranges (derived) ✓"
+                  "a": "66 oranges (derived)"
                 }
               ]
             },
@@ -2512,17 +2512,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "smart (derived) ✓"
+                  "a": "smart (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "steel (derived) ✓"
+                  "a": "steel (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "reduce (derived) ✓"
+                  "a": "reduce (derived)"
                 },
                 {
                   "t": "teach",
@@ -2616,7 +2616,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "In the fields (derived from the village text) ✓"
+                  "a": "In the fields (derived from the village text)"
                 },
                 {
                   "t": "reveal",
@@ -2757,7 +2757,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Pictures 1-4",
-                  "a": "1. soil  2. sunlight  3. minerals  4. fossil fuel (derived from the pictures) ✓"
+                  "a": "1. soil 2. sunlight 3. minerals 4. fossil fuel (derived from the pictures)"
                 },
                 {
                   "t": "teach",
@@ -2884,7 +2884,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "(derived) Because gold and diamond are precious, valuable minerals that take millions of years to form. ✓"
+                  "a": "(derived) Because gold and diamond are precious, valuable minerals that take millions of years to form."
                 },
                 {
                   "t": "reveal",
@@ -2941,7 +2941,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "less valuable (derived: the text says diamond is more valuable than gold; copper is cheaper than gold) ✓"
+                  "a": "less valuable (derived: the text says diamond is more valuable than gold; copper is cheaper than gold)"
                 },
                 {
                   "t": "reveal",
@@ -2955,17 +2955,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Winter is colder than summer. (derived) ✓"
+                  "a": "Winter is colder than summer. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "Your new tablet is better than your old tablet. (derived) ✓"
+                  "a": "Your new tablet is better than your old tablet. (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "Copper is more useful than gold. (the form 'more useful than' is derived; the book does not say which one is more useful: الكتاب لا يحدد) ✓"
+                  "a": "Copper is more useful than gold. (the form 'more useful than' is derived; the book does not say which one is more useful: الكتاب لا يحدد)"
                 }
               ]
             }
@@ -3081,7 +3081,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "(derived) Because the little digger helped the ship and the ship thanked him. ✓"
+                  "a": "(derived) Because the little digger helped the ship and the ship thanked him."
                 },
                 {
                   "t": "reveal",
@@ -3212,7 +3212,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Numbers",
-                  "a": "minerals 1, wind 2, sunlight 3, fossil fuel 4, water 5, soil 6 are matched to the pictures: minerals = bottom left, wind = top right, sunlight = top middle, fossil fuel = bottom right, water = top left, soil = bottom middle (derived from the pictures) ✓"
+                  "a": "minerals 1, wind 2, sunlight 3, fossil fuel 4, water 5, soil 6 are matched to the pictures: minerals = bottom left, wind = top right, sunlight = top middle, fossil fuel = bottom right, water = top left, soil = bottom middle (derived from the pictures)"
                 },
                 {
                   "t": "teach",
@@ -3397,7 +3397,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Look, read, and match (pictures 1-3)",
-                  "a": "1 = b. The elders, 2 = c. Billie Wind, 3 = a. Billie's family (derived from the pictures) ✓"
+                  "a": "1 = b. The elders, 2 = c. Billie Wind, 3 = a. Billie's family (derived from the pictures)"
                 },
                 {
                   "t": "teach",
@@ -3424,7 +3424,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Look and write (pictures 1-6)",
-                  "a": "1. swamp  2. Everglades  3. alligator  4. splash  5. The Earth  6. shell (derived from the pictures and the story vocabulary) ✓"
+                  "a": "1. swamp 2. Everglades 3. alligator 4. splash 5. The Earth 6. shell (derived from the pictures and the story vocabulary)"
                 },
                 {
                   "t": "reveal",
@@ -3550,7 +3550,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "So she would listen to the Earth and understand (derived from the story). ✓"
+                  "a": "So she would listen to the Earth and understand (derived from the story)."
                 }
               ]
             },
@@ -3593,17 +3593,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Beginning",
-                  "a": "c (derived) ✓"
+                  "a": "c (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Middle",
-                  "a": "a (derived) ✓"
+                  "a": "a (derived)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. End",
-                  "a": "b (derived) ✓"
+                  "a": "b (derived)"
                 },
                 {
                   "t": "teach",
@@ -3730,7 +3730,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "B1",
-                  "a": "Mineral resources like gold, iron, and copper (derived). ✓"
+                  "a": "Mineral resources like gold, iron, and copper (derived)."
                 },
                 {
                   "t": "reveal",
