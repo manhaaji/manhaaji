@@ -3182,22 +3182,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2.1",
+                  "q": "A.2.1 1. Omar is very .................. . He always finishes his homework on time.",
                   "a": "responsible ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2.2",
+                  "q": "A.2.2 2. Climbing the mountain without a guide is a big .................. .",
                   "a": "risk ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2.3",
+                  "q": "A.2.3 3. Every action has a .................. , so think before you act.",
                   "a": "consequence ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2.4",
+                  "q": "A.2.4 4. He made a good .................. to study before the test.",
                   "a": "decision ✓"
                 },
                 {
@@ -3207,33 +3207,33 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3.1",
+                  "q": "B.3.1 1. If I study hard, I .................. (get) good grades.",
                   "a": "will get ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3.2",
+                  "q": "B.3.2 2. You should .................. (goes) to bed early before the test.",
                   "a": "go ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3.3",
+                  "q": "B.3.3 3. If she eats too much candy, she .................. (feel) sick.",
                   "a": "will feel ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3.4",
+                  "q": "B.3.4 4. You should .................. (asking) your parents for advice.",
                   "a": "ask ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3.5",
+                  "q": "B.3.5 5. If she .................. (will be) late, the teacher will be angry.",
                   "a": "is ✓",
                   "exp": "If + present simple: If she is late..."
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3.6",
+                  "q": "B.3.6 6. If he .................. (not come), we’ll leave without him.",
                   "a": "doesn't come ✓"
                 },
                 {
