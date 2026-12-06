@@ -3281,6 +3281,11 @@ window.richLessonData = {
        "title": "١ السحب فوق النيل كما تُرى من القمر الصناعي",
        "blocks": [
         {
+         "t": "audio",
+         "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g5/pri_g5_t1_science/u8/06-enrichment8.mp3",
+         "label": "🎧 استمع إلى ركن إثرائي الفصل ٨"
+        },
+        {
          "t": "teach",
          "html": "تخيّل عادةً أن السماء في مصر صافية طوال الوقت، لكن إذا نظرنا بعين علمية إلى غطاء السحب الذي تعلّمناه في الفصل الثامن، يمكننا اكتشاف شيء جديد."
         },
