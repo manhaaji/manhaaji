@@ -3182,7 +3182,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 4. Which of these places would you most like to visit and why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "I would most like to visit Petra in Jordan, because it is an ancient city carved into red rocks, more than 2,000 years old, and its most famous building, the Treasury, is one of the New Seven Wonders of the World. The choice is the student's own: any of the four places is right if the reason comes from the text, for example Chefchaouen, whose blue streets were believed to bring peace and happiness. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -3285,7 +3285,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. What did Hany discover on the island?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The page gives Hany no discovery of his own. On printed p. 79 the friends together found strange plants, colourful birds and mysterious caves, then \"they discovered beautiful shells, shiny stones, and even a waterfall\"; the hidden cave is Sami's discovery and the maps are Malik's. Hany only suggested splitting into pairs. So the answer is that Hany shared in the group's discoveries of the shells, the stones and the waterfall, and the printed item itself has no separate answer for him. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -3300,12 +3300,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 1. Why do you think Hany asked the group to stay close and safe?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because the island was strange and unknown: they had found strange plants, colourful birds and mysterious caves, so staying close and in pairs meant nobody would get lost or hurt. Faris then led his group carefully to make sure no one was hurt, which is exactly what Hany wanted. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 2. What lesson did the friends learn at the end?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "That freedom is not doing anything you want: it is respecting one another, listening and working together. Sami says he feels free to be himself, and the friends smile because they understand that this freedom comes with respect. (إجابة مقترحة)"
                 }
               ]
             }
@@ -3348,12 +3348,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 3. Why do people bring souvenirs from their travels?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "To keep a memory of the place. Nada bought a necklace in London and calls it the most beautiful souvenir she has ever had, and in the dialog about the Temple of Horus a small statue of Horus reminds Rodayna of her visit. A souvenir also carries part of the local culture, because it is often made by a local artist. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 4. How is travel helpful for learning about different cultures?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because you meet the landmarks and the local traditions yourself instead of only reading about them: Noura visited the Colosseum and learned about many local traditions, and she says travel is one of the best ways to learn about the world. You also try traditional food, hear a new language and see how people live. (إجابة مقترحة)"
                 }
               ]
             },
@@ -3464,7 +3464,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (social media post of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "My trip to Aswan was unforgettable! I started at a Nubian village, where the houses are painted in bright colours. The people were so kind and told us about their traditional music. I watched a beautiful ceremony at sunset and took a boat on the Nile. I bought small souvenirs made by local artists and tasted traditional food that I will never forget. The best part was learning how old and rich this culture is. If you love history and friendly people, Aswan is the place for you! #Aswan #Egypt #Travel (إجابة مقترحة)"
                 }
               ]
             }
@@ -3558,7 +3558,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "D. Writing Ex. 4 (paragraph of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "A country I like very much is Italy. It is famous for its long history, its art and its food. Rome has the Colosseum, one of the oldest landmarks in the world, and Venice has streets of water instead of roads. I would love to try traditional Italian pizza and pasta in the place where they were made. Italians also celebrate many colourful ceremonies and festivals, so there is always something to see. Italy is more crowded than my city, but its culture makes it a country I hope to visit one day. (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
@@ -3967,17 +3967,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 1. Why is helping others important in leadership?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because leadership is not about being the loudest, it is about caring for others and helping them shine, as Hany says when the children leave the island. A leader who helps others makes the whole team stronger and keeps the friendship together. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 2. Why do group names make people kinder?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because a name like \"The Island Explorers\" gives the group a shared identity and reminds them of what they agreed to: appreciate freedom, show respect, and let creativity lead the way. Being part of a named team makes people feel responsible for each other and for the team's good name. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 3. What message would you share with the village?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "I would tell them what the four friends learned: that teamwork and respect make every adventure better, that a leader is the one who helps others shine, and that creativity is worth sharing. I would invite the village children to explore, create and lead with kindness. (إجابة مقترحة)"
                 }
               ]
             }
@@ -4025,7 +4025,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 4. What kind of impact do you think young people can have if they innovate?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "A big one, because young people see everyday problems clearly. Zeina tells of a student whose water-saving device made a big impact on her town, and the dialog says innovations do not have to be perfect at first, they only need to solve a real problem. So one small idea from a young person can help many people. (إجابة مقترحة)"
                 }
               ]
             },
@@ -4131,7 +4131,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (biography of 90-100 words about your role model)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "My role model is my grandfather, Hassan. He grew up in a small village with little money, so he could not go to university. Instead he worked in a workshop and secretly taught himself engineering from old books. He was smart and patient, and after many years he built a small company of his own. He never forgot his village: he honoured his promise and paid for young people there to study. For me he is a hero of quiet victory, and I want to be as generous and hard-working as he is. (إجابة مقترحة)"
                 }
               ]
             }
@@ -4161,7 +4161,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. The ____ of Yasmine's invention was that it cleaned water and produced biofuel at the same time. (a. challenge  b. solution  c. impact  d. risk)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "c. impact ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -4190,7 +4190,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "C. Writing Ex. 3 (biography of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Ahmed Idris was a Nubian soldier in the Egyptian army who served in the Border Guard in the 1970s. In 1973, before the October War, he had a smart idea: to use the Nubian language as a secret code for the army. His idea worked because the language was not written and only Nubian people knew it, so the enemy could not understand the messages and the army sent them safely and secretly. In 2017, President Abdel Fattah El-Sisi honoured him with the Order of the Sinai Star for his great role in the victory. (إجابة مقترحة — the book's own unit text about Ahmed Idris; another famous inventor may be chosen instead)"
                 },
                 {
                   "t": "teach",
@@ -4309,7 +4309,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 1 Ex. 4 (paragraph of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Innovation is important in modern life because it solves real problems. In the text about the family trip to Mount Fuji, a phone with a map showed them the way and a wristband reminded Mother to rest and drink water, so the journey was safe and easy. Dina's statue became a symbol of hope, and a student's water-saving device helped a whole town. Innovation does not have to be perfect at first, it only has to be useful, and that is why we should encourage young people to try new ideas. (إجابة مقترحة)"
                 }
               ]
             },
@@ -4329,22 +4329,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2 (complete the dialog; two friends talking about a recent visit to an art gallery) Dialog (1) The ____ was truly amazing.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "exhibition ✓  The printed dialog on p. 101 has no word box, so other suitable words are also accepted, for example gallery or museum. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (2) What was the most ____ piece you saw?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "impressive ✓  No word box is printed for this dialog, so other suitable adjectives are also accepted, for example amazing or beautiful. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (3) a sculpture by a famous ____.",
-                  "a": "الكتاب لا يحدد"
+                  "a": "artist (or sculptor) ✓  No word box is printed for this dialog, and the sentence itself asks for the person who made the sculpture. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3. Rewrite 1. If she works harder, she will pass the exam. (lazily)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "If she works lazily, she will not pass the exam. ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -4378,7 +4378,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 4 (email of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Hi Laila,\nHow are you? Last Friday our class visited the Egyptian Museum, and I want to tell you about it. The most impressive thing I saw was a small golden statue of a cat, so shiny that it looked new although it is thousands of years old. Our guide explained that the cat was a symbol of protection in ancient Egypt, and that people made such statues to honour their gods. It made me understand how much of our culture comes from that time. You would love it. Write back soon!\nYours,\nHana (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
