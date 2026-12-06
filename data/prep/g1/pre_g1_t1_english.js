@@ -3604,17 +3604,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1",
+                  "q": "a.1 1. Omar wishes to find a .................. that matches his talent.",
                   "a": "a. profession ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2",
+                  "q": "a.2 2. Omar wants to study .................. at university.",
                   "a": "a. medicine ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3",
+                  "q": "a.3 3. Working hard helps Omar .................. his goals.",
                   "a": "d. achieve ✓"
                 },
                 {
@@ -3624,17 +3624,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.4",
+                  "q": "b.4 4. What profession does Omar hope for?",
                   "a": "A doctor. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5",
+                  "q": "b.5 5. How can Omar reach his dream?",
                   "a": "By getting a good education, going to university to study medicine, getting training in hospitals, working hard and practicing a lot. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.6",
+                  "q": "b.6 6. Do you think Omar is a kind person? Why?",
                   "a": "الكتاب لا يحدد"
                 }
               ]
