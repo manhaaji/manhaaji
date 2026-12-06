@@ -299,7 +299,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(٣٠) تفكير إبداعي: أوجد عددًا غير نسبي يقع بين ⁦٠٫٣̄⁩ و ⁦٠٫٦̄⁩ .",
-                  "a": "مثال:<div dir=\"ltr\" style=\"text-align:center\">√13 − 3</div>العدد 13 ليس مربعًا كاملًا فالجذر التربيعي له غير نسبي (ص 3)، وقيمته التقريبية:<div dir=\"ltr\" style=\"text-align:center\">√13 − 3 ≈ 0.6056</div>وهو يقع بين ثلث وثلثين:<div dir=\"ltr\" style=\"text-align:center\">0.333... < 0.6056 < 0.666...</div>(إجابة مقترحة)"
+                  "a": "السؤال مطبوع في ص 7 (سؤال 30). مثال:<div dir=\"ltr\" style=\"text-align:center\">√13 − 3</div>العدد 13 ليس مربعًا كاملًا فالجذر التربيعي له غير نسبي (ص 3)، وقيمته التقريبية:<div dir=\"ltr\" style=\"text-align:center\">√13 − 3 ≈ 0.6056</div>وهو يقع بين ثلث وثلثين:<div dir=\"ltr\" style=\"text-align:center\">0.333... < 0.6056 < 0.666...</div>(إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
