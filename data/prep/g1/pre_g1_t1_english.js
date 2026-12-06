@@ -4235,12 +4235,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1",
+                  "q": "a.1 1. What is the main problem the text talks about?",
                   "a": "الكتاب لا يحدد"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2",
+                  "q": "a.2 2. Name two things the text says we mustn't do to protect the oceans.",
                   "a": "We mustn't throw rubbish into the sea or leave plastic on the beach; we mustn't use plastic bottles and bags every day. ✓"
                 },
                 {
@@ -4250,17 +4250,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "b.4",
+                  "q": "b.4 4. In the first paragraph, the text says our oceans are \"in danger\". What does \"in danger\" mean?",
                   "a": "c. not safe ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5",
+                  "q": "b.5 5. What is the main purpose of this text?",
                   "a": "c. To convince readers to take action and protect the oceans ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.6",
+                  "q": "b.6 6. What kind of text is \" A Global Responsibility\"?",
                   "a": "c. A message that tries to convince you to protect the oceans ✓"
                 }
               ]
@@ -4279,22 +4279,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1",
+                  "q": "4.1 1. I was tired, .............. I went to bed early.",
                   "a": "c. so ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 2. .............. it was raining, we played football.",
                   "a": "a. Although ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 3. He stayed home .............. he had a fever.",
                   "a": "d. because ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.4",
+                  "q": "4.4 4. She studied hard, .............. she passed the exam.",
                   "a": "c. so ✓"
                 },
                 {
@@ -4304,7 +4304,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5",
+                  "q": "5 Read the sentences and complete with the suitable connector.<br>so – But – Although – because<br>1. He was hungry, .............. he made a sandwich.<br>2. We didn’t go out .............. it was very cold.<br>3. .............. I was tired, I kept working.",
                   "a": "1 so 2 because 3 Although ✓",
                   "exp": "The box has four connectors for three blanks; \"But\" is unused (the book has only three blanks)."
                 }
