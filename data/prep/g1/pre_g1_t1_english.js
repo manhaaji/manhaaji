@@ -508,22 +508,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1",
+                  "q": "a.1 What digital device does Joury use to write her assignments?",
                   "a": "c. keyboard ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2",
+                  "q": "a.2 Why does Joury use a microphone?",
                   "a": "c. To record class presentations. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3",
+                  "q": "a.3 Which device is used to make video calls?",
                   "a": "b. webcam ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.4",
+                  "q": "a.4 What does Joury say about the printer?",
                   "a": "c. It is very helpful. ✓"
                 },
                 {
