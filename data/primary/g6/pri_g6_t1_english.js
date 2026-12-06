@@ -1981,27 +1981,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. tailor",
+                  "q": "<span dir=\"ltr\" style=\"display:inline-block\">1. tailor</span>",
                   "a": "first syllable (TAI-lor, from the Tip on p.45) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2. mechanic",
+                  "q": "<span dir=\"ltr\" style=\"display:inline-block\">2. mechanic</span>",
                   "a": "second syllable (me-CHAN-ic, from the Tip on p.45) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3. architect",
+                  "q": "<span dir=\"ltr\" style=\"display:inline-block\">3. architect</span>",
                   "a": "first syllable (AR-chi-tect), derived from standard English stress; the book gives no key"
                 },
                 {
                   "t": "reveal",
-                  "q": "4. officer",
+                  "q": "<span dir=\"ltr\" style=\"display:inline-block\">4. officer</span>",
                   "a": "first syllable (OF-fi-cer), derived from standard English stress; the book gives no key"
                 },
                 {
                   "t": "reveal",
-                  "q": "5. vehicle",
+                  "q": "<span dir=\"ltr\" style=\"display:inline-block\">5. vehicle</span>",
                   "a": "first syllable (VE-hi-cle), derived from standard English stress; the book gives no key"
                 },
                 {
