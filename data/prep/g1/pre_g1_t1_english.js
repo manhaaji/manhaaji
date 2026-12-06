@@ -20,18 +20,18 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1. (1)",
-                  "a": "الكتاب لا يحدد"
+                  "q": "Nada : Hi, Hana! I’m fine, thank you. (1) ………… ?",
+                  "a": "And you? (إجابة مقترحة)",
                 },
                 {
                   "t": "reveal",
-                  "q": "1. (2)",
-                  "a": "الكتاب لا يحدد"
+                  "q": "Nada : (2) ………… this morning?",
+                  "a": "What did you have for breakfast (derived)",
                 },
                 {
                   "t": "reveal",
-                  "q": "1. (3)",
-                  "a": "الكتاب لا يحدد"
+                  "q": "Nada : Great! (3) ………… this afternoon?",
+                  "a": "Do you have English class (derived)",
                 },
                 {
                   "t": "bigex",
@@ -39,27 +39,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2.1",
+                  "q": "2.1 He ………… to school every day.",
                   "a": "c. goes (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.2",
+                  "q": "2.2 The opposite of \"hot\" is ………… .",
                   "a": "b. cold (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.3",
-                  "a": "الكتاب لا يحدد"
+                  "q": "2.3 I would like ………… apple juice, please.",
+                  "a": "b. an (derived)",
                 },
                 {
                   "t": "reveal",
-                  "q": "2.4",
+                  "q": "2.4 Which word means \"something you read\"?",
                   "a": "a. Book (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.5",
+                  "q": "2.5 She is sitting ………… the chair.",
                   "a": "b. on (derived)"
                 },
                 {
@@ -68,27 +68,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "3.1 I would like ………… water, please.",
                   "a": "some (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "3.2 She reads a ………… every evening.",
                   "a": "book (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.3 It’s very ………… in winter.",
                   "a": "cold (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "3.4 The cat is sitting ………… the table.",
                   "a": "on (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.5",
+                  "q": "3.5 He ………… to school by bus.",
                   "a": "goes (derived)"
                 },
                 {
