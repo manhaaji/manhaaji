@@ -2411,37 +2411,37 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2.1",
+                  "q": "2.1 Students need to ………… their time before exams.",
                   "a": "organize ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.2",
+                  "q": "2.2 The teacher will ………… our performance during the test.",
                   "a": "monitor ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.3",
+                  "q": "2.3 Working together helps us ………… better.",
                   "a": "collaborate ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.4",
+                  "q": "2.4 She feels ………… about her presentation skills.",
                   "a": "confident ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.5",
+                  "q": "2.5 Learning a new language is always a ………… .",
                   "a": "challenge ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.6",
+                  "q": "2.6 We should watch our ………… in each subject.",
                   "a": "progress ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.7",
+                  "q": "2.7 The library provides a ………… place to study.",
                   "a": "peaceful ✓"
                 },
                 {
@@ -2457,27 +2457,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1",
+                  "q": "a.1 Students use digital devices like tablets and laptops to ………… .",
                   "a": "c. access information and communicate ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2",
+                  "q": "a.2 One challenge of digital learning is that students must ………… .",
                   "a": "b. learn to use technology wisely and stay focused ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.3",
+                  "q": "b.3 Mention some digital devices students use to learn today.",
                   "a": "Tablets and laptops (also smartboards and video calls in classrooms). ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.4",
+                  "q": "b.4 Name three types of learning styles mentioned in the text.",
                   "a": "Seeing (visual), listening (auditory) and doing activities (kinesthetic). ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "b.5",
+                  "q": "b.5 How do modern classrooms use technology to improve learning?",
                   "a": "They have smartboards and video calls, which help students learn better and connect with people around the world. ✓"
                 },
                 {
@@ -2497,22 +2497,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.1",
+                  "q": "5.1 My brother (always watching / always watches) TV in the evening.",
                   "a": "always watches ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2",
+                  "q": "5.2 A fish (can / can't) fly, but it (can / can't) swim.",
                   "a": "can't ... can ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3",
+                  "q": "5.3 Yesterday, I (go / went) to the library.",
                   "a": "went ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.4",
+                  "q": "5.4 She (is writing / writes) an email right now.",
                   "a": "is writing ✓"
                 },
                 {
