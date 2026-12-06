@@ -1398,7 +1398,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 4.3. What lesson can we learn from Soha's experience?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "That determination beats difficulty. Soha failed a quiz and felt discouraged, but she did not give up: she took the advice to go one rule at a time, worked harder by watching videos, practising with a friend and making posters, and slowly improved until she passed. Her own words are the lesson: it takes courage to keep going, even when something feels difficult. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1491,7 +1491,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3.4. What lesson does the story teach you?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "That not giving up is a win in itself. Laila fell, her knee bled and she was slower than she wanted, but she stood up and finished the race. Her own words give the lesson: she did not win a race or a medal, but she won against her fear. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1583,7 +1583,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 8 (4 sentences about your weekend)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The book asks for the student's own weekend, so the content is open; this is a model that uses both tenses. On Friday, while I was helping my mother in the kitchen, my friend called me. We went out and played football in the park. While we were playing, it started to rain, so we ran home. I was watching a film with my family when my father came back with sweets. (إجابة مقترحة)"
                 }
               ]
             }
@@ -1637,7 +1637,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 4.2. What other ideas do you have for reducing traffic in Cairo?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Ideas of my own, on top of the metro, monorail, bridges and flyovers in the text: encourage car-sharing and school buses, give buses a lane that cars may not use, raise parking fees in the centre and spend the money on public transport, let some employees work from home one or two days a week, and add safe bicycle lanes for short trips. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1766,12 +1766,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Critical thinking 1. What do you think changed the children's opinions of Amal?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Her work at the fair. When the robot spoke and said \"Be yourself. Never give up!\", the children who once laughed at her saw her hard work and creativity, clapped for her, and admired her instead. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Critical thinking 2. What lesson can we learn from Amal's story?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "That being different is not a fault, and that hard work, honesty and determination pay off. Amal stayed true to herself, kept trying until the robot spoke, and in the end inspired others to follow their dreams. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -1844,7 +1844,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2.4. How can students use determination to overcome obstacles?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "By not stopping at the first difficulty. Hany stayed calm, admitted honestly that he was not sure of an answer and promised to research it, and finished his speech. So a student can take one small step at a time, ask for help, accept mistakes, and keep going with honesty. (إجابة مقترحة)"
                 }
               ]
             },
@@ -1925,7 +1925,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (paragraph of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "A challenge I faced was speaking English in front of my class. Last year our teacher asked each of us to give a short talk, and I felt discouraged because I was afraid of making mistakes. At first I wanted to give up, but I decided to prepare a little every day. I practised in front of the mirror, recorded my voice, and asked my sister to listen. On the day I was stressed, but I kept going and finished my talk. That challenge taught me that determination and courage make an obstacle smaller. (إجابة مقترحة)"
                 }
               ]
             }
@@ -2164,7 +2164,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "The Story Ex. 4 A.2 Amal was a ____ girl living in a village. (a. brave  b. curious  c. confident  d. a, b & c)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "d. a, b & c ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -2174,7 +2174,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "The Story Ex. 4 B.2 In your opinion, how did Amal use digital tools responsibly?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "She used the internet only to look for ideas for her robot, she checked her sources to be sure she was learning from safe, trustworthy places, she asked for permission before downloading anything, and she never copied other people's work or shared her personal information. (إجابة مقترحة)"
                 }
               ]
             }
@@ -2609,22 +2609,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 1. Why did they agree that \"no one is the boss\"?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because they were all different and each of them had ideas to give. The rule meant they would work together and listen to everyone, so nobody would give orders and shy Sami could share his ideas for the first time. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 2. How did having respect help the group?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Respect let them be different and still act as one team: they appreciated nature and each other, Malik drew what he loved, Sami felt free to speak, and they all listened to each other's thoughts, so the adventure went well. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 3. Why did Sami feel free to share his ideas for the first time?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Because the group agreed that no one is the boss and that everyone's ideas are listened to, and because they respected each other's thoughts. In that safe atmosphere his shyness did not stop him. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 4. What would happen if someone refused to listen to others' ideas?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "The rule that no one is the boss would break: the shy members would stop sharing, the group would lose ideas and could argue, and the adventure would be less fun. Listening to each other is what kept them together. (إجابة مقترحة)"
                 }
               ]
             }
@@ -2672,7 +2672,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2. 4. If you were an artist, what would you like to make? Why?",
-                  "a": "الكتاب لا يحدد"
+                  "a": "If I were an artist, I would like to make a sculpture from simple materials like paper and metal, because the text shows that ordinary materials can become something original and special, and I would like people to find a message in it. (إجابة مقترحة)"
                 }
               ]
             },
@@ -2749,12 +2749,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(4) acted in many ____ movies",
-                  "a": "الكتاب لا يحدد"
+                  "a": "amazing ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) made him a ____ of Egyptian cinema",
-                  "a": "الكتاب لا يحدد"
+                  "a": "star ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -2764,7 +2764,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(7) Her ____ roles as a kind mother",
-                  "a": "الكتاب لا يحدد"
+                  "a": "original ✓  (إجابة مقترحة)"
                 },
                 {
                   "t": "think",
@@ -2773,7 +2773,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (email of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Hi Eyad,\nHow are you? I hope you are well. I am writing to tell you about the kind of art I like most: painting. I like it because it lets me express my feelings and my imagination without words. My favourite artist uses bright colours and simple shapes, and his pictures look original and amazing. Sometimes I copy a small part of his work to learn from it. I also like that a painting can carry a message that each person understands differently. Write back soon and tell me about your favourite art.\nYours,\nMona (إجابة مقترحة)"
                 }
               ]
             }
@@ -2847,7 +2847,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "C. Writing Ex. 4 (email of 90-100 words)",
-                  "a": "الكتاب لا يحدد"
+                  "a": "Hi Salma,\nHow are you? I want to tell you about something interesting I learned in this unit. I learned that art is much more than painting: it can be a sculpture, a song, a performance, or even a short video. Our teacher told us about Omar Sharif and Amina Rizk, and how their talent made them stars of Egyptian cinema. I also learned that many artists are recognised only later, when people finally connect with their style. I now look at museum pieces in a new way. Write back soon!\nYours,\nNour (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
