@@ -2189,22 +2189,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.1",
+                  "q": "B.1 Patients feel better after taking the ………… regularly.",
                   "a": "c. treatment ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2",
+                  "q": "B.2 My teacher is my ………… because she works hard and always encourages her students.",
                   "a": "a. role model ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.3",
+                  "q": "B.3 We all ………… Malak for working hard and never giving up on her goals.",
                   "a": "a. admire ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "B.4",
+                  "q": "B.4 Winning the gold medal was a big ………… for our team.",
                   "a": "b. achievement ✓"
                 },
                 {
@@ -2214,22 +2214,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "C.1",
+                  "q": "C.1 The soldiers ………… (fight) bravely to protect their country in 1973.",
                   "a": "fought ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.2",
+                  "q": "C.2 She ………… (be) a great leader in the project last year.",
                   "a": "was ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.3",
+                  "q": "C.3 They ………… (have) a big dream.",
                   "a": "had ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "C.4",
+                  "q": "C.4 We ………… (learn) about role models in class last week.",
                   "a": "learned ✓"
                 },
                 {
