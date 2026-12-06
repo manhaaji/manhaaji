@@ -1976,6 +1976,11 @@ window.richLessonData = {
               "title": "Role-Play: AI and the Future",
               "blocks": [
                 {
+                  "t": "audio",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/07-roleplay-ai-future.mp3",
+                  "label": "🎧 Listen to the role-play"
+                },
+                {
                   "t": "teach",
                   "html": "<b>AI and the Future</b> (Role-Play, work with a partner, take turns reading; fill in the blanks with the correct future simple form of the verbs in brackets.)<br>Student A: Have you thought about how AI ___ (change) our lives in the future?<br>Student B: Yes! I think smart robots ___ (customize) to help in homes and schools.<br>Student A: That's cool! AI ___ (be) more advanced soon and do many jobs.<br>Student B: Do you think AI ___ (learn) to understand feelings like people?<br>Student A: I don't know. AI still has some limits, but because of new ideas, it ___ (improve) a lot.<br>Student B: Yes. Also, AI ___ (control) by people to keep us safe and helpful.<br>Student A: I think people and technology ___ (grow) closer with AI.<br>Student B: Me too! AI ___ (create) many new chances for everyone."
                 },
@@ -5012,4 +5017,4 @@ window.richLessonData = {
       ]
     }
   ]
-};
+}
