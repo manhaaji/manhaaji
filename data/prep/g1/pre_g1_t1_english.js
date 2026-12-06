@@ -2893,28 +2893,28 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4.1",
+                  "q": "4.1 What is a synonym of consequence?",
                   "a": "b. Result ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.2",
+                  "q": "4.2 What is a synonym of decision?",
                   "a": "a. Choice ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.3",
+                  "q": "4.3 Mr. Nader is a wise man. What is an antonym of wise?",
                   "a": "a. Foolish ✓",
                   "exp": "The book prints \"a. Foolish\" (the opposite of wise)."
                 },
                 {
                   "t": "reveal",
-                  "q": "4.4",
+                  "q": "4.4 His project has a positive impact on us. What is an antonym of positive?",
                   "a": "b. Negative ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.5",
+                  "q": "4.5 You should be responsible for your decisions. What is an antonym of responsible?",
                   "a": "c. Careless ✓"
                 }
               ]
