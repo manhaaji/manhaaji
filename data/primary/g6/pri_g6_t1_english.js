@@ -1992,17 +1992,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. architect",
-                  "a": "الكتاب لا يحدد"
+                  "a": "first syllable (AR-chi-tect), derived from standard English stress; the book gives no key ✓"
                 },
                 {
                   "t": "reveal",
                   "q": "4. officer",
-                  "a": "الكتاب لا يحدد"
+                  "a": "first syllable (OF-fi-cer), derived from standard English stress; the book gives no key ✓"
                 },
                 {
                   "t": "reveal",
                   "q": "5. vehicle",
-                  "a": "الكتاب لا يحدد"
+                  "a": "first syllable (VE-hi-cle), derived from standard English stress; the book gives no key ✓"
                 },
                 {
                   "t": "teach",
@@ -2979,7 +2979,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Picture 3",
-                  "a": "food (picture of a meal; the book gives no key: الكتاب لا يحدد) (derived from the picture; the book gives no key) ✓"
+                  "a": "food (a plate of pasta; derived from the picture, the book gives no key) ✓"
                 },
                 {
                   "t": "reveal",
