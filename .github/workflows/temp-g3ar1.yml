@@ -1,0 +1,32 @@
+name: temp-g3ar1
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/temp-g3ar1.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCnAgPSAnZGF0YS9wcmltYXJ5L2czL3ByaV9nM190MV9hci5qcycKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm9sZCA9ICciYSI6ICLYqtmOIC0g2LnZjtmE2ZIgLSDZ' >> /tmp/p.b64
+          printf '%s' 'hNmO2YXZkiAtINiq2Y8gLyDZhdmPIC0g2LPZjtinIC0g2KjZjiAtINmC2Y4gLSDYqtmP2YbZkiInCm5ldyA9ICciYSI6ICLYqtmOIC0g2LnZjtmE2ZIgLSDZhNmO2YXZkiAtINiq2Y8gLyDZhdmPIC0g2LPZjtinIC0g2KjZjiAtINmC2Y4gLSDYqdmMIicKYXNzZXJ0' >> /tmp/p.b64
+          printf '%s' 'IHMuY291bnQob2xkKSA9PSAxLCBzLmNvdW50KG9sZCkKcyA9IHMucmVwbGFjZShvbGQsIG5ldykKanNvbi5sb2FkcyhzW3MuaW5kZXgoJz0nKSsxOl0ucnN0cmlwKCkucnN0cmlwKCc7JykpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShz' >> /tmp/p.b64
+          printf '%s' 'KQpwcmludCgnZzMgYXIgc2VnbWVudGF0aW9uIGZpeCBvaycpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/temp-g3ar1.yml
+          git add data/primary/g3/pri_g3_t1_ar.js
+          git commit -m 'fix(g3-ar): correct masabaqa syllable split'
+          git push
