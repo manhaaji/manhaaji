@@ -320,8 +320,19 @@
     </script>
 </head>
 <body>
-<style>.app-gate{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:linear-gradient(135deg,#0a5bd8,#12a5f0);color:#fff;text-decoration:none;padding:14px 18px;font-family:inherit;position:relative;z-index:9999}.app-gate span{font-size:14px;font-weight:800;opacity:.95}.app-gate strong{background:#fff;color:#0a5bd8;border-radius:999px;padding:10px 22px;font-size:16px;font-weight:900;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}</style>
-<a href="/app/" class="app-gate" id="appGate"><span>منهجي الجديد — النسخة الكاملة: شرح خطوة بخطوة، مراجعة، وامتحانات</span><strong>افتح التطبيق ←</strong></a>
+<style id="mzGateCss">
+.mz-gate{position:relative;z-index:99999;font-family:inherit;direction:rtl}
+.mz-gate-card{background:linear-gradient(135deg,#0a5bd8,#12a5f0);color:#fff;padding:14px 16px 16px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;box-shadow:0 6px 18px rgba(10,91,216,.25)}
+.mz-gate-card b{font-size:19px;font-weight:900;display:block;line-height:1.3}
+.mz-gate-card .mz-sub{font-size:13px;font-weight:700;opacity:.95;line-height:1.4}
+.mz-gate-btn{display:inline-block;background:#fff;color:#0a5bd8;border-radius:999px;padding:12px 34px;font-size:17px;font-weight:900;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18);white-space:nowrap}
+.mz-gate-old{color:#fff;font-size:12px;font-weight:800;opacity:.9;text-decoration:underline}
+.mz-gate-strip{display:flex;align-items:center;justify-content:center;gap:10px;background:#0a5bd8;color:#fff;padding:8px 12px;font-size:13px;font-weight:800}
+.mz-gate-strip a{background:#fff;color:#0a5bd8;border-radius:999px;padding:5px 16px;font-weight:900;text-decoration:none;white-space:nowrap}
+@media(min-width:820px){.mz-gate-card{flex-direction:row;justify-content:center;gap:22px;padding:16px 24px;text-align:right}.mz-gate-card .mz-txt{display:flex;flex-direction:column;gap:2px}.mz-gate-card b{font-size:20px}.mz-gate-old{order:3}}
+</style>
+<div class="mz-gate" id="mzGate"><div class="mz-gate-card"><div class="mz-txt"><b>منهجي الجديد</b><span class="mz-sub">التطبيق أسرع وفيه كل المواد والامتحانات</span></div><a class="mz-gate-btn" href="/app/">افتح التطبيق الجديد ←</a><a class="mz-gate-old" href="#subjectsArea" onclick="var e=document.getElementById('subjectsArea')||document.querySelector('.sections,main');if(e){event.preventDefault();e.scrollIntoView({behavior:'smooth'})}">النسخة القديمة (صفحات الدروس)</a></div></div>
+
 
     <header>
         <button id="globalBackBtn" class="global-back-btn" onclick="goBack()" title="رجوع" style="display: none;">
