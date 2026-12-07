@@ -1,0 +1,55 @@
+name: shwfix
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          # -*- coding: utf-8 -*-
+          import io
+          P='data/primary/g1/pri_g1_t1_ar.js'
+          s=io.open(P,encoding='utf-8').read()
+          FIRE=chr(0x1F525); HOOK=chr(0x1F3A3); CASH=chr(0x1F4B5)
+          FEATHER=chr(0x1FAB6); BULB=chr(0x1F4A1); PLATE=chr(0x1F37D)+chr(0xFE0F)
+          REPL=[
+           ('\u0634\u064E\u0631\u064E\u0627\u0639 \u2013 \u0639\u064F\u0634\u0652\u0628 \u2013 \u0631\u0650\u064A\u0634', '\u0634\u064E\u0631\u064E\u0627\u0639 \u2013 \u0639\u064F\u0634\u0652\u0628 \u2013 \u0634\u064F\u0639\u0652\u0644\u064E\u0629'),
+           ('"w": "\u0631\u0650\u064A\u0634"', '"w": "\u0634\u064F\u0639\u0652\u0644\u064E\u0629"'),
+           ('"e": "'+FEATHER+'"', '"e": "'+FIRE+'"'),
+           ('"w": "\u0645\u064E\u0635\u064E\u0627\u0628\u0650\u064A\u062D"', '"w": "\u0645\u064E\u0635\u064E\u0627\u064A\u0650\u062F"'),
+           ('"e": "'+BULB+'"', '"e": "'+HOOK+'"'),
+           ('"w": "\u0628\u064E\u0627\u0642\u0650\u064A"', '"w": "\u063A\u064E\u0627\u0644\u0650\u064A"'),
+           ('"e": "'+PLATE+'"', '"e": "'+CASH+'"'),
+          ]
+          k=0
+          for old,new in REPL:
+              c=s.count(old)
+              if c==0:
+                  print('ABSENT:',repr(old[:20])); continue
+              assert c==1,('multi',old[:20],c)
+              s=s.replace(old,new); k+=1
+          io.open(P,'w',encoding='utf-8').write(s)
+          print('replaced',k)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(ar g1 t1): sheen act3 word and yaa act3 word tiles per book" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/shwfix.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
