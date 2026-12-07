@@ -989,10 +989,21 @@ function selectAction(actionName) {
         window.addEventListener('beforeinstallprompt', (e) => {
             e.preventDefault();
             deferredPrompt = e;
-            if(!localStorage.getItem('pwaPromptSkipped')) {
-                setTimeout(() => { document.getElementById('installAppModal').classList.add('active'); }, 2000);
-            }
+            if(!localStorage.getItem('pwaPromptSkipped')) { scheduleInstallPrompt(); }
         });
+        function scheduleInstallPrompt() {
+            let interacted = false, tries = 0;
+            ['scroll', 'click', 'touchstart', 'keydown'].forEach(ev => window.addEventListener(ev, () => { interacted = true }, { once: true, passive: true }));
+            const attempt = () => {
+                tries++;
+                if (localStorage.getItem('pwaPromptSkipped')) return;
+                if (!interacted && tries < 9) { setTimeout(attempt, 10000); return; }
+                if (window.scrollY < 220 && tries < 12) { setTimeout(attempt, 10000); return; }
+                const m = document.getElementById('installAppModal');
+                if (m && !m.classList.contains('active')) m.classList.add('active');
+            };
+            setTimeout(attempt, 25000);
+        }
         function closeInstallModal() {
             document.getElementById('installAppModal').classList.remove('active');
             localStorage.setItem('pwaPromptSkipped', 'true'); 

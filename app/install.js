@@ -13,7 +13,7 @@
   let bip = null, apkOk = null, apkSize = 0;
 
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }));
-  addEventListener('beforeinstallprompt', e => { e.preventDefault(); bip = e; markBtns(); if (!skipped() && (!ANDROID || apkOk === false)) setTimeout(card, 2500) });
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); bip = e; markBtns(); if (!skipped() && (!ANDROID || apkOk === false) && mzInteracted) setTimeout(card, 25000) });
   addEventListener('appinstalled', () => { bip = null; close(); toast('تم تثبيت منهجي ✓ هتلاقيه على سطح المكتب'); markBtns() });
 
   const checkApk = () => apkOk !== null ? Promise.resolve(apkOk) : fetch(APK, { method: 'HEAD', cache: 'no-store' })
@@ -92,9 +92,19 @@
 
   // ---------- first visit ----------
   if (IN_APP || STANDALONE) return;
-  addEventListener('load', () => setTimeout(async () => {
-    if (skipped()) return;
-    if (ANDROID) { if (await checkApk()) gate(); else if (bip) card(); }
-    else if (IOS) ios();
-  }, 900));
+  // MZ_GATE_DELAY: never cover the first screen — wait for a real interaction, then 25s
+  const MZ_GATE_DELAY = 25000;
+  let mzInteracted = false;
+  ['scroll', 'click', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, () => { mzInteracted = true }, { once: true, passive: true }));
+  addEventListener('load', () => {
+    let tries = 0;
+    const attempt = async () => {
+      tries++;
+      if (skipped()) return;
+      if (!mzInteracted && tries < 9) return setTimeout(attempt, 10000);
+      if (ANDROID) { if (await checkApk()) gate(); else if (bip) card(); }
+      else if (IOS) ios();
+    };
+    setTimeout(attempt, MZ_GATE_DELAY);
+  });
 })();
