@@ -1,0 +1,35 @@
+name: wf4l34
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wf4l34.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCnBhdGggPSAnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9tYXRoLmpzJwpwcmUgPSAnd2luZG93LnJpY2hMZXNzb25EYXRhID0gJwpzID0gaW8ub3BlbihwYXRoLCBlbmNvZGluZz0ndXRmLTgn' >> /tmp/p.b64
+          printf '%s' 'KS5yZWFkKCkKZCA9IGpzb24ubG9hZHMoc1tsZW4ocHJlKTpdLnN0cmlwKClbOi0xXSkKdSA9IGRbJ3VuaXRzJ11bM10KZm9yIGlkeCwgbmFtZSBpbiAoKDMsIHUn2KPYqNi52KfYryDZhdis2YfZiNmE2KknKSwgKDQsIHUn2KfZhNij2LTZg9in2YQg2KfZhNmH2YbY' >> /tmp/p.b64
+          printf '%s' 'r9iz2YrYqSDYp9mE2YXYsdmD2KjYqScpKToKICAgIHggPSB1WydzZWN0aW9ucyddW2lkeF0KICAgIGFzc2VydCBuYW1lIGluIHhbJ3RpdGxlJ10sIHhbJ3RpdGxlJ10KICAgIGFzc2VydCBhbGwoc3RbJ3RpdGxlJ10gIT0gdSfYqtit2YLZgiDZhdmGINmB2YfZhdmD' >> /tmp/p.b64
+          printf '%s' 'JyBmb3Igc3QgaW4geFsnc3RlcHMnXSksIG5hbWUKICAgIHhbJ3N0ZXBzJ10uYXBwZW5kKHsidGl0bGUiOiB1Itiq2K3ZgtmCINmF2YYg2YHZh9mF2YMiLCAiYmxvY2tzIjogWwogICAgICAgIHsidCI6ICJ0ZWFjaCIsICJodG1sIjogdSLYp9iq2KjYuSDYpdix2LTY' >> /tmp/p.b64
+          printf '%s' 'p9iv2KfYqiDYp9mE2YXYudmE2YUg2YTYpdmD2YXYp9mEINmH2LDYpyDYp9mE2YbYtNin2LcuIn1dfSkKaW8ub3BlbihwYXRoLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHByZSArIGpzb24uZHVtcHMoZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICc7XG4n' >> /tmp/p.b64
+          printf '%s' 'KQpjaGsgPSBqc29uLmxvYWRzKGlvLm9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpW2xlbihwcmUpOl0uc3RyaXAoKVs6LTFdKQpmb3IgaWR4IGluICgzLCA0KToKICAgIHByaW50KFtzdFsndGl0bGUnXSBmb3Igc3QgaW4gY2hrWyd1bml0cyddWzNd' >> /tmp/p.b64
+          printf '%s' 'WydzZWN0aW9ucyddW2lkeF1bJ3N0ZXBzJ11dKQpwcmludCgnT0snKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wf4l34.yml
+          git add data/primary/g4/pri_g4_t1_math.js
+          git commit -m 'g4 math t1 u4 lessons 3-4: add check steps'
+          git push
