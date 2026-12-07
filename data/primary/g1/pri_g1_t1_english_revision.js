@@ -2321,7 +2321,7 @@ window.revisionData = {
           "exp": "big ≠ small."
         },
         {
-          "q_ar": "In the dialog, what does Noor say about the cow?",
+          "q_ar": "In the dialog, what does Ziad say about the cow?",
           "options": [
             "The cow is big.",
             "The cow is small.",
