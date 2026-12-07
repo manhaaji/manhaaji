@@ -286,13 +286,14 @@ async function exSetup(key) {
   <div class="fgrid"><div class="fld full"><label>الاسم ثلاثي <em>*</em></label><input class="inp" id="f_nm" maxlength="40" placeholder="مثال: أحمد محمد علي" value="${esc(me.nm || ST.get('name', ''))}"></div>
   <div class="fld"><label>المدرسة</label><input class="inp" id="f_sc" maxlength="50" placeholder="اسم المدرسة (اختياري)" value="${esc(me.sc || '')}"></div>
   <div class="fld"><label>المحافظة</label><select class="inp" id="f_gv"><option value="">اختار المحافظة (اختياري)</option>${GOVS.map(g => `<option ${me.gv === g ? 'selected' : ''}>${g}</option>`).join('')}</select></div>
-  <div class="fld full"><label>الامتحان على</label><select class="inp" id="f_rg"><option value="all">المنهج كله</option>${units.map((u, i) => `<option value="${i + 1}">${esc(clean(u.title).split(/[:：]/)[0])}${utitle(u.title) !== clean(u.title) ? ' — ' + esc(utitle(u.title)) : ''}</option>`).join('')}</select></div></div>
-  <div class="rules"><div>${I('f059')}<b>${AR(Math.min(40, B.length))}</b><small>سؤال</small></div><div>${I('f2f2')}<b>${AR(20)}</b><small>دقيقة</small></div><div>${I('f5a2')}<b>${AR(50)}</b><small>الدرجة النهائية</small></div><div>${I('f559')}<b>${AR(25)}+</b><small>للشهادة</small></div></div>
+  <div class="fld full"><label>الامتحان على</label><select class="inp" id="f_rg" onchange="exQn()"><option value="all">المنهج كله</option>${units.map((u, i) => `<option value="${i + 1}">${esc(clean(u.title).split(/[:：]/)[0])}${utitle(u.title) !== clean(u.title) ? ' — ' + esc(utitle(u.title)) : ''}</option>`).join('')}</select></div></div>
+  <div class="rules"><div>${I('f059')}<b id="exqn">${AR(Math.min(40, B.length))}</b><small>سؤال</small></div><div>${I('f2f2')}<b>${AR(20)}</b><small>دقيقة</small></div><div>${I('f5a2')}<b>${AR(50)}</b><small>الدرجة النهائية</small></div><div>${I('f559')}<b>${AR(25)}+</b><small>للشهادة</small></div></div>
   <p style="color:var(--mut);font-weight:700;font-size:13.5px;line-height:1.9;margin-bottom:14px">${I('f05a')} أول ما تختار الإجابة بننقلك للسؤال اللي بعده تلقائي، وتقدر ترجع لأي سؤال تعدّله قبل التسليم. لو خرجت من الامتحان الوقت بيفضل يعد وهيظهرلك إشعار ترجع منه.</p>
   ${EX ? `<p style="background:#fff0f2;color:#a3162b;border-radius:16px;padding:10px 14px;font-weight:800;margin-bottom:12px">${I('f071')} عندك امتحان ${EX.c.name} شغال — لو بدأت ده هيتلغي.</p>` : ''}
   <button class="btn" style="width:100%;height:58px;font-size:18px" onclick="exStart('${key}')">${I('f04b')} ابدأ الامتحان</button></div></div>`, '#/x', { foot: 1 }); EXB = { key, B }; const xu = sessionStorage.mz_exu; if (xu && $('#f_rg option[value="' + xu + '"]')) $('#f_rg').value = xu; delete sessionStorage.mz_exu
 }
 let EXB = null;
+window.exQn = () => { const rg = $('#f_rg').value; let pool = EXB.B.filter(q => rg === 'all' || q.ch === rg); if (pool.length < 10) pool = EXB.B; const el = $('#exqn'); if (el) el.textContent = AR(Math.min(40, pool.length)) };
 window.exStart = key => {
   const nm = $('#f_nm').value.trim().replace(/\s+/g, ' '); if (nm.length < 3 || !/[؀-ۿa-z]/i.test(nm)) { $('#f_nm').focus(); $('#f_nm').style.boxShadow = 'inset 0 0 0 3px #e0435a'; toast('اكتب اسمك عشان يتكتب على الشهادة'); return }
   const me = { nm, sc: $('#f_sc').value.trim(), gv: $('#f_gv').value }; ST.set('me', me); ST.set('name', nm.split(' ')[0]);
