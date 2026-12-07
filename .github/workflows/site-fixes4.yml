@@ -1,0 +1,27 @@
+name: site fixes 4
+on:
+  push:
+    paths:
+      - '.github/workflows/site-fixes4.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo "aW1wb3J0IGlvCmY9J2FwcC9hcHAuanMnCnM9aW8ub3BlbihmLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpBPSJhc3luYyBmdW5jdGlvbiBzdWJqZWN0KGtleSkgeyIKST0iY29uc3QgVU5WRVIgPSB7IG51cnNpbmdfZzJfdDI6IDEgfTtcbmNvbnN0IHVudmVyID0gayA9PiBVTlZFUltrXSA/IGA8ZGl2IGNsYXNzPVwid3JhcFwiPjxkaXYgY2xhc3M9XCJlbXB0eVwiIHN0eWxlPVwiZm9udC1zaXplOjEzcHg7b3BhY2l0eTouNzVcIj4mIzk4ODg7JiM2NTAzOTsgXHUwNjQ1XHUwNjJkXHUwNjJhXHUwNjQ4XHUwNjQ5IFx1MDYyN1x1MDY0NFx1MDY0NVx1MDYyN1x1MDYyZlx1MDYyOSBcdTA2MmZcdTA2NDcgXHUwNjQ0XHUwNjMzXHUwNjQ3IFx1MDY0NVx1MDYzNCBcdTA2NDVcdTA2MmFcdTA2MmRcdTA2NDJcdTA2NDIgXHUwNjQ1XHUwNjQ2IFx1MDY0M1x1MDYyYVx1MDYyN1x1MDYyOCBcdTA2MjdcdTA2NDRcdTA2NDhcdTA2MzJcdTA2MjdcdTA2MzFcdTA2MjkuPC9kaXY+PC9kaXY+YCA6ICcnO1xuYXN5bmMgZnVuY3Rpb24gc3ViamVjdChrZXkpIHsiCk89ImlmICghTCkgcmV0dXJuIHNoZWxsKGhlYWQgKyBhY3RzICsgKHdpbmRvdy5fX2xmID8gbG9hZEZhaWwoKSIKTj0iaWYgKCFMKSByZXR1cm4gc2hlbGwoaGVhZCArIGFjdHMgKyB1bnZlcihrZXkpICsgKHdpbmRvdy5fX2xmID8gbG9hZEZhaWwoKSIKaWYgJ2NvbnN0IFVOVkVSJyBpbiBzOgogICAgcHJpbnQoJ2FscmVhZHknKQplbHNlOgogICAgYyA9IHMuY291bnQoQSkKICAgIGlmIGMgIT0gMTogcmFpc2UgU3lzdGVtRXhpdCgnYW5jaG9yICcgKyBzdHIoYykpCiAgICBzID0gcy5yZXBsYWNlKEEsIEksIDEpCiAgICBpZiBzLmNvdW50KE8pICE9IDE6IHJhaXNlIFN5c3RlbUV4aXQoJ2FuY2hvcjInKQogICAgcyA9IHMucmVwbGFjZShPLCBOKQogICAgaW8ub3BlbihmLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCiAgICBwcmludCgncGF0Y2hlZCcpCg==" | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+          git config user.name manhaaji
+          git config user.email manhaaji@users.noreply.github.com
+          git add -A
+          git commit -m "feat(app): mark subjects whose source is not yet verified" || true
+          git push
+      - name: cleanup
+        run: |
+          git rm -q .github/workflows/site-fixes4.yml || true
+          git commit -m "chore: drop temp workflow" || true
+          git push || true
