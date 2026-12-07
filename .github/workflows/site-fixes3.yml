@@ -1,12 +1,27 @@
-import io
-f='app/app.js'
-o='const units = L ? L.units : (R && R.chaptersTitles ? R.chaptersTitles.slice(1).map(t => ({ title: t })) : []);'
-n='const ct = R && R.chaptersTitles, units = L ? L.units : (ct ? (Array.isArray(ct) ? ct.slice(1) : Object.keys(ct).map(k => ct[k])).map(t => ({ title: t })) : []);'
-s=io.open(f,encoding='utf-8').read()
-if n in s:
-    print('already')
-else:
-    c=s.count(o)
-    if c!=1: raise SystemExit('anchor '+str(c))
-    io.open(f,'w',encoding='utf-8').write(s.replace(o,n))
-    print('patched')
+name: site fixes 3
+on:
+  push:
+    paths:
+      - '.github/workflows/site-fixes3.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo "aW1wb3J0IGlvCmY9J2FwcC9hcHAuanMnCm89J2NvbnN0IHVuaXRzID0gTCA/IEwudW5pdHMgOiAoUiAmJiBSLmNoYXB0ZXJzVGl0bGVzID8gUi5jaGFwdGVyc1RpdGxlcy5zbGljZSgxKS5tYXAodCA9PiAoeyB0aXRsZTogdCB9KSkgOiBbXSk7JwpuPSdjb25zdCBjdCA9IFIgJiYgUi5jaGFwdGVyc1RpdGxlcywgdW5pdHMgPSBMID8gTC51bml0cyA6IChjdCA/IChBcnJheS5pc0FycmF5KGN0KSA/IGN0LnNsaWNlKDEpIDogT2JqZWN0LmtleXMoY3QpLm1hcChrID0+IGN0W2tdKSkubWFwKHQgPT4gKHsgdGl0bGU6IHQgfSkpIDogW10pOycKcz1pby5vcGVuKGYsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmlmIG4gaW4gczoKICAgIHByaW50KCdhbHJlYWR5JykKZWxzZToKICAgIGM9cy5jb3VudChvKQogICAgaWYgYyE9MTogcmFpc2UgU3lzdGVtRXhpdCgnYW5jaG9yICcrc3RyKGMpKQogICAgaW8ub3BlbihmLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzLnJlcGxhY2UobyxuKSkKICAgIHByaW50KCdwYXRjaGVkJykK" | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+          git config user.name manhaaji
+          git config user.email manhaaji@users.noreply.github.com
+          git add -A
+          git commit -m "fix(app): exam setup accepts chaptersTitles as an object" || true
+          git push
+      - name: cleanup
+        run: |
+          git rm -q .github/workflows/site-fixes3.yml || true
+          git commit -m "chore: drop temp workflow" || true
+          git push || true
