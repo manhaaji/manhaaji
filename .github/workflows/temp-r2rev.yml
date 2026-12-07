@@ -1,0 +1,31 @@
+name: temp-r2rev
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/temp-r2rev.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnZGF0YS9wcmltYXJ5L2cyL3ByaV9nMl90MV9yZWxpZ2lvbl9yZXZpc2lvbi5qcycKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmFzc2VydCBzLmNvdW50KCfYo9mO2LHZ' >> /tmp/p.b64
+          printf '%s' 'ktio2ZDYudmP2YjYpycpID09IDEsICdhbmNob3IgY291bnQgd3JvbmcnCnMgPSBzLnJlcGxhY2UoJ9ij2Y7YsdmS2KjZkNi52Y/ZiNinJywgJ9in2LHZktio2Y7YudmP2YjYpycpCmFzc2VydCBzLmNvdW50KCfYo9mO2LHZktio2ZDYudmP2YjYpycpID09IDAgYW5k' >> /tmp/p.b64
+          printf '%s' 'IHMuY291bnQoJ9in2LHZktio2Y7YudmP2YjYpycpID09IDEKaW8ub3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdyZXYgcGF0Y2ggb2snKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/temp-r2rev.yml
+          git add data/primary/g2/pri_g2_t1_religion_revision.js
+          git commit -m 'fix(g2-rel-rev): arbAAu spelling in matching item'
+          git push
