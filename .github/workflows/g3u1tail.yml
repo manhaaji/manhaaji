@@ -1,0 +1,35 @@
+name: g3u1tail
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g3u1tail.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nMy9wcmlfZzNfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpyZXBzPVsKKCLZitmP2K3Zjtiv2ZDZkdiv2Y8g2KfZhNmS2YHZkNmD2ZLYsdmO2KnZjiDYp9mE2LHZjtmR2KbZkNmK' >> /tmp/p.b64
+          printf '%s' '2LPZjtip2Y4uINmK2Y7YqtmO2LnZjtix2Y7ZkdmB2Y8g2YXZj9mB2ZLYsdmO2K/Zjtin2KrZjSDYrNmO2K/ZkNmK2K/Zjtip2Ysg2YXZkNmG2ZIg2K7ZkNmE2Y7Yp9mE2ZAg2KfZhNiq2Y7Zkdix2Y7Yp9iv2Y/ZgdmQLiIsCiAi2YrZj9it2Y7Yr9mQ2ZHYr9mPINin' >> /tmp/p.b64
+          printf '%s' '2YTZktmB2ZDZg9mS2LHZjtip2Y4g2KfZhNix2Y7Zkdim2ZDZitiz2Y7YqdmOLiDZitmP2KzZkNmK2KjZjyDYudmO2YbZkiDYo9mO2LPZktim2ZDZhNmO2KnZjSDYrdmO2YjZktmE2Y4g2KfZhNiq2Y7ZkdmB2Y7Yp9i12ZDZitmE2ZAg2KfZhNmS2KPZjtiz2Y7Yp9iz' >> /tmp/p.b64
+          printf '%s' '2ZDZitmO2ZHYqdmQINmB2ZDZiiDYp9mE2YbZjtmR2LXZkNmRLiDZitmO2KrZjti52Y7YsdmO2ZHZgdmPINmF2Y/ZgdmS2LHZjtiv2Y7Yp9iq2Y0g2KzZjtiv2ZDZitiv2Y7YqdmLINmF2ZDZhtmSINiu2ZDZhNmO2KfZhNmQINin2YTYqtmO2ZHYsdmO2KfYr9mP2YHZ' >> /tmp/p.b64
+          printf '%s' 'kC4iKSwKKCLZiNmO2YPZjtmK2ZLZgdmOINmK2Y/ZhdmS2YPZkNmG2Y8g2KPZjtmG2ZIg2KPZjtiq2Y7YtdmO2LHZjtmR2YHZjiDZgdmQ2Yog2YfZjtiw2Y7YpyDYp9mE2ZLZhdmO2YjZktmC2ZDZgdmQ2J8iLAogItmI2Y7Zg9mO2YrZktmB2Y4g2YrZj9mF2ZLZg9mQ' >> /tmp/p.b64
+          printf '%s' '2YbZj9mG2ZDZiiDYo9mO2YbZkiDYo9mO2KrZjti12Y7YsdmO2ZHZgdmOINmB2ZDZiiDZh9mO2LDZjtinINin2YTZktmF2Y7ZiNmS2YLZkNmB2ZDYnyIpLApdCmZvciBhLGIgaW4gcmVwczoKICAgIGM9cy5jb3VudChhKTsgYXNzZXJ0IGM9PTEsKGMsYVs6NDBdKTsg' >> /tmp/p.b64
+          printf '%s' 'cz1zLnJlcGxhY2UoYSxiKQppby5vcGVuKHAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdvaycsbGVuKHMpKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g3u1tail.yml
+          git add data/primary/g3/pri_g3_t1_ar.js
+          git commit -m 'fix(g3-ar): nasheed aims + family-talk wording to book text'
+          git push
