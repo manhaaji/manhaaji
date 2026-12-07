@@ -3485,7 +3485,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Unit 6: Dare to Dream</b><br><b>Speaking:</b> talk about goals, dreams, and how to achieve them; retell events from short stories; pronounce words with three consonant clusters correctly.<br><b>Listening:</b> identify vocabulary related to goal setting; recall events from the short stories.<br><b>Reading:</b> read short stories that include goal setting expressions; recognize sentences in the present continuous tense, and words with three consonant clusters.<br><b>Writing:</b> write simple sentences about goals and success; write simple sentences using the present continuous tense and correct punctuation."
+                  "html": "<b>Unit 6: Dare to Dream</b><br><br><b>Speaking</b><br>• Talk about goals, dreams, and how to achieve them.<br>• Retell events from short stories.<br>• Pronounce words with three consonant clusters correctly.<br><br><b>Listening</b><br>• Identify vocabulary related to goal setting.<br>• Recall events from the short stories.<br><br><b>Reading</b><br>• Read short stories that include goal setting expressions.<br>• Recognize sentences in the present continuous tense, and words with three consonant clusters.<br><br><b>Writing</b><br>• Write simple sentences about goals and success.<br>• Write simple sentences using the present continuous tense and correct punctuation."
                 }
               ]
             }
