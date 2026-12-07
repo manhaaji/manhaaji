@@ -1,0 +1,51 @@
+name: instbar
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          # -*- coding: utf-8 -*-
+          import io
+          p='app/gate.css'
+          s=io.open(p,encoding='utf-8').read()
+          add = """
+          /* mobile: the PC install card becomes a slim bar so it never covers lesson text */
+          @media(max-width:1023px){
+            .ig.pc{left:8px;right:8px;bottom:calc(78px + env(safe-area-inset-bottom))}
+            .ig.pc .igc{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;padding:8px 10px;border-radius:14px}
+            .ig.pc .igc .igh{display:none}
+            .ig.pc .igc p{font-size:12px;line-height:1.45;margin:0;max-height:2.9em;overflow:hidden}
+            .ig.pc .igr{gap:6px;align-items:center}
+            .ig.pc .igc .igb{height:34px;font-size:12.5px;padding:0 10px;flex:0 0 auto;box-shadow:none}
+            .ig.pc .igc .igk{font-size:12px;padding:2px 4px}
+          }
+          """
+          if 'slim bar' in s:
+              print('already')
+          else:
+              io.open(p,'w',encoding='utf-8').write(s.rstrip('\n')+'\n'+add); print('css appended')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(app): slim install bar on mobile widths" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/instbar.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
