@@ -1,0 +1,27 @@
+name: site fixes 7
+on:
+  push:
+    paths:
+      - '.github/workflows/site-fixes7.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo "aW1wb3J0IGlvCmY9J2FwcC9hcHAuanMnCnM9aW8ub3BlbihmLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpPPSJpZiAoIUwpIHJldHVybiBzaGVsbChoZWFkICsgYWN0cyArIHVudmVyKGtleSkgKyAod2luZG93Ll9fbGYgPyBsb2FkRmFpbCgpIDogJzxkaXYgY2xhc3M9XCJlbXB0eVwiPlx1MDYyN1x1MDY0NFx1MDYzNFx1MDYzMVx1MDYyZCBcdTA2NDRcdTA2MzNcdTA2NDcgXHUwNjI4XHUwNjRhXHUwNjJhXHUwNjJjXHUwNjQ3XHUwNjMyIFx1MjAxNCBcdTA2MmFcdTA2NDJcdTA2MmZcdTA2MzEgXHUwNjJhXHUwNjMxXHUwNjI3XHUwNjJjXHUwNjM5IFx1MDY0OFx1MDYyYVx1MDY0NVx1MDYyYVx1MDYyZFx1MDY0NjwvZGl2PicpICsgJzwvZGl2PicsICcjLycsIHsgZm9vdDogMSB9KTsiCk49ImlmICghTCkgcmV0dXJuIHNoZWxsKGhlYWQgKyBhY3RzICsgdW52ZXIoa2V5KSArICh3aW5kb3cuX19sZiA/IGxvYWRGYWlsKCkgOiAnJykgKyAnPC9kaXY+JywgJyMvJywgeyBmb290OiAxIH0pOyIKaWYgTiBpbiBzOgogICAgcHJpbnQoJ2FscmVhZHknKQplbHNlOgogICAgYz1zLmNvdW50KE8pCiAgICBpZiBjIT0xOiByYWlzZSBTeXN0ZW1FeGl0KCdhbmNob3IgJytzdHIoYykpCiAgICBpby5vcGVuKGYsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMucmVwbGFjZShPLE4pKQogICAgcHJpbnQoJ3BhdGNoZWQnKQo=" | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+          git config user.name manhaaji
+          git config user.email manhaaji@users.noreply.github.com
+          git add -A
+          git commit -m "fix(app): drop the leftover 'lesson coming soon' line" || true
+          git push
+      - name: cleanup
+        run: |
+          git rm -q .github/workflows/site-fixes7.yml || true
+          git commit -m "chore: drop temp workflow" || true
+          git push || true
