@@ -1,0 +1,43 @@
+name: fix-g2en-u4-brush-hint
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g2/pri_g2_t1_english.js'
+          s=io.open(p,encoding='utf-8').read()
+          assert s.count('_s_u_h_b_r')==1
+          i=s.index('_s_u_h_b_r')
+          j=s.rindex('(',0,i); k=s.rindex(')',0,i)
+          old=s[j:k+1]
+          assert 'r' in old and 'b' in old, old
+          new='(\u064a\u0628\u062f\u0623 \u0628\u0640 b \u0648\u0641\u064a\u0647 r)'
+          s=s[:j]+new+s[k+1:]
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('ok', s.count('_s_u_h_b_r'))
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(g2 en u4): brush letter hint" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/fix-g2en-u4-brush-hint.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
