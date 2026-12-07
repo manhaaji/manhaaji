@@ -1,0 +1,51 @@
+name: ghnum2
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          # -*- coding: utf-8 -*-
+          import io
+          P='data/primary/g1/pri_g1_t1_ar.js'
+          s=io.open(P,encoding='utf-8').read()
+          REPL=[
+           ('(\u0644): \u0644\u0650\u0633\u064E\u0627\u0646 \u2013 \u062C\u064E\u0645\u064E\u0644 \u2013 \u0637\u064E\u0627\u0626\u0650\u0631\u064E\u0629 \u2013 \u0645\u064E\u0644\u0652\u0639\u064E\u0628 \u2013 \u063A\u064E\u0632\u064E\u0627\u0644 \u2013 \u0643\u0650\u062A\u064E\u0627\u0628',
+            '(\u0644): \u0644\u0650\u0633\u064E\u0627\u0646 \u2013 \u0644\u064E\u0628\u064E\u0646 \u2013 \u0644\u064F\u0639\u0652\u0628\u064E\u0629 \u2013 \u0645\u064E\u0644\u0652\u0639\u064E\u0628 \u2013 \u063A\u064E\u0632\u064E\u0627\u0644 \u2013 \u0643\u0650\u062A\u064E\u0627\u0628'),
+           ('(\u0633): \u0633\u064E\u0645\u064E\u0643\u064E\u0629 \u2013 \u0644\u0650\u0633\u064E\u0627\u0646 \u2013 \u0623\u064F\u062E\u0652\u062A\u0650\u064A \u2013 \u0643\u064F\u0631\u0652\u0633\u0650\u064A \u2013 \u0631\u064E\u0623\u0652\u0633 \u2013 \u062C\u064E\u0644\u064E\u0633\u064E',
+            '(\u0633): \u0633\u064E\u0645\u064E\u0643\u064E\u0629 \u2013 \u0633\u064E\u0644\u0652\u062D\u064E\u0641\u064E\u0627\u0629 \u2013 \u0623\u064F\u062E\u0652\u062A\u0650\u064A \u2013 \u0643\u064F\u0631\u0652\u0633\u0650\u064A \u2013 \u0631\u064E\u0623\u0652\u0633 \u2013 \u062C\u064E\u0644\u064E\u0633\u064E'),
+           ('\u0634\u064E\u062C\u064E\u0631\u064E\u0629 \u2013 \u0623\u064E\u0631\u064F\u0632 \u2013 \u0631\u064F\u0645\u064E\u0651\u0627\u0646 \u2013 \u0623\u064F\u0645\u0651', '\u0634\u064E\u062C\u064E\u0631\u064E\u0629 \u2013 \u0623\u064E\u0631\u064F\u0632\u0651 \u2013 \u0631\u064F\u0645\u064E\u0651\u0627\u0646 \u2013 \u0623\u064F\u0645\u0651'),
+          ]
+          k=0
+          for old,new in REPL:
+              c=s.count(old)
+              if c==0:
+                  print('absent:',old[:20]); continue
+              assert c==1,('multi',old[:20],c)
+              s=s.replace(old,new); k+=1
+          io.open(P,'w',encoding='utf-8').write(s)
+          print('replaced',k)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(ar g1 t1): lam/sin/ra activity-3 word lists match the textbook" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/ghnum2.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
