@@ -1,0 +1,31 @@
+name: g3u2l1
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g3u2l1.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nMy9wcmlfZzNfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphPSIo2KwpINiq2Y/YrtmO2LLZkNmR2YbZjyDYp9mE2LLZjtmR2YfZktix2Y7YqdmPINin2YTZktmF2Y7Yp9ih2Y4g' >> /tmp/p.b64
+          printf '%s' '2YTZkNmB2Y7YtdmS2YTZkCDYp9mE2LXZjtmR2YrZktmB2ZAuIgpiPSIo2KwpINiq2Y/YrtmO2LLZkNmR2YbZjyDYp9mE2LLZjtmR2YfZktix2Y7YqdmPINin2YTZktmF2Y7Yp9ih2Y4g2YTZkNmB2Y7YttmS2YTZkCDYp9mE2LXZjtmR2YrZktmB2ZAuIgphc3NlcnQg' >> /tmp/p.b64
+          printf '%s' 'cy5jb3VudChhKT09MSwgcy5jb3VudChhKQpzPXMucmVwbGFjZShhLGIpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ29rJyxsZW4ocykpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g3u2l1.yml
+          git add data/primary/g3/pri_g3_t1_ar.js
+          git commit -m 'fix(g3-ar): u2 listening activity 1 (c) to book wording'
+          git push
