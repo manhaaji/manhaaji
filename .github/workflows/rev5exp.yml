@@ -1,0 +1,43 @@
+name: rev5exp
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          # -*- coding: utf-8 -*-
+          import io
+          p='data/primary/g2/pri_g2_t1_math_revision.js'
+          s=io.open(p,encoding='utf-8').read()
+          pairs=[('\u0664\u0667 \u0645\u0645 = \u0664 \u0633\u0645 \u0648\u0667 \u0645\u0645 \u0633\u0645 \u0648 \u0664 \u0633\u0645 \u0648\u0667 \u0645\u0645 \u0645\u0645.','\u0664\u0667 \u0645\u0645 = \u0664 \u0633\u0645 \u0648\u0667 \u0645\u0645.'),
+                 ('\u0666\u0668 \u0645\u0645 = \u0666 \u0633\u0645 \u0648\u0668 \u0645\u0645 \u0633\u0645 \u0648 \u0666 \u0633\u0645 \u0648\u0668 \u0645\u0645 \u0645\u0645.','\u0666\u0668 \u0645\u0645 = \u0666 \u0633\u0645 \u0648\u0668 \u0645\u0645.'),
+                 ('\u0662\u0669 \u0645\u0645 = \u0662 \u0633\u0645 \u0648\u0669 \u0645\u0645 \u0633\u0645 \u0648 \u0662 \u0633\u0645 \u0648\u0669 \u0645\u0645 \u0645\u0645.','\u0662\u0669 \u0645\u0645 = \u0662 \u0633\u0645 \u0648\u0669 \u0645\u0645.')]
+          for a,b in pairs:
+              assert s.count(a)==1,(a,s.count(a))
+              s=s.replace(a,b)
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('ok')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "rev5exp" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/rev5exp.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
