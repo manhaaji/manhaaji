@@ -1,0 +1,15 @@
+import io
+PAIRS = [
+  ('app/app.js', 'const one = (tag, ms) => new Promise(ok => {', 'const one = (srcId, tag, ms) => new Promise(ok => {'),
+  ('app/app.js', "s.src = DATA + id + '.js' + (tag ? '?r=' + tag : '');", "s.src = DATA + srcId + '.js' + (tag ? '?r=' + tag : '');"),
+  ('app/app.js', 'let r = await one(0, 12000); if (!r) r = await one(Date.now(), 20000);', 'let r = await one(id, 0, 12000); if (!r) r = await one(id, Date.now(), 20000); if (!r && rev) r = await one(key, 0, 12000);'),
+]
+for f, o, n in PAIRS:
+    s = io.open(f, encoding="utf-8").read()
+    if n in s:
+        print("already", f); continue
+    c = s.count(o)
+    if c != 1:
+        raise SystemExit("anchor count " + str(c) + " in " + f)
+    io.open(f, "w", encoding="utf-8").write(s.replace(o, n))
+    print("patched", f)
