@@ -1,0 +1,45 @@
+name: wf3l5b
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wf3l5b.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCgpwYXRoID0gJ2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfbWF0aC5qcycKcHJlID0gJ3dpbmRvdy5yaWNoTGVzc29uRGF0YSA9ICcKcyA9IGlvLm9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04' >> /tmp/p.b64
+          printf '%s' 'JykucmVhZCgpCmQgPSBqc29uLmxvYWRzKHNbbGVuKHByZSk6XS5zdHJpcCgpWzotMV0pCgp4ID0gZFsndW5pdHMnXVsyXVsnc2VjdGlvbnMnXVs1XQphc3NlcnQgdSfYp9mE2YjZgtiqINin2YTZhdmG2YLYttmKJyBpbiB4Wyd0aXRsZSddCgpmayA9IHhbJ3N0ZXBz' >> /tmp/p.b64
+          printf '%s' 'J11bM10KYXNzZXJ0IGZrWyd0aXRsZSddID09IHUn2YHZg9mR2LEnCmFzc2VydCB1J9iq2K3Yr9mK2K8g2KfZhNmI2YLYqiDZgtiv2YrZhdmL2KcnIG5vdCBpbiBqc29uLmR1bXBzKGZrLCBlbnN1cmVfYXNjaWk9RmFsc2UpCmZrWydibG9ja3MnXS5pbnNlcnQoMCwg' >> /tmp/p.b64
+          printf '%s' 'eyJ0IjogInRlYWNoIiwgImh0bWwiOgogICAgdSI8Yj7Yqtit2K/ZitivINin2YTZiNmC2Kog2YLYr9mK2YXZi9inOjwvYj4g2KfZgtix2KMg2KfZhNmF2YLYp9mEINin2YTYqtin2YTZiiDYudmGINmE2YXYp9iw2Kcg2YrYqtmFINmC2YrYp9izINin2YTZiNmC2Kog' >> /tmp/p.b64
+          printf '%s' '2YHZiiDZhdis2YXZiNi52KfYqiDZhdmGINmh2aLYjCDZptmgLiAiCiAgICB1ItmD2YYg2YXYs9iq2LnYr9mL2Kcg2YTZhdi02KfYsdmD2Kkg2KPZgdmD2KfYsdmDINi52YXYpyDYqtmC2LHYo9mHLiJ9KQpma1snYmxvY2tzJ10uaW5zZXJ0KDEsIHsidCI6ICJ0ZWFj' >> /tmp/p.b64
+          printf '%s' 'aCIsICJodG1sIjoKICAgIHUi2YTZhdin2LDYpyDZitmI2KzYryDZodmiINiz2KfYudipINmB2Yog2KfZhNi12KjYp9itINmI2aHZoiDYs9in2LnYqSDZgdmKINin2YTZhdiz2KfYoSDZiNmm2aAg2K/ZgtmK2YLYqSDZgdmKINin2YTYs9in2LnYqSDZiNmm2aAg2KvY' >> /tmp/p.b64
+          printf '%s' 'p9mG2YrYqSDZgdmKINin2YTYr9mC2YrZgtip2J8gIgogICAgdSLZhNmF2KfYsNinINmE2Kcg2YbYs9iq2K7Yr9mFINmG2LjYp9mFINin2YTYudivINin2YTYudi02LHZitifPGJyPiIKICAgIHUi2KfZhNiz2KjYqCDZitix2KzYuSDYpdmE2Ykg2KfZhNit2LbYp9ix' >> /tmp/p.b64
+          printf '%s' '2KfYqiDYp9mE2YLYr9mK2YXYqS4g2KfYs9iq2K7Yr9mFINin2YTYs9mI2YXYsdmK2YjZhiDZhti42KfZhSDYp9mE2LnYryDYp9mE2KfYq9mG2Kcg2LnYtNix2Yog2YjZhti42KfZhSDYp9mE2LnYryDYp9mE2LPYqtmK2YbZiiAiCiAgICB1Itio2K/YodmL2Kcg2YXZ' >> /tmp/p.b64
+          printf '%s' 'hiDYs9mG2Kkg2aMg2aXZoNmgINmC2KjZhCDYp9mE2YXZitmE2KfYr9iMINmI2YTZg9mGINmE2YXYp9iw2Kcg2KfYs9iq2K7Yr9mF2YjYpyDZhti42KfZhSDYp9mE2LnYryDYp9mE2KfYq9mG2Kcg2LnYtNix2Yog2YjZhti42KfZhSDYp9mE2LnYryDYp9mE2LPYqtmK' >> /tmp/p.b64
+          printf '%s' '2YbZitifICIKICAgIHUi2KfZhNiz2KjYqCDZiNix2KfYoSDYsNmE2YMg2YfZiCDYqtix2YPZitioINij2LXYp9io2LnZhtinLjxicj4iCiAgICB1Iti52K/YryDYp9mE2YXZgdin2LXZhCDZgdmKINij2LXYp9io2Lkg2YPZhCDZitiv2Iwg2YXYpyDYudiv2Kcg2KXY' >> /tmp/p.b64
+          printf '%s' 'tdio2Lkg2KfZhNil2KjZh9in2YXYjCDZitis2LnZhCDZhdmGINin2YTZhdmF2YPZhiDYp9mE2LnYryDYpdmE2Ykg2aHZoiDYqNmI2KfYs9i32Kkg2KfZhNil2KjZh9in2YUuPGJyPiIKICAgIHUi2YHZgtivINit2K/YryDYudmE2YXYp9ihINin2YTZgdmE2YMg2KrZ' >> /tmp/p.b64
+          printf '%s' 'gtiz2YrZhSDYp9mE2LPYp9i52Kkg2KXZhNmJINmm2aAg2K/ZgtmK2YLYqSDZiNmm2aAg2KvYp9mG2YrYqSDYqNin2LPYqtiu2K/Yp9mFINmG2LjYp9mFINin2YTYudivINin2YTYs9iq2YrZhtmKINi52YbYryDYp9mE2KjYp9io2YTZitmK2YYuICIKICAgIHUi2YTY' >> /tmp/p.b64
+          printf '%s' 'sNmE2YMg2YHYpdmGINmI2K3Yr9in2Kog2YLZitin2LMg2KfZhNmI2YLYqtiMINin2YTYqtmKINmC2K8g2KrYqNiv2Ygg2YXYsdio2YPYqSDYrNiv2YvYp9iMINmF2LHYqtio2LfYqSDYqNin2YTYrdi22KfYsdin2Kog2KfZhNij2YjZhNmJINmI2KPZitiv2YrZhtin' >> /tmp/p.b64
+          printf '%s' 'LiJ9KQoKYXNzZXJ0IGFsbChzdFsndGl0bGUnXSAhPSB1J9iq2K3ZgtmCINmF2YYg2YHZh9mF2YMnIGZvciBzdCBpbiB4WydzdGVwcyddKQp4WydzdGVwcyddLmFwcGVuZCh7InRpdGxlIjogdSLYqtit2YLZgiDZhdmGINmB2YfZhdmDIiwgImJsb2NrcyI6IFsKICAg' >> /tmp/p.b64
+          printf '%s' 'IHsidCI6ICJ0ZWFjaCIsICJodG1sIjogdSLYp9iq2KjYuSDYpdix2LTYp9iv2KfYqiDYp9mE2YXYudmE2YUg2YTYpdmD2YXYp9mEINmH2LDYpyDYp9mE2YbYtNin2LcuIn1dfSkKCmlvLm9wZW4ocGF0aCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShwcmUg' >> /tmp/p.b64
+          printf '%s' 'KyBqc29uLmR1bXBzKGQsIGVuc3VyZV9hc2NpaT1GYWxzZSkgKyAnO1xuJykKCmNoayA9IGpzb24ubG9hZHMoaW8ub3BlbihwYXRoLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKClbbGVuKHByZSk6XS5zdHJpcCgpWzotMV0pCnNjID0gY2hrWyd1bml0cyddWzJdWydz' >> /tmp/p.b64
+          printf '%s' 'ZWN0aW9ucyddWzVdCnByaW50KFtzdFsndGl0bGUnXSBmb3Igc3QgaW4gc2NbJ3N0ZXBzJ11dLCBbbGVuKHN0WydibG9ja3MnXSkgZm9yIHN0IGluIHNjWydzdGVwcyddXSkKcHJpbnQoJ09LJykK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wf3l5b.yml
+          git add data/primary/g4/pri_g4_t1_math.js
+          git commit -m 'g4 math t1 u3 lesson 5: add clock article and check step'
+          git push
