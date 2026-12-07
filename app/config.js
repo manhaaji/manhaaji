@@ -1,1 +1,2 @@
-window.MZ_AI_KEY="AIzaSyC1CyvvUb0NZ4VMMWRuk-wCyoXrVHckYYM";
+// API key must never be committed here
+window.MZ_AI_KEY="";
