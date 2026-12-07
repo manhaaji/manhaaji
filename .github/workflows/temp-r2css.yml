@@ -1,0 +1,32 @@
+name: temp-r2css
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/temp-r2css.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnAgPSAnbGVzc29uLXJpY2guaHRtbCcKcyA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm9sZCA9ICcuYmlnZXguZzMgeyBiYWNrZ3JvdW5kOmxpbmVhci1ncmFkaWVudCgxMzVkZWcs' >> /tmp/p.b64
+          printf '%s' 'IzhlNDRhZCwjYTA2YmI5KTsgfScKYXNzZXJ0IHMuY291bnQob2xkKSA9PSAxLCAnYW5jaG9yIG5vdCBmb3VuZCcKbmV3ID0gb2xkICsgJ1xuLmJpZ2V4Om5vdCguZzEpOm5vdCguZzIpOm5vdCguZzMpIHsgYmFja2dyb3VuZDpsaW5lYXItZ3JhZGllbnQoMTYwZGVn' >> /tmp/p.b64
+          printf '%s' 'LCNlOGY0ZmYsI2ZmZik7IGNvbG9yOnZhcigtLWRhcmspOyB9JwpzID0gcy5yZXBsYWNlKG9sZCwgbmV3KQphc3NlcnQgcy5jb3VudCgnLmJpZ2V4Om5vdCguZzEpJykgPT0gMSwgJ2luc2VydCBmYWlsZWQnCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgn' >> /tmp/p.b64
+          printf '%s' 'KS53cml0ZShzKQpwcmludCgnY3NzIHBhdGNoIG9rJykK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/temp-r2css.yml
+          git add lesson-rich.html
+          git commit -m 'fix(legacy): make bigex cards readable when no g class'
+          git push
