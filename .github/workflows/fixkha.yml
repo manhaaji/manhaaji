@@ -1,0 +1,44 @@
+name: fixkha
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g1/pri_g1_t1_ar_revision.js'
+          s=io.open(p,encoding='utf-8').read()
+          Q='\u062a\u0646\u062a\u0647\u064a \u0628\u062d\u0631\u0641 \u0627\u0644\u062e\u0627\u0621'
+          OLD='"\u0623\u064e\u062e"'
+          NEW='"\u062e\u064e\u0631\u064f\u0648\u0641"'
+          i=s.find(Q)
+          assert i>0, 'question not found'
+          j=s.find(OLD,i)
+          assert j>0 and j-i<800, (i,j)
+          s=s[:j]+NEW+s[j+len(OLD):]
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched at',j)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(exam): kha-ending question has a single correct answer" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/fixkha.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
