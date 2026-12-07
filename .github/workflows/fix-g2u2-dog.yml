@@ -1,0 +1,40 @@
+name: fix-g2u2-dog
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g2/pri_g2_t1_ar.js'
+          s=io.open(p,encoding='utf-8').read()
+          n1=s.count('\u0627\u0644\u0633\u0646\u062c\u0627\u0628 \u062e\u0644\u0641 \u0627\u0644\u0634\u062c\u0631\u0629')
+          s=s.replace('\u0627\u0644\u0633\u0646\u062c\u0627\u0628 \u062e\u0644\u0641 \u0627\u0644\u0634\u062c\u0631\u0629','\u0627\u0644\u0643\u0644\u0628 \u062e\u0644\u0641 \u0627\u0644\u0634\u062c\u0631\u0629')
+          n2=s.count('\u0633\u0646\u062c\u0627\u0628 \u062e\u0644\u0641 \u0634\u062c\u0631\u0629')
+          s=s.replace('\u0633\u0646\u062c\u0627\u0628 \u062e\u0644\u0641 \u0634\u062c\u0631\u0629','\u0643\u0644\u0628 \u062e\u0644\u0641 \u0634\u062c\u0631\u0629')
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('replaced',n1,n2)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(g2-ar-u2): picture shows a dog not a squirrel" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/fix-g2u2-dog.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
