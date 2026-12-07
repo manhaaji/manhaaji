@@ -1,0 +1,40 @@
+name: g2ar1
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g2/pri_g2_t1_ar.js'
+          s=io.open(p,encoding='utf-8').read()
+          old='\u0627\u0633\u062A\u064A\u0642\u0638\u062A \u0645\u0646 \u0627\u0644\u0646\u0648\u0645 (\u0661) \u2190 \u062A\u0646\u0627\u0648\u0644\u062A \u0641\u0637\u0648\u0631\u0647\u0627 (\u0662) \u2190 \u0630\u0647\u0628\u062A \u0625\u0644\u0649 \u0627\u0644\u0645\u062F\u0631\u0633\u0629 (\u0663) \u2190 \u0644\u0639\u0628\u062A \u0645\u0639 \u0623\u0635\u062F\u0642\u0627\u0626\u0647\u0627 \u0641\u064A \u0627\u0644\u0641\u0633\u062D\u0629 (\u0664). (\u0625\u062C\u0627\u0628\u0629 \u0645\u0642\u062A\u0631\u062D\u0629)'
+          new='\u0627\u0633\u062A\u064A\u0642\u0638\u062A \u0645\u0646 \u0627\u0644\u0646\u0648\u0645 (\u0661) \u2190 \u0642\u0627\u0644\u062A \u0635\u0628\u0627\u062D \u0627\u0644\u062E\u064A\u0631 \u0644\u0623\u0645\u0647\u0627 \u0648\u0623\u0628\u064A\u0647\u0627 (\u0662) \u2190 \u062A\u0646\u0627\u0648\u0644\u062A \u0641\u0637\u0648\u0631\u0647\u0627 (\u0663) \u2190 \u0630\u0647\u0628\u062A \u0625\u0644\u0649 \u0627\u0644\u0645\u062F\u0631\u0633\u0629 (\u0664). (\u0625\u062C\u0627\u0628\u0629 \u0645\u0642\u062A\u0631\u062D\u0629)'
+          assert s.count(old)==1, s.count(old)
+          s=s.replace(old,new)
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched ok')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(g2-ar): correct ordering answer in listening activity 3" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/g2ar1.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
