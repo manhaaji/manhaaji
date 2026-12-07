@@ -44,3 +44,14 @@ body.igl{overflow:hidden}
 .inst[hidden]{display:none!important}
 .ig.full{display:flex}.ig.full .igs{margin:auto}
 .igpt b,.igb em,.igst em{font-family:Num,Cairo;font-weight:900}.igpt b{font-size:30px}
+
+/* mobile: the PC install card becomes a slim bar so it never covers lesson text */
+@media(max-width:1023px){
+  .ig.pc{left:8px;right:8px;bottom:calc(78px + env(safe-area-inset-bottom))}
+  .ig.pc .igc{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;padding:8px 10px;border-radius:14px}
+  .ig.pc .igc .igh{display:none}
+  .ig.pc .igc p{font-size:12px;line-height:1.45;margin:0;max-height:2.9em;overflow:hidden}
+  .ig.pc .igr{gap:6px;align-items:center}
+  .ig.pc .igc .igb{height:34px;font-size:12.5px;padding:0 10px;flex:0 0 auto;box-shadow:none}
+  .ig.pc .igc .igk{font-size:12px;padding:2px 4px}
+}
