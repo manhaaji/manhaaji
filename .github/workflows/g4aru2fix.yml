@@ -1,0 +1,32 @@
+name: g4aru2fix
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g4aru2fix.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpwYWlycz1bCiAoJ9mB2Yog2K7YtyDYp9mE2LHZgti52Kk6INmFIC0g2K0nLCfZgdmKINiu2Lcg2KfZhNix2YLYudip' >> /tmp/p.b64
+          printf '%s' 'OiDZhSAtINi5JyksCiAoJ9mI2Y7Yp9mE2ZLYotmG2Y7YjCDZg9mO2YrZktmB2Y4g2YrZj9mF2ZLZg9mQ2YbZjyDZhNmQ2YPZjtmE2ZDZhdmO2KfYqtmQ2YPZjiDYo9mO2YbZkiDYqtmP2LPZkti52ZDYr9mOINij2Y7YtdmS2K/ZkNmC2Y7Yp9ih2Y7Zg9mO2J8nLCfZ' >> /tmp/p.b64
+          printf '%s' 'iNmO2KfZhNmS2KLZhtmOINmD2Y7ZitmS2YHZjiDZitmP2YXZktmD2ZDZhtmP2YPZjiDYo9mO2YbZkiDYqtmP2LPZkti52ZDYr9mOINij2Y7YtdmS2K/ZkNmC2Y7Yp9ih2Y7Zg9mO2J8nKSwKXQpmb3IgYSxiIGluIHBhaXJzOgogICAgYz1zLmNvdW50KGEpCiAgICBh' >> /tmp/p.b64
+          printf '%s' 'c3NlcnQgYz09MSwoYSxjKQogICAgcz1zLnJlcGxhY2UoYSxiKQppby5vcGVuKHAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdwYXRjaGVkIG9rJykK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g4aru2fix.yml
+          git add data/primary/g4/pri_g4_t1_ar.js
+          git commit -m 'fix(ar g4 t1): khatt raqaa meem-ain and family story ending'
+          git push
