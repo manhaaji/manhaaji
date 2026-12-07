@@ -1,0 +1,34 @@
+name: ch7 fix 2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch
+        run: |
+          python3 - <<'PY'
+          p = 'data/primary/g3/pri_g3_t1_math.js'
+          s = open(p, encoding='utf-8').read()
+          reps = [
+              ('(١١) ٣٢ + ٤٩ =', '(١١) ٤٢ + ٣٩ ='),
+              ('٨١ (٣٢ + ٤٠ = ٧٢', '٨١ (٤٢ + ٣٠ = ٧٢'),
+          ]
+          for a, b in reps:
+              assert s.count(a) == 1, (a, s.count(a))
+              s = s.replace(a, b)
+          open(p, 'w', encoding='utf-8').write(s)
+          print('patched ok')
+          PY
+      - name: Commit
+        run: |
+          git config user.name manhaaji-bot
+          git config user.email bot@manhaaji.github.io
+          git add -A
+          git commit -m "Math g3 t1 ch7: item 11 matches the book (42 + 39)"
+          git push
