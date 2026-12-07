@@ -2306,7 +2306,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Unit 4: Let’s Tell Stories!</b><br><b>Speaking:</b> express emotions and respond to questions using complete sentences; retell key events from short stories in correct sequence; pronounce hard and soft “c” sounds correctly.<br><b>Listening:</b> identify different emotions in listening tasks; recall events from the short stories.<br><b>Reading:</b> understand simple sentences expressing emotions.<br><b>Writing:</b> write simple sentences expressing emotions; write simple sentences using the past tense and correct punctuation."
+                  "html": "<b>Unit 4: Let’s Tell Stories!</b><br><br><b>Speaking</b><br>• Express emotions and respond to questions using complete sentences.<br>• Retell key events from short stories in correct sequence.<br>• Pronounce hard and soft “c” sounds correctly.<br><br><b>Listening</b><br>• Identify different emotions in listening tasks.<br>• Recall events from the short stories.<br><br><b>Reading</b><br>• Understand simple sentences expressing emotions.<br><br><b>Writing</b><br>• Write simple sentences expressing emotions.<br>• Write simple sentences using the past tense and correct punctuation."
                 }
               ]
             }
