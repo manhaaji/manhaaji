@@ -129,13 +129,15 @@ function picker(mode, st, g, t) {
 }
 
 // ================= subject =================
+const UNVER = { nursing_g2_t2: 1 };
+const unver = k => UNVER[k] ? `<div class="wrap"><div class="empty" style="font-size:13px;opacity:.75">&#9888;&#65039; محتوى المادة ده لسه مش متحقق من كتاب الوزارة.</div></div>` : '';
 async function subject(key) {
   const c = find(key); if (!c) return home(); shell(spin('بنجهّز المادة…'), '#/');
   const L = await load(key), d = done(key), S = SG(c.stage); document.title = subjTitle(c, L && L.pageTitle);
   const head = `<section class="pban" style="--c1:${c.col};--c2:#12a5f0"><i class="fa big">&#x${c.icon};</i><div class="wrap">${crumbs([[`#/go/${c.stage}`, S.n], [`#/go/${c.stage}/${c.grade}`, `الصف ${ORD[c.grade]}`], [`#/go/${c.stage}/${c.grade}/${c.term}`, termName(c.term)]])}<h1>${c.name}</h1><div class="tags"><span>${I('f19d')} ${gradeName(c)}</span><span>${I('f073')} ${termName(c.term)}</span>${c.steps ? `<span>${I('f5fd')} ${AR(c.units.length)} وحدات</span>` : ''}<span>${I('f059')} ${AR(c.q)} سؤال</span></div></div></section>`;
   const lastL = ST.get('last'), resume = lastL && lastL.k === key && lastL.u != null ? `#/l/${key}/${lastL.u}/${lastL.s}` : `#/l/${key}/0/0`;
   const acts = `<div class="wrap"><div class="acts"><a class="act ${L ? '' : 'off'}" href="${resume}">${I('f518')}<b>${d.size ? 'كمّل الشرح' : 'الشرح'}</b><small>${AR(c.steps)} خطوة</small></a><a class="act ${c.q ? '' : 'off'}" href="#/r/${key}">${I('f2f1')}<b>المراجعة</b><small>${AR(c.q)} سؤال</small></a><a class="act ${c.q ? '' : 'off'}" href="#/e/${key}">${I('f5a2')}<b>الامتحان</b><small>وشهادة تقدير</small></a></div>`;
-  if (!L) return shell(head + acts + (window.__lf ? loadFail() : '<div class="empty">الشرح لسه بيتجهز — تقدر تراجع وتمتحن</div>') + '</div>', '#/', { foot: 1 });
+  if (!L) return shell(head + acts + unver(key) + (window.__lf ? loadFail() : '<div class="empty">الشرح لسه بيتجهز — تقدر تراجع وتمتحن</div>') + '</div>', '#/', { foot: 1 });
   shell(head + acts + `<section class="sec"><div class="sh"><h2>الوحدات والدروس</h2><small>اضغط على الوحدة تشوف دروسها</small></div><div class="units">${L.units.map((u, i) => {
     let k = 0; const n = u.sections.reduce((a, s) => a + s.steps.length, 0), dn = [...Array(n)].filter((_, j) => d.has(i + '.' + j)).length;
     return `<div class="unit ${i === (lastL && lastL.k === key ? lastL.u : 0) ? 'x' : ''}"><div class="uh" onclick="this.parentNode.classList.toggle('x')"><span class="un">${AR(i + 1)}</span><div><h3>${esc(utitle(u.title))}</h3><small>${AR(u.sections.length)} دروس • ${AR(n)} خطوة • ${AR(dn)} خلصت</small></div><span class="ring">${ring(n ? dn / n : 0, 46, 6, '#0a5bd8', '#e3eefc')}<b class="ltr">${AR(n ? Math.round(dn / n * 100) : 0)}%</b></span></div>
