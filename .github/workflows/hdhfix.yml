@@ -1,0 +1,52 @@
+name: hdhfix
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          # -*- coding: utf-8 -*-
+          import io
+          P='data/primary/g1/pri_g1_t1_ar.js'
+          s=io.open(P,encoding='utf-8').read()
+          GIFT=chr(0x1F381); MONEY=chr(0x1F4B0)
+          REPL=[
+           ('\u0646\u064E\u0647\u0652\u0631 \u2013 \u0648\u064F\u062C\u064F\u0648\u0647 \u2013 \u0647\u0650\u0631\u064E\u0645 \u2013 \u0645\u0650\u064A\u064E\u0627\u0647 \u2013 \u0647\u064F\u062F\u0652\u0647\u064F\u062F \u2013 \u0647\u064E\u062F\u0650\u064A\u064E\u0651\u0629',
+            '\u0646\u064E\u0647\u0652\u0631 \u2013 \u0648\u064F\u062C\u064F\u0648\u0647 \u2013 \u0647\u064E\u0631\u064E\u0645 \u2013 \u0645\u0650\u064A\u064E\u0627\u0647 \u2013 \u0647\u064F\u062F\u0652\u0647\u064F\u062F \u2013 \u062C\u064F\u0646\u064E\u064A\u0652\u0647'),
+           ('"w": "\u0647\u0650\u0631\u064E\u0645"', '"w": "\u0647\u064E\u0631\u064E\u0645"'),
+           ('"w": "\u0647\u064E\u062F\u0650\u064A\u064E\u0651\u0629"', '"w": "\u062C\u064F\u0646\u064E\u064A\u0652\u0647"'),
+           ('"e": "'+GIFT+'"', '"e": "'+MONEY+'"'),
+          ]
+          k=0
+          for old,new in REPL:
+              c=s.count(old)
+              if c==0:
+                  print('ABSENT:',repr(old[:20])); continue
+              assert c==1,('multi',old[:20],c)
+              s=s.replace(old,new); k+=1
+          io.open(P,'w',encoding='utf-8').write(s)
+          print('replaced',k)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(ar g1 t1): haa act3 word list per book (haram, junayh)" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/hdhfix.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
