@@ -68,10 +68,9 @@
   }
   // ---------- iPhone ----------
   function ios() {
-    el(`<div class="igs">${HEAD}<h2>ضيف منهجي<br><span>للشاشة الرئيسية</span></h2>${PERKS}
-      <ol class="igst"><li><em>١</em>${ic('e09a')}<div><b>اضغط زرار المشاركة</b><small>المربع اللي فيه سهم لفوق تحت في Safari</small></div></li><li><em>٢</em>${ic('f0fe')}<div><b>«إضافة إلى الشاشة الرئيسية»</b><small>Add to Home Screen</small></div></li><li><em>٣</em>${ic('f00c')}<div><b>اضغط «إضافة»</b><small>وافتح منهجي من الشاشة</small></div></li></ol>
-      <button class="igk" data-a="skip">تمام</button></div>`, 'full');
-    document.body.classList.add('igl');
+    if (localStorage.getItem('mz_iosbar')) return;
+    el(`<div class="igbar"><span class="igbi">${ic('e09a')}</span><div><b>ضيف منهجي للشاشة الرئيسية</b><small>اضغط «مشاركة» ثم «إضافة إلى الشاشة الرئيسية»</small></div><button class="igbx" data-a="skip" aria-label="إغلاق">${ic('f00d')}</button></div>`, 'bar');
+    localStorage.setItem('mz_iosbar', '1');
   }
 
   async function act(a) {
@@ -103,8 +102,9 @@
       if (skipped()) return;
       if (!mzInteracted && tries < 9) return setTimeout(attempt, 10000);
       if (ANDROID) { if (await checkApk()) gate(); else if (bip) card(); }
-      else if (IOS) ios();
     };
+    // iPhone: slim bar once - after the first lesson is finished or 45s of browsing, never on open
+    if (IOS) { const t0 = Date.now(); const tick = () => { if (localStorage.getItem('mz_iosbar')) return; const done = Object.keys(localStorage).some(k => k.indexOf('mz_done_') === 0); if (done || Date.now() - t0 >= 45000) return ios(); setTimeout(tick, 5000); }; setTimeout(tick, 5000); }
     setTimeout(attempt, MZ_GATE_DELAY);
   });
 })();
