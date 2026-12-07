@@ -1,0 +1,61 @@
+name: masul-unify
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/masul-unify.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvLCBnbG9iCmZpbGVzID0gWwogJ2FwcC9jYXRhbG9nLmpzJywKICdkYXRhL3ByZXAvZzEvcHJlX2cxX3QxX21hdGguanMnLCdkYXRhL3ByZXAvZzEvcHJlX2cxX3QxX3NjaWVuY2UuanMnLCdkYXRhL3ByZXAvZzEvcHJlX2cxX3QxX3NjaWVuY2VfcmV2' >> /tmp/p.b64
+          printf '%s' 'aXNpb24uanMnLAogJ2RhdGEvcHJlcC9nMS9wcmVfZzFfdDFfc29jaWFsLmpzJywnZGF0YS9wcmVwL2cxL3ByZV9nMV90MV9zb2NpYWxfcmV2aXNpb24uanMnLAogJ2RhdGEvcHJlcC9nMi9wcmVfZzJfdDFfYXJhYmljLmpzJywnZGF0YS9wcmVwL2cyL3ByZV9nMl90' >> /tmp/p.b64
+          printf '%s' 'MV9hcmFiaWNfcmV2aXNpb24uanMnLCdkYXRhL3ByZXAvZzIvcHJlX2cyX3QxX3NjaWVuY2UuanMnLCdkYXRhL3ByZXAvZzIvcHJlX2cyX3QxX3NvY2lhbC5qcycsCiAnZGF0YS9wcmVwL2czL3ByZV9nM190MV9hcmFiaWNfcmV2aXNpb24uanMnLCdkYXRhL3ByZXAv' >> /tmp/p.b64
+          printf '%s' 'ZzMvcHJlX2czX3QxX3JlbGlnaW9uLmpzJywnZGF0YS9wcmVwL2czL3ByZV9nM190MV9yZWxpZ2lvbl9yZXZpc2lvbi5qcycsCiAnZGF0YS9wcmVwL2czL3ByZV9nM190MV9zY2llbmNlLmpzJywnZGF0YS9wcmVwL2czL3ByZV9nM190MV9zb2NpYWwuanMnLAogJ2Rh' >> /tmp/p.b64
+          printf '%s' 'dGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfYXIuanMnLCdkYXRhL3ByaW1hcnkvZzQvcHJpX2c0X3QxX2FyX3JldmlzaW9uLmpzJywnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9zb2NpYWwuanMnLCdkYXRhL3ByaW1hcnkvZzQvcHJpX2c0X3QxX3NvY2lhbF9yZXZp' >> /tmp/p.b64
+          printf '%s' 'c2lvbi5qcycsCiAnZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9hci5qcycsJ2RhdGEvcHJpbWFyeS9nNS9wcmlfZzVfdDFfYXJfcmV2aXNpb24uanMnLCdkYXRhL3ByaW1hcnkvZzUvcHJpX2c1X3QxX3NvY2lhbC5qcycsCiAnZGF0YS9wcmltYXJ5L2c2L3ByaV9n' >> /tmp/p.b64
+          printf '%s' 'Nl90MV9hci5qcycsJ2RhdGEvcHJpbWFyeS9nNi9wcmlfZzZfdDFfYXJfcmV2aXNpb24uanMnLCdkYXRhL3ByaW1hcnkvZzYvcHJpX2c2X3QxX3NvY2lhbC5qcycsCl0KYSA9ICfZhdiz2KbZiNmEJy5lbmNvZGUoJ3V0Zi04Jyk7IGIgPSAn2YXYs9ik2YjZhCcuZW5j' >> /tmp/p.b64
+          printf '%s' 'b2RlKCd1dGYtOCcpCnRvdGFsID0gMApmb3IgZiBpbiBmaWxlczoKICAgIGQgPSBpby5vcGVuKGYsJ3JiJykucmVhZCgpCiAgICBuID0gZC5jb3VudChhKQogICAgYXNzZXJ0IG4gPiAwLCBmCiAgICBpby5vcGVuKGYsJ3diJykud3JpdGUoZC5yZXBsYWNlKGEsYikp' >> /tmp/p.b64
+          printf '%s' 'CiAgICB0b3RhbCArPSBuCnByaW50KCdmaWxlcycsIGxlbihmaWxlcyksICdyZXBsYWNlZCcsIHRvdGFsKQphc3NlcnQgdG90YWwgPT0gMTEyLCB0b3RhbAo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/masul-unify.yml
+          git add app/catalog.js
+          git add data/prep/g1/pre_g1_t1_math.js
+          git add data/prep/g1/pre_g1_t1_science.js
+          git add data/prep/g1/pre_g1_t1_science_revision.js
+          git add data/prep/g1/pre_g1_t1_social.js
+          git add data/prep/g1/pre_g1_t1_social_revision.js
+          git add data/prep/g2/pre_g2_t1_arabic.js
+          git add data/prep/g2/pre_g2_t1_arabic_revision.js
+          git add data/prep/g2/pre_g2_t1_science.js
+          git add data/prep/g2/pre_g2_t1_social.js
+          git add data/prep/g3/pre_g3_t1_arabic_revision.js
+          git add data/prep/g3/pre_g3_t1_religion.js
+          git add data/prep/g3/pre_g3_t1_religion_revision.js
+          git add data/prep/g3/pre_g3_t1_science.js
+          git add data/prep/g3/pre_g3_t1_social.js
+          git add data/primary/g4/pri_g4_t1_ar.js
+          git add data/primary/g4/pri_g4_t1_ar_revision.js
+          git add data/primary/g4/pri_g4_t1_social.js
+          git add data/primary/g4/pri_g4_t1_social_revision.js
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git add data/primary/g5/pri_g5_t1_ar_revision.js
+          git add data/primary/g5/pri_g5_t1_social.js
+          git add data/primary/g6/pri_g6_t1_ar.js
+          git add data/primary/g6/pri_g6_t1_ar_revision.js
+          git add data/primary/g6/pri_g6_t1_social.js
+          git commit -m 'unify spelling of mas2oul across site data'
+          git push
