@@ -2223,7 +2223,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Reorder the letters (ينتهي بـ r وفيه b): _s_u_h_b_r",
+                  "q": "Reorder the letters (يبدأ بـ b وفيه r): _s_u_h_b_r",
                   "a": "brush ✓"
                 },
                 {
