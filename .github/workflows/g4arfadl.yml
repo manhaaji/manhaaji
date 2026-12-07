@@ -1,0 +1,32 @@
+name: g4arfadl
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g4arfadl.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpwYWlycz1bKCfYqtmP2K3Zjtin2YHZkNi42Y8g2LnZjtmE2Y7ZiSDZgdmO' >> /tmp/p.b64
+          printf '%s' '2LXZktmE2ZDZh9mO2KcnLCfYqtmP2K3Zjtin2YHZkNi42Y8g2LnZjtmE2Y7ZiSDZgdmO2LbZktmE2ZDZh9mO2KcnKSwKICAgICAgICgn2YrZj9iy2Y7ZitmQ2ZHZhtmP2YjZhtmOINin2YTZktmB2Y7YtdmS2YTZjicsJ9mK2Y/YstmO2YrZkNmR2YbZj9mI2YbZjiDY' >> /tmp/p.b64
+          printf '%s' 'p9mE2ZLZgdmO2LbZktmE2Y4nKV0KZm9yIGEsYiBpbiBwYWlyczoKICAgIGFzc2VydCBzLmNvdW50KGEpPT0xLCAoYSwgcy5jb3VudChhKSkKICAgIHM9cy5yZXBsYWNlKGEsYikKaW8ub3BlbihwLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgn' >> /tmp/p.b64
+          printf '%s' 'cGF0Y2hlZCBvaycpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g4arfadl.yml
+          git add data/primary/g4/pri_g4_t1_ar.js
+          git commit -m 'fix(ar g4 t1): fadl not fasl in damair examples'
+          git push
