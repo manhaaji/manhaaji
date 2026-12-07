@@ -15,7 +15,7 @@ const SVG = {
   mail: '<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.4zM5.4 7 12 11.4 18.6 7z"/></svg>'
 };
 // ---------- catalogue ----------
-const SUBJ = { ar: ['اللغة العربية', 'f02d', '#0b2c74'], arabic: ['اللغة العربية', 'f02d', '#0b2c74'], english: ['اللغة الإنجليزية', 'f1ab', '#2f7bf0'], math: ['الرياضيات', 'f698', '#0a5bd8'], science: ['العلوم', 'f0c3', '#12a5f0'], social: ['الدراسات الاجتماعية', 'f0ac', '#06235c'], religion: ['التربية الدينية', 'f66b', '#0b6fa8'] };
+const SUBJ = { ar: ['اللغة العربية', 'f02d', '#0b2c74'], arabic: ['اللغة العربية', 'f02d', '#0b2c74'], english: ['اللغة الإنجليزية', 'f1ab', '#2f7bf0'], math: ['الرياضيات', 'f698', '#0a5bd8'], science: ['العلوم', 'f0c3', '#12a5f0'], social: ['الدراسات الاجتماعية', 'f0ac', '#06235c'], religion: ['التربية الدينية', 'f66b', '#0b6fa8'], nursing: ['تمريض الباطنة والجراحة', 'f21e', '#0b6fa8'] };
 const STAGES = [
   { k: 'primary', n: 'الابتدائية', s: 'الابتدائي', d: 'شرح وتدريبات لجميع الصفوف الابتدائية', i: 'f1ae', g: 6 },
   { k: 'prep', n: 'الإعدادية', s: 'الإعدادي', d: 'تأسيس قوي لمرحلة التعليم الإعدادي', i: 'f518', g: 3 },
@@ -23,9 +23,9 @@ const STAGES = [
   { k: 'ind', n: 'التعليم الصناعي', d: 'شرح وتدريبات الدبلوم الصناعي', i: 'f7d9', soon: 1 },
   { k: 'com', n: 'التعليم التجاري', d: 'شرح وتدريبات الدبلوم التجاري', i: 'f1ec', soon: 1 },
   { k: 'agr', n: 'التعليم الزراعي', d: 'شرح وتدريبات الدبلوم الزراعي', i: 'f722', soon: 1 },
-  { k: 'nur', n: 'التمريض (فني)', d: 'شرح ومراجعات الباطنة والجراحة', i: 'f21e', soon: 1 }];
+  { k: 'nur', n: 'التمريض (فني)', s: 'التمريض الفني', d: 'شرح ومراجعات الباطنة والجراحة', i: 'f21e', g: 2 }];
 const SG = k => STAGES.find(s => s.k === k);
-const CAT = (window.CATALOG || []).map(c => { const m = c.key.match(/^(primary|prep)\/g(\d)\/\w+?_g\d_t(\d)_(\w+)$/); if (!m) return null; const s = SUBJ[m[4]] || [m[4], 'f02d', '#0a5bd8']; return { ...c, stage: m[1], grade: +m[2], term: +m[3], sub: m[4], name: s[0], icon: s[1], col: s[2] } }).filter(c => c && (c.steps || c.q));
+const CAT = (window.CATALOG || []).map(c => { const m = c.key.match(/^(primary|prep)\/g(\d)\/\w+?_g\d_t(\d)_(\w+)$/) || c.key.match(/^(nursing)_g(\d)_t(\d)$/); if (!m) return null; const sub = m[4] || 'nursing'; const s = SUBJ[sub] || [sub, 'f02d', '#0a5bd8']; return { ...c, stage: m[1] === 'nursing' ? 'nur' : m[1], grade: +m[2], term: +m[3], sub, name: s[0], icon: s[1], col: s[2] } }).filter(c => c && (c.steps || c.q));
 const find = k => CAT.find(c => c.key === k);
 const gradeName = c => `الصف ${ORD[c.grade]} ${SG(c.stage).s}`;
 const termName = t => `الترم ${ORD[t]}`;
