@@ -1,0 +1,12 @@
+import io
+f='app/app.js'
+o='const units = L ? L.units : (R && R.chaptersTitles ? R.chaptersTitles.slice(1).map(t => ({ title: t })) : []);'
+n='const ct = R && R.chaptersTitles, units = L ? L.units : (ct ? (Array.isArray(ct) ? ct.slice(1) : Object.keys(ct).map(k => ct[k])).map(t => ({ title: t })) : []);'
+s=io.open(f,encoding='utf-8').read()
+if n in s:
+    print('already')
+else:
+    c=s.count(o)
+    if c!=1: raise SystemExit('anchor '+str(c))
+    io.open(f,'w',encoding='utf-8').write(s.replace(o,n))
+    print('patched')
