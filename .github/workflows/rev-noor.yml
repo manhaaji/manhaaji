@@ -1,0 +1,39 @@
+name: rev-noor
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g1/pri_g1_t1_english_revision.js'
+          s=io.open(p,encoding='utf-8').read()
+          old='In the dialog, what does Noor say about the cow?'
+          new='In the dialog, what does Ziad say about the cow?'
+          assert s.count(old)==1, s.count(old)
+          io.open(p,'w',encoding='utf-8').write(s.replace(old,new))
+          print('patched ok')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(g1-t1-en-rev): speaker of cow line is Ziad" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/rev-noor.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
