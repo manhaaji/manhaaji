@@ -932,7 +932,7 @@ window.revisionData = {
           "exp": "السؤال عن الشكل: What shape is this?"
         },
         {
-          "q_ar": "أكمل: How ___ pencils do you have? — I have five pens.",
+          "q_ar": "أكمل: How ___ pencils do you have? — I have five pencils.",
           "a_ar": "many",
           "exp": "How many …? للسؤال عن العدد."
         },
