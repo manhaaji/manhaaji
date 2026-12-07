@@ -1,0 +1,41 @@
+name: r2chip2
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g2/pri_g2_t1_religion.js'
+          s=io.open(p,encoding='utf-8').read()
+          old='"\u0623\u064E\u0631\u0652\u0628\u0650\u0639\u064F\u0648\u0627: \u0627\u0631\u0652\u0641\u0650\u0642\u064F\u0648\u0627"'
+          new='"\u0627\u0631\u0652\u0628\u064E\u0639\u064F\u0648\u0627: \u0627\u0631\u0652\u0641\u0650\u0642\u064F\u0648\u0627"'
+          assert s.count(old)==1, ('old count', s.count(old))
+          s=s.replace(old,new)
+          assert s.count(new)==1
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched ok')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(g2-rel-u1): chip arbAAu spelling" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/r2chip2.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
