@@ -251,14 +251,14 @@ window.richLessonData = {
                       "https://manhaaji.github.io/manhaaji-audio/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-damma.mp3"
                     ],
                     [
-                      "أِ",
+                      "إِ",
                       "https://manhaaji.github.io/manhaaji-audio/audio/primary/g1/pri_g1_t1_ar/u1/letters/a-kasra.mp3"
                     ]
                   ]
                 },
                 {
                   "t": "teach",
-                  "html": "نَشَاطُ ١ (ص ١٧): أَتَعَرَّفُ شَكْلَ حَرْفِ (أ): أَ – إ – ـأ"
+                  "html": "نَشَاطُ ١ (ص ١٧): أَتَعَرَّفُ شَكْلَ حَرْفِ (أ): أَ – إِ – ـأ"
                 },
                 {
                   "t": "teach",
@@ -4096,7 +4096,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "نَشَاطُ ٨ (ص ١٢٨): أَنْطِقُ، وَأَكْتُبُ حَرْفَ (ص) مَضْبُوطًا بِالشَّكْلِ: أَرْقَام – صُنْدُوق – شَمْس – صَبَّار"
+                  "html": "نَشَاطُ ٨ (ص ١٢٨): أَنْطِقُ، وَأَكْتُبُ حَرْفَ (ص) مَضْبُوطًا بِالشَّكْلِ: أَرْقَام – صُنْدُوق – صَبَّار"
                 },
                 {
                   "t": "teach",
