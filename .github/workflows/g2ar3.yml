@@ -1,0 +1,44 @@
+name: g2ar3
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g2/pri_g2_t1_ar.js'
+          s=io.open(p,encoding='utf-8').read()
+          REP=[
+           ('(\u062C\u0640) \u062C\u0646\u064A\u0646\u0629 + \u0627\u0646 = ........','(\u062C\u0640) \u062C\u064F\u0646\u064E\u064A\u0652\u0628\u064E\u0629 + \u0627\u0646 = ........'),
+           ('(\u062C\u0640) \u062C\u064F\u0628\u064E\u0651\u0629 + \u0627\u0646 = ...','(\u062C\u0640) \u062C\u064F\u0646\u064E\u064A\u0652\u0628\u064E\u0629 + \u0627\u0646 = ...'),
+           ('(\u0623) \u0648\u0631\u062F\u062A\u0627\u0646 (\u0628) \u062D\u0642\u064A\u0628\u062A\u0627\u0646 (\u062C\u0640) \u062C\u064F\u0628\u064E\u0651\u062A\u0627\u0646.','(\u0623) \u0648\u0631\u062F\u062A\u0627\u0646 (\u0628) \u062D\u0642\u064A\u0628\u062A\u0627\u0646 (\u062C\u0640) \u062C\u0646\u064A\u0628\u062A\u0627\u0646.'),
+          ]
+          for old,new in REP:
+              assert s.count(old)==1, (old[:30], s.count(old))
+              s=s.replace(old,new)
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched',len(REP))
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(g2-ar): use the book word junaibah in the dual activity" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/g2ar3.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
