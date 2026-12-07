@@ -1,0 +1,33 @@
+name: wf_ar4_color
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wf_ar4_color.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpSPSI8c3BhbiBzdHlsZT0nY29sb3I6I2QyMWYyYyc+JXM8L3NwYW4+IgpwYWlycz1bCiAoJ9mD2Y/ZhNmP2ZEg2YHZ' >> /tmp/p.b64
+          printf '%s' 'kNi52ZLZhNmNINi12LrZitix2Y0g2YrZj9mF2YPZkNmG2Y8nLCfYtdi62YrYsdmNJyksCiAoJ9i52LjZitmF2KnZjC4g2YfYsNinINin2YTYt9mQ2ZHZgdmE2Y8nLCfZh9iw2KcnKSwKICgn2KfZhNiq2LnYp9mI2YbZjtiMINmI2YfYsNmHINin2YTZgdiq2KfYqdmP' >> /tmp/p.b64
+          printf '%s' 'Jywn2YjZh9iw2YcnKSwKICgn2YTZhNis2YXZiti52ZDYjCDZiNmH2KTZhNin2KHZkCDYp9mE2KrZhNin2YXZitiw2Y8nLCfZiNmH2KTZhNin2KHZkCcpLAogKCfYqNis2ZDYr9mN2ZHYjCDZhNmD2YbZjtmRINin2YTYqNi52LbZjicsJ9mE2YPZhtmO2ZEnKSwKICgn' >> /tmp/p.b64
+          printf '%s' '2LXYrdmK2K3ZjdibINmB2KfZhNmE2YfZjyDYp9mE2LHZjtmR2K3ZhdmG2Y8nLCfZgdin2YTZhNmH2Y8nKSwKICgn2YjYpdmGINmD2KfZhtmOINio2LPZiti32YvYp8K7Jywn2KjYs9mK2LfZi9inJyksCl0KZm9yIGN0eCx3IGluIHBhaXJzOgogICAgYXNzZXJ0IHMu' >> /tmp/p.b64
+          printf '%s' 'Y291bnQoY3R4KT09MSwgKGN0eCxzLmNvdW50KGN0eCkpCiAgICBzPXMucmVwbGFjZShjdHgsIGN0eC5yZXBsYWNlKHcsIFIldykpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ3BhdGNoZWQnKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wf_ar4_color.yml
+          git add data/primary/g4/pri_g4_t1_ar.js
+          git commit -m 'fix(ar g4 t1): highlight coloured words in spelling passage'
+          git push
