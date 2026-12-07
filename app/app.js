@@ -231,11 +231,13 @@ async function quick() {
 window.qpick = (i, j, b) => { const q = LS.qs[i], o = opts(q), w = b.closest('.cq'); if (w.dataset.d) return; w.dataset.d = 1; const ok = right(q, o[j]); b.classList.add(ok ? 'ok' : 'no'); if (!ok) $$('.ops button', w).forEach((e, x) => right(q, o[x]) && e.classList.add('ok')); buzz(); w.insertAdjacentHTML('beforeend', `<div class="why ${ok ? 'ok' : 'no'}">${ok ? tick() : `<span class="xk">${I('f00d')}</span>`}<div><b>${ok ? 'إجابة صحيحة!' : 'الإجابة الصح:'}</b>${ok ? '' : ` <span class="ra">${esc(ansText(q))}</span>`}${q.exp ? `<small>${I('f0eb')} ${q.exp}</small>` : ''}</div></div>`) };
 
 // ================= revision =================
-const norm = s => String(s ?? '').replace(/<[^>]*>/g, '').replace(/[ً-ْـ]/g, '').replace(/^[أابجدهـ]\s*[.)\-]\s*/, '').replace(/[إأآا]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[.،,:؛!؟?\s]+/g, ' ').trim();
+const norm = s => String(s ?? '').replace(/<[^>]*>/g, '').replace(/[ً-ْـ]/g, '').replace(/^[أابجدهـ]\s*[.)\-]\s*/, '').replace(/[إأآا]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]).replace(/[.،,:؛!؟?\s]+/g, ' ').trim();
 const opts = q => q.type === 'tf' ? ['صح', 'خطأ'] : q.options || [];
 const stripL = o => String(o).replace(/^[أبجده]\s*[.)\-]\s*/, '');
-const right = (q, o) => q.type === 'tf' ? ((o === 'صح') === (q.isCorrect ?? /صح|صواب/.test(q.a_ar))) : (norm(o) === norm(q.a_ar) || (norm(q.a_ar).length > 2 && norm(o).includes(norm(q.a_ar))));
-const ansText = q => q.type === 'tf' ? (right(q, 'صح') ? 'صح' : 'خطأ') : q.a_ar;
+const ansOf = q => q.a_ar ?? q.a ?? '';
+const tfOf = q => typeof q.isCorrect === 'boolean' ? q.isCorrect : ['true','صح','صواب'].includes(String(q.a_ar ?? q.a ?? '').trim().toLowerCase());
+const right = (q, o) => q.type === 'tf' ? ((o === 'صح') === tfOf(q)) : (() => { const n = norm(ansOf(q)), u = norm(o); return n === u || (n.split(' ').length > 1 && (' ' + u + ' ').includes(' ' + n + ' ')); })();
+const ansText = q => q.type === 'tf' ? (right(q, 'صح') ? 'صح' : 'خطأ') : ansOf(q);
 let RS = null;
 async function revision(key) {
   const c = find(key); if (!c) return home(); shell(spin('بنجهّز المراجعة…'), '#/rv'); const R = await load(key, true), B = bank(R);
