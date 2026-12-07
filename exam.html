@@ -575,6 +575,18 @@
                         }
                     });
 
+                    /* توحيد حقول الإجابة: بعض ملفات المراجعة بتخزّن إجابة الاختيار في a
+                       وإجابة الصح/الخطأ في a ("True"/"False") بدل a_ar و isCorrect،
+                       وده كان بيخلي التصحيح يعتبر كل الإجابات غلط. */
+                    examBank.forEach(q => {
+                        if (q.type === 'mcq' && !q.a_ar && q.a) q.a_ar = q.a;
+                        if (q.type === 'tf' && typeof q.isCorrect !== 'boolean') {
+                            const v = String(q.a_ar || q.a || '').trim().toLowerCase();
+                            if (v === 'true' || v === 'صح' || v === 'صواب') q.isCorrect = true;
+                            else if (v === 'false' || v === 'خطأ' || v === 'خطا') q.isCorrect = false;
+                        }
+                    });
+
                     let sessionRestored = checkSavedSession();
                     if (!sessionRestored) { document.getElementById('loader').style.display = 'none'; }
                 }
@@ -840,7 +852,9 @@
 
         function normalizeText(text) {
             if(!text) return "";
-            return text.replace(/[\u064B-\u065F\u0670\u0651]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/\s+/g, ' ').trim();
+            return text.replace(/[\u064B-\u065F\u0670\u0651]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ـ/g, '')
+                       .replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d])
+                       .replace(/\s+/g, ' ').trim();
         }
 
         function processGrading() {
@@ -900,8 +914,18 @@
                     let correctAnswersStr = `${totalPairs} اتصالات صحيحة`;
                     htmlReview += buildReviewCard(i, q, userAnswersStr, correctAnswersStr, isCorrect, isCorrect ? q.points : 0);
                 } else {
-                    let normAnsAr = normalizeText(q.a_ar || ""); let normAnsEng = normalizeText(q.a_eng || ""); 
-                    if(normStd.length > 0 && (normAnsAr.includes(normStd) || normStd.includes(normAnsAr) || normAnsEng.includes(normStd) || normStd === 'ث' || normStd === 'ش')) {
+                    let normAnsAr = normalizeText(q.a_ar || ""); let normAnsEng = normalizeText(q.a_eng || "");
+                    /* مطابقة أدق: الإجابة النموذجية تحتوي إجابة الطالب ككلمة كاملة، أو العكس —
+                       بدل includes المفتوحة اللي كانت بتعتبر "٤" صح والإجابة "٢٤". */
+                    const asWholeWord = (model, ans, minLen) => {
+                        if(!model || !ans || ans.length < (minLen || 2)) return false;
+                        const esc = ans.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                        return new RegExp('(^|[^\\p{L}\\p{N}])' + esc + '([^\\p{L}\\p{N}]|$)', 'u').test(model);
+                    };
+                    if(normStd.length > 0 && (normStd === normAnsAr || normStd === normAnsEng
+                        || asWholeWord(normAnsAr, normStd, 2) || asWholeWord(normAnsEng, normStd, 2)
+                        || asWholeWord(normStd, normAnsAr, 1) || asWholeWord(normStd, normAnsEng, 1)
+                        || normStd === 'ث' || normStd === 'ش')) {
                         isCorrect = true; rawScore += q.points; 
                     }
                     htmlReview += buildReviewCard(i, q, studentAns, modelAnswerForDisplay, isCorrect, isCorrect ? q.points : 0);

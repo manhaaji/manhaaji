@@ -2181,7 +2181,7 @@ window.revisionData = {
             "ب": "٤",
             "ج": "٥",
             "د": "١",
-            "هـ": "٢"
+            "ه": "٢"
           },
           "exp": "father=أب، mother=أم، sister=أخت، brother=أخ، grandmother=جدة."
         },
@@ -2237,7 +2237,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "٤",
             "د": "٢",
-            "هـ": "١"
+            "ه": "١"
           },
           "exp": "wake up=أستيقظ، eat=آكل، sleep=أنام، wash=أغسل، walk=أمشي."
         },
@@ -2293,7 +2293,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "١",
             "د": "٤",
-            "هـ": "٢"
+            "ه": "٢"
           },
           "exp": "thin=نحيف، thumb=إبهام، thunder=رعد، teeth=أسنان، math=رياضيات."
         }
@@ -2721,7 +2721,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "٤",
             "د": "١",
-            "هـ": "٢"
+            "ه": "٢"
           },
           "exp": "table=طاولة، window=نافذة، lamp=مصباح، door=باب، plate=طبق."
         },
@@ -2777,7 +2777,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "١",
             "د": "٤",
-            "هـ": "٢"
+            "ه": "٢"
           },
           "exp": "cook=أطبخ، clean=أنظّف، sleep=أنام، watch=أشاهد، help=أساعد."
         },
@@ -2880,7 +2880,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "٤",
             "د": "١",
-            "هـ": "٢"
+            "ه": "٢"
           },
           "exp": "sheep=خروف، ship=سفينة، shop=متجر، fish=سمكة، brush=فرشاة."
         }
@@ -3374,7 +3374,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "١",
             "د": "٢",
-            "هـ": "٤"
+            "ه": "٤"
           },
           "exp": "kitchen=مطبخ، bedroom=غرفة النوم، bathroom=حمّام، garden=حديقة، balcony=شرفة."
         },
@@ -3477,7 +3477,7 @@ window.revisionData = {
             "ب": "٥",
             "ج": "٤",
             "د": "١",
-            "هـ": "٢"
+            "ه": "٢"
           },
           "exp": "cheese=جبن، chicken=دجاج، chin=ذقن، lunch=غداء، beach=شاطئ."
         }

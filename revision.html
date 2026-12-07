@@ -402,7 +402,9 @@
                 if (window.revisionData && window.revisionData.chapters) {
                     chaptersData = window.revisionData.chapters;
                     chaptersTitles = window.revisionData.chaptersTitles;
-                    totalChapters = chaptersData.length - 1; 
+                    /* آخر فصل فيه بيانات فعلاً (بعض الملفات فيها خانات فاضية في آخر المصفوفة) */
+                    totalChapters = 1;
+                    for(let i = chaptersData.length - 1; i >= 1; i--){ if(chaptersData[i]){ totalChapters = i; break; } } 
                     
                     if(window.revisionData.tabs) {
                         currentTabs = window.revisionData.tabs;
@@ -620,8 +622,10 @@
         }
 
         function changeChapter(direction) {
-            const newChapter = currentChapter + direction;
-            if (newChapter >= 1 && newChapter <= totalChapters) {
+            let newChapter = currentChapter + direction;
+            /* تخطّي الفصول الفاضية لو موجودة */
+            while (newChapter >= 1 && newChapter <= totalChapters && !chaptersData[newChapter]) { newChapter += direction; }
+            if (newChapter >= 1 && newChapter <= totalChapters && chaptersData[newChapter]) {
                 currentChapter = newChapter;
                 const url = new URL(window.location);
                 url.searchParams.set('ch', currentChapter);

@@ -1156,7 +1156,7 @@ function selectAction(actionName) {
                 // لو في مشكلة هتظهر، ولو اشتغل هيرد عليك
                 if (data.error) {
                     console.error("Google API Error:", data.error);
-                    appendMessage("سبب الرفض من جوجل: " + data.error.message, 'ai-message');
+                    appendMessage("المساعد الذكي مش متاح دلوقتي 🙏 جرّب تسألني تاني بعد شوية، أو كمّل من صفحة شرح المنهج.", 'ai-message');
                     return;
                 }
 
@@ -1169,7 +1169,8 @@ function selectAction(actionName) {
 
             } catch (error) {
                 if(document.getElementById(typingId)) document.getElementById(typingId).remove();
-                appendMessage("خطأ في الاتصال بالنت: " + error.message, 'ai-message');
+                console.error("AI chat error:", error);
+                appendMessage("في مشكلة في الاتصال 😕 جرّب تاني بعد شوية.", 'ai-message');
             }
         }
 

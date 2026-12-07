@@ -5,8 +5,8 @@ window.richLessonData = {
       "id": 1,
       "title": "الوحدة الأولى: الأعداد والعمليات عليها",
       "description": "نتعلم في هذه الوحدة: الدرس ‭1-1‬ «قُوَى القُوَى» (قانون قوة القوة، وقوة حاصل ضرب قوتين، وقوة خارج قسمة قوتين)، والدرس ‭1-2‬ «المعادلات الأسية» (حل المعادلات الأسية باستخدام قوانين الأسس وخاصية تساوي القوى)، مع تقييم كل درس وتقييم الوحدة والنشاط.",
-      "vid": "https://www.youtube.com/watch?‭v=SIXEAS0oLEs‬",
-      "pdf": "https://drive.google.com/uc?‭id=1uzlO9ZJjXioJVSAgogjoslXWWFALu77C‬&export=download",
+      "vid": "https://www.youtube.com/watch?v=SIXEAS0oLEs",
+      "pdf": "https://drive.google.com/uc?id=1uzlO9ZJjXioJVSAgogjoslXWWFALu77C&export=download",
       "sections": [
         {
           "title": "📘 الدرس ‭1-1‬: قُوَى القُوَى (Powers of Powers)",
@@ -1040,7 +1040,7 @@ window.richLessonData = {
       "title": "الوحدة الثانية: الجبر",
       "description": "ندرس الدالة التربيعية وصيغتيها القياسية وصيغة الرأس وتمثيلها بيانياً، ونوجد أصفار كثيرات الحدود، ثم نتعامل مع دوال الكسور الجبرية النسبية: المجال والتبسيط والأصفار والمجال المشترك وتساوي الدوال والعمليات عليها.",
       "vid": "https://www.youtube.com/watch?v=SHYLjhPqcnA",
-      "pdf": "https://drive.google.com/uc?‭id=1c-r‬_‭mfphAstSWTe8KdVCpdL0LtklY-64‬&export=download",
+      "pdf": "https://drive.google.com/uc?id=1c-r_mfphAstSWTe8KdVCpdL0LtklY-64&export=download",
       "sections": [
         {
           "title": "🎧 تمهيد: ماذا سنتعلم في هذه الوحدة؟",
@@ -1050,7 +1050,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/01-intro.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/01-intro.mp3",
                   "label": "🎧 استمع: ماذا سنتعلم في هذه الوحدة؟"
                 },
                 {
@@ -1088,7 +1088,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/02-lesson1.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/02-lesson1.mp3",
                   "label": "🎧 استمع: الدالة التربيعية"
                 },
                 {
@@ -1383,7 +1383,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/03-lesson2.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/03-lesson2.mp3",
                   "label": "🎧 استمع: أصفار دوال كثيرات الحدود"
                 },
                 {
@@ -1676,7 +1676,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/04-lesson3.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/04-lesson3.mp3",
                   "label": "🎧 استمع: دوال الكسور الجبرية النسبية"
                 },
                 {
@@ -2013,7 +2013,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/05-lesson4.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/05-lesson4.mp3",
                   "label": "🎧 استمع: المجال المشترك وتساوي الدوال"
                 },
                 {
@@ -2252,7 +2252,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/06-lesson5.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/06-lesson5.mp3",
                   "label": "🎧 استمع: العمليات على الكسور الجبرية النسبية"
                 },
                 {
@@ -2645,7 +2645,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/07-unit-assessment.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/07-unit-assessment.mp3",
                   "label": "🎧 استمع: تقويم الوحدة"
                 },
                 {
@@ -2745,7 +2745,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/08-review.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/08-review.mp3",
                   "label": "🎧 استمع: مراجعة الوحدة الثانية"
                 },
                 {
@@ -2804,7 +2804,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u2/09-summary.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u2/09-summary.mp3",
                   "label": "🎧 استمع: خلاصة الوحدة"
                 },
                 {
@@ -2846,8 +2846,8 @@ window.richLessonData = {
       "id": 3,
       "title": "الوحدة الثالثة: الهندسة",
       "description": "ندرس تشابه المضلعات وتشابه المثلثات وحالاته، ثم التمدد في المستوى الإحداثي، والنسب المثلثية للزاوية الحادة وللزوايا الخاصة، وميل الخط المستقيم والعلاقة بين ميلي المستقيمين المتوازيين والمتعامدين، وأخيرا معادلة الخط المستقيم بصورها المختلفة.",
-      "vid": "https://www.youtube.com/watch?‭v=98nB03K755E‬",
-      "pdf": "https://drive.google.com/uc?‭id=1WIdXYvWKQzyTvZXj3LY3hL2kRXHG7GES‬&export=download",
+      "vid": "https://www.youtube.com/watch?v=98nB03K755E",
+      "pdf": "https://drive.google.com/uc?id=1WIdXYvWKQzyTvZXj3LY3hL2kRXHG7GES&export=download",
       "sections": [
         {
           "title": "🚀 مقدمة الوحدة الثالثة: الهندسة",
@@ -2857,7 +2857,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/01-intro.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/01-intro.mp3",
                   "label": "🎧 استمع: مقدمة الوحدة الثالثة"
                 },
                 {
@@ -2896,7 +2896,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/02-lesson1.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/02-lesson1.mp3",
                   "label": "🎧 استمع: تشابه المضلعات"
                 },
                 {
@@ -3134,7 +3134,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/03-lesson2.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/03-lesson2.mp3",
                   "label": "🎧 استمع: تشابه المثلثات"
                 },
                 {
@@ -3368,7 +3368,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/04-lesson3.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/04-lesson3.mp3",
                   "label": "🎧 استمع: التمدد"
                 },
                 {
@@ -3580,7 +3580,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/05-lesson4.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/05-lesson4.mp3",
                   "label": "🎧 استمع: النسب المثلثية للزاوية الحادة"
                 },
                 {
@@ -3819,7 +3819,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/06-lesson5.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/06-lesson5.mp3",
                   "label": "🎧 استمع: النسب المثلثية لبعض الزوايا الخاصة"
                 },
                 {
@@ -4183,7 +4183,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/07-lesson6.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/07-lesson6.mp3",
                   "label": "🎧 استمع: ميلا المستقيمين المتوازيين والمتعامدين"
                 },
                 {
@@ -4495,7 +4495,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/08-lesson7.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/08-lesson7.mp3",
                   "label": "🎧 استمع: معادلة الخط المستقيم"
                 },
                 {
@@ -4828,7 +4828,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/09-unit-assessment.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/09-unit-assessment.mp3",
                   "label": "🎧 استمع: تقويم الوحدة الثالثة"
                 },
                 {
@@ -4941,7 +4941,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/10-review.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/10-review.mp3",
                   "label": "🎧 استمع: مراجعة الوحدة الثالثة"
                 },
                 {
@@ -5000,7 +5000,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u3/11-summary.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u3/11-summary.mp3",
                   "label": "🎧 استمع: خلاصة الوحدة"
                 },
                 {
@@ -5043,8 +5043,8 @@ window.richLessonData = {
       "id": 4,
       "title": "الوحدة الرابعة: الإحصاء",
       "description": "نتعلم في هذه الوحدة: الدرس ‭4-1‬ «مقاييس التشتت» (المدى، والمدى الربيعي، والانحراف المعياري لمجموعة من المفردات ولتوزيع تكراري بسيط وذي مجموعات)، مع تقييم الدرس وتقييم الوحدة والنشاط. الأرقام منقولة من كتاب الوزارة (الصف الثالث الإعدادي، الترم الأول ‭2026/2027)‬ والإجابات المشتقة موضحة بعبارة (إجابة مشتقة).",
-      "vid": "https://www.youtube.com/watch?‭v=6A4A3ClurvQ‬",
-      "pdf": "https://drive.google.com/uc?‭id=1z-0NSFGe696QdKyLx53t2VMxBTDn6dFT‬&export=download",
+      "vid": "https://www.youtube.com/watch?v=6A4A3ClurvQ",
+      "pdf": "https://drive.google.com/uc?id=1z-0NSFGe696QdKyLx53t2VMxBTDn6dFT&export=download",
       "sections": [
         {
           "title": "📘 الدرس ‭4-1‬: مقاييس التشتت (Measures of Dispersion)",
@@ -5054,7 +5054,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u4/01-measures-intro.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/01-measures-intro.mp3",
                   "label": "🎧 استمع: مقاييس التشتت"
                 },
                 {
@@ -5122,7 +5122,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u4/02-range.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/02-range.mp3",
                   "label": "🎧 استمع: المدى"
                 },
                 {
@@ -5192,7 +5192,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u4/03-iqr.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/03-iqr.mp3",
                   "label": "🎧 استمع: المدى الربيعي"
                 },
                 {
@@ -5242,7 +5242,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u4/04-standard-deviation.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/04-standard-deviation.mp3",
                   "label": "🎧 استمع: الانحراف المعياري"
                 },
                 {
@@ -5664,7 +5664,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u4/05-unit-activity.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u4/05-unit-activity.mp3",
                   "label": "🎧 استمع: نشاط الوحدة"
                 },
                 {
@@ -5681,8 +5681,8 @@ window.richLessonData = {
       "id": 5,
       "title": "التقييم النهائي للفصل الدراسي الأول",
       "description": "نحل معًا التقييم النهائي الوارد في الكتاب بالتفصيل، بعد تذكير سريع بقوانين الوحدات الأربع: الأعداد والعمليات عليها، الجبر، الهندسة، الإحصاء.",
-      "vid": "https://www.youtube.com/watch?‭v=ToIaC7Om2fc‬",
-      "pdf": "https://drive.google.com/uc?‭id=1‬_MRBvmDBfS5lMkoMvDcatpjRXIc7XY50&export=download",
+      "vid": "https://www.youtube.com/watch?v=ToIaC7Om2fc",
+      "pdf": "https://drive.google.com/uc?id=1_MRBvmDBfS5lMkoMvDcatpjRXIc7XY50&export=download",
       "sections": [
         {
           "title": "🧭 تمهيد: قوانين الفصل التي نحتاجها",
@@ -5692,7 +5692,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u5/01-laws.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u5/01-laws.mp3",
                   "label": "🎧 استمع: قوانين الفصل"
                 },
                 {
@@ -5728,7 +5728,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u5/02-final1.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u5/02-final1.mp3",
                   "label": "🎧 استمع: المجموعة الأولى"
                 },
                 {
@@ -5802,7 +5802,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "audio",
-                  "src": "https:‭//manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre‬_g3_t1_‭math/u5/03-final2.mp3‬",
+                  "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_math/u5/03-final2.mp3",
                   "label": "🎧 استمع: المجموعة الثانية"
                 },
                 {
