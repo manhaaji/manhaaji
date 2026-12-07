@@ -1,0 +1,40 @@
+name: g3p30fix
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g3p30fix.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvLHN5cwpwPSdkYXRhL3ByaW1hcnkvZzMvcHJpX2czX3QxX2FyLmpzJwpzPWlvLm9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKcmVwcz1bCigiKNijKSDYp9it2ZLZg9mQINin2YTZktmC2ZDYtdmO2ZHYqdmOINmE2ZDYstmP2YXZjtmE2Y7Y' >> /tmp/p.b64
+          printf '%s' 'p9im2ZDZg9mOLlwifSwge1widFwiOiBcInJldmVhbFwiLCBcInFcIjogXCIo2KgpINmF2Y7ZhtmQINin2YTZktio2Y7Yt9mO2YTZjyDYp9mE2ZLYrtmO2YHZkNmK2Y/ZkSDZgdmQ2Yog2KfZhNmS2YLZkNi12Y7Zkdip2ZDYnyDZiNmO2YTZkNmF2Y7Yp9iw2Y7Yp9if' >> /tmp/p.b64
+          printf '%s' 'XCIiLAogIijYoykg2KfYrdmS2YPZkCDYp9mE2ZLZgtmQ2LXZjtmR2KnZjiDZhNmQ2LLZj9mF2Y7ZhNmO2KfYptmQ2YPZji48YnI+PGI+2YbZjti12ZDZitit2Y7YqdmMOjwvYj4g2KrZjtit2Y7Yr9mO2ZHYq9mSINio2ZDYtdmO2YjZktiq2Y0g2YjZjtin2LbZkNit' >> /tmp/p.b64
+          printf '%s' '2Y0uINin2LPZktiq2Y7ZhdmQ2LnZkiDYpdmQ2YTZjtmJINi12Y7Yr9mQ2YrZgtmQ2YPZjiDYo9mO2KvZktmG2Y7Yp9ih2Y4g2K3Zjtiv2ZDZitir2ZDZh9mQLlwifSwge1widFwiOiBcInJldmVhbFwiLCBcInFcIjogXCIo2KgpINmF2Y7ZhtmQINin2YTZktio2Y7Y' >> /tmp/p.b64
+          printf '%s' 't9mO2YTZjyDYp9mE2ZLYrtmO2YHZkNmK2Y/ZkSDZgdmQ2Yog2KfZhNmS2YLZkNi12Y7Zkdip2ZDYnyDZiNmO2YTZkNmF2Y7Yp9iw2Y7Yp9ifXCIiKSwKKCI8Yj7Yp9mE2ZLYotmG2Y4g2K3Zjtin2YbZjiDYr9mO2YjZktix2Y/Zg9mOOjwvYj4g2KrZjtit2Y7Yr9mO' >> /tmp/p.b64
+          printf '%s' '2ZHYq9mSINi52Y7ZhtmQINin2YTYr9mO2ZHZiNmS2LHZkCIsCiAiPGI+2KfZhNmS2KLZhtmOINit2Y7Yp9mG2Y4g2K/ZjtmI2ZLYsdmP2YPZjjo8L2I+INiq2Y7YrdmO2K/ZjtmR2KvZkiDYpdmQ2YTZjtmJINiy2Y/ZhdmO2YTZjtin2KbZkNmD2Y4g2LnZjtmG2ZAg' >> /tmp/p.b64
+          printf '%s' '2KfZhNiv2Y7ZkdmI2ZLYsdmQIiksCigiPGI+2KPZj9it2Y7Ys9mQ2ZHZhtmPINiu2Y7Yt9mQ2ZHZiiAo2K7Zjti32Y/ZkSDYp9mE2YbZjtmR2LPZktiu2ZApOjwvYj4gwqvZhNmQ2YPZj9mE2Y3ZkSDZhdmQ2YbZjtmR2Kcg2K/ZjtmI2ZLYsdmMINmF2Y/Zh9mQ2YXZ' >> /tmp/p.b64
+          printf '%s' 'jNmRINmB2ZDZiiDYp9mE2ZLYrdmO2YrZjtin2KnZkC7CuyIsCiAiPGI+2KPZj9it2Y7Ys9mQ2ZHZhtmPINiu2Y7Yt9mQ2ZHZiiAo2K7Zjti32Y/ZkSDYp9mE2YbZjtmR2LPZktiu2ZApOjwvYj4g2KPZjtiq2Y7YqtmO2KjZjtmR2LnZjyDYp9mE2ZLYrNmP2YXZktmE' >> /tmp/p.b64
+          printf '%s' '2Y7YqdmO2Iwg2KvZj9mF2Y7ZkSDYo9mO2YPZktiq2Y/YqNmP2YfZjtinOiDCq9mE2ZDZg9mP2YTZjdmRINmF2ZDZhtmO2ZHYpyDYr9mO2YjZktix2Ywg2YXZj9mH2ZDZhdmM2ZEg2YHZkNmKINin2YTZktit2Y7ZitmO2KfYqdmQLsK7IDxiPtmE2Y7Yp9it2ZDYuNmS' >> /tmp/p.b64
+          printf '%s' 'OjwvYj4g2KfZhNmS2KPZjtiz2ZLZh9mP2YXZj9ibINmE2ZDYqtmO2LnZktix2ZDZgdmOINin2KrZkNmR2KzZjtin2YfZjtin2KrZkCDYp9mE2ZLZg9mQ2KrZjtin2KjZjtip2ZAg2KfZhNi12Y7Zkdit2ZDZitit2Y7YqdmOINmE2ZDYrdmO2LHZktmB2ZAgKNivKSDZ' >> /tmp/p.b64
+          printf '%s' 'gdmQ2Yog2K7Zjti32ZDZkSDYp9mE2YbZjtmR2LPZktiu2ZAuIiksCl0KZm9yIGEsYiBpbiByZXBzOgogICAgYz1zLmNvdW50KGEpCiAgICBhc3NlcnQgYz09MSwoYyxhWzo0MF0pCiAgICBzPXMucmVwbGFjZShhLGIpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0' >> /tmp/p.b64
+          printf '%s' 'Zi04Jykud3JpdGUocykKcHJpbnQoJ29rJyxsZW4ocykpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g3p30fix.yml
+          git add data/primary/g3/pri_g3_t1_ar.js
+          git commit -m 'fix(g3-ar): lesson 3 speaking tips + handwriting step to book text'
+          git push
