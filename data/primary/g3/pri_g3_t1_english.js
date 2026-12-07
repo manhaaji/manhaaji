@@ -876,7 +876,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Unit 2: My Family and I</b><br>(See the Learning Outcomes page of the book, p.27, in the PDF.)"
+                  "html": "<b>Unit 2: My Family and I</b><br><br><b>Speaking</b><br>• Introduce family members and their jobs using possessive pronouns.<br>• Discuss celebrations and family traditions.<br>• Use simple sentences to describe how family helps one to grow.<br>• Pronounce the /f/ and /gz/ sounds in common English words correctly.<br><br><b>Listening</b><br>• Identify family members.<br>• Recognize celebrations and traditions.<br>• Recognize and identify different jobs.<br>• Recognize the /f/ and /gz/ sounds in common English words.<br><br><b>Reading</b><br>• Read simple sentences about family members and their jobs.<br>• Read descriptive sentences about celebrations and traditions.<br>• Read sentences describing how family helps one to grow.<br><br><b>Writing</b><br>• Label family members, celebrations, and jobs.<br>• Write simple sentences about family using possessive pronouns."
                 }
               ]
             }
@@ -1368,7 +1368,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Unit 3: New Adventures</b><br>(See the Learning Outcomes page of the book, p.43, in the PDF.)"
+                  "html": "<b>Unit 3: New Adventures</b><br><br><b>Speaking</b><br>• Name and describe places and landmarks.<br>• Describe places of items using prepositions of place.<br>• Pronounce correctly double consonant endings.<br>• Pronounce the digraph ‘ck’ in common English words correctly.<br><br><b>Listening</b><br>• Identify places and landmarks in Egypt.<br>• Recognize prepositions of place.<br>• Recognize double consonant endings.<br><br><b>Reading</b><br>• Read short paragraphs about local places and landmarks.<br>• Read short paragraphs that includes past tense and prepositions.<br>• Read words with double consonant endings and /k/ sound.<br><br><b>Writing</b><br>• Label places and landmarks.<br>• Write simple sentences using the past tense and correct punctuation."
                 }
               ]
             }
