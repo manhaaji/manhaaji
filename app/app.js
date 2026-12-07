@@ -278,7 +278,7 @@ const clock = (r, tot, sz = 62, light) => { const w = 6, R = (sz - w) / 2, C = 2
 async function exSetup(key) {
   const c = find(key); if (!c) return picker('x'); if (EX && EX.key === key) { location.hash = `#/e/${key}/run`; return }
   shell(spin('بنجهّز الامتحان…'), '#/x'); const [L, R] = await Promise.all([load(key), load(key, true)]); document.title = examTitle(c, 'امتحان'); const B = bank(R).filter(q => q.type !== 'matching'), S = SG(c.stage), me = ST.get('me', {});
-  const units = L ? L.units : (R && R.chaptersTitles ? R.chaptersTitles.slice(1).map(t => ({ title: t })) : []);
+  const ct = R && R.chaptersTitles, units = L ? L.units : (ct ? (Array.isArray(ct) ? ct.slice(1) : Object.keys(ct).map(k => ct[k])).map(t => ({ title: t })) : []);
   shell(`<section class="pban" style="--c1:${c.col}"><i class="fa big">&#xf5a2;</i><div class="wrap">${crumbs([['#/x', 'الامتحانات'], [`#/x/${c.stage}`, S.n], [`#/x/${c.stage}/${c.grade}`, `الصف ${ORD[c.grade]}`], [`#/x/${c.stage}/${c.grade}/${c.term}`, termName(c.term)]])}<h1>امتحان ${c.name}</h1><div class="tags"><span>${I('f19d')} ${gradeName(c)}</span><span>${I('f073')} ${termName(c.term)}</span><span>${I('f059')} ${AR(B.length)} سؤال في البنك</span></div></div></section>
   <div class="wrap" style="max-width:900px"><div class="exform"><h3>${I('f2bb')} بيانات الطالب</h3><p>البيانات دي بتتكتب على شهادة التقدير — بتتحفظ على جهازك بس.</p>
   <div class="fgrid"><div class="fld full"><label>الاسم ثلاثي <em>*</em></label><input class="inp" id="f_nm" maxlength="40" placeholder="مثال: أحمد محمد علي" value="${esc(me.nm || ST.get('name', ''))}"></div>
