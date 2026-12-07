@@ -29,6 +29,11 @@ const CAT = (window.CATALOG || []).map(c => { const m = c.key.match(/^(primary|p
 const find = k => CAT.find(c => c.key === k);
 const gradeName = c => `الصف ${ORD[c.grade]} ${SG(c.stage).s}`;
 const termName = t => `الترم ${ORD[t]}`;
+const BASE_TITLE = 'منهجي | Manhaaji — طريقك لفهم المنهج وإتقان العلم', MAXT = 60;
+const clipTitle = s => { s = String(s || '').replace(/[\u202A-\u202E\u2066-\u2069\u200E\u200F]/g, '').trim(); if (s.length <= MAXT) return s; const p = s.split('|').map(x => x.trim()).filter(Boolean); while (p.length > 1 && p.join(' | ').length > MAXT) p.shift(); return p.join(' | ').slice(0, MAXT) };
+const subjTitle = (c, pt) => clipTitle(pt) || `${c.name} | ${gradeName(c)} | ${termName(c)}`;
+const lessonTitle = t => { const s = clean(t).replace(/[\u202A-\u202E\u2066-\u2069\u200E\u200F]/g, ''), suf = ' | منهجي'; return (s.length + suf.length <= MAXT ? s : s.slice(0, MAXT - suf.length).trim()) + suf };
+const examTitle = (c, w) => `${w} ${c.name} | ${gradeName(c)}`;
 const subsOf = (st, g, t) => CAT.filter(c => c.stage === st && (g == null || c.grade === g) && (t == null || c.term === t));
 const MEDIA = window.MEDIA || null, AUDIO_BASE = 'https://manhaaji.github.io/manhaaji-audio/';
 const slotName = (u, s, j) => `u${u + 1}-l${s + 1}-s${j + 1}`;
@@ -126,7 +131,7 @@ function picker(mode, st, g, t) {
 // ================= subject =================
 async function subject(key) {
   const c = find(key); if (!c) return home(); shell(spin('بنجهّز المادة…'), '#/');
-  const L = await load(key), d = done(key), S = SG(c.stage);
+  const L = await load(key), d = done(key), S = SG(c.stage); document.title = subjTitle(c, L && L.pageTitle);
   const head = `<section class="pban" style="--c1:${c.col};--c2:#12a5f0"><i class="fa big">&#x${c.icon};</i><div class="wrap">${crumbs([[`#/go/${c.stage}`, S.n], [`#/go/${c.stage}/${c.grade}`, `الصف ${ORD[c.grade]}`], [`#/go/${c.stage}/${c.grade}/${c.term}`, termName(c.term)]])}<h1>${c.name}</h1><div class="tags"><span>${I('f19d')} ${gradeName(c)}</span><span>${I('f073')} ${termName(c.term)}</span>${c.steps ? `<span>${I('f5fd')} ${AR(c.units.length)} وحدات</span>` : ''}<span>${I('f059')} ${AR(c.q)} سؤال</span></div></div></section>`;
   const lastL = ST.get('last'), resume = lastL && lastL.k === key && lastL.u != null ? `#/l/${key}/${lastL.u}/${lastL.s}` : `#/l/${key}/0/0`;
   const acts = `<div class="wrap"><div class="acts"><a class="act ${L ? '' : 'off'}" href="${resume}">${I('f518')}<b>${d.size ? 'كمّل الشرح' : 'الشرح'}</b><small>${AR(c.steps)} خطوة</small></a><a class="act ${c.q ? '' : 'off'}" href="#/r/${key}">${I('f2f1')}<b>المراجعة</b><small>${AR(c.q)} سؤال</small></a><a class="act ${c.q ? '' : 'off'}" href="#/e/${key}">${I('f5a2')}<b>الامتحان</b><small>وشهادة تقدير</small></a></div>`;
@@ -200,7 +205,7 @@ async function lesson(key, u, s) {
   if (AUD) { AUD.pause(); AUD = null }
   const unit = L.units[u], sec = unit.sections[s], start = unit.sections.slice(0, s).reduce((a, x) => a + x.steps.length, 0), d = done(key);
   let k = 0; while (k < sec.steps.length && d.has(u + '.' + (start + k))) k++; k = Math.max(1, k);
-  LS = { key, c, L, u, s, unit, sec, start, k, n: sec.steps.length };
+  LS = { key, c, L, u, s, unit, sec, start, k, n: sec.steps.length }; document.title = lessonTitle(sec.title);
   const nxt = s + 1 < unit.sections.length ? [u, s + 1] : u + 1 < L.units.length ? [u + 1, 0] : null, prv = s ? [u, s - 1] : u ? [u - 1, L.units[u - 1].sections.length - 1] : null; LS.nxt = nxt;
   const outline = `<aside class="ol"><div class="oh"><b>${I('f0cb')} دروس المادة</b><button onclick="document.body.classList.remove('ol')">${I('f00d')}</button></div>${L.units.map((un, i) => { let a = 0; return `<div class="ou ${i === u ? 'on x' : ''}"><button onclick="this.parentNode.classList.toggle('x')"><s>${AR(i + 1)}</s>${esc(utitle(un.title))}</button><div class="ols">${un.sections.map((x, j) => { const b = a; a += x.steps.length; const m = x.steps.filter((_, y) => d.has(i + '.' + (b + y))).length; return `<a class="${i === u && j === s ? 'cur' : ''} ${m === x.steps.length ? 'done' : m ? 'part' : ''}" href="#/l/${key}/${i}/${j}"><s>${m === x.steps.length ? I('f00c') : ''}</s>${esc(clean(x.title))}</a>` }).join('')}</div></div>` }).join('')}</aside><div class="olsc" onclick="document.body.classList.remove('ol')"></div>`;
   shell(`<header class="lh"><div class="wrap"><a class="x" href="#/s/${key}" title="رجوع للمادة">${I('f00d')}</a><div class="t"><b>${esc(clean(sec.title))}</b><small>${c.name} • الوحدة ${AR(u + 1)}: ${esc(utitle(unit.title))}</small></div><div class="tools"><button onclick="fsz(-1)" title="تصغير الخط">A-</button><button onclick="fsz(1)" title="تكبير الخط">A+</button><button onclick="aiOpen()" title="المساعد الذكي">${I('f544')}</button><button class="olb" onclick="document.body.classList.add('ol')">${I('f0cb')}<span class="lbl2">الدروس</span></button></div></div><div class="pb"><u id="lpb"></u></div></header>
@@ -240,7 +245,7 @@ const right = (q, o) => q.type === 'tf' ? ((o === 'صح') === tfOf(q)) : (() => 
 const ansText = q => q.type === 'tf' ? (right(q, 'صح') ? 'صح' : 'خطأ') : ansOf(q);
 let RS = null;
 async function revision(key) {
-  const c = find(key); if (!c) return home(); shell(spin('بنجهّز المراجعة…'), '#/rv'); const R = await load(key, true), B = bank(R);
+  const c = find(key); if (!c) return home(); shell(spin('بنجهّز المراجعة…'), '#/rv'); const R = await load(key, true), B = bank(R); document.title = examTitle(c, 'مراجعة');
   const m = ST.get('rmode', 'quiz'), pool = B.filter(q => m === 'cards' ? q.type === 'text' : m === 'match' ? q.type === 'matching' : (q.type === 'mcq' || q.type === 'tf'));
   RS = { key, c, m, pool: shuffle(pool).slice(0, 20), i: 0, ok: 0 }; rq()
 }
@@ -272,7 +277,7 @@ const mmss = r => `${String(r / 60 | 0).padStart(2, '0')}:${String(r % 60).padSt
 const clock = (r, tot, sz = 62, light) => { const w = 6, R = (sz - w) / 2, C = 2 * Math.PI * R, p = tot ? r / tot : 0; return `<div class="clock ${r < 120 ? 'warn' : ''}" data-clock><svg viewBox="0 0 ${sz} ${sz}"><circle cx="${sz / 2}" cy="${sz / 2}" r="${R}" fill="none" stroke="${light ? 'rgba(255,255,255,.18)' : '#dcecff'}" stroke-width="${w}"/><circle cx="${sz / 2}" cy="${sz / 2}" r="${R}" fill="none" stroke="${r < 120 ? '#e0435a' : light ? '#7fd0ff' : '#0a5bd8'}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - p)}" data-c="${C}"/></svg><b>${mmss(r)}</b></div>` };
 async function exSetup(key) {
   const c = find(key); if (!c) return picker('x'); if (EX && EX.key === key) { location.hash = `#/e/${key}/run`; return }
-  shell(spin('بنجهّز الامتحان…'), '#/x'); const [L, R] = await Promise.all([load(key), load(key, true)]); const B = bank(R).filter(q => q.type !== 'matching'), S = SG(c.stage), me = ST.get('me', {});
+  shell(spin('بنجهّز الامتحان…'), '#/x'); const [L, R] = await Promise.all([load(key), load(key, true)]); document.title = examTitle(c, 'امتحان'); const B = bank(R).filter(q => q.type !== 'matching'), S = SG(c.stage), me = ST.get('me', {});
   const units = L ? L.units : (R && R.chaptersTitles ? R.chaptersTitles.slice(1).map(t => ({ title: t })) : []);
   shell(`<section class="pban" style="--c1:${c.col}"><i class="fa big">&#xf5a2;</i><div class="wrap">${crumbs([['#/x', 'الامتحانات'], [`#/x/${c.stage}`, S.n], [`#/x/${c.stage}/${c.grade}`, `الصف ${ORD[c.grade]}`], [`#/x/${c.stage}/${c.grade}/${c.term}`, termName(c.term)]])}<h1>امتحان ${c.name}</h1><div class="tags"><span>${I('f19d')} ${gradeName(c)}</span><span>${I('f073')} ${termName(c.term)}</span><span>${I('f059')} ${AR(B.length)} سؤال في البنك</span></div></div></section>
   <div class="wrap" style="max-width:900px"><div class="exform"><h3>${I('f2bb')} بيانات الطالب</h3><p>البيانات دي بتتكتب على شهادة التقدير — بتتحفظ على جهازك بس.</p>
@@ -498,6 +503,7 @@ window.aiSend = async t => {
 
 // ================= router =================
 function route() {
+  document.title = BASE_TITLE;
   const h = location.hash.slice(2).split('/').filter(Boolean), r = h[0]; document.body.classList.remove('exon', 'ai'); if (AUD && r !== 'l') { AUD.pause(); AUD = null }
   if (r === 'go' || r === 'x' || r === 'rv') { const pr = ST.get('prof'); if (r === 'rv' && !h[1] && pr) return picker(r, pr.st, pr.g, pr.t); return picker(r, h[1], h[2] && +h[2], h[3] && +h[3]) }
   if (r === 's') return subject(h.slice(1).join('/'));

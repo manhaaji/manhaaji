@@ -406,6 +406,9 @@
             const unit = units[currentUnitIndex];
             document.getElementById('unitTitle').innerText = unit.title;
             document.getElementById('unitDescription').innerHTML = `<strong>${window.lessonData.pageTitle}</strong><br>${unit.description}`;
+  const clip60 = s => { s = String(s || '').replace(/[\u202A-\u202E\u2066-\u2069\u200E\u200F]/g, '').trim(); if (s.length <= 60) return s; const p = s.split('|').map(x => x.trim()).filter(Boolean); while (p.length > 1 && p.join(' | ').length > 60) p.shift(); return p.join(' | ').slice(0, 60) };
+  document.title = clip60(window.lessonData.pageTitle) || document.title;
+
             
             let extraTabsNav = '';
             let extraTabsBody = '';

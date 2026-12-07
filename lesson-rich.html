@@ -216,6 +216,9 @@ let D, unit;
 function init(){
   D = window.richLessonData;
   document.getElementById('pageTitle').innerText = D.pageTitle;
+  const clip60 = s => { s = String(s || '').replace(/[\u202A-\u202E\u2066-\u2069\u200E\u200F]/g, '').trim(); if (s.length <= 60) return s; const p = s.split('|').map(x => x.trim()).filter(Boolean); while (p.length > 1 && p.join(' | ').length > 60) p.shift(); return p.join(' | ').slice(0, 60) };
+  document.title = clip60(D.pageTitle) || document.title;
+
   if(!CH){
     document.getElementById('unitTitle').innerText = 'وحدات المنهج';
     document.getElementById('unitDesc').innerText = 'اختر الوحدة التي تريد شرحها';

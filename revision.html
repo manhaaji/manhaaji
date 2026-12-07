@@ -423,6 +423,9 @@
                     }
                     
                     document.getElementById('pageSubtitle').innerText = window.revisionData.pageTitle;
+  const clip60 = s => { s = String(s || '').replace(/[\u202A-\u202E\u2066-\u2069\u200E\u200F]/g, '').trim(); if (s.length <= 60) return s; const p = s.split('|').map(x => x.trim()).filter(Boolean); while (p.length > 1 && p.join(' | ').length > 60) p.shift(); return p.join(' | ').slice(0, 60) };
+  document.title = clip60(window.revisionData.pageTitle) || document.title;
+
 
                     const bankNote = BANK_NOTES[subject];
                     if (bankNote) {
