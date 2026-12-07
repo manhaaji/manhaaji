@@ -1,0 +1,46 @@
+name: aliffix
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g1/pri_g1_t1_ar.js'
+          s=io.open(p,encoding='utf-8').read()
+          a='\u0623\u064E\u0631\u0652\u0642\u064E\u0627\u0645 \u2013 \u0635\u064F\u0646\u0652\u062F\u064F\u0648\u0642 \u2013 \u0634\u064E\u0645\u0652\u0633 \u2013 \u0635\u064E\u0628\u064E\u0651\u0627\u0631'
+          b='\u0623\u064E\u0631\u0652\u0642\u064E\u0627\u0645 \u2013 \u0635\u064F\u0646\u0652\u062F\u064F\u0648\u0642 \u2013 \u0635\u064E\u0628\u064E\u0651\u0627\u0631'
+          assert s.count(a)==1, ('A',s.count(a))
+          s=s.replace(a,b)
+          c='\u062D\u064E\u0631\u0652\u0641\u0650 (\u0623): \u0623\u064E \u2013 \u0625 \u2013 \u0640\u0623'
+          d='\u062D\u064E\u0631\u0652\u0641\u0650 (\u0623): \u0623\u064E \u2013 \u0625\u0650 \u2013 \u0640\u0623'
+          assert s.count(c)==1, ('C',s.count(c))
+          s=s.replace(c,d)
+          assert s.count('"\u0623\u0650"')==1, ('S',s.count('"\u0623\u0650"'))
+          s=s.replace('"\u0623\u0650"','"\u0625\u0650"')
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched ok')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(ar g1 t1): alif act1 form and kasra label; drop stray word in saad act8" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/aliffix.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
