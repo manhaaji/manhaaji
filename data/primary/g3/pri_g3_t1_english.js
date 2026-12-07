@@ -4133,5 +4133,122 @@ window.richLessonData = {
         }
       ]
     }
-  ]
+  ,
+{
+ "title": "مسرد المصطلحات (Glossary) — ص١١٨–١١٩",
+ "sections": [
+  {
+   "title": "Action Words",
+   "steps": [
+    {
+     "title": "Action Words",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>play</b> — To do fun activities<br><b>read</b> — To look at and understand words in a book<br><b>eat</b> — To put food in the mouth and swallow it<br><b>sleep</b> — To rest the body by closing eyes and being inactive<br><b>write</b> — To form letters or words on a surface<br><b>help</b> — To do something for someone else<br><b>fix</b> — To repair or make something work<br><b>share</b> — To give part of something to someone else<br><b>clean</b> — To remove dirt from something<br><b>donate</b> — To give something to help others<br><b>plan</b> — To think about and arrange something ahead of time<br><b>agree</b> — To have the same opinion<br><b>pass</b> — To move something to another person<br><b>score</b> — To get a point or goal in a game<br><b>win</b> — To be the best or come first in something<br><b>cheer</b> — To shout in happiness or support<br><b>plant</b> — To put a seed or plant into the ground<br><b>draw</b> — To make a picture using a pen or pencil<br><b>smile</b> — To show happiness with your mouth<br><b>climb</b> — To go up something using feet and hands<br><b>jump</b> — To push yourself into the air using your legs<br><b>carry</b> — To hold and move something<br><b>shout</b> — To speak very loudly"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Classroom Words",
+   "steps": [
+    {
+     "title": "Classroom Words",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>Raise your hand</b> — To lift your hand to ask or answer a question<br><b>Sit down</b> — To take a seat<br><b>Listen carefully</b> — To pay attention with your ears<br><b>Keep your classroom clean</b> — To make sure the classroom is tidy<br><b>Don’t shout</b> — To avoid speaking loudly<br><b>Open your book</b> — To start reading or looking in a book<br><b>May I go to the bathroom?</b> — Asking for permission to leave for the toilet<br><b>class</b> — A group of students learning together<br><b>school</b> — A place where children go to learn<br><b>teacher</b> — A person who helps students learn<br><b>student</b> — A person who is learning in a school"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phonics",
+   "steps": [
+    {
+     "title": "Phonics",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>what</b> — A question word, begins with the sound /wh/<br><b>phone</b> — A device used to call someone<br><b>exam</b> — A test<br><b>buzz</b> — A sound made by bees<br><b>duck</b> — A water bird that quacks<br><b>cat</b> — A small domestic animal<br><b>city</b> — A large town<br><b>go</b> — To move or travel to a place<br><b>giraffe</b> — A tall African animal with a long neck"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prepositions",
+   "steps": [
+    {
+     "title": "Prepositions",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>on</b> — On top of something<br><b>in</b> — Inside something<br><b>under</b> — Beneath something<br><b>next to</b> — Beside<br><b>between</b> — In the middle of two things<br><b>behind</b> — At the back of something<br><b>in front of</b> — Before or ahead of something"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Daily Routines",
+   "steps": [
+    {
+     "title": "Daily Routines",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>wake up</b> — To stop sleeping<br><b>brush my teeth</b> — To clean teeth using a brush<br><b>get dressed</b> — To put on clothes<br><b>make my bed</b> — To arrange the sheets and blanket on a bed<br><b>go to school</b> — To travel to school to learn<br><b>have breakfast</b> — To eat the morning meal<br><b>do my homework</b> — To complete schoolwork at home"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Greetings",
+   "steps": [
+    {
+     "title": "Greetings",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>Hello</b> — A way to greet someone<br><b>Good morning</b> — A greeting in the morning<br><b>How are you?</b> — A question to ask how someone feels<br><b>I am fine</b> — To say you feel good<br><b>Thank you</b> — Words to show you are thankful<br><b>Nice to meet you</b> — A polite thing to say when meeting someone new<br><b>Goodbye</b> — A polite way to say farewell<br><b>See you later</b> — A way to say you will meet again soon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Describing People",
+   "steps": [
+    {
+     "title": "Describing People",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>Tall</b> — A person who is high in height<br><b>Short</b> — A person who is not tall<br><b>Curly hair</b> — Hair that has curls<br><b>Straight hair</b> — Hair that is not curly<br><b>Long hair</b> — Hair that is not short<br><b>Short hair</b> — Hair that is not long<br><b>Kind</b> — Someone who is nice and caring<br><b>Funny</b> — Someone who makes you laugh<br><b>Friendly</b> — Someone who likes to talk and smile<br><b>Shy</b> — Someone who is quiet and doesn’t talk a lot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Family Members",
+   "steps": [
+    {
+     "title": "Family Members",
+     "blocks": [
+      {
+       "t": "teach",
+       "html": "<b>Aunt</b> — Your mom’s or dad’s sister<br><b>Uncle</b> — Your mom’s or dad’s brother<br><b>Cousin</b> — A child of your aunt or uncle"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}]
 };
