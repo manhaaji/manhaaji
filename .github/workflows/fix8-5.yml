@@ -1,0 +1,41 @@
+name: fix8-5
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g2/pri_g2_t1_math.js'
+          s=io.open(p,encoding='utf-8').read()
+          old='\u0647\u064A\u0627 \u0646\u0623\u062E\u0630 \u0623\u0648\u0644\u064B\u0627 \u0646\u0623\u062E\u0630 \u0661 \u0645\u0646 \u062E\u0627\u0646\u0629 \u0627\u0644\u0645\u0626\u0627\u062A'
+          new='\u0647\u064A\u0627 \u0646\u0623\u062E\u0630 \u0623\u0648\u0644\u064B\u0627 \u0661 \u0645\u0646 \u062E\u0627\u0646\u0629 \u0627\u0644\u0645\u0626\u0627\u062A'
+          n=s.count(old)
+          assert n==1, n
+          s=s.replace(old,new)
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched',n)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "typo8-5" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/fix8-5.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
