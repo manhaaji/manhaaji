@@ -1,0 +1,42 @@
+name: fixneck
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g1/pri_g1_t1_english.js'
+          s=io.open(p,encoding='utf-8').read()
+          OLD='\u0646\u0648\u0632'  # placeholder not used
+          OLD='nail \u2713 \u2013 nurse \u2713 \u2013 nose \u2713 \u2013 net \u2713'
+          NEW='nail \u2713 \u2013 nurse \u2713 \u2013 neck \u2713 \u2013 net \u2713'
+          n=s.count(OLD)
+          assert n==1, ('count',n)
+          s=s.replace(OLD,NEW)
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('replaced',n)
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(en-g1): Nn circle answer neck" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/fixneck.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
