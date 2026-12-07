@@ -1,0 +1,42 @@
+name: ar2fix
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io
+          p='data/primary/g1/pri_g1_t1_ar.js'
+          s=io.open(p,encoding='utf-8').read()
+          assert s.count('\u0623\u064E\u0631\u064F\u0632\u0651')==5, s.count('\u0623\u064E\u0631\u064F\u0632\u0651')
+          s=s.replace('\u0623\u064E\u0631\u064F\u0632\u0651','\u0623\u064F\u0631\u0652\u0632')
+          a='\u0623\u064E\u0645\u0652\u0633\u064E\u0643\u064E \u064A\u064E\u062F\u064E \u0623\u064F\u0645\u0650\u0651\u064A'
+          b='\u0623\u064F\u0645\u0652\u0633\u0650\u0643\u064F \u064A\u064E\u062F\u064E \u0623\u064F\u0645\u0650\u0651\u064A'
+          assert s.count(a)==1, s.count(a)
+          s=s.replace(a,b)
+          io.open(p,'w',encoding='utf-8').write(s)
+          print('patched ok')
+
+          PY
+      - name: commit
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git add -A
+          git commit -m "fix(ar g1 t1): rice word spelled as book prints it; yaa act11 verb back to umsiku" || true
+          git pull --rebase || true
+          git push || true
+      - name: cleanup
+        if: always()
+        run: |
+          git rm -q .github/workflows/ar2fix.yml || true
+          git commit -q -m "chore: drop temp workflow" || true
+          git push || true
