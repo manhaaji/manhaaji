@@ -1,0 +1,37 @@
+name: g3u2l2aims
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g3u2l2aims.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nMy9wcmlfZzNfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphbmNob3I9J9mK2Y/ZgtmO2K/ZkNmR2LHZjyDZgtmQ2YrZhdmO2KnZjiDYp9mE2ZLZhdmP2LTZjtin2LHZjtmD2Y7Y' >> /tmp/p.b64
+          printf '%s' 'qdmQINin2YTYtdmO2ZHZgdmQ2ZHZitmO2ZHYqdmQJwphc3NlcnQgcy5jb3VudChhbmNob3IpPT0xLCBzLmNvdW50KGFuY2hvcikKaT1zLmZpbmQoYW5jaG9yKQpzdGFydD1zLnJmaW5kKCfYo9mO2YfZktiv2Y7Yp9mB2Y8g2KfZhNiv2Y7Zkdix2ZLYs9mQOjwvYj4n' >> /tmp/p.b64
+          printf '%s' 'LDAsaSkKZW5kPXMuZmluZCgnIicsaSkKYXNzZXJ0IHN0YXJ0PjAgYW5kIGVuZD5zdGFydApvbGQ9c1tzdGFydDplbmRdCm5ldz0oJ9ij2Y7Zh9mS2K/Zjtin2YHZjyDYp9mE2K/ZjtmR2LHZktiz2ZA6PC9iPjxicj7igKIg2YrYqti52LHZkdmBINmF2YHYsdiv2KfY' >> /tmp/p.b64
+          printf '%s' 'qiDYrNiv2YrYr9ipINmF2YYg2K7ZhNin2YQg2LnZhNin2YLYp9iqICjYp9mE2KrYsdin2K/ZgSDZiNin2YTYqti22KfYryDZiNi12YrYutipINin2YTZhdmB2LHYryDZiNin2YTYrNmF2LkpLicKICAgICAnPGJyPuKAoiDZitis2YrYqCDYudmGINij2LPYptmE2Kkg' >> /tmp/p.b64
+          printf '%s' '2K3ZiNmEINin2YTYqtmB2KfYtdmK2YQg2KfZhNij2LPYp9iz2YrYqSDZgdmKINin2YTZhti12ZEuJwogICAgICc8YnI+4oCiINmK2KjYr9mKINiq2YLYr9mK2LHZi9inINmE2YLZitmF2Kkg2YHYudmEINin2YTYrtmK2LEg2YHZiiDZhdis2KrZhdi52YcuJwogICAg' >> /tmp/p.b64
+          printf '%s' 'ICc8YnI+4oCiINmK2YjYuNmR2YEg2YXYpyDYqti52YTZkdmF2Ycg2YHZiiDZhdmI2KfZgtmBINit2YrYp9iq2YrYqS4nCiAgICAgJzxicj7igKIg2YrYrdmE2ZHZhCDZg9mE2YXYp9iqINmF2KPZhNmI2YHYqSDYpdmE2Ykg2YXZgtin2LfYudmH2Kcg2KfZhNi12YjY' >> /tmp/p.b64
+          printf '%s' 'qtmK2KkuJwogICAgICc8YnI+4oCiINmK2YPZiNmR2YYg2YPZhNmF2KfYqiDZhdmGINiu2YTYp9mEINiv2YXYrCDZhdmC2KfYt9i52YfYpyDYp9mE2LXZiNiq2YrYqS4nCiAgICAgJzxicj7igKIg2YrYrdmD2Yog2YLYtdipINmF2YYg2K7ZhNin2YQg2LXZiNixINmF' >> /tmp/p.b64
+          printf '%s' '2LnYqNmR2LHYqS4nCiAgICAgJzxicj7igKIg2YrYudio2ZHYsSDYtNmB2YfZitmL2Kcg2LnZhiDYqtis2LHYqNipINi02K7YtdmK2Kkg2YXYsdiq2KjYt9ipINio2YXZiNi22YjYuSDZhdij2YTZiNmBLicpCnByaW50KCdPTEQ6JyxvbGQpCnM9c1s6c3RhcnRdK25l' >> /tmp/p.b64
+          printf '%s' 'dytzW2VuZDpdCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ2xlbicsbGVuKHMpKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g3u2l2aims.yml
+          git add data/primary/g3/pri_g3_t1_ar.js
+          git commit -m 'fix(g3-ar): u2 reading lesson aims to book p47 verbatim'
+          git push
