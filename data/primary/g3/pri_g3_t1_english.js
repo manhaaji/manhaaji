@@ -2882,7 +2882,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Unit 5: Together Is Better</b><br><b>Speaking:</b> retell events from the short stories and dialogs; pronounce words with hard and soft “g” sounds correctly.<br><b>Listening:</b> identify different chores and teamwork actions; recognize different action verbs.<br><b>Reading:</b> read short stories and dialogs that include teamwork expressions, action verbs, and words with hard and soft “g” sounds.<br><b>Writing:</b> write simple sentences about teamwork and how to help; write simple sentences using action verbs and correct punctuation."
+                  "html": "<b>Unit 5: Together Is Better</b><br><br><b>Speaking</b><br>• Retell events from the short stories and dialogs.<br>• Pronounce words with hard and soft “g” sounds correctly.<br><br><b>Listening</b><br>• Identify different chores and teamwork actions.<br>• Recognize different action verbs.<br><br><b>Reading</b><br>• Read short stories and dialogs that include teamwork expressions, action verbs, and words with hard and soft “g” sounds.<br><br><b>Writing</b><br>• Write simple sentences about teamwork and how to help.<br>• Write simple sentences using action verbs and correct punctuation."
                 }
               ]
             }
