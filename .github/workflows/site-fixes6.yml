@@ -1,0 +1,27 @@
+name: site fixes 6
+on:
+  push:
+    paths:
+      - '.github/workflows/site-fixes6.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo "aW1wb3J0IGlvCmY9J2FwcC9nYXRlLmNzcycKcz1pby5vcGVuKGYsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm89Jy5pZy5iYXJ7bGVmdDowO3JpZ2h0OjA7Ym90dG9tOjA7JwpuPScuaWcuYmFye2xlZnQ6MDtyaWdodDowO2JvdHRvbTo3MnB4OycKaWYgbiBpbiBzOgogICAgcHJpbnQoJ2FscmVhZHknKQplbHNlOgogICAgYz1zLmNvdW50KG8pCiAgICBpZiBjIT0xOiByYWlzZSBTeXN0ZW1FeGl0KCdhbmNob3IgJytzdHIoYykpCiAgICBpby5vcGVuKGYsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMucmVwbGFjZShvLG4pKQogICAgcHJpbnQoJ3BhdGNoZWQnKQo=" | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+          git config user.name manhaaji
+          git config user.email manhaaji@users.noreply.github.com
+          git add -A
+          git commit -m "fix(app): iOS install bar sits above the tab bar" || true
+          git push
+      - name: cleanup
+        run: |
+          git rm -q .github/workflows/site-fixes6.yml || true
+          git commit -m "chore: drop temp workflow" || true
+          git push || true
