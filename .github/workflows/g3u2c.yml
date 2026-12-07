@@ -1,0 +1,36 @@
+name: g3u2c
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g3u2c.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nMy9wcmlfZzNfdDFfYXIuanMnCnM9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpyZXBzPVsKICgn2KPZjtiu2ZLZhNmO2KfZgtmP2YbZjtinINis2Y7ZhdmQ2YrZhNmO2KnZkiAg2YPZjtin2YTYtNmO' >> /tmp/p.b64
+          printf '%s' '2ZHZhdmS2LPZkCDZgdmQ2Yog2KfZhNiz2Y7ZkdmF2Y7Yp9ih2ZAnLCfYo9mO2K7ZktmE2Y7Yp9mC2Y/ZhtmO2Kcg2KzZjtmF2ZDZitmE2Y7YqdmMICDZg9mO2KfZhNi02Y7ZkdmF2ZLYs9mQINmB2ZDZiiDYp9mE2LPZjtmR2YXZjtin2KHZkCcpLAogKCfYqtmP2LbZ' >> /tmp/p.b64
+          printf '%s' 'kNmK2KHZjyDZg9mP2YTZjtmRINi02Y7ZitmS2KHZkiAg2KjZkNin2YTYtdmQ2ZHYr9mS2YLZkCDZiNmO2KfZhNmS2YjZjtmB2Y7Yp9ih2ZAnLCfYqtmP2LbZkNmK2KHZjyDZg9mP2YTZjtmRINi02Y7ZitmS2KHZjSAg2KjZkNin2YTYtdmQ2ZHYr9mS2YLZkCDZiNmO' >> /tmp/p.b64
+          printf '%s' '2KfZhNmS2YjZjtmB2Y7Yp9ih2ZAnKSwKICgn2KPZjtiu2ZLZhNmO2KfZgtmP2YbZjtinINmD2Y/ZhtmP2YjYstmSICDYqtmO2LLZkNmK2K/ZjyDYqNmQ2KfZhNmS2LnZjti32Y7Yp9ih2ZAnLCfYo9mO2K7ZktmE2Y7Yp9mC2Y/ZhtmO2Kcg2YPZj9mG2Y/ZiNiy2Ywg' >> /tmp/p.b64
+          printf '%s' 'INiq2Y7YstmQ2YrYr9mPINio2ZDYp9mE2ZLYudmO2LfZjtin2KHZkCcpLAogKCciYSI6ICLYs9mO2YrZjtmR2KfYsdmO2KnZiyDigJMg2KPZj9iz2ZLYqNmP2YjYudmL2Kcg4oCTINmD2Y/YqtmP2KjZi9inIOKAkyDZgtmO2YTZjtmF2YvYpyJ9JywKICAnImEiOiAi' >> /tmp/p.b64
+          printf '%s' '2LPZjtmK2Y7Zkdin2LHZjtip2Ysg4oCTINij2Y/Ys9mS2KjZj9mI2LnZi9inIOKAkyDZg9mP2KrZj9io2YvYpyDigJMg2YLZjtmE2Y7ZhdmL2KcifSwgeyJ0IjogInRlYWNoIiwgImh0bWwiOiAiPGI+2aIpINij2Y7Zg9mS2KrZj9io2Y8g2YXZjtinINmK2Y/ZhdmS' >> /tmp/p.b64
+          printf '%s' '2YTZjtmJINi52Y7ZhNmO2YrZjtmRLjwvYj4ifScpLApdCmZvciBhLGIgaW4gcmVwczoKICAgIGFzc2VydCBzLmNvdW50KGEpPT0xLChhWzozNV0scy5jb3VudChhKSkKICAgIHM9cy5yZXBsYWNlKGEsYikKaW8ub3BlbihwLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53' >> /tmp/p.b64
+          printf '%s' 'cml0ZShzKQpwcmludCgnb2snLGxlbihzKSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g3u2c.yml
+          git add data/primary/g3/pri_g3_t1_ar.js
+          git commit -m 'fix(g3-ar): u2 nasheed line endings per book p74/p78 + unit-eval dictation item'
+          git push
