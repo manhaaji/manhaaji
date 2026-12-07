@@ -1,0 +1,37 @@
+name: m4fixants
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/m4fixants.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCgpwYXRoID0gJ2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfbWF0aC5qcycKcHJlID0gJ3dpbmRvdy5yaWNoTGVzc29uRGF0YSA9ICcKcyA9IGlvLm9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04' >> /tmp/p.b64
+          printf '%s' 'JykucmVhZCgpCmQgPSBqc29uLmxvYWRzKHNbbGVuKHByZSk6XS5zdHJpcCgpWzotMV0pCgp4ID0gZFsndW5pdHMnXVsxXVsnc2VjdGlvbnMnXVszXQpibGsgPSB4WydzdGVwcyddWzFdWydibG9ja3MnXVswXQpodG1sID0gYmxrWydodG1sJ10Kb2xkID0gItmH2YQg' >> /tmp/p.b64
+          printf '%s' '2YrYs9iq2LfZiti5INin2YTZhtmF2YQg2KfZhNiz2KjYp9it2KnYnyDZhdi52YTZiNmF2Kkg2LfYsdmK2YHYqTog2KfZhNmG2YXZhCDZhNinINmK2LPYqNitINis2YrYr9in2YvYjCDZhNmD2YYg2KjYudi2INin2YTZhtmF2YQg2YrZg9mI2ZHZhiDYt9mI2YHYp9mL' >> /tmp/p.b64
+          printf '%s' 'INmF2YYg2KPYrNiz2KfZhdmHINmB2YrYt9mB2Ygg2LnZhNmJINin2YTZhdin2KEgKNmC2LHYp9ih2KkpLiIKbmV3ID0gKCLZh9mEINmK2LPYqti32YrYuSDYp9mE2YbZhdmEINin2YTYs9io2KfYrdip2J8g2KjYudi2INij2YbZiNin2Lkg2KfZhNmG2YXZhCDYs9io' >> /tmp/p.b64
+          printf '%s' '2ZHYp9it2Kkg2YXYp9mH2LHYqdiMINmI2KjYudi22YfYpyDZiti62LHZgtiMINmI2YrYudiq2YXYryDYsNmE2YMg2LnZhNmJINin2YTZhtmI2LkuICIKICAgICAgICLZiNin2YTZhtmF2YQg2KfZhNmG2KfYsdmKINmE2Kcg2YrYs9iq2LfZiti5INin2YTYs9io2KfY' >> /tmp/p.b64
+          printf '%s' 'rdip2Iwg2YTZg9mG2Ycg2YrZg9mI2ZHZhiDYudmI2KfZhdipINmF2YYg2KPYrNiz2KfZhdmHINmB2YrYt9mB2Ygg2LnZhNmJINin2YTZhdin2KEgKNmC2LHYp9ih2KkpLiIpCmFzc2VydCBodG1sLmNvdW50KG9sZCkgPT0gMSwgaHRtbFstMzAwOl0KYmxrWydodG1s' >> /tmp/p.b64
+          printf '%s' 'J10gPSBodG1sLnJlcGxhY2Uob2xkLCBuZXcpCgpvdXQgPSBwcmUgKyBqc29uLmR1bXBzKGQsIGVuc3VyZV9hc2NpaT1GYWxzZSkgKyAnO1xuJwppby5vcGVuKHBhdGgsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUob3V0KQoKY2hrID0ganNvbi5sb2Fkcyhp' >> /tmp/p.b64
+          printf '%s' 'by5vcGVuKHBhdGgsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKVtsZW4ocHJlKTpdLnN0cmlwKClbOi0xXSkKcHJpbnQoY2hrWyd1bml0cyddWzFdWydzZWN0aW9ucyddWzNdWydzdGVwcyddWzFdWydibG9ja3MnXVswXVsnaHRtbCddWy0yMjA6XSkKcHJpbnQoJ09L' >> /tmp/p.b64
+          printf '%s' 'JykK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/m4fixants.yml
+          git add data/primary/g4/pri_g4_t1_math.js
+          git commit -m 'g4 math t1: correct ant swimming sentence to match book'
+          git push
