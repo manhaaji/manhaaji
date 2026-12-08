@@ -1,0 +1,45 @@
+name: en5-u6-qr
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/en5-u6-qr.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCgpQID0gJ2RhdGEvcHJpbWFyeS9nNS9wcmlfZzVfdDFfZW5nbGlzaC5qcycKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnByZSA9ICd3aW5kb3cucmljaExlc3NvbkRh' >> /tmp/p.b64
+          printf '%s' 'dGEgPSAnCmFzc2VydCBzLnN0YXJ0c3dpdGgocHJlKSwgc1s6NDBdCmQgPSBqc29uLmxvYWRzKHNbbGVuKHByZSk6XS5zdHJpcCgpWzotMV0pCgp1ID0gZFsndW5pdHMnXVs1XQphc3NlcnQgdVsndGl0bGUnXS5zdGFydHN3aXRoKCdVbml0IDYnKSwgdVsndGl0bGUn' >> /tmp/p.b64
+          printf '%s' 'XQpzZWMgPSB1WydzZWN0aW9ucyddWzNdCmFzc2VydCBzZWNbJ3RpdGxlJ10uc3RhcnRzd2l0aCgnXHUyNzUzIEFmdGVyIHJlYWRpbmcnKSBvciAnQWZ0ZXIgcmVhZGluZycgaW4gc2VjWyd0aXRsZSddLCBzZWNbJ3RpdGxlJ10KCiMgLS0tLSAxKSBwMTAzIHBpY3R1' >> /tmp/p.b64
+          printf '%s' 'cmUgbnVtYmVyaW5nOiBjb21wbGV0ZSB0aGUgZGVyaXZlZCBtYXBwaW5nCm9sZF9hbnMgPSAiUGljdHVyZSA0ICh0aGUgZmFtaWx5IGluIHRoZSB0ZW50KSA9IGl0ZW0gMi4gVGhlIG90aGVyIHBpY3R1cmVzIHNob3cgQmlsbGllIGJ5IHRoZSB3YXRlciwgd2l0aCBh' >> /tmp/p.b64
+          printf '%s' 'IHBhZGRsZSwgYW5kIGJ5IGEgZmlyZTsgdGhlIGJvb2sgZ2l2ZXMgbm8ga2V5IGZvciB0aGVtOiBcdTA2MjdcdTA2NDRcdTA2NDNcdTA2MmFcdTA2MjdcdTA2MjggXHUwNjQ0XHUwNjI3IFx1MDY0YVx1MDYyZFx1MDYyZlx1MDYyZiIKbmV3X2FucyA9ICJQaWN0dXJl' >> /tmp/p.b64
+          printf '%s' 'IDEgPSAzIFx1MjAyMiBQaWN0dXJlIDIgPSAxIFx1MjAyMiBQaWN0dXJlIDMgPSA0IFx1MjAyMiBQaWN0dXJlIDQgPSAyIChkZXJpdmVkIGZyb20gdGhlIHN0b3J5IGFuZCB0aGUgcGljdHVyZXM7IHRoZSBib29rIHByaW50cyBubyBrZXkpIFx1MjcxMyIKCiMgLS0t' >> /tmp/p.b64
+          printf '%s' 'LSAyKSBRdWljayBSZXZpZXcgcDEwNTogYWRkIHRoZSB3b3JkLXNlYXJjaCBsZXR0ZXIgZ3JpZApyb3dzID0gW2xpc3QoImdzY2llbnRpc3QiKSwgbGlzdCgic3ZtY2xzaGVsbCIpLCBsaXN0KCJhbGxpZ2F0b3JnIiksCiAgICAgICAgbGlzdCgib3hlbGRlcnNybiIp' >> /tmp/p.b64
+          printf '%s' 'LCBsaXN0KCJ3c3BsYXNodnNlIiksIGxpc3QoImx6bGxldHJhc2giKV0KYXNzZXJ0IGFsbChsZW4ocikgPT0gMTAgZm9yIHIgaW4gcm93cyksIFtsZW4ocikgZm9yIHIgaW4gcm93c10KdGJsID0gWyc8dGFibGUgYm9yZGVyPTEgY2VsbHNwYWNpbmc9MCBjZWxscGFk' >> /tmp/p.b64
+          printf '%s' 'ZGluZz04PiddCmZvciByIGluIHJvd3M6CiAgICB0YmwuYXBwZW5kKCc8dHI+JyArICcnLmpvaW4oJzx0ZCBhbGlnbj1jZW50ZXI+JXM8L3RkPicgJSBjIGZvciBjIGluIHIpICsgJzwvdHI+JykKdGJsLmFwcGVuZCgnPC90YWJsZT4nKQpncmlkID0gJycuam9pbih0' >> /tmp/p.b64
+          printf '%s' 'YmwpCgpvbGRfdGVhY2ggPSAiPGI+RmluZCBhbmQgY2lyY2xlIHRoZSB3b3Jkcy48L2I+ICh3b3JkIHNlYXJjaDsgdGVhY2gtb25seSk8YnI+PGJyPjxiPkNvbXBsZXRlIHRoZSBzZXF1ZW5jZSBmcm9tIHRoZSBib3guPC9iPiIKbmV3X3RlYWNoID0gKCI8Yj5GaW5k' >> /tmp/p.b64
+          printf '%s' 'IGFuZCBjaXJjbGUgdGhlIHdvcmRzLjwvYj4gVGhlIGJvb2sgcHJpbnRzIGEgNiB4IDEwIGxldHRlciBncmlkIGhlcmUgd2l0aCBzaXggcGljdHVyZXMgbnVtYmVyZWQgMS02IGFyb3VuZCBpdC4gIgogICAgICAgICAgICAgIldvcmRzIHRvIGZpbmQ6IHNjaWVudGlz' >> /tmp/p.b64
+          printf '%s' 'dCBcdTIwMjIgc2hlbGwgXHUyMDIyIGFsbGlnYXRvciBcdTIwMjIgZWxkZXJzIFx1MjAyMiBzcGxhc2ggXHUyMDIyIG93bDxicj4iICsgZ3JpZCArCiAgICAgICAgICAgICAiPGJyPjxiPkNvbXBsZXRlIHRoZSBzZXF1ZW5jZSBmcm9tIHRoZSBib3guPC9iPiIpCgpo' >> /tmp/p.b64
+          printf '%s' 'aXQgPSAwCmZvciBzdCBpbiBzZWNbJ3N0ZXBzJ106CiAgICBmb3IgYiBpbiBzdFsnYmxvY2tzJ106CiAgICAgICAgaWYgYi5nZXQoJ3QnKSA9PSAncmV2ZWFsJyBhbmQgYi5nZXQoJ2EnKSA9PSBvbGRfYW5zOgogICAgICAgICAgICBiWydhJ10gPSBuZXdfYW5zCiAg' >> /tmp/p.b64
+          printf '%s' 'ICAgICAgICAgIGhpdCArPSAxCiAgICAgICAgaWYgYi5nZXQoJ3QnKSA9PSAndGVhY2gnIGFuZCBiLmdldCgnaHRtbCcsJycpLnN0YXJ0c3dpdGgob2xkX3RlYWNoKToKICAgICAgICAgICAgYlsnaHRtbCddID0gbmV3X3RlYWNoICsgYlsnaHRtbCddW2xlbihvbGRf' >> /tmp/p.b64
+          printf '%s' 'dGVhY2gpOl0KICAgICAgICAgICAgaGl0ICs9IDEKYXNzZXJ0IGhpdCA9PSAyLCBoaXQKCm91dCA9IHByZSArIGpzb24uZHVtcHMoZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICc7Jwpqc29uLmxvYWRzKG91dFtsZW4ocHJlKTpdLnN0cmlwKClbOi0xXSkKaW8ub3Bl' >> /tmp/p.b64
+          printf '%s' 'bihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKG91dCkKcHJpbnQoJ09LIGNoYW5nZWQnLCBoaXQpCnByaW50KGpzb24uZHVtcHMoc2VjWydzdGVwcyddWzRdWydibG9ja3MnXVswXSwgZW5zdXJlX2FzY2lpPUZhbHNlKVs6NDAwXSkKcHJpbnQoanNvbi5k' >> /tmp/p.b64
+          printf '%s' 'dW1wcyhzZWNbJ3N0ZXBzJ11bMl1bJ2Jsb2NrcyddWy00XSwgZW5zdXJlX2FzY2lpPUZhbHNlKVs6MzAwXSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/en5-u6-qr.yml
+          git add data/primary/g5/pri_g5_t1_english.js
+          git commit -m 'en5-u6-qr-grid'
+          git push
