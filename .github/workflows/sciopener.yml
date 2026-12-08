@@ -1,0 +1,70 @@
+name: sciopener
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sciopener.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClAgPSAnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9zY2llbmNlLmpzJwpzID0gaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKbjAgPSBsZW4ocykKCmRlZiBibGsoaHRtbCwg' >> /tmp/p.b64
+          printf '%s' 'aW5kZW50PTgpOgogICAgcGFkID0gJyAnICogaW5kZW50CiAgICBib2R5ID0ganNvbi5kdW1wcyh7InQiOiAidGVhY2giLCAiaHRtbCI6IGh0bWx9LCBlbnN1cmVfYXNjaWk9RmFsc2UpCiAgICAjIHByZXR0eS1pc2g6IGtlZXAgb24gb25lIGxpbmUgaW5zaWRlIHRo' >> /tmp/p.b64
+          printf '%s' 'ZSBvYmplY3QKICAgIHJldHVybiBwYWQgKyAne1xuJyArIHBhZCArICcgInQiOiAidGVhY2giLFxuJyArIHBhZCArICcgImh0bWwiOiAnICsganNvbi5kdW1wcyhodG1sLCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgJ1xuJyArIHBhZCArICd9LFxuJwoKZGVmIGZpbmRf' >> /tmp/p.b64
+          printf '%s' 'c2VjdGlvbih0aXRsZSk6CiAgICBrZXkgPSAnInRpdGxlIjogJyArIGpzb24uZHVtcHModGl0bGUsIGVuc3VyZV9hc2NpaT1GYWxzZSkKICAgIGkgPSBzLmZpbmQoa2V5KQogICAgYXNzZXJ0IGkgPj0gMCwgKCdzZWN0aW9uIG5vdCBmb3VuZCcsIHRpdGxlKQogICAg' >> /tmp/p.b64
+          printf '%s' 'YXNzZXJ0IHMuZmluZChrZXksIGkgKyAxKSA8IDAsICgnZHVwbGljYXRlIHNlY3Rpb24gdGl0bGUnLCB0aXRsZSkKICAgIHJldHVybiBpCgpkZWYgaW5zZXJ0X2ZpcnN0X2Jsb2NrKHRpdGxlLCBodG1sKToKICAgIGdsb2JhbCBzCiAgICBpID0gZmluZF9zZWN0aW9u' >> /tmp/p.b64
+          printf '%s' 'KHRpdGxlKQogICAgYiA9IHMuZmluZCgnImJsb2NrcyI6IFtcbicsIGkpCiAgICBhc3NlcnQgYiA+IDAsICgnbm8gYmxvY2tzJywgdGl0bGUpCiAgICBwb3MgPSBiICsgbGVuKCciYmxvY2tzIjogW1xuJykKICAgIHMgPSBzWzpwb3NdICsgYmxrKGh0bWwpICsgc1tw' >> /tmp/p.b64
+          printf '%s' 'b3M6XQoKZGVmIGluc2VydF9lbmRfb2Zfc3RlcCh0aXRsZSwgc3RlcF90aXRsZSwgaHRtbCk6CiAgICAiIiJhcHBlbmQgYSBibG9jayBhdCB0aGUgZW5kIG9mIHRoZSBzdGVwIHdob3NlIHRpdGxlIGlzIHN0ZXBfdGl0bGUsIGluc2lkZSBzZWN0aW9uIHRpdGxlIiIi' >> /tmp/p.b64
+          printf '%s' 'CiAgICBnbG9iYWwgcwogICAgaSA9IGZpbmRfc2VjdGlvbih0aXRsZSkKICAgIHN0ID0gcy5maW5kKCcidGl0bGUiOiAnICsganNvbi5kdW1wcyhzdGVwX3RpdGxlLCBlbnN1cmVfYXNjaWk9RmFsc2UpLCBpKQogICAgYXNzZXJ0IHN0ID4gMCwgKCdzdGVwIG5vdCBm' >> /tmp/p.b64
+          printf '%s' 'b3VuZCcsIHN0ZXBfdGl0bGUpCiAgICBhc3NlcnQgcy5maW5kKCcidGl0bGUiOiAnICsganNvbi5kdW1wcyhzdGVwX3RpdGxlLCBlbnN1cmVfYXNjaWk9RmFsc2UpLCBzdCArIDEpIDwgMCwgKCdkdXBsaWNhdGUgc3RlcCB0aXRsZScsIHN0ZXBfdGl0bGUpCiAgICBi' >> /tmp/p.b64
+          printf '%s' 'ID0gcy5maW5kKCciYmxvY2tzIjogWycsIHN0KQogICAgYXNzZXJ0IGIgPiAwCiAgICBqID0gYiArIGxlbignImJsb2NrcyI6IFsnKQogICAgZGVwdGggPSAxCiAgICB3aGlsZSBkZXB0aDoKICAgICAgICBjaCA9IHNbal0KICAgICAgICBpZiBjaCA9PSAnWyc6CiAg' >> /tmp/p.b64
+          printf '%s' 'ICAgICAgICAgIGRlcHRoICs9IDEKICAgICAgICBlbGlmIGNoID09ICddJzoKICAgICAgICAgICAgZGVwdGggLT0gMQogICAgICAgIGogKz0gMQogICAgY2xvc2UgPSBqIC0gMSAgIyBpbmRleCBvZiB0aGUgbWF0Y2hpbmcgJ10nCiAgICAjIHN0cmlwIHRyYWlsaW5n' >> /tmp/p.b64
+          printf '%s' 'IG5ld2xpbmUvaW5kZW50IGJlZm9yZSBjbG9zZQogICAgayA9IGNsb3NlCiAgICB3aGlsZSBzW2sgLSAxXSBpbiAnXG4gJzoKICAgICAgICBrIC09IDEKICAgIGlucyA9ICcsXG4nICsgYmxrKGh0bWwpLnJzdHJpcCgnXG4nKS5yc3RyaXAoJywnKQogICAgcyA9IHNb' >> /tmp/p.b64
+          printf '%s' 'OmtdICsgaW5zICsgc1trOl0KCmRlZiBvcGVuZXIoY2FwdGlvbiwgYnViYmxlcyk6CiAgICBoID0gJzxiPtiz2KTYp9mEINin2YTYr9ix2LMgKNmF2YYg2KfZhNmD2KrYp9ioKTo8L2I+IMKrJyArIGNhcHRpb24gKyAnwrsnCiAgICBmb3IgYiBpbiBidWJibGVzOgog' >> /tmp/p.b64
+          printf '%s' 'ICAgICAgIGggKz0gJzxicj7CqycgKyBiICsgJ8K7JwogICAgcmV0dXJuIGgKCk9QRU5FUlMgPSBbCiAgICAoIvCfk5Yg2KfZhNiv2LHYsyDYp9mE2KvYp9mG2Yo6INmD2YrZgSDZhtmE2KfYrdi42J8iLAogICAgIG9wZW5lcigi2YfZitmR2Kcg2YbZhNin2K3YuCDY' >> /tmp/p.b64
+          printf '%s' 'tNmD2YQg2YjYo9is2LPYp9mFINin2YTZg9in2KbZhtin2Kog2KfZhNit2YrYqSDYp9mE2KrZiiDZiNis2K/Zhtin2YfYpyDYudmGINmC2Y/YsdioLiIsCiAgICAgICAgICAgIFsi2YXYp9iw2Kcg2LnZhiDYp9mE2K3YrNmFINmI2KfZhNmE2YjZhtifIiwgItmF2Kcg' >> /tmp/p.b64
+          printf '%s' '2KfZhNiw2Yog2YrZhtio2LrZiiDYo9mGINij2KrYrdmC2ZHZgiDZhdmG2YfYnyJdKSksCiAgICAoIvCfk5Yg2KfZhNiv2LHYsyDYp9mE2KvYp9mE2Ks6INij2YTZiNin2YYg2YjYo9i02YPYp9mEINin2YTZg9in2KbZhtin2Kog2KfZhNit2YrYqSIsCiAgICAgb3Bl' >> /tmp/p.b64
+          printf '%s' 'bmVyKCLZh9mK2ZHYpyDZhti12YbZkdmBINin2YTZg9in2KbZhtin2Kog2KfZhNit2YrYqSDYp9mE2KrZiiDZiNis2K/Zhtin2YfYpy4iLCBbXSkpLAogICAgKCLwn5OWINin2YTYr9ix2LMg2KfZhNix2KfYqNi5OiDYo9mF2KfZg9mGINmF2K7YqtmE2YHYqdiMINmD' >> /tmp/p.b64
+          printf '%s' '2KfYptmG2KfYqiDYrdmK2Kkg2YXYrtiq2YTZgdipIiwKICAgICBvcGVuZXIoItmF2Kcg2KfZhNmB2LHZgiDYqNmK2YYg2KfZhNmD2KfYptmG2KfYqiDYp9mE2K3ZitipINin2YTZhdmI2KzZiNiv2Kkg2LnZhNmJINi22YHYp9mBINmG2YfYsSDYp9mE2YbZitmE2Iwg' >> /tmp/p.b64
+          printf '%s' '2YjYp9mE2YXZiNis2YjYr9ipINmB2Yog2KfZhNi12K3Ysdin2KHYnyIsCiAgICAgICAgICAgIFsi2KPZhtmI2KfYuSDYp9mE2YPYp9im2YbYp9iqINin2YTYrdmK2Kkg2KfZhNiq2Yog2YrZhdmD2YYg2KPZhiDYqti52YrYtCDZgdmKINmF2YPYp9mGINmF2Kcg2KrY' >> /tmp/p.b64
+          printf '%s' 'udiq2YXYryDYudmE2Ykg2YXZiNi32YbZh9inLiIsCiAgICAgICAgICAgICAi2YfZhCDYqtmI2KzYryDZg9in2KbZhtin2Kog2K3ZitipINiq2K3Yqtin2Kwg2KXZhNmJINin2YTZhdin2KEg2KjYp9mE2YLYsdioINmF2YYg2KfZhNmG2YfYsdifIl0pKSwKICAgICgi' >> /tmp/p.b64
+          printf '%s' '8J+TliDYp9mE2K/YsdizINin2YTYq9in2YbZijog2KfZhNi02ZHYsdmG2YLYqSDZiNin2YTYrdi02LHYp9iqINin2YTYqNin2YTYutipIiwKICAgICBvcGVuZXIoItmD2YrZgSDYqtmG2YXZiCDYp9mE2YHYsdin2LTYqSDZhdmGINmK2LHZgtip2J8iLAogICAgICAg' >> /tmp/p.b64
+          printf '%s' 'ICAgICBbItmE2YLYryDZiNis2K/YqiDZh9iw2Kcg2LnZhNmJINin2YTYs9i32K0g2KfZhNiz2YHZhNmKINmE2YjYsdmC2Kkg2KfZhNmG2KjYp9iqLiJdKSksCiAgICAoIvCfk5Yg2KfZhNiv2LHYsyDYp9mE2KvYp9mE2Ks6INiq2LHZg9mK2Kgg2KzYs9mFINin2YTY' >> /tmp/p.b64
+          printf '%s' 'rdi02LHYp9iqINin2YTYqNin2YTYutipIiwKICAgICBvcGVuZXIoItmD2YrZgSDZitio2K/ZiCDYrNiz2YUg2KfZhNmB2LHYp9i02Kkg2KfZhNio2KfZhNi62KnYnyIsCiAgICAgICAgICAgIFsi2KrZhdiq2YTZgyDYp9mE2K3YtNix2KfYqiDYp9mE2KjYp9mE2LrY' >> /tmp/p.b64
+          printf '%s' 'qSDYo9is2YbYrdip2Iwg2LnZhNmJINi52YPYsyDYp9mE2YrYsdmC2KfYqi4g2YPZhSDYudiv2K8g2KfZhNij2KzZhtit2Kkg2KfZhNiq2Yog2KrZhdiq2YTZg9mH2KfYnyJdKSksCiAgICAoIvCfk5Yg2KfZhNiv2LHYsyDYp9mE2KvYp9mG2Yo6INio2LnYryDYp9mE' >> /tmp/p.b64
+          printf '%s' '2KXZhtio2KfYqiIsCiAgICAgb3BlbmVyKCLZg9mK2YEg2KrZhtmF2Ygg2KfZhNmG2KjYp9iq2KfYqiDYqNi52K8g2K7YsdmI2Kwg2KfZhNmG2KjYqtipINin2YTYtdi62YrYsdip2J8iLAogICAgICAgICAgICBbItij2KrYs9in2KHZhDog2YPZitmBINiq2YbZhdmI' >> /tmp/p.b64
+          printf '%s' 'INin2YTZhtio2KfYqtin2Kog2YXZhiDYqNiw2YjYsSDYtdi62YrYsdip2J8iXSkpLAogICAgKCLwn5OWINin2YTYr9ix2LMg2KfZhNir2KfZhNirOiDYp9mE2KPYstmH2KfYsSDZiNin2YTYq9mF2KfYsSIsCiAgICAgb3BlbmVyKCLZg9mK2YEg2KrYqti62YrYsSDY' >> /tmp/p.b64
+          printf '%s' 'p9mE2YbYqNin2KrYp9iqINio2LnYryDYqtmB2KrZj9mR2K0g2KfZhNij2LLZh9in2LHYnyIsCiAgICAgICAgICAgIFsi2KrYstmH2LEg2KfZhNmG2KjYp9iq2KfYqiDYudmG2K/ZhdinINiq2YbZhdmILiDYo9i52KrZgtivINij2YYg2KfZhNio2LDZiNixINiq2KrZ' >> /tmp/p.b64
+          printf '%s' 'g9mI2ZHZhiDYqNi52K8g2LDZhNmDLiJdKSksCiAgICAoIvCfk5Yg2KfZhNiv2LHYsyDYp9mE2LHYp9io2Lk6INij2KzYstin2KEg2KfZhNmG2KjYp9iqIiwKICAgICBvcGVuZXIoItmF2Kcg2YfZiiDYo9is2LLYp9ihINin2YTZhtio2KfYqtifIiwKICAgICAgICAg' >> /tmp/p.b64
+          printf '%s' 'ICAgWyLZitmF2KrYryDYrNiy2KEg2YXZhiDYp9mE2YbYqNin2Kog2K/Yp9iu2YQg2KfZhNiq2LHYqNipLiDYo9iq2LPYp9ih2YQ6INmF2KfYsNinINmK2YjYrNivINiq2K3YqiDYs9i32K0g2KfZhNij2LHYttifIiwKICAgICAgICAgICAgICLZh9mEINmE2YPZhCDY' >> /tmp/p.b64
+          printf '%s' 'rNiy2KEg2YXZhiDYo9is2LLYp9ihINin2YTZhtio2KfYqiDZiNi42YrZgdip2Iwg2YPZhdinINmH2Ygg2KfZhNit2KfZhCDZgdmKINij2KzYs9in2YXZhtin2J8iXSkpLApdCgpDQVJEUyA9IFsKICAgICgi8J+TliDYp9mE2K/YsdizINin2YTYq9in2YbZijog2KjY' >> /tmp/p.b64
+          printf '%s' 'udivINin2YTYpdmG2KjYp9iqIiwKICAgICAi2YbYtNin2Lc6INmE2YbZhNin2K3YuCDYp9mE2YbYqNiq2Kkg2KfZhNi12LrZitix2Kkg2YjZhtiz2KzZkdmEINmF2YTYp9it2LjYp9iq2YbYpyIsCiAgICAgIjxiPtmG2YXZiNiw2Kwg2YXZhiDYp9mE2YPYqtin2Kgg' >> /tmp/p.b64
+          printf '%s' '4oCUINio2LfYp9mC2KkgwqvYp9mE2YrYp9iz2YXZitmGINin2YTYudix2KjZisK7OjwvYj48YnI+2KfZhNin2LPZhSAvINin2YTYtdmBPGJyPtin2YTYt9mI2YQ6INit2YjYp9mE2Yog2aEg2LPZhTxicj7Yp9mE2YTZiNmGOiDYo9i12YHYsSDZhdiu2LbYsTxicj7Y' >> /tmp/p.b64
+          printf '%s' 'p9mE2LTZg9mEOiDYqNmK2LbYp9mI2YrYqS4iKSwKICAgICgi8J+TliDYp9mE2K/YsdizINin2YTYq9in2YTYqzog2KfZhNij2LLZh9in2LEg2YjYp9mE2KvZhdin2LEiLAogICAgICLZhti02KfYtzog2YfZitinINmG2YPYqti02YEg2KfZhNiq2LrZitix2KfYqiDY' >> /tmp/p.b64
+          printf '%s' 'qNi52K8g2KrZgdiq2Y/ZkditINin2YTYo9iy2YfYp9ixIiwKICAgICAiPGI+2YbZhdmI2LDYrCDZhdmGINin2YTZg9iq2KfYqCDigJQg2KjYt9in2YLYqSDCq9ij2LLZh9in2LEg2KfZhNmB2YjZhMK7OjwvYj48YnI+2KfZhNin2LPZhSAvINin2YTYtdmBPGJyPtin' >> /tmp/p.b64
+          printf '%s' '2YTYt9mI2YQ6INit2YjYp9mE2Yog2aMg2LPZhTxicj7Yp9mE2YTZiNmGOiDYo9ix2KzZiNin2YbZiiDYudmE2Ykg2KPYqNmK2LY8YnI+2KfZhNi02YPZhDog2KrYtNio2Ycg2KfZhNmB2LHYp9i02Kkg2YjYo9is2YbYrdiq2YfYpyDZhdmB2KrZiNit2KkuIiksCiAg' >> /tmp/p.b64
+          printf '%s' 'ICAoIvCfk5Yg2KfZhNiv2LHYsyDYp9mE2LHYp9io2Lk6INij2KzYstin2KEg2KfZhNmG2KjYp9iqIiwKICAgICAi2YbYtNin2Lc6INmE2YbZhNin2K3YuCDYo9is2LLYp9ihINin2YTZhtio2KfYqiIsCiAgICAgIjxiPtmG2YXZiNiw2Kwg2YXZhiDYp9mE2YPYqtin' >> /tmp/p.b64
+          printf '%s' '2Kgg4oCUINio2LfYp9mC2KkgwqvYp9mE2YHZiNmEwrs6PC9iPjxicj7Yp9mE2KfYs9mFIC8g2KfZhNi12YE8YnI+2KfZhNi32YjZhDog2KfZhNmF2KzZhdmI2Lkg2K3ZiNin2YTZiiDZotmjINiz2YU8YnI+2YTZiNmGINin2YTYrNiw2LE6INi52YbYr9mF2Kcg2LrY' >> /tmp/p.b64
+          printf '%s' 's9mE2Kog2KfZhNis2LDZiNix2Iwg2KPYtdio2K3YqiDYqNmK2LbYp9ihINin2YTZhNmI2YYuIiksCl0KCmZvciB0LCBoIGluIE9QRU5FUlM6CiAgICBhc3NlcnQgJ9iz2KTYp9mEINin2YTYr9ix2LMgKNmF2YYg2KfZhNmD2KrYp9ioKScgbm90IGluIHMuc3BsaXQo' >> /tmp/p.b64
+          printf '%s' 'JyJ0aXRsZSI6ICcgKyBqc29uLmR1bXBzKHQsIGVuc3VyZV9hc2NpaT1GYWxzZSkpWzFdWzo0MDAwXSwgKCdhbHJlYWR5IGhhcyBvcGVuZXInLCB0KQogICAgaW5zZXJ0X2ZpcnN0X2Jsb2NrKHQsIGgpCgpmb3Igc2VjLCBzdGVwLCBoIGluIENBUkRTOgogICAgaW5z' >> /tmp/p.b64
+          printf '%s' 'ZXJ0X2VuZF9vZl9zdGVwKHNlYywgc3RlcCwgaCkKCmlvLm9wZW4oUCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmUgPSAnd2luZG93LnJpY2hMZXNzb25EYXRhID0gJwpkID0ganNvbi5sb2FkcyhzW2xlbihwcmUpOl0uc3RyaXAoKVs6LTFdKQpw' >> /tmp/p.b64
+          printf '%s' 'cmludCgnanNvbiBvayB1bml0cycsIGxlbihkWyd1bml0cyddKSwgJ2RlbHRhJywgbGVuKHMpIC0gbjApCmZvciB1IGluIGRbJ3VuaXRzJ106CiAgICBmb3Igc2VjIGluIHUuZ2V0KCdzZWN0aW9ucycsIFtdKToKICAgICAgICBiMCA9IHNlY1snc3RlcHMnXVswXVsn' >> /tmp/p.b64
+          printf '%s' 'YmxvY2tzJ11bMF0KICAgICAgICBpZiAn2LPYpNin2YQg2KfZhNiv2LHYsycgaW4gc3RyKGIwLmdldCgnaHRtbCcsICcnKSk6CiAgICAgICAgICAgIHByaW50KCdPUEVORVInLCBzZWNbJ3RpdGxlJ11bOjQwXSwgJy0+JywgYjBbJ2h0bWwnXVs6NjBdKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/sciopener.yml
+          git add data/primary/g4/pri_g4_t1_science.js
+          git commit -m 'science g4 t1: add book lesson-opener lines and three model note cards'
+          git push
