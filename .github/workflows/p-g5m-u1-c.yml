@@ -1,0 +1,32 @@
+name: p-g5m-u1-c
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/p-g5m-u1-c.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGpzb24KUD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9tYXRoLmpzJwpzPW9wZW4oUCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKb2xkPSfYqNmK2YYg2KfZhNil2LPZg9mG2K/YsdmK2Kkg2YjYqNmI2LHYs9i52YrYrycKbj1zLmNvdW50KG9sZCk7' >> /tmp/p.b64
+          printf '%s' 'IGFzc2VydCBuPT0xLCBuCnM9cy5yZXBsYWNlKG9sZCwn2KjZitmGINiv2YXZitin2Lcg2YjYqNmI2LHYs9i52YrYrycpCm9wZW4oUCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKdD1vcGVuKFAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmQ9anNvbi5s' >> /tmp/p.b64
+          printf '%s' 'b2Fkcyh0W2xlbignd2luZG93LnJpY2hMZXNzb25EYXRhID0gJyk6XS5zdHJpcCgpWzotMV0pCmZvciBiIGluIGRbJ3VuaXRzJ11bMF1bJ3NlY3Rpb25zJ11bMTBdWydzdGVwcyddWzBdWydibG9ja3MnXToKICAgIGlmICfYqNmI2LHYs9i52YrYrycgaW4ganNvbi5k' >> /tmp/p.b64
+          printf '%s' 'dW1wcyhiLGVuc3VyZV9hc2NpaT1GYWxzZSk6CiAgICAgICAgcHJpbnQoJ0pTT04gT0snKTsgcHJpbnQoYlsnaHRtbCddWy0xNjA6XSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/p-g5m-u1-c.yml
+          git add data/primary/g5/pri_g5_t1_math.js
+          git commit -m 'g5 math u1: delta widest point between Damietta and Port Said (EN 2026/27)'
+          git push
