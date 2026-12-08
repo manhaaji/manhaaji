@@ -1,0 +1,32 @@
+name: r4u3a
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r4u3a.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvClA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfcmVsaWdpb24uanMnCnM9aW8ub3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpyZXBzPVsoJ9it2Y7ZiNmO2YTZjtin2YbZjyDYp9mE2ZLYrdmO2YjZktmE2ZDYmzwvYj4nLCfYrdmO2YjZ' >> /tmp/p.b64
+          printf '%s' 'jtmE2Y7Yp9mG2Y8g2KfZhNmS2K3ZjtmI2ZLZhNmQINi52Y7ZhNmO2Ykg2KfZhNmS2YXZjtin2YTZkCDYo9mO2YjZkCDYp9mE2LDZjtmR2YfZjtio2ZAg2KPZjtmI2ZAg2KfZhNmS2YHZkNi22Y7Zkdip2ZAg2LnZkNmG2ZLYr9mOINi12Y7Yp9it2ZDYqNmQ2YfZkNib' >> /tmp/p.b64
+          printf '%s' 'PC9iPicpLAogICAgICAoJ9mB2Y7ZhNmO2KfYutmO2YrZktix2Y4nLCfZgtmO2YjZktmE2YvYpyDYutmO2YrZktix2Y4nKV0KZm9yIGEsYiBpbiByZXBzOgogICAgYXNzZXJ0IHMuY291bnQoYSk9PTEsKGEscy5jb3VudChhKSkKICAgIHM9cy5yZXBsYWNlKGEsYikK' >> /tmp/p.b64
+          printf '%s' 'aW8ub3BlbihQLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgncGF0Y2hlZCcsbGVuKHJlcHMpKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/r4u3a.yml
+          git add data/primary/g4/pri_g4_t1_religion.js
+          git commit -m 'g4 religion t1 u3: fix izhar gh example and fifth zakat condition'
+          git push
