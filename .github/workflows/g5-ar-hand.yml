@@ -1,0 +1,38 @@
+name: g5-ar-hand
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g5-ar-hand.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClAgPSAnZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9hci5qcycKcmF3ID0gaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKaGVhZCA9ICd3aW5kb3cucmljaExlc3NvbkRhdGEg' >> /tmp/p.b64
+          printf '%s' 'PSAnCmQgPSBqc29uLmxvYWRzKHJhd1tsZW4oaGVhZCk6XS5zdHJpcCgpWzotMV0pCmJsID0gZFsndW5pdHMnXVswXVsnc2VjdGlvbnMnXVszXVsnc3RlcHMnXVswXVsnYmxvY2tzJ10KYXNzZXJ0IGJsWzNdWyd0J10gPT0gJ3JldmVhbCcgYW5kICfYo9it2LPZkdmG' >> /tmp/p.b64
+          printf '%s' 'INiu2LfZiicgaW4gYmxbM11bJ3EnXSwgYmxbM11bJ3EnXVs6NDBdCm9sZCA9IGpzb24uZHVtcHMoYmxbM10sIGVuc3VyZV9hc2NpaT1GYWxzZSkKYXNzZXJ0IHJhdy5jb3VudChvbGQpID09IDEKbmV3ID0geyd0JzogJ3JldmVhbCcsCiAgICAgICAncSc6ICfYo9it' >> /tmp/p.b64
+          printf '%s' '2LPZkdmGINiu2LfZijog2KPZg9iq2Kgg2KjYrti3INin2YTZhtiz2K4g2YXYsdip2Iwg2YjYqNiu2Lcg2KfZhNix2YLYudipINmF2LHYqSDYo9iu2LHZiTogwqvZg9mEINmG2YLYt9ipINmF2KfYoSDYrdiv2KvYqiDZgdix2YLZi9inLi4g2YHYrdin2YHYuCDYudmE' >> /tmp/p.b64
+          printf '%s' '2YrZh9inwrsgLyDCq9mD2YQg2YbYutmF2Kkg2LHYp9im2LnYqSDYrdiv2KvYqiDZgdix2YLZi9inLi4g2YHYp9mG2KrYqNmHINil2YTZitmH2KfCuy4nLAogICAgICAgJ2EnOiAn2YPYqtin2KjYqSDYrdix2Kkg2KjYrti3INin2YTZhtiz2K4g2KvZhSDYqNiu2Lcg' >> /tmp/p.b64
+          printf '%s' '2KfZhNix2YLYudipLid9CnJhdyA9IHJhdy5yZXBsYWNlKG9sZCwganNvbi5kdW1wcyhuZXcsIGVuc3VyZV9hc2NpaT1GYWxzZSksIDEpCm5vdGUgPSAnLFxueyJ0IjogInRlYWNoIiwgImh0bWwiOiAiPGI+2KfZhtiq2KjZhzo8L2I+INmF2YYg2KfZhNit2LHZiNmB' >> /tmp/p.b64
+          printf '%s' 'INin2YTYqtmKINiq2Y/Ysdiz2YUg2YHZiNmCINin2YTYs9i32LEg2YHZiiDYrti3INin2YTZhtiz2K46IC4uLi4uLi4uLiDigJQg2YjZhdmGINin2YTYrdix2YjZgSDYp9mE2KrZiiDYqtmP2LHYs9mFINmB2YjZgiDYp9mE2LPYt9ixINmB2Yog2K7YtyDYp9mE2LHZ' >> /tmp/p.b64
+          printf '%s' 'gti52Kk6IC4uLi4uLi4uLiJ9JwpyYXcgPSByYXcucmVwbGFjZShqc29uLmR1bXBzKG5ldywgZW5zdXJlX2FzY2lpPUZhbHNlKSwganNvbi5kdW1wcyhuZXcsIGVuc3VyZV9hc2NpaT1GYWxzZSkgKyBub3RlLCAxKQppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0' >> /tmp/p.b64
+          printf '%s' 'Zi04Jykud3JpdGUocmF3KQpkMiA9IGpzb24ubG9hZHMoaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKClbbGVuKGhlYWQpOl0uc3RyaXAoKVs6LTFdKQpmb3IgaiwgYiBpbiBlbnVtZXJhdGUoZDJbJ3VuaXRzJ11bMF1bJ3NlY3Rpb25zJ11bM11bJ3N0' >> /tmp/p.b64
+          printf '%s' 'ZXBzJ11bMF1bJ2Jsb2NrcyddKToKICAgIHByaW50KGosIGpzb24uZHVtcHMoYiwgZW5zdXJlX2FzY2lpPUZhbHNlKVs6MjAwXSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g5-ar-hand.yml
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git commit -m 'G5 AR U1 L2 handwriting second line and note'
+          git push
