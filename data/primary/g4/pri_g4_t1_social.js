@@ -3719,6 +3719,10 @@ window.richLessonData = {
               "title": "التضاريس وأشكال سطح الأرض",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>سؤال الدرس (من الكتاب):</b> «هل تتذكرون لماذا تختلف الألوان على الخريطة؟»"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g4/pri_g4_t1_social/u3/03-lesson3.mp3",
                   "label": "🎧 استمع للدرس الثالث"
