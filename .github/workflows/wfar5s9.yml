@@ -1,0 +1,37 @@
+name: wfar5s9
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wfar5s9.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClAgPSAnZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9hci5qcycKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm4wID0gbGVuKHMpCgphbmNob3IgPSAnImEiOiAiKNij' >> /tmp/p.b64
+          printf '%s' 'KSDYp9mE2LnYsNio2Iwg2KfZhNmB2YrZkdin2LYgKNin2YTZgtiv2LMp2Iwg2LHZitmR2KfZhiDYp9mE2LXZgdit2Kkg2YjYp9mE2YXZhti42LEuICjYqCkgwqvYp9mE2KjYrdixINin2YTZgdmK2ZHYp9i2INin2YTZgtiv2LPCuyAo2KzZgCkg2KfZhNmC2LfZhi4g' >> /tmp/p.b64
+          printf '%s' 'KNivKSDYpdis2KfYqNipINmF2YLYqtix2K3YqTog2YrYs9mC2Yog2KfZhNmG2KfYsyDZiNiy2LHZiNi52YfZhdiMINmI2YrZiNmB2LEg2KfZhNmC2LfZhiDYp9mE2LDZiiDYqtmP2LXZhti5INmF2YbZhyDYp9mE2YXZhNin2KjYsy4ifScKYXNzZXJ0IHMuY291bnQo' >> /tmp/p.b64
+          printf '%s' 'YW5jaG9yKSA9PSAxLCAoJ2FuY2hvciBjb3VudCcsIHMuY291bnQoYW5jaG9yKSkKCmh0bWwgPSAoJzxiPtmD2YYg2LDZg9mK2YvZkdinOiDYrdmE2ZEg2KfZhNij2LPYptmE2Kk8L2I+PGJyPicKICAgICAgICAn4oCiINij2YHZh9mFINin2YTYs9ik2KfZhCDYrNmK' >> /tmp/p.b64
+          printf '%s' '2K/Zi9inLjxicj4nCiAgICAgICAgJ+KAoiDYo9i52K8g2YLYsdin2KHYqSDYp9mE2KPYqNmK2KfYqi48YnI+JwogICAgICAgICfigKIg2KPYrNioINio2K/ZgtipINmI2YjYttmI2K0uPGJyPicKICAgICAgICAn4oCiINix2KfYrNi5INil2KzYp9io2KrZgyDYr9in' >> /tmp/p.b64
+          printf '%s' '2KbZhdmL2KcuJykKbmV3YmxrID0gJywgJyArIGpzb24uZHVtcHMoeyd0JzogJ3RlYWNoJywgJ2h0bWwnOiBodG1sfSwgZW5zdXJlX2FzY2lpPUZhbHNlKQpzID0gcy5yZXBsYWNlKGFuY2hvciwgYW5jaG9yICsgbmV3YmxrLCAxKQoKaW8ub3BlbihQLCAndycsIGVu' >> /tmp/p.b64
+          printf '%s' 'Y29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCmQgPSBqc29uLmxvYWRzKHNbbGVuKCd3aW5kb3cucmljaExlc3NvbkRhdGEgPSAnKTpdLnN0cmlwKClbOi0xXSkKc2VjID0gZFsndW5pdHMnXVswXVsnc2VjdGlvbnMnXVs5XQpwcmludCgnanNvbiBvayBkZWx0YScsIGxl' >> /tmp/p.b64
+          printf '%s' 'bihzKSAtIG4wLCAnfCBzZWM6Jywgc2VjWyd0aXRsZSddKQpzdCA9IHNlY1snc3RlcHMnXVsxXVsnYmxvY2tzJ10KcHJpbnQoJyBibG9ja3MgaW4gZHJpbGxzIHN0ZXA6JywgbGVuKHN0KSkKZm9yIGkgaW4gKDMsIDQpOgogICAgYiA9IHN0W2ldCiAgICBwcmludCgn' >> /tmp/p.b64
+          printf '%s' 'ICAnLCBpLCBiLmdldCgndCcpLCAnfCcsIHN0cihiLmdldCgncScpIG9yIGIuZ2V0KCdodG1sJykpWzo3MF0pCnByaW50KCcgdGVhY2hlczonLCBzdW0oMSBmb3IgYiBpbiBzdCBpZiBiLmdldCgndCcpID09ICd0ZWFjaCcpKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wfar5s9.yml
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git commit -m 'g5 ar t1 u1 s9: add think-answer tip box'
+          git push
