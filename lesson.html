@@ -387,6 +387,15 @@
             script.src = `data/${currentSubject}.js`;
             
             script.onload = function() {
+                /* ملفات المواد الجديدة تسجّل بياناتها في richLessonData، وهذه الصفحة تقرأ lessonData فقط،
+                   فكانت تظهر فارغة لبعض المواد. تُحوَّل إلى الصفحة التي تعرض الصيغة الجديدة. */
+                if (!window.lessonData && window.richLessonData) {
+                    const richTarget = new URL('lesson-rich.html', window.location.href);
+                    richTarget.searchParams.set('subject', currentSubject);
+                    if (requestedUnit) richTarget.searchParams.set('ch', requestedUnit);
+                    window.location.replace(richTarget.href);
+                    return;
+                }
                 if (window.lessonData && window.lessonData.units) {
                     units = window.lessonData.units;
                     if(requestedUnit && requestedUnit > 0 && requestedUnit <= units.length) {
