@@ -1,0 +1,60 @@
+name: g6ar-add-missing-boxes
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import io, json, sys
+          p = sys.argv[1] if len(sys.argv) > 1 else "data/primary/g6/pri_g6_t1_ar.js"
+          t = io.open(p, encoding='utf-8').read()
+          i = t.index('{'); j = t.rindex('}') + 1
+          head, body, tail = t[:i], t[i:j], t[j:]
+          d = json.loads(body)
+          assert json.dumps(d, ensure_ascii=False) == body, 'formatting mismatch'
+
+          # ---- 1) unit 2, lesson 3 reading: the book's "انتبه" box (book p75) is missing ----
+          u2 = d['units'][1]
+          s3 = u2['sections'][3]
+          step0 = s3['steps'][0]
+          TANBIH = ('<b>اِنْتَبِهْ:</b>'
+                    '<br>• الْوَقَفَاتُ الْمُنَاسِبَةُ: قِفْ وَقْفَةً قَصِيرَةً بَعْدَ كُلِّ نَصِيحَةٍ، وَوَقْفَةً أَطْوَلَ بَيْنَ الْفِقْرَاتِ.'
+                    '<br>• دَرَجَةُ الصَّوْتِ: ارْفَعْ صَوْتَكَ قَلِيلًا عِنْدَ قِرَاءَةِ النَّصَائِحِ الْمُهِمَّةِ.')
+          assert all(b.get('html') != TANBIH for st in s3['steps'] for b in st['blocks'])
+          assert step0['blocks'][1].get('t') == 'teach', step0['blocks'][1].get('t')
+          step0['blocks'].insert(2, {"t": "teach", "html": TANBIH})
+
+          # ---- 2) unit 3, "رحلة إلى المستقبل" drill 2: the book's "تذكّر" box (book p120) ----
+          u3 = d['units'][2]
+          old = '<b>(٢) أُظَلِّلُ الْكَلِمَةَ الْمُخْتَلِفَةَ فِي جِذْرِهَا اللُّغَوِيِّ:</b>'
+          new = ('<b>(٢) أُظَلِّلُ الْكَلِمَةَ الْمُخْتَلِفَةَ فِي جِذْرِهَا اللُّغَوِيِّ</b>'
+                 ' (تَذَكَّرْ: ارْجِعْ إِلَى صَفْحَةِ ١٢ لِتَعْرِفَ مَعْنَى جِذْرِ الْكَلِمَةِ):')
+          n = 0
+          for sec in u3['sections']:
+              for st in sec['steps']:
+                  for b in st['blocks']:
+                      v = b.get('html')
+                      if isinstance(v, str) and old in v:
+                          b['html'] = v.replace(old, new); n += 1
+          assert n == 1, ('drill2 replacements', n)
+
+          out = head + json.dumps(d, ensure_ascii=False) + tail
+          json.loads(json.dumps(d, ensure_ascii=False))
+          io.open(p, 'w', encoding='utf-8').write(out)
+          print('added: u2 tanbih box (p75), u3 tadhakkur note (p120); len', len(t), '->', len(out))
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "feat: add missing book boxes to g6 arabic u2 (tanbih p75) and u3 (tadhakkur p120)"
+          git push
