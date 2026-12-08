@@ -1,0 +1,20 @@
+name: g5ar aims2
+on: [push]
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo "aW1wb3J0IGpzb24KcD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9hci5qcycKdD1vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmk9dC5maW5kKCd7Jyk7IGo9dC5yZmluZCgnfScpCmNvcmU9dFtpOmorMV0KZD1qc29uLmxvYWRzKGNvcmUpCmFzc2VydCBqc29uLmR1bXBzKGQsZW5zdXJlX2FzY2lpPUZhbHNlKT09Y29yZSwgJ2Zvcm1hdCBtaXNtYXRjaCcKcmVtb3ZlZD0wOyBrZXB0PTA7IGVtcHR5PVtdCmZvciB1IGluIGRbJ3VuaXRzJ106CiAgICBmb3Igc2VjIGluIHVbJ3NlY3Rpb25zJ106CiAgICAgICAgZm9yIHN0IGluIHNlY1snc3RlcHMnXToKICAgICAgICAgICAgbmV3PVtdCiAgICAgICAgICAgIGZvciBiIGluIHN0WydibG9ja3MnXToKICAgICAgICAgICAgICAgIGg9Yi5nZXQoJ2h0bWwnKSBvciAnJwogICAgICAgICAgICAgICAgaWYgYi5nZXQoJ3QnKT09J3RlYWNoJyBhbmQgaC5zdGFydHN3aXRoKCc8Yj5cdTA2MjNcdTA2NDdcdTA2MmZcdTA2MjdcdTA2NDEgXHUwNjI3XHUwNjQ0XHUwNjJmXHUwNjMxXHUwNjMzOjwvYj4nKToKICAgICAgICAgICAgICAgICAgICByZW1vdmVkKz0xCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGlmICdcdTA2MjdcdTA2NDRcdTA2MjNcdTA2NDdcdTA2MmZcdTA2MjdcdTA2NDEgXHUwNjQzXHUwNjQ1XHUwNjI3IFx1MDY0OFx1MDYzMVx1MDYyZlx1MDYyYScgaW4gaDoKICAgICAgICAgICAgICAgICAgICBrZXB0Kz0xCiAgICAgICAgICAgICAgICBuZXcuYXBwZW5kKGIpCiAgICAgICAgICAgIGlmIG5vdCBuZXc6CiAgICAgICAgICAgICAgICBlbXB0eS5hcHBlbmQoc2VjWyd0aXRsZSddWzozMF0pCiAgICAgICAgICAgIHN0WydibG9ja3MnXT1uZXcKYXNzZXJ0IHJlbW92ZWQ9PTQsICgncmVtb3ZlZCcsIHJlbW92ZWQpCmFzc2VydCBrZXB0PT00LCAoJ2tlcHQnLCBrZXB0KQphc3NlcnQgbm90IGVtcHR5LCBlbXB0eQpvdXQ9dFs6aV0ranNvbi5kdW1wcyhkLGVuc3VyZV9hc2NpaT1GYWxzZSkrdFtqKzE6XQpvcGVuKHAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKG91dCkKcHJpbnQoJ3JlbW92ZWQnLHJlbW92ZWQsJ2tlcHQnLGtlcHQpCg==" | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+      - name: commit
+        run: |
+          git config user.name manhaaji-bot
+          git config user.email bot@manhaaji.local
+          git add -A
+          git commit -m "fix: arabic g5 term1 unit1 - drop condensed aims line, keep ministry book objectives" || echo none
+          git push
