@@ -1,0 +1,23 @@
+name: cssimg1
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          echo 'aW1wb3J0IGlvCnA9J2xlc3Nvbi1yaWNoLmh0bWwnCnQ9aW8ub3BlbihwLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpvbGQ9Jy5pbWctZmlnIGltZ3t3aWR0aDoxMDAlO21heC13aWR0aDo2NDBweDthc3BlY3QtcmF0aW86MTYvOTtvYmplY3QtZml0OmNvdmVyO2JvcmRlci1yYWRpdXM6MTJweDtiYWNrZ3JvdW5kOiNlZWYzZjh9JwpuZXc9Jy5pbWctZmlnIGltZ3t3aWR0aDoxMDAlO21heC13aWR0aDo2NDBweDtoZWlnaHQ6YXV0bzttYXgtaGVpZ2h0OjQyMHB4O29iamVjdC1maXQ6Y29udGFpbjtib3JkZXItcmFkaXVzOjEycHg7YmFja2dyb3VuZDojZWVmM2Y4fScKYz10LmNvdW50KG9sZCkKcHJpbnQoJ2NvdW50JyxjKQphc3NlcnQgYz09MSxjCnQ9dC5yZXBsYWNlKG9sZCxuZXcpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUodCkKcHJpbnQoJ2NzcyBwYXRjaGVkJykK' | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "fix: lesson-rich img figures show full book figure instead of cropping to 16:9"
+          git push
