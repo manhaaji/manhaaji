@@ -1,0 +1,47 @@
+name: soc-review-opts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/soc-review-opts.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uLCByZQpQID0gJ2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfc29jaWFsLmpzJwpyYXcgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpoZWFkID0gJ3dpbmRvdy5yaWNoTGVz' >> /tmp/p.b64
+          printf '%s' 'c29uRGF0YSA9ICcKZCA9IGpzb24ubG9hZHMocmF3W2xlbihoZWFkKTpdLnN0cmlwKClbOi0xXSkKT1BUUyA9IHsKIDE6ICfZhdmC2YrYp9izINin2YTYsdiz2YUg4oCTINmF2YHYqtin2K0g2KfZhNiu2LHZiti32Kkg4oCTINi52YbZiNin2YYg2KfZhNiu2LHZiti3' >> /tmp/p.b64
+          printf '%s' '2Kkg4oCTINmI2LHYr9ipINin2YTYqNmI2LXZhNipJywKIDI6ICfYo9mI2LHYp9mCINin2YTYtNis2LEg4oCTINin2YTZhdi52KfYr9mGINin2YTZhdiu2KrZhNmB2Kkg4oCTINij2YjYsdin2YIg2KfZhNio2LHYr9mKIOKAkyDYrNiw2YjYuSDYp9mE2KPYtNis2KfY' >> /tmp/p.b64
+          printf '%s' 'sScsCiAzOiAn2KfZhNmB2YjYqtmI2LrYsdin2YHZitipIOKAkyDYp9mE2KzZiNmK2Kkg4oCTINin2YTZgdi22KfYptmK2Kkg4oCTINin2YTZhdis2LPZhdipJywKIDQ6ICfYp9mE2KzYp9mF2Lkg2KfZhNij2LLZh9ixINin2YTYtNix2YrZgSDigJMg2YPZhtmK2LPY' >> /tmp/p.b64
+          printf '%s' 'qSDZhdmK2YTYp9ivINin2YTZhdiz2YrYrSDigJMg2K/ZitixINiz2KfZhtiqINmD2KfYqtix2YrZhiDigJMg2YXYudin2KjYryDYp9mE2YPYsdmG2YMnLAogNTogJ9in2YTZhdiv2KfYsdizIOKAkyDYp9mE2YXYs9iq2LTZgdmK2KfYqiDigJMg2KfZhNij2LPZiNin' >> /tmp/p.b64
+          printf '%s' '2YIg4oCTINin2YTZhdmD2KrYqNin2KonLAogNjogJ9ij2LPYqtix2KfZhNmK2Kcg4oCTINii2LPZitinIOKAkyDYpdmB2LHZitmC2YrYpyDigJMg2KPZiNix2YjYqNinJywKIDc6ICfYp9mE2KPYt9mE2YbYt9mKIOKAkyDYp9mE2YfZhtiv2Yog4oCTINin2YTZh9in' >> /tmp/p.b64
+          printf '%s' '2K/ZiiDigJMg2KfZhNmF2KrYrNmF2K8g2KfZhNis2YbZiNio2YonLAogODogJ9in2YTYs9mH2YQg2KfZhNiz2KfYrdmE2Yog4oCTINin2YTYrNio2KfZhCDigJMg2KfZhNiq2YTYp9mEIOKAkyDYp9mE2LPZh9mEINin2YTZgdmK2LbZiicsCiA5OiAn2KfZhNio2K3Z' >> /tmp/p.b64
+          printf '%s' 'itix2Kkg4oCTINin2YTZhtmH2LEg4oCTINin2YTYrNiy2YrYsdipIOKAkyDYp9mE2KjYrdixJywKIDEwOiAn2KfZhNix2YrYp9itIOKAkyDYp9mE2KjYqtix2YjZhCDigJMg2KfZhNmB2K3ZhSDigJMg2KfZhNiq2LHYqNipJywKIDExOiAn2LfZhyDYrdiz2YrZhiDi' >> /tmp/p.b64
+          printf '%s' 'gJMg2YXYrdmF2K8g2LrZhtmK2YUg4oCTINmF2LXYt9mB2Ykg2KfZhNiz2YrYryDigJMg2YbYrNmK2Kgg2YXYrdmB2YjYuCcsCiAxMjogJ9in2YTYuNmE2YUg2YjYp9mE2KfYs9iq2LnZhdin2LEg4oCTINix2YXYsiDYp9mE2YLZiNipIOKAkyDYr9mF2KfYoSDYp9mE' >> /tmp/p.b64
+          printf '%s' '2LTZh9iv2KfYoSDigJMg2KfZhNiz2YTYp9mFINmI2KfZhNix2K7Yp9ihJywKIDEzOiAn2KfZhNmI2KzZhyDYp9mE2YLYqNmE2Yog4oCTINmF2K/ZhiDYp9mE2YLZhtin2Kkg4oCTINin2YTZiNis2Ycg2KfZhNio2K3YsdmKIOKAkyDYp9mE2K3Yr9mI2K8g2KfZhNi1' >> /tmp/p.b64
+          printf '%s' '2K3Ysdin2YjZitipJywKfQpwYWlycyA9IFtdCmZvciBzZWMgaW4gZFsndW5pdHMnXVszXVsnc2VjdGlvbnMnXToKICAgIGZvciBzdCBpbiBzZWNbJ3N0ZXBzJ106CiAgICAgICAgZm9yIGIgaW4gc3RbJ2Jsb2NrcyddOgogICAgICAgICAgICBxID0gYi5nZXQoJ3En' >> /tmp/p.b64
+          printf '%s' 'KSBvciAnJwogICAgICAgICAgICBtID0gcmUubWF0Y2gocideKFxkKylccyotXHMqJywgcSkKICAgICAgICAgICAgaWYgbm90IG0gb3IgYi5nZXQoJ3QnKSAhPSAncmV2ZWFsJzoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIG4gPSBpbnQobS5n' >> /tmp/p.b64
+          printf '%s' 'cm91cCgxKSkKICAgICAgICAgICAgaWYgbiBub3QgaW4gT1BUUzoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmICcoJyBpbiBxOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgYmFzZSA9IHJlLnN1YihyJ1xzKlwuXC5c' >> /tmp/p.b64
+          printf '%s' 'LlxzKiQnLCAnJywgcS5yc3RyaXAoKSkucnN0cmlwKCkKICAgICAgICAgICAgbmV3ID0gYmFzZSArICcgLi4uLi4uICgnICsgT1BUU1tuXSArICcpJwogICAgICAgICAgICBwYWlycy5hcHBlbmQoKHEsIG5ldykpCnByaW50KCdwYWlycycsIGxlbihwYWlycykpCmFz' >> /tmp/p.b64
+          printf '%s' 'c2VydCBsZW4ocGFpcnMpID09IDEzLCBsZW4ocGFpcnMpCmZvciBvbGQsIG5ldyBpbiBwYWlyczoKICAgIG9sZF9zID0ganNvbi5kdW1wcyhvbGQsIGVuc3VyZV9hc2NpaT1GYWxzZSkKICAgIG5ld19zID0ganNvbi5kdW1wcyhuZXcsIGVuc3VyZV9hc2NpaT1GYWxz' >> /tmp/p.b64
+          printf '%s' 'ZSkKICAgIGMgPSByYXcuY291bnQob2xkX3MpCiAgICBhc3NlcnQgYyA9PSAxLCAoYywgb2xkKQogICAgcmF3ID0gcmF3LnJlcGxhY2Uob2xkX3MsIG5ld19zKQppby5vcGVuKFAsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocmF3KQpkMiA9IGpzb24ubG9h' >> /tmp/p.b64
+          printf '%s' 'ZHMoaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKClbbGVuKGhlYWQpOl0uc3RyaXAoKVs6LTFdKQpwcmludCgncmVwYXJzZSBvayB1bml0cycsIGxlbihkMlsndW5pdHMnXSksICdzZWN0aW9ucycsIGxlbihkMlsndW5pdHMnXVszXVsnc2VjdGlvbnMn' >> /tmp/p.b64
+          printf '%s' 'XSkpCmZvciBzZWMgaW4gZDJbJ3VuaXRzJ11bM11bJ3NlY3Rpb25zJ106CiAgICBmb3Igc3QgaW4gc2VjWydzdGVwcyddOgogICAgICAgIGZvciBiIGluIHN0WydibG9ja3MnXToKICAgICAgICAgICAgcSA9IGIuZ2V0KCdxJykgb3IgJycKICAgICAgICAgICAgaWYg' >> /tmp/p.b64
+          printf '%s' 'cmUubWF0Y2gocideXGQrXHMqLScsIHEpIGFuZCAnKCcgaW4gcToKICAgICAgICAgICAgICAgIHByaW50KCdPSycsIHFbOjgwXSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/soc-review-opts.yml
+          git add data/primary/g4/pri_g4_t1_social.js
+          git commit -m 'Fill missing MCQ options in the term-1 general review'
+          git push
