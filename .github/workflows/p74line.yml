@@ -1,0 +1,31 @@
+name: g5ar-p74-line
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io, base64
+          p = 'data/primary/g5/pri_g5_t1_ar.js'
+          t = io.open(p, encoding='utf-8').read()
+          old = base64.b64decode("PGJyPjxiPti12Y/ZiNmO2LHZjyDYp9mE2KrZjtmR2LfZjtmI2Y/Zkdix2ZA6PC9iPiDYp9mE2ZLYrdmO2YXZjtin2YXZjyDYp9mE2LLZjtmR2KfYrNmQ2YQg4oaQINiz2Y7Yp9i52ZDZiiDYp9mE2ZLYqNmO2LHZkNmK2K8g4oaQINin2YTZktmH2Y7Yp9iq2ZDZgdmPIOKGkCDYp9mE2ZLYrdmO2KfYs9mP2YjYqNmPINmI2Y7Yp9mE2ZLYpdmQ2YbZktiq2ZDYsdmS2YbZkNiqLg==").decode()
+          c = t.count(old)
+          print('count', c)
+          assert c == 1, c
+          io.open(p, 'w', encoding='utf-8').write(t.replace(old, ''))
+          PY
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "chore: drop written evolution line where book crop is shown (g5 ar p74)"
+          git push
