@@ -1,0 +1,29 @@
+name: decode book crops
+on:
+  push:
+    paths:
+      - '.github/workflows/b64_to_webp.yml'
+      - 'media/primary/g5/pri_g5_t1_english/*.b64'
+permissions:
+  contents: write
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode b64 files into webp
+        run: |
+          cd media/primary/g5/pri_g5_t1_english
+          shopt -s nullglob
+          for f in *.b64; do
+            base64 -d "$f" > "${f%.b64}.webp"
+            rm "$f"
+          done
+          ls -l
+      - name: Commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "actions@github.com"
+          git add -A media/primary/g5/pri_g5_t1_english
+          git commit -m "g5 English: decode book picture crops" || echo "nothing to commit"
+          git push
