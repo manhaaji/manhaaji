@@ -1,0 +1,19 @@
+name: cleanup-patch-workflows
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: rm
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git rm -q .github/workflows/sci8.yml .github/workflows/sci8b.yml .github/workflows/sci9d.yml .github/workflows/soc1.yml .github/workflows/soc2.yml .github/workflows/soc3.yml .github/workflows/cleanup-wf.yml
+          git commit -m "chore: remove one-off patch workflows"
+          git push
