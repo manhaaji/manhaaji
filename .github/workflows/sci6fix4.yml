@@ -1,0 +1,23 @@
+name: sci6-fix4
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          echo 'aW1wb3J0IGlvCnA9J2RhdGEvcHJpbWFyeS9nNi9wcmlfZzZfdDFfc2NpZW5jZS5qcycKdD1pby5vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm9sZD0nKNmjKSDYp9mF2YTYoyDYp9mE2YHYsdin2LrYp9iqOiDYp9mE2K/ZhSDYp9mE2LDZiiDZiti22K7ZhyDYp9mE2YLZhNioINmK2YbZgtmEICgg4pGgICkg2YjYp9mE2LnZhtin2LXYsSDYp9mE2LrYsNin2KbZitipINil2YTZiSDYp9mE2KzYs9mFINmD2YTZh9iMINmI2YrYrNmF2LkgKCDikaEgKSDZiNin2YTZgdi22YTYp9iq2Iwg2YjYp9mE2K/ZhSDYp9mE2LnYp9im2K8g2KXZhNmJINin2YTZgtmE2Kgg2YrYsdiz2YQg2KXZhNmJICgg4pGiICkuJwpuZXc9JyjZoykg2KfZhdmE2KMg2KfZhNmB2LHYp9i62KfYqiDYqNin2YTZg9mE2YXYp9iqINin2YTYtdit2YrYrdipOiDYp9mE2K/ZhSDYp9mE2LDZiiDZiti22K7ZhyDYp9mE2YLZhNioINmK2YbZgtmEICgg4pGgICkg2YjYp9mE2LnZhtin2LXYsSDYp9mE2LrYsNin2KbZitipINil2YTZiSDYp9mE2KzYs9mFINmD2YTZh9iMINmI2YrYrNmF2LkgKCDikaEgKSDZiNin2YTZgdi22YTYp9iqINin2YTZhdiq2YPZiNmG2Kkg2YHZiiDYp9mE2KzYs9mF2Iwg2KvZhSDZiti52YjYryDYpdmE2Ykg2KfZhNmC2YTYqCDZhdix2Kkg2KPYrtix2YnYjCDZiNin2YTYr9mFINin2YTYudin2KbYryDYpdmE2Ykg2KfZhNmC2YTYqCDZitix2LPZhCDYpdmE2YkgKCDikaIgKSDZhNiq2KjYp9iv2YQgKCDikaAgKSDZiCAoIOKRoSApLicKYz10LmNvdW50KG9sZCkKcHJpbnQoJ2NvdW50JyxjKQphc3NlcnQgYz09MSxjCnQ9dC5yZXBsYWNlKG9sZCxuZXcpCmlvLm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUodCkKcHJpbnQoJ3BhdGNoZWQnKQo=' | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "fix: science g6 term1 - restore full book wording of ch4 practice fill-in q3"
+          git push
