@@ -1,0 +1,37 @@
+name: wf7l8
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wf7l8.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCnBhdGggPSAnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9tYXRoLmpzJwpwcmUgPSAnd2luZG93LnJpY2hMZXNzb25EYXRhID0gJwpzID0gaW8ub3BlbihwYXRoLCBlbmNvZGluZz0ndXRmLTgn' >> /tmp/p.b64
+          printf '%s' 'KS5yZWFkKCkKZCA9IGpzb24ubG9hZHMoc1tsZW4ocHJlKTpdLnN0cmlwKClbOi0xXSkKbDggPSBkWyd1bml0cyddWzZdWydzZWN0aW9ucyddWzhdCmFzc2VydCB1J9mF2LPYp9it2Kkg2KfZhNmF2LPYqti32YrZhCcgaW4gbDhbJ3RpdGxlJ10sIGw4Wyd0aXRsZSdd' >> /tmp/p.b64
+          printf '%s' 'CmIwID0gbDhbJ3N0ZXBzJ11bMF1bJ2Jsb2NrcyddCmFzc2VydCBhbGwodSfYo9mH2K/Yp9mBINin2YTYqti52YTZhScgbm90IGluIGIuZ2V0KCdodG1sJywgJycpIGZvciBiIGluIGIwKSwgJ2FscmVhZHknCmFpZHggPSBbaSBmb3IgaSwgYiBpbiBlbnVtZXJhdGUo' >> /tmp/p.b64
+          printf '%s' 'YjApIGlmIGIuZ2V0KCd0JykgPT0gJ2F1ZGlvJ10KcG9zID0gYWlkeFswXSArIDEgaWYgYWlkeCBlbHNlIDAKYjAuaW5zZXJ0KHBvcywgeyJ0IjogInRlYWNoIiwgImh0bWwiOiB1ItmH2K/ZgSDYp9mE2KrYudmE2YU6PGJyPuKAoiDYo9iz2KrYt9mK2Lkg2KPZhiDY' >> /tmp/p.b64
+          printf '%s' 'o9iz2KrYrtiv2YUg2YbZhdin2LDYrCDZhdiz2KfYrdipINin2YTZhdiz2KrYt9mK2YQg2YTYqtmF2KvZitmEINmF2LPYp9im2YQg2KfZhNmC2LPZhdipINmI2K3ZhNmH2KcuIn0pCmFzc2VydCBhbGwoc3RbJ3RpdGxlJ10gIT0gdSfYqtit2YLZgiDZhdmGINmB2YfZ' >> /tmp/p.b64
+          printf '%s' 'hdmDJyBmb3Igc3QgaW4gbDhbJ3N0ZXBzJ10pCmw4WydzdGVwcyddLmFwcGVuZCh7InRpdGxlIjogdSLYqtit2YLZgiDZhdmGINmB2YfZhdmDIiwgImJsb2NrcyI6IFsKICAgIHsidCI6ICJ0ZWFjaCIsICJodG1sIjogdSLYp9iq2KjYuSDYpdix2LTYp9iv2KfYqiDY' >> /tmp/p.b64
+          printf '%s' 'p9mE2YXYudmE2YUg2YTYpdmD2YXYp9mEINmH2LDYpyDYp9mE2YbYtNin2LcuIn1dfSkKaW8ub3BlbihwYXRoLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHByZSArIGpzb24uZHVtcHMoZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICc7XG4nKQpjaGsgPSBq' >> /tmp/p.b64
+          printf '%s' 'c29uLmxvYWRzKGlvLm9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpW2xlbihwcmUpOl0uc3RyaXAoKVs6LTFdKQpjOCA9IGNoa1sndW5pdHMnXVs2XVsnc2VjdGlvbnMnXVs4XQpwcmludChbc3RbJ3RpdGxlJ10gZm9yIHN0IGluIGM4WydzdGVwcydd' >> /tmp/p.b64
+          printf '%s' 'XSkKcHJpbnQoWyhiLmdldCgndCcpLCAoYi5nZXQoJ2h0bWwnKSBvciAnJylbOjYwXSkgZm9yIGIgaW4gYzhbJ3N0ZXBzJ11bMF1bJ2Jsb2NrcyddWzozXV0pCnByaW50KCdPSycpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wf7l8.yml
+          git add data/primary/g4/pri_g4_t1_math.js
+          git commit -m 'g4 math t1 u7 lesson 8: objective, check step'
+          git push
