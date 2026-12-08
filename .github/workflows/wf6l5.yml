@@ -1,0 +1,42 @@
+name: wf6l5
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wf6l5.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCnBhdGggPSAnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9tYXRoLmpzJwpwcmUgPSAnd2luZG93LnJpY2hMZXNzb25EYXRhID0gJwpzID0gaW8ub3BlbihwYXRoLCBlbmNvZGluZz0ndXRmLTgn' >> /tmp/p.b64
+          printf '%s' 'KS5yZWFkKCkKZCA9IGpzb24ubG9hZHMoc1tsZW4ocHJlKTpdLnN0cmlwKClbOi0xXSkKCmRlZiBhcihuKToKICAgIHJldHVybiBzdHIobikudHJhbnNsYXRlKHtvcmQoJzAnKTogdSfZoCcsIG9yZCgnMScpOiB1J9mhJywgb3JkKCcyJyk6IHUn2aInLCBvcmQoJzMn' >> /tmp/p.b64
+          printf '%s' 'KTogdSfZoycsIG9yZCgnNCcpOiB1J9mkJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcmQoJzUnKTogdSfZpScsIG9yZCgnNicpOiB1J9mmJywgb3JkKCc3Jyk6IHUn2acnLCBvcmQoJzgnKTogdSfZqCcsIG9yZCgnOScpOiB1J9mpJ30pCgpUREwgPSAn' >> /tmp/p.b64
+          printf '%s' 'c3R5bGU9ImJvcmRlcjoxcHggc29saWQgI2JiYjtwYWRkaW5nOjFweCAycHg7Zm9udC1zaXplOi43MnJlbSInCmRlZiBsaW5lMzAoKToKICAgIGggPSBbdSc8dGFibGUgc3R5bGU9IndpZHRoOjEwMCU7Ym9yZGVyLWNvbGxhcHNlOmNvbGxhcHNlO3RleHQtYWxpZ246' >> /tmp/p.b64
+          printf '%s' 'Y2VudGVyO2RpcmVjdGlvbjpsdHI7dGFibGUtbGF5b3V0OmZpeGVkIiBkaXI9Imx0ciI+PHRib2R5Pjx0cj4nXQogICAgZm9yIG4gaW4gcmFuZ2UoMCwgMzEpOgogICAgICAgIGguYXBwZW5kKHUnPHRkICVzPiVzPC90ZD4nICUgKFRETCwgYXIobikpKQogICAgaC5h' >> /tmp/p.b64
+          printf '%s' 'cHBlbmQodSc8L3RyPjwvdGJvZHk+PC90YWJsZT4nKQogICAgcmV0dXJuIHUnJy5qb2luKGgpCgpsNSA9IGRbJ3VuaXRzJ11bNV1bJ3NlY3Rpb25zJ11bNV0KYXNzZXJ0IHUn2KfZhNmF2LbYp9i52YHYp9iqINin2YTZhdi02KrYsdmD2KknIGluIGw1Wyd0aXRsZSdd' >> /tmp/p.b64
+          printf '%s' 'LCBsNVsndGl0bGUnXQpibCA9IGw1WydzdGVwcyddWzBdWydibG9ja3MnXQphc3NlcnQgYWxsKHUnPHRhYmxlJyBub3QgaW4gYi5nZXQoJ2h0bWwnLCAnJykgZm9yIGIgaW4gYmwpLCAnYWxyZWFkeScKZXhwID0gW2kgZm9yIGksIGIgaW4gZW51bWVyYXRlKGJsKSBp' >> /tmp/p.b64
+          printf '%s' 'ZiBiLmdldCgndCcpID09ICd0ZWFjaCcgYW5kIHUn2KfYs9iq2YPYtNmBJyBpbiBiLmdldCgnaHRtbCcsICcnKV0KYXNzZXJ0IGxlbihleHApID09IDEsIGxlbihleHApCmJsLmluc2VydChleHBbMF0gKyAxLCB7InQiOiAidGVhY2giLCAiaHRtbCI6IGxpbmUzMCgp' >> /tmp/p.b64
+          printf '%s' 'fSkKYmwuaW5zZXJ0KGV4cFswXSArIDEsIHsidCI6ICJ0ZWFjaCIsICJodG1sIjogdSLYrti3INin2YTYo9i52K/Yp9ivINmF2YYg2aAg2KXZhNmJINmj2aDYjCDZiNi22ZHYrSDYudmE2YrZhyDYp9mE2YXZg9in2YYg2KfZhNiw2Yog2YrYqtmI2YLZgSDZgdmK2Ycg' >> /tmp/p.b64
+          printf '%s' '2YPZhCDYo9iq2YjYqNmK2LMuIn0pCmFzc2VydCBhbGwoc3RbJ3RpdGxlJ10gIT0gdSfYqtit2YLZgiDZhdmGINmB2YfZhdmDJyBmb3Igc3QgaW4gbDVbJ3N0ZXBzJ10pCmw1WydzdGVwcyddLmFwcGVuZCh7InRpdGxlIjogdSLYqtit2YLZgiDZhdmGINmB2YfZhdmD' >> /tmp/p.b64
+          printf '%s' 'IiwgImJsb2NrcyI6IFsKICAgIHsidCI6ICJ0ZWFjaCIsICJodG1sIjogdSLYp9iq2KjYuSDYpdix2LTYp9iv2KfYqiDYp9mE2YXYudmE2YUg2YTYpdmD2YXYp9mEINmH2LDYpyDYp9mE2YbYtNin2LcuIn1dfSkKaW8ub3BlbihwYXRoLCAndycsIGVuY29kaW5nPSd1' >> /tmp/p.b64
+          printf '%s' 'dGYtOCcpLndyaXRlKHByZSArIGpzb24uZHVtcHMoZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICc7XG4nKQpjaGsgPSBqc29uLmxvYWRzKGlvLm9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpW2xlbihwcmUpOl0uc3RyaXAoKVs6LTFdKQpjNSA9IGNo' >> /tmp/p.b64
+          printf '%s' 'a1sndW5pdHMnXVs1XVsnc2VjdGlvbnMnXVs1XQpwcmludChbc3RbJ3RpdGxlJ10gZm9yIHN0IGluIGM1WydzdGVwcyddXSkKcHJpbnQoJ3RhYmxlczonLCBzdW0oMSBmb3IgYiBpbiBjNVsnc3RlcHMnXVswXVsnYmxvY2tzJ10gaWYgJzx0YWJsZScgaW4gYi5nZXQo' >> /tmp/p.b64
+          printf '%s' 'J2h0bWwnLCcnKSkpCnByaW50KFtiLmdldCgnaHRtbCcsJycpWzo3MF0gZm9yIGIgaW4gYzVbJ3N0ZXBzJ11bMF1bJ2Jsb2NrcyddWzo2XV0pCnByaW50KCdPSycpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wf6l5.yml
+          git add data/primary/g4/pri_g4_t1_math.js
+          git commit -m 'g4 math t1 u6 lesson 5: number line, check step'
+          git push
