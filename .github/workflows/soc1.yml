@@ -1,0 +1,48 @@
+name: soc5-u1-fixes
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import io,re,json,sys
+          p=sys.argv[1] if len(sys.argv)>1 else 'data/primary/g5/pri_g5_t1_social.js'
+          t=io.open(p,encoding='utf-8').read()
+          pairs=[
+           (r'("q": "\u0665 - \u062f \(\u0662\): \u064a\u0634\u064a\u0631 \u0627\u0644\u0631\u0642\u0645 \(\u0662\) \u0625\u0644\u0649 \u0645\u062f\u0627\u0631 [^"]*",\s*"a": ")[^"]*(")',
+            '\\g<1>\u0627\u0644\u0633\u0631\u0637\u0627\u0646 \u2713\\g<2>'),
+           (r'("q": "\u0665 - \u062f \(\u0663\): \u064a\u0634\u064a\u0631 \u0627\u0644\u0631\u0642\u0645 \(\u0663\) \u0625\u0644\u0649 \u0645\u062f\u0627\u0631 [^"]*",\s*"a": ")[^"]*(")',
+            '\\g<1>\u0627\u0644\u062c\u062f\u064a \u2713\\g<2>'),
+           (r'("q": "\u0623\u0644\u0627\u062d\u0638 \u0648\u0623\u062c\u064a\u0628: \u062d\u062f\u062f \u062f\u0627\u0626\u0631\u0629 \u0627\u0644\u0639\u0631\u0636 )([^"]*)("\s*,\s*"a": ")[^"]*(")',
+            '\\g<1>\u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \\g<2>\\g<3>\u0645\u062f\u0627\u0631 \u0627\u0644\u0633\u0631\u0637\u0627\u0646 \u2713 (\u064a\u0645\u0631 \u0628\u062c\u0646\u0648\u0628 \u0645\u0635\u0631)\\g<4>'),
+          ]
+          for pat,rep in pairs:
+              t,k=re.subn(pat,rep,t)
+              print('sub',k)
+              assert k==1,k
+          t,k=t.replace('\u0648\u0623\u0635\u0646\u0641: ','\u0648\u0623\u0635\u0641: '),None
+          old_q='\u0623\u0644\u0627\u062d\u0638 \u0648\u0623\u062c\u064a\u0628: \u0627\u062e\u062a\u0631 \u0644\u0643\u0644 \u0635\u0648\u0631\u0629 \u0645\u0627 \u064a\u0646\u0627\u0633\u0628\u0647\u0627: \u0627\u0644\u0635\u0628\u0627\u0631\u060c \u0637\u0627\u0626\u0631 \u0627\u0644\u0646\u0648\u0631\u0633\u060c \u0646\u0628\u0627\u062a \u0627\u0644\u0628\u0648\u0635.'
+          new_q='\u0623\u0644\u0627\u062d\u0638 \u0648\u0623\u062c\u064a\u0628: \u0627\u062e\u062a\u0631 \u0644\u0643\u0644 \u0635\u0648\u0631\u0629 \u0645\u0627 \u064a\u0646\u0627\u0633\u0628\u0647\u0627 \u0645\u0645\u0627 \u0628\u064a\u0646 \u0627\u0644\u0642\u0648\u0633\u064a\u0646: (\u0627\u0644\u0648\u0627\u062f\u064a \u0648\u0627\u0644\u062f\u0644\u062a\u0627 \u2013 \u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0635\u062d\u0631\u0627\u0648\u064a\u0629 \u2013 \u0627\u0644\u0645\u0646\u0627\u0637\u0642 \u0627\u0644\u0633\u0627\u062d\u0644\u064a\u0629)\u060c \u062b\u0645 \u0633\u062c\u0644\u0647\u0627 \u0623\u0633\u0641\u0644 \u0643\u0644 \u0635\u0648\u0631\u0629: \u0627\u0644\u0635\u0628\u0627\u0631\u060c \u0637\u0627\u0626\u0631 \u0627\u0644\u0646\u0648\u0631\u0633\u060c \u0646\u0628\u0627\u062a \u0627\u0644\u0628\u0648\u0635.'
+          k2=t.count(old_q)
+          print('sub4',k2)
+          assert k2==1,k2
+          t=t.replace(old_q,new_q)
+          json.loads(t[t.index('{'):t.rindex('}')+1])
+          io.open(p,'w',encoding='utf-8').write(t)
+          print('patched ok')
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "fix: social g5 u1 figure numbers, tropic answer, describe verb, image-match options"
+          git push
