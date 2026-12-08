@@ -1,0 +1,35 @@
+name: g5rel_u3s1a.yml
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g5rel_u3s1a.yml.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGpzb24KcD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9yZWxpZ2lvbi5qcycKcz1vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmhlYWQ9J3dpbmRvdy5yaWNoTGVzc29uRGF0YSA9ICcKYXNzZXJ0IHMuc3RhcnRzd2l0aChoZWFkKQpkPWpz' >> /tmp/p.b64
+          printf '%s' 'b24ubG9hZHMoc1tsZW4oaGVhZCk6XS5zdHJpcCgpWzotMV0pCnNlYz1kWyd1bml0cyddWzJdWydzZWN0aW9ucyddWzFdCmFzc2VydCAn2KfZhNmF2K/Yq9ixJyBpbiBzZWNbJ3RpdGxlJ10Kb2xkPSfZiNmO2KLZitmO2KfYqtmP2YfZjtinICjZpdmmKSDYotmK2Y7Y' >> /tmp/p.b64
+          printf '%s' 'qdmLLicKbmV3PSfZiNmO2KLZitmO2KfYqtmP2YfZjtinICjZpdmmKSDYotmK2Y7YqdmL2Iwg2YjZjtmG2Y7YstmO2YTZjtiq2ZIg2KjZjti52ZLYr9mOINiz2Y/ZiNix2Y7YqdmQINin2YTZktmF2Y/YstmO2ZHZhdmQ2ZHZhNmQLicKcmF3PWpzb24uZHVtcHMoZCxl' >> /tmp/p.b64
+          printf '%s' 'bnN1cmVfYXNjaWk9RmFsc2UpCmFzc2VydCByYXcuY291bnQob2xkKT09MSwgcmF3LmNvdW50KG9sZCkKcmF3PXJhdy5yZXBsYWNlKG9sZCxuZXcpCmQyPWpzb24ubG9hZHMocmF3KQpvdXQ9aGVhZCtqc29uLmR1bXBzKGQyLGVuc3VyZV9hc2NpaT1GYWxzZSkrJzsn' >> /tmp/p.b64
+          printf '%s' 'Cm9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUob3V0KQpkMz1qc29uLmxvYWRzKG9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKClbbGVuKGhlYWQpOl0uc3RyaXAoKVs6LTFdKQpmb3IgYiBpbiBkM1sndW5pdHMnXVsyXVsnc2VjdGlvbnMnXVsx' >> /tmp/p.b64
+          printf '%s' 'XVsnc3RlcHMnXVswXVsnYmxvY2tzJ106CiAgICBpZiBiLmdldCgndCcpPT0nc3RvcnknIGFuZCAn2KfZhNmS2YXZj9iv2Y7Zkdir2ZDZkdix2ZAg2YXZkNmG2Y4g2KfZhNiz2Y/ZkdmI2Y7YsdmQJyBpbiBiLmdldCgndGV4dCcsJycpOgogICAgICAgIHByaW50KGJb' >> /tmp/p.b64
+          printf '%s' 'J3RleHQnXSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g5rel_u3s1a.yml.yml
+          git add data/primary/g5/pri_g5_t1_religion.js
+          git commit -m 'religion g5 u3 s1: add surah Muddaththir revelation order from book p73'
+          git push
