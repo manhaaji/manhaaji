@@ -1,0 +1,33 @@
+name: g5rel_u2s1a
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g5rel_u2s1a.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGpzb24KcD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9yZWxpZ2lvbi5qcycKcz1vcGVuKHAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCm9sZD0n2LPZj9mI2LHZjtip2Y8g2KfZhNmS2YLZkNmK2Y7Yp9mF2Y7YqdmQINmF2Y7Zg9mQ2ZHZitmO2ZHY' >> /tmp/p.b64
+          printf '%s' 'qdmM2Iwg2KPZjtmK2ZIg2YbZjtiy2Y7ZhNmO2KrZkiDZgtmO2KjZktmE2Y4g2KfZhNmS2YfZkNis2ZLYsdmO2KnZkCDZiNmO2KLZitmO2KfYqtmP2YfZjtinICjZpNmgKSDYotmK2Y7YqdmLLicKbmV3PSfYs9mP2YjYsdmO2KnZjyDYp9mE2ZLZgtmQ2YrZjtin2YXZ' >> /tmp/p.b64
+          printf '%s' 'jtip2ZAg2YXZjtmD2ZDZkdmK2Y7Zkdip2YzYjCDYo9mO2YrZkiDZhtmO2LLZjtmE2Y7YqtmSINmC2Y7YqNmS2YTZjiDYp9mE2ZLZh9mQ2KzZktix2Y7YqdmQ2Iwg2YjZjtii2YrZjtin2KrZj9mH2Y7YpyAo2aTZoCkg2KLZitmO2KnZi9iMINmG2Y7YstmO2YTZjtiq' >> /tmp/p.b64
+          printf '%s' '2ZIg2KjZjti52ZLYr9mOINiz2Y/ZiNix2Y7YqdmQINin2YTZktmC2Y7Yp9ix2ZDYudmO2KnZkC4nCmFzc2VydCBzLmNvdW50KG9sZCk9PTEsIHMuY291bnQob2xkKQpzPXMucmVwbGFjZShvbGQsbmV3KQpvcGVuKHAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRl' >> /tmp/p.b64
+          printf '%s' 'KHMpCmQ9anNvbi5sb2FkcyhzW2xlbignd2luZG93LnJpY2hMZXNzb25EYXRhID0gJyk6XS5zdHJpcCgpWzotMV0pCnByaW50KCdPSycsIGRbJ3VuaXRzJ11bMV1bJ3NlY3Rpb25zJ11bMV1bJ3N0ZXBzJ11bMF1bJ2Jsb2NrcyddWzFdWyd0ZXh0J11bOjIwMF0pCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g5rel_u2s1a.yml
+          git add data/primary/g5/pri_g5_t1_religion.js
+          git commit -m 'religion g5 u2 s1: add surah Qiyamah revelation order from book p43'
+          git push
