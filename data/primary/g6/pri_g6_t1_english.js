@@ -1540,6 +1540,10 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
+                  "html": "<b>Choose the correct answer.</b><br>1. What is Omar doing at the beginning of the conversation? a) Writing a story b) Reading a book c) Doing research about jobs that help the community d) Watching a movie<br>2. What kind of job does Youssef want to do? a) Doctor b) Engineer c) Mechanic d) Teacher<br>3. Why does Youssef want to be a mechanic? a) He likes helping people in emergencies b) He wants to work in an office c) He enjoys fixing things d) He likes wearing uniforms<br>4. What job does Omar want to do? a) Traffic officer b) Water resources engineer c) Tailor d) Delivery person<br>5. What do water resources engineers do? a) Fix cars b) Make clothes c) Provide clean water d) Control traffic<br>6. What job does Salma say she wants to do? a) Paramedic b) Mechanic c) Police officer d) Carpenter<br>7. Why is the job of a paramedic important? a) They clean the streets b) They help people in emergencies c) They fix clothes d) They drive buses"
+                },
+                {
+                  "t": "teach",
                   "html": "<b>Listen again and choose.</b><br>1. What is Omar doing? (c) Doing research about jobs that help the community<br>2. What job does Youssef want to have? (c) Mechanic<br>3. Why does Youssef want that job? (c) He enjoys fixing things<br>4. What job does Omar want? (b) Water resources engineer<br>5. What do water resources engineers do? (c) Provide clean water<br>6. What job does Salma want? (a) Paramedic<br>7. How do paramedics help people? (b) They help people in emergencies"
                 },
                 {
@@ -1688,6 +1692,10 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
+                  "html": "<b>Listen to the conversation, then choose the correct answer.</b><br>1. The traffic near the school is ____ and dangerous. a) calm b) great c) noisy d) helpful<br>2. Let's ask our teacher to let us make ____ to hang around the park. a) posters b) movies c) food d) books<br>3. When we all ____, things get better. a) play b) help c) dance d) jump<br>4. I think we should make signs that say \"Drive ____!\" a) fast b) hard c) great d) slowly<br>5. We should walk or ____ bikes. a) ride b) fly c) drive d) hang"
+                },
+                {
+                  "t": "teach",
                   "html": "<b>Answers (Exercise 2):</b> 1. noisy  2. posters  3. help  4. slowly  5. ride"
                 },
                 {
@@ -1813,6 +1821,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Which picture goes with: petals?",
                   "a": "The yellow flower picture (derived from the pictures)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. The cactus grows in the ____ . a) desert b) sky c) tree d) water<br>2. The thorns are very ____ . I can't touch them. a) soft b) nice c) sharp d) great"
                 },
                 {
                   "t": "teach",
