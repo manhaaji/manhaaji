@@ -1,0 +1,37 @@
+name: fix-g5-ar-s22
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply fix
+        run: |
+          python3 - <<'PYEOF'
+          import json,sys,os
+          P='data/primary/g5/pri_g5_t1_ar.js'
+          if not os.path.exists(P):
+              print('MISSING FILE'); sys.exit(1)
+          t=open(P,encoding='utf-8').read()
+          EDITS=[["<br>\u0623\u064e\u0645\u0652\u062b\u0650\u0644\u064e\u0629\u064c: \u062a\u064e\u0628\u064e\u0627\u064a\u064e\u0646\u064e \u2013 \u0627\u0626\u0652\u062a\u064e\u0644\u064e\u0641\u064f\u0648\u0627 \u2013 \u0633\u064e\u0644\u064e\u0641\u064f\u0648\u0627 \u2013 \u062a\u064e\u0643\u064e\u0627\u062a\u064e\u0641\u064f\u0648\u0627 \u2013 \u0623\u064e\u0645\u0652\u062c\u064e\u0627\u062f\u064c \u2013 \u0627\u0644\u062f\u064f\u0651\u0646\u064e\u0627.", "", 1]]
+          for old,new,c in EDITS:
+              got=t.count(old)
+              if got!=c:
+                  sys.exit('count mismatch %d!=%d for %s' % (got,c,old[:40]))
+          for old,new,c in EDITS:
+              t=t.replace(old,new,1)
+          d=json.loads(t[t.index('['):t.rindex(']')+1])
+          print('units',len(d),'u3 sections',len(d[2]['sections']))
+          open(P,'w',encoding='utf-8').write(t)
+          print('OK',len(t))
+
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manahaji-bot"
+          git config user.email "bot@manahaji.com"
+          git add -A
+          git commit -m "ar g5 u3 s22: remove platform-written dictionary example list [skip ci]" || echo "nothing"
+          git push
