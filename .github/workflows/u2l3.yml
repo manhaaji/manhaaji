@@ -1,0 +1,32 @@
+name: u2l3
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/u2l3.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvClA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfcmVsaWdpb24uanMnCnM9aW8ub3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpyZXBzPVsoJ9in2YPZktir2Y/YsdmQINin2YTZktii2YrZjtip2Y4nLCfYp9iu2ZLYqtmO2LHZkCDYp9mE' >> /tmp/p.b64
+          printf '%s' '2ZLYotmK2Y7YqdmOJyksCiAgICAgICgn2YrZj9mI2YXZjtim2ZDYsNmNINit2Y7YtNmQ2YrZjtip2YwnLCfZitmO2YjZktmF2Y7YptmQ2LDZjSDYrdmO2LTZkNmK2Y7YqdmMJyksCiAgICAgICgn2K3Zjtiv2ZDZitir2Y0g2LrZjtmK2ZLYsdmP2YfZjyAo2LopJywn' >> /tmp/p.b64
+          printf '%s' '2K3Zjtiv2ZDZitir2Y0g2LrZjtmK2ZLYsdmQ2YfZkCAo2LopJyksCiAgICAgICgn2KPZjtiu2ZLYtdmO2YrZktmG2Y7Yp9mH2Y8nLCfYo9mO2K3Zkti12Y7ZitmS2YbZjtin2YfZjycpXQpmb3IgYSxiIGluIHJlcHM6CiAgICBhc3NlcnQgcy5jb3VudChhKT09MSwo' >> /tmp/p.b64
+          printf '%s' 'YSxzLmNvdW50KGEpKQogICAgcz1zLnJlcGxhY2UoYSxiKQppby5vcGVuKFAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdwYXRjaGVkJyxsZW4ocmVwcykpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/u2l3.yml
+          git add data/primary/g4/pri_g4_t1_religion.js
+          git commit -m 'g4 religion t1 u2 l3: fix spelling of activity stems and ayah text'
+          git push
