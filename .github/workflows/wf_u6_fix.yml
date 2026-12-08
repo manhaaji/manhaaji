@@ -1,0 +1,42 @@
+name: g5-math-u6-fix
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import json,sys
+          P='data/primary/g5/pri_g5_t1_math.js'
+          t=open(P,encoding='utf-8').read()
+          i=t.index('['); j=t.rindex(']')+1
+          d=json.loads(t[i:j])
+          n=0
+          for sec in d[5]['sections']:
+              for st in sec.get('steps',[]):
+                  for b in st.get('blocks',[]):
+                      a=b.get('a') or ''
+                      if 'يمكن الحصول على ٧ قيمة مختلفة' in a:
+                          b['a']=a.replace('يمكن الحصول على ٧ قيمة مختلفة','يمكن الحصول على ١٢ قيمة مختلفة',1)
+                          n+=1
+                      if a.startswith('الأعداد كما هي مطبوعة في الكتاب'):
+                          b['a']=a.replace('الأعداد كما هي مطبوعة في الكتاب لا تتبع قاعدة واحدة:','هذه الأعداد لا تتبع قاعدة واحدة:',1)
+                          n+=1
+          if n!=2:
+              sys.exit('patched '+str(n))
+          out=t[:i]+json.dumps(d,ensure_ascii=False)+t[j:]
+          json.loads(out[out.index('['):out.rindex(']')+1])
+          open(P,'w',encoding='utf-8').write(out)
+          print('OK',n)
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manahaji-bot"
+          git config user.email "bot@manahaji.com"
+          git add -A
+          git commit -m "g5 math u6: correct distinct-value count; neutral wording for set 5 [skip ci]" || echo nothing
+          git push
