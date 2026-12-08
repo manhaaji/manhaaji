@@ -1,0 +1,31 @@
+name: g6ar-p80-sent2
+on: workflow_dispatch
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          cat > /tmp/p.py <<'PYEOF'
+          import io
+          p = 'data/primary/g6/pri_g6_t1_ar.js'
+          s = io.open(p, encoding='utf-8').read()
+          old = '«الْمَسْئُولِيَّةُ تَجْعَلُنِي شَرِيكًا حَقِيقِيًّا فِي سَعَادَةِ الْآخَرِينَ.»<br>(تَنْبِيهٌ'
+          new = '«الْمَسْئُولِيَّةُ تَجْعَلُنِي شَرِيكًا حَقِيقِيًّا فِي سَعَادَةِ الْآخَرِينَ.» «الْمَسْئُولِيَّةُ تَجْعَلُنِي شَرِيكًا مُفْعَمًا فِي سَعَادَةِ الْآخَرِينَ.»<br>(تَنْبِيهٌ'
+          n = s.count(old)
+          print('matches', n)
+          assert n == 1
+          io.open(p, 'w', encoding='utf-8').write(s.replace(old, new))
+          PYEOF
+          python3 /tmp/p.py
+          git diff --stat
+      - name: commit
+        run: |
+          git config user.name manhaaji-bot
+          git config user.email bot@manhaaji.invalid
+          git add -A
+          git commit -m "g6 ar: add second p80 handwriting sentence from student book"
+          git push
