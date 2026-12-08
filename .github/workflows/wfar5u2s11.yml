@@ -1,0 +1,32 @@
+name: wfar5u2s11
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wfar5u2s11.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClA9J2RhdGEvcHJpbWFyeS9nNS9wcmlfZzVfdDFfYXIuanMnCnM9aW8ub3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphPSLYo9mO2KjZj9mIINiu2Y7Yp9mE2ZDYr9mNINmD2Y/ZgdmS' >> /tmp/p.b64
+          printf '%s' '2KHZjCDZgdmQ2Yog2LnZjtmF2Y7ZhNmQ2YfZkC4iCmI9Itij2Y7YqNmP2YjZg9mOINi02Y7YrtmS2LXZjCDZg9mP2YHZktih2Ywg2YHZkNmKINi52Y7ZhdmO2YTZkNmH2ZAuIgphc3NlcnQgcy5jb3VudChhKT09MSwgcy5jb3VudChhKQpzPXMucmVwbGFjZShhLGIs' >> /tmp/p.b64
+          printf '%s' 'MSkKaW8ub3BlbihQLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpkPWpzb24ubG9hZHMoc1tsZW4oJ3dpbmRvdy5yaWNoTGVzc29uRGF0YSA9ICcpOl0uc3RyaXAoKVs6LTFdKQpwcmludChkWyd1bml0cyddWzFdWydzZWN0aW9ucyddWzExXVsnc3RlcHMn' >> /tmp/p.b64
+          printf '%s' 'XVswXVsnYmxvY2tzJ11bNV1bJ3EnXSkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wfar5u2s11.yml
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git commit -m 'g5 ar t1 u2 s11 fix'
+          git push
