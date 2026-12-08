@@ -4200,7 +4200,7 @@ window.richLessonData = {
     {
       "id": 6,
       "title": "Unit 6: The Water Savers",
-      "description": "الوحدة السادسة: حماة المياه. قصة The Water Savers عن ثلاثة أصدقاء (نور وأحمد وفريدة) يحافظون على المياه في مدرستهم: المفردات، التعريفات، الشخصيات، القصة كاملة، أسئلة الفهم، ترتيب الأحداث، ملخص القصة، ثم Review 2 والمسرد Glossary. كل النصوص منقولة من كتاب الوزارة 2026/27 ص84-97 وص107.",
+      "description": "الوحدة السادسة: حماة المياه. قصة The Water Savers عن ثلاثة أصدقاء (نور وأحمد وفريدة) يحافظون على المياه في مدرستهم: المفردات، التعريفات، الشخصيات، القصة كاملة، أسئلة الفهم، ترتيب الأحداث، ملخص القصة، ثم Review 2 والمسرد Glossary. كل النصوص منقولة من كتاب الوزارة 2026/27 ص84-97 وص107-111.",
       "vid": "https://www.youtube.com/watch?v=3dFwqaraZ_w",
       "pdf": "https://drive.google.com/uc?id=1gTayZuYGtbQ93GI2XsU3oV9Of9q0401U&export=download",
       "sections": [
@@ -4622,7 +4622,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "📚 Glossary — ص107",
+          "title": "📚 Glossary — ص107-111",
           "steps": [
             {
               "title": "Display Board",
@@ -4694,6 +4694,493 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "reduce",
                   "a": "To use less of something. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Geography and Culture — ص108",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Geography and Culture</b><br><b>continent:</b> A large area of land like Africa or Asia.<br><b>desert:</b> A dry area with very little rain.<br><b>valley:</b> A low area of land between hills or mountains.<br><b>river:</b> A large stream of water that flows across land.<br><b>ocean:</b> A very large body of salt water.<br><b>mountain:</b> A high area of land that rises above the land around it.<br><b>island:</b> Land that is surrounded by water.<br><b>map:</b> A drawing that shows the features of an area.<br><b>landmark:</b> A famous or important place or object.<br><b>capital city:</b> The main city where the government is."
+                },
+                {
+                  "t": "reveal",
+                  "q": "continent",
+                  "a": "A large area of land like Africa or Asia. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "desert",
+                  "a": "A dry area with very little rain. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "valley",
+                  "a": "A low area of land between hills or mountains. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "river",
+                  "a": "A large stream of water that flows across land. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "ocean",
+                  "a": "A very large body of salt water. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "mountain",
+                  "a": "A high area of land that rises above the land around it. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "island",
+                  "a": "Land that is surrounded by water. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "map",
+                  "a": "A drawing that shows the features of an area. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "landmark",
+                  "a": "A famous or important place or object. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "capital city",
+                  "a": "The main city where the government is. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Health and Wellness — ص108",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Health and Wellness</b><br><b>fit:</b> Being strong and healthy.<br><b>mental health:</b> Your emotional and psychological well-being.<br><b>stressed:</b> Feeling worried or anxious.<br><b>lungs:</b> The organs in your chest that help you breathe.<br><b>muscles:</b> The parts of your body that help you move.<br><b>healthy habit:</b> A good activity that keeps your body and mind well.<br><b>hydrated:</b> Having enough water in your body.<br><b>balanced diet:</b> Eating a variety of foods to stay healthy.<br><b>sleep:</b> Resting to refresh your body and mind.<br><b>exercise:</b> Physical activity to stay strong and fit."
+                },
+                {
+                  "t": "reveal",
+                  "q": "fit",
+                  "a": "Being strong and healthy. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "mental health",
+                  "a": "Your emotional and psychological well-being. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "stressed",
+                  "a": "Feeling worried or anxious. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "lungs",
+                  "a": "The organs in your chest that help you breathe. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "muscles",
+                  "a": "The parts of your body that help you move. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "healthy habit",
+                  "a": "A good activity that keeps your body and mind well. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "hydrated",
+                  "a": "Having enough water in your body. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "balanced diet",
+                  "a": "Eating a variety of foods to stay healthy. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "sleep",
+                  "a": "Resting to refresh your body and mind. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "exercise",
+                  "a": "Physical activity to stay strong and fit. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Made in Egypt — ص108-109",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Made in Egypt</b><br><b>produce:</b> To make or grow something.<br><b>industry:</b> A type of business that makes things in factories.<br><b>factory:</b> A place where products are made.<br><b>natural resource:</b> Something found in nature that is useful to people.<br><b>man-made product:</b> An item created by people using natural resources.<br><b>manufacture:</b> To make something using machines in a factory.<br><b>cotton:</b> A soft, white fiber grown in fields and used to make clothes."
+                },
+                {
+                  "t": "reveal",
+                  "q": "produce",
+                  "a": "To make or grow something. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "industry",
+                  "a": "A type of business that makes things in factories. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "factory",
+                  "a": "A place where products are made. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "natural resource",
+                  "a": "Something found in nature that is useful to people. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "man-made product",
+                  "a": "An item created by people using natural resources. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "manufacture",
+                  "a": "To make something using machines in a factory. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "cotton",
+                  "a": "A soft, white fiber grown in fields and used to make clothes. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Suffixes — ص109",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Suffixes</b><br><b>farmer:</b> A person who grows crops or raises animals.<br><b>helper:</b> A person who gives help.<br><b>cleaner:</b> A person who cleans places or things.<br><b>baker:</b> A person who bakes bread or cakes.<br><b>builder:</b> A person who builds homes or buildings."
+                },
+                {
+                  "t": "reveal",
+                  "q": "farmer",
+                  "a": "A person who grows crops or raises animals. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "helper",
+                  "a": "A person who gives help. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "cleaner",
+                  "a": "A person who cleans places or things. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "baker",
+                  "a": "A person who bakes bread or cakes. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "builder",
+                  "a": "A person who builds homes or buildings. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Values and Citizenship — ص109",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Values and Citizenship</b><br><b>citizen:</b> A person who belongs to a country.<br><b>responsibility:</b> Something you should do.<br><b>rights:</b> Things you are allowed to do or have.<br><b>respect:</b> Being polite and kind to others.<br><b>honesty:</b> Always telling the truth.<br><b>kindness:</b> Being nice and caring.<br><b>fairness:</b> Treating everyone in a just way.<br><b>cooperate:</b> To work together with others.<br><b>community:</b> A group of people living in the same area.<br><b>volunteer:</b> To help others without being paid."
+                },
+                {
+                  "t": "reveal",
+                  "q": "citizen",
+                  "a": "A person who belongs to a country. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "responsibility",
+                  "a": "Something you should do. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "rights",
+                  "a": "Things you are allowed to do or have. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "respect",
+                  "a": "Being polite and kind to others. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "honesty",
+                  "a": "Always telling the truth. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "kindness",
+                  "a": "Being nice and caring. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "fairness",
+                  "a": "Treating everyone in a just way. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "cooperate",
+                  "a": "To work together with others. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "community",
+                  "a": "A group of people living in the same area. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "volunteer",
+                  "a": "To help others without being paid. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Writing — ص109-110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Writing</b><br><b>opinion writing:</b> A kind of writing where the writer shares what they think and why.<br><b>fact:</b> Something that is true and can be proven.<br><b>opinion:</b> What someone believes or feels about something.<br><b>reason:</b> A cause or explanation for something.<br><b>sentence starter:</b> A word or phrase that helps begin a sentence.<br><b>first:</b> Used to begin a list or sequence.<br><b>also:</b> A word that adds information.<br><b>finally:</b> Used to end a list or sequence."
+                },
+                {
+                  "t": "reveal",
+                  "q": "opinion writing",
+                  "a": "A kind of writing where the writer shares what they think and why. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "fact",
+                  "a": "Something that is true and can be proven. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "opinion",
+                  "a": "What someone believes or feels about something. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "reason",
+                  "a": "A cause or explanation for something. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "sentence starter",
+                  "a": "A word or phrase that helps begin a sentence. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "first",
+                  "a": "Used to begin a list or sequence. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "also",
+                  "a": "A word that adds information. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "finally",
+                  "a": "Used to end a list or sequence. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Personal Narrative — ص110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Personal Narrative</b><br><b>personal narrative:</b> A story about a real event or experience from the writer’s own life.<br><b>first person:</b> A point of view where the writer uses “I” to tell the story.<br><b>reflection:</b> The writer’s thoughts and feelings about the experience."
+                },
+                {
+                  "t": "reveal",
+                  "q": "personal narrative",
+                  "a": "A story about a real event or experience from the writer’s own life. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "first person",
+                  "a": "A point of view where the writer uses “I” to tell the story. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "reflection",
+                  "a": "The writer’s thoughts and feelings about the experience. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Descriptive Narrative — ص110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Descriptive Narrative</b><br><b>descriptive writing:</b> Writing that uses sensory details to describe a person, place, or thing.<br><b>imagery:</b> Words that appeal to the senses to create vivid pictures.<br><b>setting:</b> The time and place in which a story takes place."
+                },
+                {
+                  "t": "reveal",
+                  "q": "descriptive writing",
+                  "a": "Writing that uses sensory details to describe a person, place, or thing. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "imagery",
+                  "a": "Words that appeal to the senses to create vivid pictures. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "setting",
+                  "a": "The time and place in which a story takes place. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Fictional Narrative — ص110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Fictional Narrative</b><br><b>fictional narrative:</b> A made-up story with characters, setting, and plot.<br><b>character:</b> A person, animal, or being in a story.<br><b>plot:</b> The sequence of events in a story.<br><b>climax:</b> The most exciting or important moment in the story.<br><b>resolution:</b> How the main problem in the story is solved."
+                },
+                {
+                  "t": "reveal",
+                  "q": "fictional narrative",
+                  "a": "A made-up story with characters, setting, and plot. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "character",
+                  "a": "A person, animal, or being in a story. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "plot",
+                  "a": "The sequence of events in a story. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "climax",
+                  "a": "The most exciting or important moment in the story. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "resolution",
+                  "a": "How the main problem in the story is solved. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Biography — ص110",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Biography</b><br><b>biography:</b> A true story about someone’s life, written by another person.<br><b>timeline:</b> A sequence of events listed in chronological order.<br><b>factual details:</b> True information used to support a biography."
+                },
+                {
+                  "t": "reveal",
+                  "q": "biography",
+                  "a": "A true story about someone’s life, written by another person. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "timeline",
+                  "a": "A sequence of events listed in chronological order. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "factual details",
+                  "a": "True information used to support a biography. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Informational Narrative — ص110-111",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Informational Narrative</b><br><b>informational text:</b> Writing that provides real facts in a story-like or explanatory format.<br><b>purpose:</b> The reason the writer is sharing the information.<br><b>topic sentence:</b> The sentence that tells what a paragraph is about."
+                },
+                {
+                  "t": "reveal",
+                  "q": "informational text",
+                  "a": "Writing that provides real facts in a story-like or explanatory format. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "purpose",
+                  "a": "The reason the writer is sharing the information. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "topic sentence",
+                  "a": "The sentence that tells what a paragraph is about. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Object Perspective — ص111",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Object Perspective</b><br><b>personification:</b> Giving human qualities to objects or animals.<br><b>point of view:</b> The perspective from which a story is told (first, third, or imaginative).<br><b>imaginative voice:</b> A creative tone used when pretending an object or animal can speak."
+                },
+                {
+                  "t": "reveal",
+                  "q": "personification",
+                  "a": "Giving human qualities to objects or animals. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "point of view",
+                  "a": "The perspective from which a story is told (first, third, or imaginative). ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "imaginative voice",
+                  "a": "A creative tone used when pretending an object or animal can speak. ✓"
+                }
+              ]
+            },
+            {
+              "title": "Problem-Solution — ص111",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Problem-Solution</b><br><b>cause:</b> The reason something happens in a story.<br><b>effect:</b> The result of a cause or event.<br><b>solution:</b> How the problem in a story or situation is solved.<br><b>sequence:</b> The order in which events or steps happen."
+                },
+                {
+                  "t": "reveal",
+                  "q": "cause",
+                  "a": "The reason something happens in a story. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "effect",
+                  "a": "The result of a cause or event. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "solution",
+                  "a": "How the problem in a story or situation is solved. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "sequence",
+                  "a": "The order in which events or steps happen. ✓"
                 }
               ]
             }
