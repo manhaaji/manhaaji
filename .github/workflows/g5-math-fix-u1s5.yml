@@ -1,0 +1,31 @@
+name: g5-math-fix-u1s5
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import json,sys
+          P='data/primary/g5/pri_g5_t1_math.js'
+          t=open(P,encoding='utf-8').read()
+          EDITS=[["\u0642\u0631\u0651\u0628 \u0627\u0644\u0639\u062f\u062f \u0661\u0665\u066b\u0663\u0666 \u0625\u0644\u0649 \u0623\u0642\u0631\u0628 \u0639\u062f\u062f \u0635\u062d\u064a\u062d", "\u0642\u0631\u0651\u0628 \u0627\u0644\u0639\u062f\u062f \u0661\u0665\u066b\u0663\u0664\u0668 \u0625\u0644\u0649 \u0623\u0642\u0631\u0628 \u0639\u062f\u062f \u0635\u062d\u064a\u062d", 1], ["\u0648\u0661\u0665\u066b\u0663\u0666 \u0623\u0642\u0644 \u0645\u0646 \u0661\u0665\u066b\u0665 \u0641\u064a\u0642\u062a\u0631\u0628 \u0645\u0646 \u0661\u0665: \u0661\u0665\u066b\u0663\u0666 \u2248 \u0661\u0665", "\u0648\u0661\u0665\u066b\u0663\u0664\u0668 \u0623\u0642\u0644 \u0645\u0646 \u0661\u0665\u066b\u0665 \u0641\u064a\u0642\u062a\u0631\u0628 \u0645\u0646 \u0661\u0665: \u0661\u0665\u066b\u0663\u0664\u0668 \u2248 \u0661\u0665", 1]]
+          for old,new,c in EDITS:
+              got=t.count(old)
+              if got!=c: sys.exit('count %d!=%d for %s' % (got,c,old[:30]))
+          for old,new,c in EDITS: t=t.replace(old,new,1)
+          json.loads(t[t.index('{'):t.rindex('}')+1])
+          open(P,'w',encoding='utf-8').write(t)
+          print('OK',len(t),'remaining_old',t.count('\u0661\u0665\u066b\u0663\u0666'))
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manahaji-bot"
+          git config user.email "bot@manahaji.com"
+          git add -A
+          git commit -m "g5 math u1 s5: correct quoted decimal 15.36 -> 15.348 to match the book [skip ci]" || echo nothing
+          git push
