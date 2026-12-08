@@ -1,1 +1,37 @@
-
+name: g5-ar-l3title
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g5-ar-l3title.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClAgPSAnZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9hci5qcycKcmF3ID0gaW8ub3BlbihQLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKaGVhZCA9ICd3aW5kb3cucmljaExlc3NvbkRhdGEg' >> /tmp/p.b64
+          printf '%s' 'PSAnCmQgPSBqc29uLmxvYWRzKHJhd1tsZW4oaGVhZCk6XS5zdHJpcCgpWzotMV0pCnNlYyA9IGRbJ3VuaXRzJ11bMF1bJ3NlY3Rpb25zJ11bNV0Kb2xkX3RpdGxlID0gc2VjWyd0aXRsZSddCm9sZF9zdGVwID0gc2VjWydzdGVwcyddWzBdWyd0aXRsZSddCnByaW50' >> /tmp/p.b64
+          printf '%s' 'KCdiZWZvcmU6Jywgb2xkX3RpdGxlLCAnfCcsIG9sZF9zdGVwKQphc3NlcnQgJ9io2Y7Yt9mO2YTZjyDYrdmO2YTZkNmRINin2YTZhdmP2LTZktmD2ZDZhNmO2KfYqicgaW4gb2xkX3RpdGxlLCBvbGRfdGl0bGUKYXNzZXJ0IG9sZF9zdGVwID09ICfZgti12KkgwqvY' >> /tmp/p.b64
+          printf '%s' 'qNi32YQg2K3ZhCDYp9mE2YXYtNmD2YTYp9iqwrsnLCBvbGRfc3RlcApuZXdfdGl0bGUgPSBvbGRfdGl0bGUucmVwbGFjZSgn2KjZjti32Y7ZhNmPINit2Y7ZhNmQ2ZEg2KfZhNmF2Y/YtNmS2YPZkNmE2Y7Yp9iqJywgJ9io2Y7Yt9mO2YTZjyDZg9mP2YTZkNmRINin' >> /tmp/p.b64
+          printf '%s' '2YTZhdmP2LTZktmD2ZDZhNmO2KfYqicpCmFzc2VydCByYXcuY291bnQoanNvbi5kdW1wcyhvbGRfdGl0bGUsIGVuc3VyZV9hc2NpaT1GYWxzZSkpID09IDEKcmF3ID0gcmF3LnJlcGxhY2UoanNvbi5kdW1wcyhvbGRfdGl0bGUsIGVuc3VyZV9hc2NpaT1GYWxzZSks' >> /tmp/p.b64
+          printf '%s' 'IGpzb24uZHVtcHMobmV3X3RpdGxlLCBlbnN1cmVfYXNjaWk9RmFsc2UpLCAxKQphc3NlcnQgcmF3LmNvdW50KGpzb24uZHVtcHMob2xkX3N0ZXAsIGVuc3VyZV9hc2NpaT1GYWxzZSkpID09IDEKcmF3ID0gcmF3LnJlcGxhY2UoanNvbi5kdW1wcyhvbGRfc3RlcCwg' >> /tmp/p.b64
+          printf '%s' 'ZW5zdXJlX2FzY2lpPUZhbHNlKSwganNvbi5kdW1wcygn2YLYtdipIMKr2KjYt9mEINmD2YQg2KfZhNmF2LTZg9mE2KfYqsK7JywgZW5zdXJlX2FzY2lpPUZhbHNlKSwgMSkKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHJhdykKZDIgPSBq' >> /tmp/p.b64
+          printf '%s' 'c29uLmxvYWRzKGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpW2xlbihoZWFkKTpdLnN0cmlwKClbOi0xXSkKcHJpbnQoJ2FmdGVyOicsIGQyWyd1bml0cyddWzBdWydzZWN0aW9ucyddWzVdWyd0aXRsZSddLCAnfCcsIGQyWyd1bml0cyddWzBdWydz' >> /tmp/p.b64
+          printf '%s' 'ZWN0aW9ucyddWzVdWydzdGVwcyddWzBdWyd0aXRsZSddKQpwcmludCgnc2VjdGlvbnMnLCBsZW4oZDJbJ3VuaXRzJ11bMF1bJ3NlY3Rpb25zJ10pLCAndW5pdHMnLCBsZW4oZDJbJ3VuaXRzJ10pKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g5-ar-l3title.yml
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git commit -m 'G5 AR U1 L3 title matches book'
+          git push
