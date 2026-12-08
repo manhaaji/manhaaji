@@ -1,0 +1,48 @@
+name: g5-math-u6-fix2
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import json,sys
+          P='data/primary/g5/pri_g5_t1_math.js'
+          t=open(P,encoding='utf-8').read()
+          i=t.index('['); j=t.rindex(']')+1
+          d=json.loads(t[i:j])
+          F='\u2066'; G='\u2069'
+          old='القاعدتان تعطيان الزوج نفسه لكل عدد في الجدول. (إجابة مقترحة)'
+          new='القاعدتان تعطيان الزوج نفسه لكل عدد في الجدول. والقاعدتان نفس العلاقة لكن في اتجاهين متعاكسين: '+F+'٧ × ن'+G+' و'+F+'ن ÷ ٧'+G+'. (إجابة مقترحة)'
+          n1=0
+          for sec in d[5]['sections']:
+              for st in sec.get('steps',[]):
+                  for b in st.get('blocks',[]):
+                      a=b.get('a') or ''
+                      if old in a:
+                          b['a']=a.replace(old,new,1)
+                          n1+=1
+          n2=0
+          for st in d[5]['sections'][6].get('steps',[]):
+              bl=st.get('blocks',[])
+              keep=[b for b in bl if b.get('t')!='story']
+              n2+=len(bl)-len(keep)
+              st['blocks']=keep
+          if n1!=1 or n2!=1:
+              sys.exit('n1='+str(n1)+' n2='+str(n2))
+          out=t[:i]+json.dumps(d,ensure_ascii=False)+t[j:]
+          json.loads(out[out.index('['):out.rindex(']')+1])
+          open(P,'w',encoding='utf-8').write(out)
+          print('OK',n1,n2)
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manahaji-bot"
+          git config user.email "bot@manahaji.com"
+          git add -A
+          git commit -m "g5 math u6: clarify inverse rules in lesson 4 think task; drop empty story block [skip ci]" || echo nothing
+          git push
