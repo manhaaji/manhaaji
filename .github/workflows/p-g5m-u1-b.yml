@@ -1,0 +1,32 @@
+name: p-g5m-u1-b
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/p-g5m-u1-b.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGpzb24KUD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9tYXRoLmpzJwpzPW9wZW4oUCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKbj1zLmNvdW50KCfZodml2avZo9mk2agnKQphc3NlcnQgbj09MywgbgpzPXMucmVwbGFjZSgn2aHZpdmr2aPZpNmo' >> /tmp/p.b64
+          printf '%s' 'Jywn2aHZpdmr2aPZpicpCm9wZW4oUCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKdD1vcGVuKFAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmQ9anNvbi5sb2Fkcyh0W2xlbignd2luZG93LnJpY2hMZXNzb25EYXRhID0gJyk6XS5zdHJpcCgpWzotMV0p' >> /tmp/p.b64
+          printf '%s' 'CmI9ZFsndW5pdHMnXVswXVsnc2VjdGlvbnMnXVs1XVsnc3RlcHMnXVsxXVsnYmxvY2tzJ11bMl0KcHJpbnQoJ0pTT04gT0snKTsgcHJpbnQoYlsncSddKTsgcHJpbnQoYlsnYSddKQpwcmludCgncmVtYWluaW5nIDE1LjM0OCBjb3VudCcsIHQuY291bnQoJ9mh2aXZ' >> /tmp/p.b64
+          printf '%s' 'q9mj2aTZqCcpKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/p-g5m-u1-b.yml
+          git add data/primary/g5/pri_g5_t1_math.js
+          git commit -m 'g5 math u1: rounding item 2 matches EN 2026/27'
+          git push
