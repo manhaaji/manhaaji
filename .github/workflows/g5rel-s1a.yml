@@ -1,0 +1,34 @@
+name: g5rel-s1a
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/g5rel-s1a.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGpzb24KUD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9yZWxpZ2lvbi5qcycKcz1vcGVuKFAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmZyYWc9J1x1MDY0YVx1MDY0ZVx1MDYzNFx1MDY1Mlx1MDYzMVx1' >> /tmp/p.b64
+          printf '%s' 'MDY0ZVx1MDYyOFx1MDY0ZiBcdTA2MjhcdTA2NTBcdTA2NDdcdTA2NGVcdTA2MjcgXHUwNjM5XHUwNjUwXHUwNjI4XHUwNjRlXHUwNjI3XHUwNjJmXHUwNjRmIFx1MDY3MVx1MDY0NFx1MDY0NFx1MDY0ZVx1MDY1MVx1MDY0N1x1MDY1MCcKYXNzZXJ0IHMuY291bnQo' >> /tmp/p.b64
+          printf '%s' 'ZnJhZyk9PTEsICgnZnJhZycscy5jb3VudChmcmFnKSkKaT1zLmZpbmQoZnJhZykKcHJlPSdcdTA2NGVcdTA2NGFcdTA2NTJcdTA2NDZcdTA2NGJcdTA2MjcgJwphc3NlcnQgc1tpLWxlbihwcmUpOmldPT1wcmUsIHJlcHIoc1tpLWxlbihwcmUpOmldKQpqPWktbGVu' >> /tmp/p.b64
+          printf '%s' 'KHByZSkKcz1zWzpqXSsnXHUwNjM5JytzW2o6XQpvcGVuKFAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnQ9b3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpkPWpzb24ubG9hZHModFtsZW4oJ3dpbmRvdy5yaWNoTGVzc29uRGF0YSA9ICcpOl0u' >> /tmp/p.b64
+          printf '%s' 'c3RyaXAoKVs6LTFdKQpwcmludCgnSlNPTiBPSycpCnByaW50KHJlcHIodFtqLTIwOmorNDBdKSkKc2VjPWRbJ3VuaXRzJ11bMF1bJ3NlY3Rpb25zJ11bMV0KZm9yIHN0IGluIHNlY1snc3RlcHMnXVs6Ml06CiAgICBmb3IgYiBpbiBzdFsnYmxvY2tzJ106CiAgICAg' >> /tmp/p.b64
+          printf '%s' 'ICAgaWYgYi5nZXQoJ3QnKT09J3N0b3J5JzogcHJpbnQoJ1NUT1JZOicsYlsndGV4dCddWzo3MF0pCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g5rel-s1a.yml
+          git add data/primary/g5/pri_g5_t1_religion.js
+          git commit -m 'g5 religion u1: restore missing letter in Surat al-Insan ayah 6'
+          git push
