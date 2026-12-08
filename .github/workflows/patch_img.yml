@@ -1,0 +1,42 @@
+name: patch img fields
+on:
+  push:
+    paths:
+      - '.github/workflows/patch_img.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch data file
+        run: |
+          node -e '
+          const fs=require("fs");
+          const P="data/primary/g5/pri_g5_t1_english.js";
+          let s=fs.readFileSync(P,"utf8");
+          global.window={}; eval(s);
+          const L=window.richLessonData;
+          const M="media/primary/g5/pri_g5_t1_english/";
+          const T=[[1,6,1,0,"en_flyer_p20.webp"],[3,2,3,0,"p44_word.webp"],[3,6,1,0,"p54_collage.webp"],[5,2,3,0,"p80_lookwrite.webp"],[6,4,1,0,"p100_chars.webp"],[6,4,2,0,"p101_pics.webp"],[6,4,5,0,"p105_grid.webp"]];
+          let bad=0;
+          for(const [u,l,st,bi,f] of T){
+            const blk=L.units[u-1].sections[l-1].steps[st-1].blocks[bi];
+            if(blk.img){ console.log("already has img",u,l,st,bi); continue; }
+            const key=JSON.stringify(blk.html);
+            const n=s.split(key).length-1;
+            if(n!==1){ console.log("COUNT",n,u,l,st,bi); bad++; continue; }
+            s=s.replace(key,key+",img:\""+M+f+"\"");
+            console.log("patched",u,l,st,bi,f);
+          }
+          if(bad){ console.log("aborting"); process.exit(1); }
+          fs.writeFileSync(P,s);
+          '
+      - name: Commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "actions@github.com"
+          git add data/primary/g5/pri_g5_t1_english.js
+          git commit -m "g5 English: show the book pictures on the image exercises" || echo "nothing"
+          git push
