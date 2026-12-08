@@ -1,0 +1,52 @@
+name: g5en-placeholder-cleanup
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PY'
+          import io, base64
+          p = 'data/primary/g5/pri_g5_t1_english.js'
+          t = io.open(p, encoding='utf-8').read()
+          old = base64.b64decode("MS4gcy4uLiAyLiBmLi4uIDMuIGQuLi4gKHBpY3R1cmUgZXhlcmNpc2Up").decode()
+          new = base64.b64decode("MS4gcy4uLiAyLiBmLi4uIDMuIGQuLi4=").decode()
+          c = t.count(old)
+          print("count", c)
+          assert c == 1, c
+          t = t.replace(old, new)
+          old = base64.b64decode("PGI+TG9vayBhbmQgd3JpdGUuPC9iPiAoc2l4IHdlYXRoZXIgcGljdHVyZXM6IDEgZHJvdWdodCwgMiBmbG9vZCwgMyB3aWxkZmlyZSwgNCB0aHVuZGVyc3Rvcm0sIDUgaGVhdCB3YXZlLCA2IHNhbmRzdG9ybSk=").decode()
+          new = base64.b64decode("PGI+TG9vayBhbmQgd3JpdGUuPC9iPg==").decode()
+          c = t.count(old)
+          print("count", c)
+          assert c == 1, c
+          t = t.replace(old, new)
+          old = base64.b64decode("c3VubGlnaHQg4oCTIGZvc3NpbCBmdWVsIOKAkyBtaW5lcmFscyDigJMgc29pbCAocGljdHVyZSBleGVyY2lzZSk=").decode()
+          new = base64.b64decode("c3VubGlnaHQg4oCTIGZvc3NpbCBmdWVsIOKAkyBtaW5lcmFscyDigJMgc29pbA==").decode()
+          c = t.count(old)
+          print("count", c)
+          assert c == 1, c
+          t = t.replace(old, new)
+          old = base64.b64decode("PGI+TG9vayBhbmQgd3JpdGUuPC9iPiAoc2l4IHBpY3R1cmVzKTxicj48YnI+").decode()
+          new = base64.b64decode("PGI+TG9vayBhbmQgd3JpdGUuPC9iPjxicj48YnI+").decode()
+          c = t.count(old)
+          print("count", c)
+          assert c == 1, c
+          t = t.replace(old, new)
+          io.open(p, 'w', encoding='utf-8').write(t)
+          print('done', len(t))
+          PY
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "chore: drop image placeholder notes in g5 english"
+          git push
