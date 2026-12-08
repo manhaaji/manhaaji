@@ -1,0 +1,36 @@
+name: g5-math-u2s1-table
+on: push
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import json,sys
+          P='data/primary/g5/pri_g5_t1_math.js'
+          t=open(P,encoding='utf-8').read()
+          i=t.index('['); j=t.rindex(']')+1
+          d=json.loads(t[i:j])
+          blk={"t": "teach", "html": "<table style=\"width:100%;border-collapse:collapse;text-align:center\" dir=\"rtl\"><tr><th style=\"border:1px solid #999;padding:6px;background:#e8e2f3\">معادلات</th><th style=\"border:1px solid #999;padding:6px;background:#e8e2f3\">تعبيرات رياضية</th><th style=\"border:1px solid #999;padding:6px;background:#e8e2f3\">ليس أي منهما</th></tr><tr><td style=\"border:1px solid #999;padding:6px;vertical-align:top\">• ‭٤٫٧ + ٣٫٦ = M‬<br>• ‭٥٦ − x = ٤٧٫٥‬<br>• ‭٧٫٣ + ٤٫٥ + ٢٫٣ = A‬<br>• ‭٣٤٥٫٤٥ − ١٢٣٫٨ = x‬<br>• ‭٣٫٥ + ٢٫٤٥٦ = ٢٫٥ + ٣٫٤٥٦‬</td><td style=\"border:1px solid #999;padding:6px;vertical-align:top\">• ‭٦٫٤ + ٣٫٢ + ٨‬<br>• ‭١٢٥ − ٢٧٫٣‬<br>• ‭٣٫٤ + L‬<br>• ‭١٤٫٢ − ٣٫٥٧٥‬<br>• ‭٣٧٫١٢٥ − ١٣٫٧‬</td><td style=\"border:1px solid #999;padding:6px;vertical-align:top\">• ‭مجموع المسافة التي ركضتها آية الأسبوع الماضي هو ٨ كم. يوم الاثنين، ركضت آية ٣٫٧٥ كم. ما مقدار المسافة التي ركضتها باقي أيام الأسبوع؟‬<br>• ‭لدى أمير ٣٫٥ كجم من التفاح و٢٫٧ كجم من التين.‬</td></tr></table><div style=\"margin-top:8px\">صنّف كل عبارة: معادلة أم تعبير رياضي أم ليس أي منهما؟ (كما في جدول الكتاب)</div>"}
+          b=d[1]['sections'][1]['steps'][2]['blocks']
+          if len(b)!=13: sys.exit('unexpected block count %d'%len(b))
+          if b[0]['t']!='teach': sys.exit('first block not teach')
+          if any(x.get('html')==blk['html'] for x in b): sys.exit('already inserted')
+          b.insert(1,blk)
+          out=t[:i]+json.dumps(d,ensure_ascii=False)+t[j:]
+          json.loads(out[out.index('['):out.rindex(']')+1])
+          open(P,'w',encoding='utf-8').write(out)
+          print('OK blocks',len(b))
+          
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manahaji-bot"
+          git config user.email "bot@manahaji.com"
+          git add -A
+          git commit -m "g5 math u2 s1: restore the book's 3-column classification table (12 statements, incl. not-either column) [skip ci]" || echo nothing
+          git push
