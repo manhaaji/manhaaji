@@ -1,0 +1,32 @@
+name: p-g5m-u1-d
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/p-g5m-u1-d.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGpzb24scmUKUD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9tYXRoLmpzJwpzPW9wZW4oUCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKb2xkPSfYqNmK2YYg2K/ZhdmK2KfYtyDZiNio2YjYsdiz2LnZitivJwpuPXMuY291bnQob2xkKTsgYXNzZXJ0' >> /tmp/p.b64
+          printf '%s' 'IG49PTEsIG4KIyBwcmludCBhcmFiaWMgc2VudGVuY2UgY29udGV4dCBiZWZvcmUgY2hhbmdlCmZvciBtIGluIHJlLmZpbmRpdGVyKHInW148Pl17MCwxMjB92KjZiNix2LPYudmK2K9bXjw+XXswLDQwfScsIHMpOgogICAgcHJpbnQoJ0FSLVNJVEU6JywgbS5ncm91' >> /tmp/p.b64
+          printf '%s' 'cCgwKSkKcz1zLnJlcGxhY2Uob2xkLCfYqNmK2YYg2KfZhNil2LPZg9mG2K/YsdmK2Kkg2YjYqNmI2LHYs9i52YrYrycpCm9wZW4oUCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKdD1vcGVuKFAsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmQ9anNvbi5s' >> /tmp/p.b64
+          printf '%s' 'b2Fkcyh0W2xlbignd2luZG93LnJpY2hMZXNzb25EYXRhID0gJyk6XS5zdHJpcCgpWzotMV0pCmFzc2VydCAn2KjZitmGINin2YTYpdiz2YPZhtiv2LHZitipINmI2KjZiNix2LPYudmK2K8nIGluIHQKcHJpbnQoJ3JldmVydGVkLCBKU09OIE9LJykK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/p-g5m-u1-d.yml
+          git add data/primary/g5/pri_g5_t1_math.js
+          git commit -m 'g5 math u1: revert delta place to Arabic edition wording'
+          git push
