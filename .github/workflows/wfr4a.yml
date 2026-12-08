@@ -1,0 +1,32 @@
+name: wfr4a
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wfr4a.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvCnBhdGggPSAnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9yZWxpZ2lvbi5qcycKcyA9IGlvLm9wZW4ocGF0aCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnN1YnMgPSBbCiAgICAodSdcdWZkM2ZcdTA2' >> /tmp/p.b64
+          printf '%s' 'NjFcdTA2NjlcdWZkM2VcdWZkM2UnLCB1J1x1ZmQzZlx1MDY2MVx1MDY2OVx1ZmQzZScpLAogICAgKHUn2YbYtNin2LcgKNmlKSDYp9mD2ZLYqtmP2KjZkiDYo9mO2LPZktmF2Y7Yp9ih2Y4nLCB1J9mG2LTYp9i3ICjZpikg2KfZg9mS2KrZj9io2ZIg2KPZjtiz2ZLZ' >> /tmp/p.b64
+          printf '%s' 'hdmO2KfYodmOJyksCiAgICAodSfYp9mE2YbZj9mR2KzZj9mI2YXZj9iMINin2YTZktmK2Y7ZhNmPKScsIHUn2KfZhNmG2Y/Zkdis2Y/ZiNmF2Y/YjCDYp9mE2YTZjtmR2YrZktmE2Y8pJyksCl0KZm9yIG9sZCwgbmV3IGluIHN1YnM6CiAgICBjID0gcy5jb3VudChv' >> /tmp/p.b64
+          printf '%s' 'bGQpCiAgICBhc3NlcnQgYyA9PSAxLCAob2xkLCBjKQogICAgcyA9IHMucmVwbGFjZShvbGQsIG5ldykKaW8ub3BlbihwYXRoLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdhcHBsaWVkJywgbGVuKHN1YnMpKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wfr4a.yml
+          git add data/primary/g4/pri_g4_t1_religion.js
+          git commit -m 'g4 religion t1 u1: fix activity number and two typos'
+          git push
