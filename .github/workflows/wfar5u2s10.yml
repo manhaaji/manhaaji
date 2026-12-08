@@ -1,0 +1,33 @@
+name: wfar5u2s10
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wfar5u2s10.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClA9J2RhdGEvcHJpbWFyeS9nNS9wcmlfZzVfdDFfYXIuanMnCnM9aW8ub3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpwYWlycz1bKCLYp9mE2ZLZhdmP2LnZjtmE2ZDZkdmF2Y8g2KfZ' >> /tmp/p.b64
+          printf '%s' 'hNi32Y7Zkdin2YTZkNio2Y7YqtmO2YrZktmG2ZAiLCLYp9mE2ZLZhdmP2LnZjtmE2ZDZkdmF2Y8g2KfZhNi32Y7Zkdin2YTZkNio2Y7ZitmS2YbZkCIpLAogICAgICAgKCLZhtmO2LXZjtit2Y4g2KfZhNmS2YXZj9iv2Y7YsdmQ2ZHYqNmPINin2YTZhNmO2ZHYp9i5' >> /tmp/p.b64
+          printf '%s' '2ZDYqNmO2KfYqtmPINio2ZDYp9mE2YbZjtmR2LTZjtin2LfZkCIsItmG2Y7YtdmO2K3ZjiDYp9mE2ZLZhdmP2K/Zjtix2ZDZkdio2Y8g2KfZhNmE2Y7Zkdin2LnZkNio2Y/ZiNmG2Y4g2KjZkNin2YTZhtmO2ZHYtNmO2KfYt9mQIildCmZvciBhLGIgaW4gcGFpcnM6' >> /tmp/p.b64
+          printf '%s' 'CiAgICBhc3NlcnQgcy5jb3VudChhKT09MSwoYSxzLmNvdW50KGEpKQogICAgcz1zLnJlcGxhY2UoYSxiLDEpCmlvLm9wZW4oUCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKZD1qc29uLmxvYWRzKHNbbGVuKCd3aW5kb3cucmljaExlc3NvbkRhdGEgPSAn' >> /tmp/p.b64
+          printf '%s' 'KTpdLnN0cmlwKClbOi0xXSkKYmw9ZFsndW5pdHMnXVsxXVsnc2VjdGlvbnMnXVsxMF1bJ3N0ZXBzJ11bMF1bJ2Jsb2NrcyddCnByaW50KGJsWzBdWydodG1sJ11bOjIwMF0pCnByaW50KGJsWzE2XVsncSddWzoyMDBdKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wfar5u2s10.yml
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git commit -m 'g5 ar t1 u2 s10 fixes'
+          git push
