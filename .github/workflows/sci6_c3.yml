@@ -1,0 +1,23 @@
+name: sci6-ch3-typo
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          echo 'aW1wb3J0IGlvLCBzeXMKcCA9ICdkYXRhL3ByaW1hcnkvZzYvcHJpX2c2X3QxX3NjaWVuY2UuanMnCnQgPSBpby5vcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpvbGQgPSAn2YrZg9iz2ZDZkdixINin2YTZhNi52KfYqCDZgdmKINin2YTZgdmFINin2YTZhti02Kcg2KfZhNmF2YjYrNmI2K8g2KjYudi2INij2YbZiNin2Lkg2KfZhNi32LnYp9mFJwpuZXcgPSAn2YrZg9iz2ZDZkdixINin2YTZhNi52KfYqCDZgdmKINin2YTZgdmFINin2YTZhti02Kcg2KfZhNmF2YjYrNmI2K8g2YHZiiDYqNi52LYg2KPZhtmI2KfYuSDYp9mE2LfYudin2YUnCmlmIHQuY291bnQob2xkKSAhPSAxOgogICAgcHJpbnQoJ2FuY2hvciBjb3VudCcsIHQuY291bnQob2xkKSk7IHN5cy5leGl0KDEpCnQgPSB0LnJlcGxhY2Uob2xkLCBuZXcpCmlvLm9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZSh0KQpwcmludCgncGF0Y2hlZCBvaycpCg==' | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "fix: science g6 chapter 3 - restore the missing preposition in the saliva lesson (book typo)"
+          git push
