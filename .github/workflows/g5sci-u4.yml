@@ -1,0 +1,34 @@
+name: g5sci-u4
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf 'aW1wb3J0IGpzb24KcD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9zY2llbmNlLmpzJwpzPW9wZW4ocCxlbmNvZGluZz0ndXRm' 'aW1wb3J0IGpzb24KcD0nZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9zY2llbmNlLmpzJwpzPW9wZW4ocCxlbmNvZGluZz0ndXRm' >> /tmp/p.b64
+          printf 'LTgnKS5yZWFkKCkKaGVhZD0nd2luZG93LnJpY2hMZXNzb25EYXRhID0gJwphc3NlcnQgcy5zdGFydHN3aXRoKGhlYWQpCm9sZD0n' 'LTgnKS5yZWFkKCkKaGVhZD0nd2luZG93LnJpY2hMZXNzb25EYXRhID0gJwphc3NlcnQgcy5zdGFydHN3aXRoKGhlYWQpCm9sZD0n' >> /tmp/p.b64
+          printf '2KXYrNin2KjYqSDZhdmC2KrYsdit2Kk6INisIOKGkCDYqCDihpAg2K8g4oaQINijLicKbmV3PSfYpdis2KfYqNipINmF2YLYqtix' '2KXYrNin2KjYqSDZhdmC2KrYsdit2Kk6INisIOKGkCDYqCDihpAg2K8g4oaQINijLicKbmV3PSfYpdis2KfYqNipINmF2YLYqtix' >> /tmp/p.b64
+          printf '2K3YqTog2Kgg4oaQINisIOKGkCDYryDihpAg2KMuJwphc3NlcnQgcy5jb3VudChvbGQpPT0xLCBzLmNvdW50KG9sZCkKcz1zLnJl' '2K3YqTog2Kgg4oaQINisIOKGkCDYryDihpAg2KMuJwphc3NlcnQgcy5jb3VudChvbGQpPT0xLCBzLmNvdW50KG9sZCkKcz1zLnJl' >> /tmp/p.b64
+          printf 'cGxhY2Uob2xkLG5ldykKb3BlbihwLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpkPWpzb24ubG9hZHMob3BlbihwLGVu' 'cGxhY2Uob2xkLG5ldykKb3BlbihwLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpkPWpzb24ubG9hZHMob3BlbihwLGVu' >> /tmp/p.b64
+          printf 'Y29kaW5nPSd1dGYtOCcpLnJlYWQoKVtsZW4oaGVhZCk6XS5zdHJpcCgpWzotMV0pCnByaW50KCdTMVM1OicsIGRbJ3VuaXRzJ11b' 'Y29kaW5nPSd1dGYtOCcpLnJlYWQoKVtsZW4oaGVhZCk6XS5zdHJpcCgpWzotMV0pCnByaW50KCdTMVM1OicsIGRbJ3VuaXRzJ11b' >> /tmp/p.b64
+          printf 'NF1bJ3NlY3Rpb25zJ11bMV1bJ3N0ZXBzJ11bNV1bJ2Jsb2NrcyddWy0xXVsnYSddKQpwcmludCgnUzMgYmxvY2tzOicsIGxlbihk' 'NF1bJ3NlY3Rpb25zJ11bMV1bJ3N0ZXBzJ11bNV1bJ2Jsb2NrcyddWy0xXVsnYSddKQpwcmludCgnUzMgYmxvY2tzOicsIGxlbihk' >> /tmp/p.b64
+          printf 'Wyd1bml0cyddWzRdWydzZWN0aW9ucyddWzNdWydzdGVwcyddWzBdWydibG9ja3MnXSkpCg==' 'Wyd1bml0cyddWzRdWydzZWN0aW9ucyddWzNdWydzdGVwcyddWzBdWydibG9ja3MnXSkpCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/g5sci-u4.yml
+          git add data/primary/g5/pri_g5_t1_science.js
+          git commit -m 'science g5 ch5: fix microscope step order answer to book order'
+          git push
