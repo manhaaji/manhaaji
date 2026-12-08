@@ -1,0 +1,36 @@
+name: rel6-u1-fix
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          import io
+          p = 'data/primary/g6/pri_g6_t1_religion.js'
+          t = io.open(p, encoding='utf-8').read()
+          old = '\u0648\u064e\u0625\u0650\u0646\u064e\u0651\u0020\u0644\u064e\u0646\u064e\u0627\u0020\u0641\u0650\u064a\u0020\u0627\u0644\u0652\u0628\u064e\u0647\u064e\u0627\u0626\u0650\u0645\u0650\u0020\u0644\u064e\u0623\u064e\u062c\u0652\u0631\u064b\u0627'
+          new = '\u0648\u064e\u0625\u0650\u0646\u064e\u0651\u0020\u0644\u064e\u0646\u064e\u0627\u0020\u0641\u0650\u064a\u0020\u0647\u064e\u0630\u0650\u0647\u0650\u0020\u0627\u0644\u0652\u0628\u064e\u0647\u064e\u0627\u0626\u0650\u0645\u0650\u0020\u0644\u064e\u0623\u064e\u062c\u0652\u0631\u064b\u0627'
+          c = t.count(old)
+          print('count', c)
+          if c == 0:
+              print('already patched')
+          else:
+              assert c == 1, c
+              io.open(p, 'w', encoding='utf-8').write(t.replace(old, new))
+              print('patched')
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "bot@manhaaji.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "fix: religion g6 unit 1 hadith wording matches book"
+          git push
