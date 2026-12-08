@@ -1,0 +1,50 @@
+name: crops and patch
+on:
+  push:
+    paths:
+      - '.github/workflows/crops_patch.yml'
+      - 'media/primary/g5/pri_g5_t1_english/*.b64'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode
+        run: |
+          cd media/primary/g5/pri_g5_t1_english
+          shopt -s nullglob
+          for f in *.b64; do base64 -d "$f" > "${f%.b64}.webp"; rm "$f"; done
+          ls -l
+      - name: Patch data
+        run: |
+          node -e '
+          const fs=require("fs");
+          const P="data/primary/g5/pri_g5_t1_english.js";
+          let s=fs.readFileSync(P,"utf8");
+          global.window={}; eval(s);
+          const L=window.richLessonData;
+          const M="media/primary/g5/pri_g5_t1_english/";
+          const T=[[5,2,1,0,"p78_wheel.webp"],[3,7,1,0,"p55_weather.webp"],[5,7,1,0,"p90_number.webp"],[6,4,3,11,"p103_pics.webp"]];
+          let bad=0;
+          for(const [u,l,st,bi,f] of T){
+            const blk=L.units[u-1].sections[l-1].steps[st-1].blocks[bi];
+            if(!blk){ console.log("MISSING BLOCK",u,l,st,bi); bad++; continue; }
+            if(blk.img){ console.log("already has img",u,l,st,bi); continue; }
+            const key=JSON.stringify(blk.html);
+            const n=s.split(key).length-1;
+            if(n!==1){ console.log("COUNT",n,u,l,st,bi); bad++; continue; }
+            s=s.replace(key,key+",img:\""+M+f+"\"");
+            console.log("patched",u,l,st,bi,f);
+          }
+          if(bad){ console.log("aborting"); process.exit(1); }
+          fs.writeFileSync(P,s);
+          '
+      - name: Commit
+        run: |
+          git config user.name "manhaaji-bot"
+          git config user.email "actions@github.com"
+          git add -A media/primary/g5/pri_g5_t1_english data/primary/g5/pri_g5_t1_english.js
+          git commit -m "g5 English: add the remaining book pictures" || echo "nothing"
+          git push
