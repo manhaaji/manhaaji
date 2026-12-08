@@ -1,0 +1,34 @@
+name: wfsocl3
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wfsocl3.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClAgPSAnZGF0YS9wcmltYXJ5L2c0L3ByaV9nNF90MV9zb2NpYWwuanMnCnMgPSBpby5vcGVuKFAsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpuMCA9IGxlbihzKQphbmNob3IgPSAnICAgICAg' >> /tmp/p.b64
+          printf '%s' 'ICAgICAgICAgICAgImEiOiAi2KfZhNi12YjYsSDYp9mE2KzZiNmK2KkuIOKckyJcbiAgICAgICAgICAgICAgICB9XG4gICAgICAgICAgICAgIF0nCmFzc2VydCBzLmNvdW50KGFuY2hvcikgPT0gMSwgcy5jb3VudChhbmNob3IpCm5ld2h0bWwgPSAiPGI+2KPZhNin' >> /tmp/p.b64
+          printf '%s' '2K3YuCDZiNij2K3Yr9ivOjwvYj4g2YTYp9it2Lgg2KfZhNi12YjYsdiq2YrZhiAo2aEpINmIKNioKSDZgdmKINin2YTZg9iq2KfYqNiMINir2YUg2K3Yr9ivINij2YrZi9mR2Kcg2YXZhtmH2YXYpyDYqtmP2LnYryDYtdmI2LHYqSDYrNmI2YrYqS4iCmFkZCA9ICcg' >> /tmp/p.b64
+          printf '%s' 'ICAgICAgICAgICAgICAgICAiYSI6ICLYp9mE2LXZiNixINin2YTYrNmI2YrYqS4g4pyTIlxuICAgICAgICAgICAgICAgIH0sXG4gICAgICAgICAgICAgICAge1xuICAgICAgICAgICAgICAgICAgInQiOiAidGVhY2giLFxuICAgICAgICAgICAgICAgICAgImh0bWwi' >> /tmp/p.b64
+          printf '%s' 'OiAnICsganNvbi5kdW1wcyhuZXdodG1sLCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgJ1xuICAgICAgICAgICAgICAgIH1cbiAgICAgICAgICAgICAgXScKcyA9IHMucmVwbGFjZShhbmNob3IsIGFkZCkKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndy' >> /tmp/p.b64
+          printf '%s' 'aXRlKHMpCmQgPSBqc29uLmxvYWRzKHNbbGVuKCd3aW5kb3cucmljaExlc3NvbkRhdGEgPSAnKTpdLnN0cmlwKClbOi0xXSkKcHJpbnQoJ2pzb24gb2sgZGVsdGEnLCBsZW4ocykgLSBuMCkK' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wfsocl3.yml
+          git add data/primary/g4/pri_g4_t1_social.js
+          git commit -m 'social g4 t1 u1 l3 add observe activity'
+          git push
