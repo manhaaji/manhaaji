@@ -1,0 +1,39 @@
+name: en5-u5-qr
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/en5-u5-qr.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uCgpQID0gJ2RhdGEvcHJpbWFyeS9nNS9wcmlfZzVfdDFfZW5nbGlzaC5qcycKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnByZSA9ICd3aW5kb3cucmljaExlc3NvbkRh' >> /tmp/p.b64
+          printf '%s' 'dGEgPSAnCmFzc2VydCBzLnN0YXJ0c3dpdGgocHJlKSwgc1s6NDBdCmQgPSBqc29uLmxvYWRzKHNbbGVuKHByZSk6XS5zdHJpcCgpWzotMV0pCgp1ID0gZFsndW5pdHMnXVs0XQphc3NlcnQgdVsndGl0bGUnXS5zdGFydHN3aXRoKCdVbml0IDUnKSwgdVsndGl0bGUn' >> /tmp/p.b64
+          printf '%s' 'XQpzZWMgPSB1WydzZWN0aW9ucyddWzZdCmFzc2VydCBzZWNbJ3RpdGxlJ10uc3RhcnRzd2l0aCgn8J+TnSBRdWljayBSZXZpZXcnKSwgc2VjWyd0aXRsZSddCmJsb2NrcyA9IHNlY1snc3RlcHMnXVswXVsnYmxvY2tzJ10KCm9sZF90ZWFjaCA9ICI8Yj5SZWFkLCBs' >> /tmp/p.b64
+          printf '%s' 'b29rLCBhbmQgbnVtYmVyLjwvYj4gbWluZXJhbHMg4oCiIHdpbmQg4oCiIHN1bmxpZ2h0IOKAoiBmb3NzaWwgZnVlbCDigKIgd2F0ZXIg4oCiIHNvaWwgKHBpY3R1cmUgZXhlcmNpc2UpIgpuZXdfdGVhY2ggPSAiPGI+UmVhZCwgbG9vaywgYW5kIG51bWJlci48L2I+' >> /tmp/p.b64
+          printf '%s' 'IDEgbWluZXJhbHMg4oCiIDIgd2luZCDigKIgMyBzdW5saWdodCDigKIgNCBmb3NzaWwgZnVlbCDigKIgNSB3YXRlciDigKIgNiBzb2lsICh3cml0ZSB0aGUgbnVtYmVyIGluIHRoZSBjaXJjbGUgbmV4dCB0byBlYWNoIHBpY3R1cmUpIgpvbGRfYW5zID0gIm1pbmVy' >> /tmp/p.b64
+          printf '%s' 'YWxzIDEsIHdpbmQgMiwgc3VubGlnaHQgMywgZm9zc2lsIGZ1ZWwgNCwgd2F0ZXIgNSwgc29pbCA2IGFyZSBtYXRjaGVkIHRvIHRoZSBwaWN0dXJlczogbWluZXJhbHMgPSBib3R0b20gbGVmdCwgd2luZCA9IHRvcCByaWdodCwgc3VubGlnaHQgPSB0b3AgbWlkZGxl' >> /tmp/p.b64
+          printf '%s' 'LCBmb3NzaWwgZnVlbCA9IGJvdHRvbSByaWdodCwgd2F0ZXIgPSB0b3AgbGVmdCwgc29pbCA9IGJvdHRvbSBtaWRkbGUgKGRlcml2ZWQgZnJvbSB0aGUgcGljdHVyZXMpIgpuZXdfYW5zID0gIlRvcCByb3c6IDUgKHdhdGVyKSDigKIgMyAoc3VubGlnaHQpIOKAoiAy' >> /tmp/p.b64
+          printf '%s' 'ICh3aW5kKS4gQm90dG9tIHJvdzogMSAobWluZXJhbHMpIOKAoiA2IChzb2lsKSDigKIgNCAoZm9zc2lsIGZ1ZWwpLiAoZGVyaXZlZCBmcm9tIHRoZSBwaWN0dXJlcykiCgpoaXQgPSAwCmZvciBiIGluIGJsb2NrczoKICAgIGlmIGIuZ2V0KCd0JykgPT0gJ3RlYWNo' >> /tmp/p.b64
+          printf '%s' 'JyBhbmQgYi5nZXQoJ2h0bWwnKSA9PSBvbGRfdGVhY2g6CiAgICAgICAgYlsnaHRtbCddID0gbmV3X3RlYWNoCiAgICAgICAgaGl0ICs9IDEKICAgIGlmIGIuZ2V0KCd0JykgPT0gJ3JldmVhbCcgYW5kIGIuZ2V0KCdhJykgPT0gb2xkX2FuczoKICAgICAgICBiWydh' >> /tmp/p.b64
+          printf '%s' 'J10gPSBuZXdfYW5zCiAgICAgICAgaGl0ICs9IDEKYXNzZXJ0IGhpdCA9PSAyLCBoaXQKCm91dCA9IHByZSArIGpzb24uZHVtcHMoZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSArICc7Jwpqc29uLmxvYWRzKG91dFtsZW4ocHJlKTpdLnN0cmlwKClbOi0xXSkKaW8ub3Bl' >> /tmp/p.b64
+          printf '%s' 'bihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKG91dCkKcHJpbnQoJ09LIGNoYW5nZWQnLCBoaXQpCmZvciBiIGluIGJsb2Nrc1s6M106CiAgICBwcmludChqc29uLmR1bXBzKGIsIGVuc3VyZV9hc2NpaT1GYWxzZSlbOjMwMF0pCg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/en5-u5-qr.yml
+          git add data/primary/g5/pri_g5_t1_english.js
+          git commit -m 'en5-u5-quick-review-numbering'
+          git push
