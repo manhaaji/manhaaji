@@ -1,0 +1,33 @@
+name: u2l3b
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/u2l3b.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvClA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfcmVsaWdpb24uanMnCnM9aW8ub3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpyZXBzPVsoJ9i5IOKGkCDZitmO2YbZkti52Y7ZhdmQ2YTZkicsJ9i5IOKGkCDZhdmQ2YbZkiDYudmO2YXZ' >> /tmp/p.b64
+          printf '%s' 'jtmE2Y0nKSwKICAgICAgKCfZh9mAIOKGkCDYpdmQ2YbZjtmRINmH2Y/ZiNmOJywn2YfZgCDihpAg2KXZkNmG2ZIg2YfZj9mI2Y4nKSwKICAgICAgKCfYriDihpAg2YrZjtmI2ZLZhdmO2KbZkNiw2Y0g2K3Zjti02ZDZitmO2KnZjCcsJ9iuIOKGkCDZitmO2YjZktmF' >> /tmp/p.b64
+          printf '%s' '2Y7YptmQ2LDZjSDYrtmO2KfYtNmQ2LnZjtip2YwnKSwKICAgICAgKCfYoSDihpAg2YXZkNmG2ZIg2KHZjtin2YXZjtmG2Y4nLCfYoSDihpAg2YXZjtmG2ZIg2KHZjtin2YXZjtmG2Y4nKSwKICAgICAgKCfYrdmO2LTZkNmK2Y7YqdmMJywn2K7Zjti02ZLZitmO2KnZ' >> /tmp/p.b64
+          printf '%s' 'jCcpXQpmb3IgYSxiIGluIHJlcHM6CiAgICBhc3NlcnQgcy5jb3VudChhKT09MSwoYSxzLmNvdW50KGEpKQogICAgcz1zLnJlcGxhY2UoYSxiKQppby5vcGVuKFAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdwYXRjaGVkJyxsZW4ocmVwcykp' >> /tmp/p.b64
+          printf '%s' 'Cg==' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/u2l3b.yml
+          git add data/primary/g4/pri_g4_t1_religion.js
+          git commit -m 'g4 religion t1 u2 l3: correct the six example words to the book'
+          git push
