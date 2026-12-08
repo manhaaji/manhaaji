@@ -1,0 +1,30 @@
+name: r4u3c
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r4u3c.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'aW1wb3J0IGlvClA9J2RhdGEvcHJpbWFyeS9nNC9wcmlfZzRfdDFfcmVsaWdpb24uanMnCnM9aW8ub3BlbihQLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQphPSfYp9ir2ZLZhtmO2KrZjtmK2ZIg2LnZjti02Y7YsdmOINi52Y7Yp9mF2YvYpycKYj0n2KfYq9mS2YbZ' >> /tmp/p.b64
+          printf '%s' 'jtmK2ZIg2LnZjti02Y7YsdmOINi52Y7Yp9mF2YvYpycKYXNzZXJ0IHMuY291bnQoYSk9PTEsIHMuY291bnQoYSkKcz1zLnJlcGxhY2UoYSxiKQppby5vcGVuKFAsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCnByaW50KCdwYXRjaGVkIDEnKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/r4u3c.yml
+          git add data/primary/g4/pri_g4_t1_religion.js
+          git commit -m 'g4 religion t1 u3 l6: match book wording ithnay ashara'
+          git push
