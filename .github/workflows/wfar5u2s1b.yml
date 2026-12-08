@@ -1,0 +1,33 @@
+name: wfar5u2s1b
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/wfar5u2s1b.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode patch
+        run: |
+          rm -f /tmp/p.b64
+          printf '%s' 'IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KaW1wb3J0IGlvLCBqc29uClAgPSAnZGF0YS9wcmltYXJ5L2c1L3ByaV9nNV90MV9hci5qcycKcyA9IGlvLm9wZW4oUCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmEgPSAn2YjZjtmE2Y7ZgtmO2K/ZkiDZg9mO2KfZhtmO' >> /tmp/p.b64
+          printf '%s' 'INin2YTZktmF2ZDYtdmS2LHZkNmK2Y/ZkdmI2YbZjiDZitmP2YHZjtmD2ZDZkdix2Y/ZiNmG2Y4nCmFzc2VydCBzLmNvdW50KGEpID09IDEsICgnYScsIHMuY291bnQoYSkpCnMgPSBzLnJlcGxhY2UoYSwgJ9mI2Y7ZhNmO2YLZjtiv2ZIg2YPZjtin2YbZjiDYp9mE' >> /tmp/p.b64
+          printf '%s' '2ZLZgtmO2KfYr9mO2KnZjyDYp9mE2ZLZhdmQ2LXZktix2ZDZitmP2ZHZiNmG2Y4g2YrZj9mB2Y7Zg9mQ2ZHYsdmP2YjZhtmOJywgMSkKaW8ub3BlbihQLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMpCmQgPSBqc29uLmxvYWRzKHNbbGVuKCd3aW5kb3cu' >> /tmp/p.b64
+          printf '%s' 'cmljaExlc3NvbkRhdGEgPSAnKTpdLnN0cmlwKClbOi0xXSkKdCA9IGRbJ3VuaXRzJ11bMV1bJ3NlY3Rpb25zJ11bMV1bJ3N0ZXBzJ11bMF1bJ2Jsb2NrcyddWzJdWyd0ZXh0J10KaSA9IHQuZmluZCgn2YPZjtin2YbZjiDYp9mE2ZLZgtmO2KfYr9mO2KknKQpwcmlu' >> /tmp/p.b64
+          printf '%s' 'dCgnb2s6JywgdFtpLTQwOmkrNjBdKQo=' >> /tmp/p.b64
+      - name: apply patch
+        run: |
+          python3 -c "import base64;exec(compile(base64.b64decode(open('/tmp/p.b64').read()).decode('utf-8'),'p','exec'))"
+      - name: commit and push
+        run: |
+          git config user.name manhaaji
+          git config user.email manhaaji@gmail.com
+          git rm -q .github/workflows/wfar5u2s1b.yml
+          git add data/primary/g5/pri_g5_t1_ar.js
+          git commit -m 'g5 ar t1 u2 s1: restore quada word'
+          git push
