@@ -296,7 +296,7 @@ function renderBlock(b){
     case 'think': return `<div class="think">${b.html}</div>`;
     case 'bigex': return `<div class="bigex ${b.g||'g1'}">${b.html}${b.sub?`<div class="sub">${b.sub}</div>`:''}</div>`;
     case 'reveal': { const id='rv'+Math.random().toString(36).slice(2,8);
-      return `<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':this.dataset.q" data-q="${b.q}">${b.q}</button><div class="reveal-ans" id="${id}">${cleanAnswer(b.a)}${/[✓✗]/.test(b.a) ? '<div style="font-size:11px;font-weight:800;opacity:.65;margin-top:6px">✓ = الإجابة الصحيحة</div>' : ''}</div>`; }
+      return `<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':this.dataset.q" data-q="${cleanAnswer(b.q)}">${cleanAnswer(b.q)}</button><div class="reveal-ans" id="${id}">${cleanAnswer(b.a)}${/[✓✗]/.test(b.a) ? '<div style="font-size:11px;font-weight:800;opacity:.65;margin-top:6px">✓ = الإجابة الصحيحة</div>' : ''}</div>`; }
     case 'numline': { const marks=b.marks||[], X0=22, X1=318, Y=34; let dots='',labels='';
       for(let i=0;i<=10;i++){ const x=X0+(X1-X0)*i/10, on=marks.includes(i);
         dots+=`<circle cx="${x}" cy="${Y}" r="${on?8:4}" fill="${on?'#ff6b6b':'#00a8cc'}"/>`;
