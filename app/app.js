@@ -58,18 +58,20 @@ const verse = h => String(h || '').replace(/﴿[^﴾]*﴾/g, m => `<span class="
 // for a reviewer and stay in the data, but a student must never read them, so they are
 // stripped here, at display time only, and only from the end of the string.
 const cleanAnswer = h => {
-  // Strip review markers that sit at the END of an answer: "(derived)", "(إجابة مقترحة)",
-  // bare "إجابة مقترحة", "اجتهادية". Markers in the middle of a sentence are left alone.
-  let s = String(h || '').replace(/\s+$/, '');
+  // Strip review markers at the END or at the very START of an answer: "(derived)",
+  // "(إجابة مقترحة)", bare "إجابة مقترحة", "اجتهادية". A marker inside a sentence stays.
+  const mark = '\\((?:derived|إجابة مقترحة|اجتهادية)\\)|(?:\\(derived\\)|إجابة مقترحة|اجتهادية)';
+  const tail = new RegExp('\\s*(?:' + mark + ')\\s*[.،؛]?\\s*$', 'u');
+  const head = new RegExp('^(?:' + mark + ')\\s*', 'u');
+  let s = String(h || '').trim();
   for (let i = 0; i < 4; i++) {
     const before = s;
-    s = s.replace(/\s*\((?:derived|إجابة مقترحة|اجتهادية)\)\s*$/u, '');
-    s = s.replace(/\s*(?:\(derived\)|إجابة مقترحة|اجتهادية)\s*$/u, '');
-    s = s.replace(/\s+$/, '');
+    s = s.replace(tail, '').replace(head, '').trim();
     if (s === before) break;
   }
   return s;
 };
+
 const toast = t => { $$('.toast').forEach(x => x.remove()); const d = document.createElement('div'); d.className = 'toast'; d.innerHTML = t; document.body.append(d); setTimeout(() => d.remove(), 3400) };
 const spin = t => `<div class="loading"><div class="spin"></div>${t}</div>`;
 const shuffle = (a, seed) => { a = [...a]; let s = seed ?? Math.random() * 1e9; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor((seed == null ? Math.random() : r()) * (i + 1));[a[i], a[j]] = [a[j], a[i]] } return a };
