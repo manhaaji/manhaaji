@@ -821,6 +821,12 @@ window.richLessonData = {
                   "html": "نهر النيل: يزيد طول نهر النيل على ٦ ٦٥٠ كيلومتراً، ويعيش ٩٥% من المصريين بالقرب منه. المسافة من البحر المتوسط إلى ملتقى النيل الأبيض والنيل الأزرق في الخرطوم تساوي ٢ ٤٠٦٫٦٩ كيلومتراً. قرّب هذا العدد إلى:"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g5/pri_g5_t1_math/u1-l7-nilemap.webp",
+                  "alt": "خريطة: البحر المتوسط ونهر النيل، وعليها مدن الإسكندرية والقاهرة والأقصر والخرطوم، وبمحاذاة النهر خط بنفسجي يمتد من القاهرة إلى ما بعد الخرطوم — المصدر: كتاب الطالب، ص ٢٢",
+                  "tall": true
+                },
+                {
                   "t": "reveal",
                   "q": "(١) أقرب ألف",
                   "a": "٢ ٠٠٠ (إجابة مقترحة)"
@@ -906,6 +912,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "منابع النيل: المسافة من الخرطوم إلى جوبا في جنوب السودان ١ ٩٤١٫٢ كيلومتراً، ومن جوبا إلى جينجا في أوغندا ٦٨٧٫٩ كيلومتراً."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g5/pri_g5_t1_math/u1-l7-sources.webp",
+                  "alt": "خريطة: منابع النيل، وعليها السودان وجنوب السودان وإثيوبيا وأوغندا وكينيا وتنزانيا وجمهورية الكونغو الديمقراطية، ومدن الخرطوم وجوبا وجينجا، وبحيرة فيكتوريا، ومقياس رسم بالكيلومترات والأميال — المصدر: كتاب الطالب، ص ٢٨",
+                  "tall": true
                 },
                 {
                   "t": "reveal",
@@ -1320,7 +1332,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "المزيد من المسائل: سمك نهر النيل (الطول): سمك النمر الإفريقي ١٠٤٫٩٠٢ سم، سمك الثعبان (سمك الطين) ٣٢٫٧ سم، السمك الرئوي الرخامي ٢٠١٫١٦٨ سم، سمك السكين الإفريقي ٣٠٫٢ سم."
+                  "html": "المزيد من المسائل: استخدم الجدول في حل المسائل التالية."
+                },
+                {
+                  "t": "teach",
+                  "html": "<table style=\"width:100%;border-collapse:collapse;font-size:11px;text-align:center;margin:6px 0\"><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\" colspan=\"2\"><b>سمك نهر النيل</b></td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">الاسم</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">الطول</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">سمك النمر الإفريقي</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">١٠٤٫٩٠٢ سم</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">سمك الثعبان (سمك الطين)</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٣٢٫٧ سم</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">السمك الرئوي الرخامي</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٢٠١٫١٦٨ سم</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">سمك السكين الإفريقي</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٣٠٫٢ سم</td></tr></table><div style=\"font-size:12px;opacity:.75\">— المصدر: كتاب الطالب، ص ٤١</div>"
                 },
                 {
                   "t": "reveal",
@@ -1359,7 +1375,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "كباري مشهورة: العرض بالمتر: تحيا مصر (مصر) ٦٧٫٣، نورماندي (فرنسا) ٢٣٫٦، تاتارا (اليابان) ٣٠٫٦، كوينزفيري (المملكة المتحدة) ٣٢٫٩١٨. استخدم البيانات لكتابة مسألة كلامية، وتبادلها مع زميلك لحلها."
+                  "html": "كباري مشهورة: لاحظ البيانات. استخدم الأعداد الواردة بالجدول لكتابة مسألة كلامية، بدّل المسائل مع زميلك ليحل هو المسائل الكلامية التي كتبتها وتحل أنت المسائل الكلامية التي كتبها."
+                },
+                {
+                  "t": "teach",
+                  "html": "<table style=\"width:100%;border-collapse:collapse;font-size:11px;text-align:center;margin:6px 0\"><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\" colspan=\"3\"><b>كباري مشهورة</b></td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">اسم الكوبري</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">الموقع</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">العرض (بالمتر)</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">تحيا مصر</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">مصر</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٦٧٫٣</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">بونت دي نورماندي</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">فرنسا</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٢٣٫٦</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">كوبري تاتارا</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">اليابان</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٣٠٫٦</td></tr><tr><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">معبر كوينزفيري</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">المملكة المتحدة</td><td style=\"border:1px solid #b9a6d8;padding:3px 1px\">٣٢٫٩١٨</td></tr></table><div style=\"font-size:12px;opacity:.75\">— المصدر: كتاب الطالب، ص ٤٢</div>"
                 },
                 {
                   "t": "reveal",
