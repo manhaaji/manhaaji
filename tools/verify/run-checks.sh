@@ -10,3 +10,6 @@ if [ -z "$FILES" ]; then echo "run-checks: no data files changed"; exit 0; fi
 echo "run-checks: $FILES"
 node tools/verify/table-check.js $FILES
 node tools/verify/equation-check.js $FILES || true
+# Revision pages (window.revisionData) are a separate shape; equation-check skips them.
+REVFILES=$(printf '%s\n' $FILES | grep '_revision\.js$' || true)
+if [ -n "$REVFILES" ]; then node tools/verify/revision-check.js $REVFILES || true; fi
