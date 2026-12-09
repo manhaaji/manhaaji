@@ -76,17 +76,16 @@ function checkText(file,p,text,expect){ // expect: 'true' | 'false' | 'any'
 function walk(node,p,file){
   if(Array.isArray(node)){node.forEach((x,i)=>walk(x,p+'['+i+']',file));return;}
   if(!node||typeof node!=='object')return;
-  if(typeof node.q_ar==='string'){
-    const isTF=typeof node.isCorrect==='boolean';
-    const isMCQ=Array.isArray(node.options);
-    if(isTF)checkText(file,p+'.q_ar',node.q_ar,node.isCorrect?'true':'false');
-    else if(isMCQ){
-      checkText(file,p+'.q_ar',node.q_ar,'true');
-      if(typeof node.a_ar==='string'&&equations(node.a_ar).length)checkText(file,p+'.a_ar',node.a_ar,'true');
-    } else {
-      checkText(file,p+'.q_ar',node.q_ar,'true');
-      if(typeof node.a_ar==='string'&&equations(node.a_ar).length)checkText(file,p+'.a_ar',node.a_ar,'true');
-    }
+  const stem=typeof node.q_ar==='string'?node.q_ar:(typeof node.q==='string'?node.q:null);
+  if(stem!==null){
+    const ans=typeof node.a_ar==='string'?node.a_ar:(typeof node.a==='string'?node.a:'');
+    const ansNorm=String(ans).trim();
+    const tfFromAnswer=/^(صح|خطأ|True|False)$/i.test(ansNorm)?(/^(صح|True)$/i.test(ansNorm)):null;
+    const isTF=typeof node.isCorrect==='boolean'||tfFromAnswer!==null;
+    const correct=typeof node.isCorrect==='boolean'?node.isCorrect:tfFromAnswer;
+    if(isTF)checkText(file,p+'.q',stem,correct?'true':'false');
+    else checkText(file,p+'.q',stem,'true');
+    if(ansNorm&&equations(ansNorm).length)checkText(file,p+'.a',ansNorm,'true');
     if(typeof node.exp==='string'&&equations(node.exp).length)checkText(file,p+'.exp',node.exp,'true');
     return;
   }
