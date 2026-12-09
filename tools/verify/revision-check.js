@@ -83,8 +83,13 @@ function walk(node,p,file){
     const tfFromAnswer=/^(صح|خطأ|True|False)$/i.test(ansNorm)?(/^(صح|True)$/i.test(ansNorm)):null;
     const isTF=typeof node.isCorrect==='boolean'||tfFromAnswer!==null;
     const correct=typeof node.isCorrect==='boolean'?node.isCorrect:tfFromAnswer;
-    if(isTF)checkText(file,p+'.q',stem,correct?'true':'false');
-    else checkText(file,p+'.q',stem,'true');
+    // An error-analysis item quotes a deliberately wrong equation for the student to find, so its
+    // stem must not be checked as a true statement; the explanation and the answer still are.
+    const isErrorAnalysis=/تحليل خطأ|تحليل الأخطاء/.test(stem);
+    if(!isErrorAnalysis){
+      if(isTF)checkText(file,p+'.q',stem,correct?'true':'false');
+      else checkText(file,p+'.q',stem,'true');
+    }
     if(ansNorm&&equations(ansNorm).length)checkText(file,p+'.a',ansNorm,'true');
     if(typeof node.exp==='string'&&equations(node.exp).length)checkText(file,p+'.exp',node.exp,'true');
     return;
