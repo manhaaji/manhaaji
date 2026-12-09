@@ -58,19 +58,19 @@ const verse = h => String(h || '').replace(/﴿[^﴾]*﴾/g, m => `<span class="
 // for a reviewer and stay in the data, but a student must never read them, so they are
 // stripped here, at display time only, and only from the end of the string.
 const cleanAnswer = h => {
-  // Strip review markers at the END or at the very START of an answer: "(derived)",
-  // "(إجابة مقترحة)", bare "إجابة مقترحة", "اجتهادية". A marker inside a sentence stays.
-  const mark = '\\((?:derived|إجابة مقترحة|اجتهادية)\\)|(?:\\(derived\\)|إجابة مقترحة|اجتهادية)';
-  const tail = new RegExp('\\s*(?:' + mark + ')\\s*[.،؛]?\\s*$', 'u');
-  const head = new RegExp('^(?:' + mark + ')\\s*', 'u');
-  let s = String(h || '').trim();
-  for (let i = 0; i < 4; i++) {
-    const before = s;
-    s = s.replace(tail, '').replace(head, '').trim();
-    if (s === before) break;
-  }
-  return s;
+  // Strip review markers wherever they appear as a standalone bracketed phrase:
+  // "(derived)", "(إجابة مقترحة)", "(اجتهادية)", plus a bare "إجابة مقترحة" at either end.
+  // They stay in the data for reviewers; a student never needs to read them.
+  const inside = /\s*\((?:derived|إجابة مقترحة|اجتهادية)(?:\s+من\s+الصورة)?\)[.،؛]?/giu;
+  const edge = /^(?:إجابة مقترحة|اجتهادية)\s*/u;
+  const raw = String(h || '');
+  if (!/\((?:derived|إجابة مقترحة|اجتهادية)|(?:^|\s)(?:إجابة مقترحة|اجتهادية)/iu.test(raw)) return raw;
+  let s = raw.replace(inside, ' ');
+  s = s.replace(edge, '');
+  s = s.replace(/\s*(?:إجابة مقترحة|اجتهادية)\s*$/u, '');
+  return s.replace(/[ \t]{2,}/g, ' ').replace(/\s+([.،؛])/g, '$1').trim();
 };
+
 
 const toast = t => { $$('.toast').forEach(x => x.remove()); const d = document.createElement('div'); d.className = 'toast'; d.innerHTML = t; document.body.append(d); setTimeout(() => d.remove(), 3400) };
 const spin = t => `<div class="loading"><div class="spin"></div>${t}</div>`;
