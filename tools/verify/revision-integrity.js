@@ -26,12 +26,13 @@ function check(file){
           // answer map is a one-to-one pairing: every left item mapped, no shared target, no unused target.
           const bTexts=it.colB.map(x=>strip(x&&x.text));
           const dupB=bTexts.filter((t,i)=>bTexts.indexOf(t)!==i);
-          // In maths a repeated right-hand value means two answers are correct, so it is an error.
-          // In other subjects a shared category (جمع/مثنى، سراء/ضراء) is the intended design, so warn only.
+          // A repeated right-hand value is allowed: exam.html grades matching by the chip's
+          // value (normalizeMatchChip), so pairing a question with either identical chip is
+          // correct. Two questions can legitimately share an answer (both 36, both 12 hours,
+          // both minutes, a shared category like جمع/مثنى). Reported as INFO only.
           if(dupB.length){
-            const math=/math/i.test(file);
-            const msg=`duplicate colB value(s) ${JSON.stringify([...new Set(dupB)])} — ${stem.slice(0,50)}`;
-            if(math){S.bad++;console.log(`BAD ${where}: ${msg}`);}else{S.warn++;console.log(`WARN ${where}: ${msg}`);}
+            S.info=(S.info||0)+1;
+            if(process.env.VERBOSE)console.log(`INFO ${where}: duplicate colB value(s) ${JSON.stringify([...new Set(dupB)])} — ${stem.slice(0,50)}`);
           }
           const bIds=it.colB.map(x=>String(x&&x.id));
           const A=it.answers||it.answer||{}; // both spellings exist in the data
@@ -67,5 +68,5 @@ function check(file){
 let files=process.argv.slice(2).filter(a=>!a.startsWith("--"));
 if(!files.length){const all=[];const w=d=>fs.readdirSync(d,{withFileTypes:true}).forEach(e=>{const p=path.join(d,e.name);if(e.isDirectory())w(p);else if(e.name.endsWith("_revision.js"))all.push(p);});w(path.join(ROOT,"data"));files=all;}
 files.forEach(check);
-console.log(`\nrevision-integrity: ${S.files} files · ${S.items} items · ${S.bad} problems · ${S.warn} warnings`);
+console.log(`\nrevision-integrity: ${S.files} files · ${S.items} items · ${S.bad} problems · ${S.warn} warnings · ${S.info||0} duplicate-value matching items (allowed: graded by value)`);
 process.exit(0);
