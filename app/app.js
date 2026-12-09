@@ -53,6 +53,23 @@ const ring = (p, sz = 62, w = 7, col = '#7fd0ff', bg = 'rgba(255,255,255,.18)') 
 const pct = c => Math.min(1, done(c.key).size / (c.steps || 1));
 const math = h => String(h || '').replace(/⁦([^⁩]{1,60})⁩/g, (m, x) => `<span class="mth">${x.replace(/([\w٠-٩.]+)\s*\/\s*([\w٠-٩.]+)/g, '<span class="fr"><i>$1</i><i>$2</i></span>')}</span>`);
 const verse = h => String(h || '').replace(/﴿[^﴾]*﴾/g, m => `<span class="q">${m}</span>`);
+// Answer text in the data carries review markers at its end — "(derived)" for an answer
+// we worked out ourselves, "إجابة مقترحة" for a suggested one. They are real information
+// for a reviewer and stay in the data, but a student must never read them, so they are
+// stripped here, at display time only, and only from the end of the string.
+const cleanAnswer = h => {
+  // Strip review markers that sit at the END of an answer: "(derived)", "(إجابة مقترحة)",
+  // bare "إجابة مقترحة", "اجتهادية". Markers in the middle of a sentence are left alone.
+  let s = String(h || '').replace(/\s+$/, '');
+  for (let i = 0; i < 4; i++) {
+    const before = s;
+    s = s.replace(/\s*\((?:derived|إجابة مقترحة|اجتهادية)\)\s*$/u, '');
+    s = s.replace(/\s*(?:\(derived\)|إجابة مقترحة|اجتهادية)\s*$/u, '');
+    s = s.replace(/\s+$/, '');
+    if (s === before) break;
+  }
+  return s;
+};
 const toast = t => { $$('.toast').forEach(x => x.remove()); const d = document.createElement('div'); d.className = 'toast'; d.innerHTML = t; document.body.append(d); setTimeout(() => d.remove(), 3400) };
 const spin = t => `<div class="loading"><div class="spin"></div>${t}</div>`;
 const shuffle = (a, seed) => { a = [...a]; let s = seed ?? Math.random() * 1e9; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor((seed == null ? Math.random() : r()) * (i + 1));[a[i], a[j]] = [a[j], a[i]] } return a };
@@ -154,7 +171,7 @@ function blk(b, st, ctx) {
     case 'audio': { if (!audioOk(b.src)) return ''; const qr = /\/quran\//.test(b.src), ay = qr && (st.blocks.map(x => x.html || x.q || x.text || '').join(' ').match(/﴿[^﴾]*﴾/) || [])[0]; return `<div class="blk ${qr ? 'verse' : ''}">${lbl(qr ? 'f66b' : 'f025', qr ? 'الآية الكريمة' : clean(b.label) || 'استمع للشرح')}${ay ? `<div class="vq">${ay}</div>` : ''}${player(b.src)}${qr ? '<div style="font-size:12px;opacity:.7;margin-top:8px;position:relative">بصوت الشيخ المنشاوي • استمع وردّد</div>' : ''}</div>` }
     case 'story': return `<div class="blk story"><span class="em">${b.emoji || '💬'}</span><div class="bub">${verse(b.text)}</div>${b.note ? `<small style="display:block;margin-top:6px;font-weight:700;color:#456">${b.note}</small>` : ''}</div>`;
     case 'chips': { const dual = b.items.every(x => /[a-z]/i.test(x) && /[؀-ۿ]/.test(x)); return `<div class="blk">${b.html ? b.html : lbl('f02b', 'كلمات مهمة')}<div class="kw ${dual ? 'dual' : ''}">${b.items.map(x => { if (!dual) return `<button onclick="this.classList.toggle('on')">${x}</button>`; const m = x.match(/^([^؀-ۿ]+)\s+(.+)$/); return m ? `<button onclick="this.classList.toggle('on')"><span class="ltr" style="font-family:Pop">${m[1]}</span><small>${m[2]}</small></button>` : `<button>${x}</button>` }).join('')}</div></div>` }
-    case 'reveal': return `<div class="blk rv">${lbl('f059', 'سؤال')}<div class="qq">${verse(b.q)}</div><button class="btn ghost" onclick="this.parentNode.classList.add('open');buzz();this.remove()">${I('f06e')} اعرض الإجابة</button><div class="ans"><span class="al">${I('f058')} الإجابة</span>${/[✓✗]/.test(b.a) ? '<span style="font-size:11px;font-weight:800;opacity:.65;margin-inline-start:8px">✓ = الإجابة الصحيحة</span>' : ''}<div class="av">${verse(b.a)}</div>${b.exp ? `<div class="ex">${I('f0eb')} ${b.exp}</div>` : ''}</div></div>`;
+    case 'reveal': return `<div class="blk rv">${lbl('f059', 'سؤال')}<div class="qq">${verse(b.q)}</div><button class="btn ghost" onclick="this.parentNode.classList.add('open');buzz();this.remove()">${I('f06e')} اعرض الإجابة</button><div class="ans"><span class="al">${I('f058')} الإجابة</span>${/[✓✗]/.test(b.a) ? '<span style="font-size:11px;font-weight:800;opacity:.65;margin-inline-start:8px">✓ = الإجابة الصحيحة</span>' : ''}<div class="av">${verse(cleanAnswer(b.a))}</div>${b.exp ? `<div class="ex">${I('f0eb')} ${b.exp}</div>` : ''}</div></div>`;
     case 'think': return `<div class="blk think" onclick="this.classList.add('open')">${lbl('f0eb', 'فكّر')}<div>${verse(b.html)}</div></div>`;
     case 'bigex': { const im = b.img ? ROOT + b.img : null; return `<div class="blk bigex">${lbl('f06e', b.g || 'انظر وفكّر')}<div>${math(verse(b.html))}</div>${b.sub ? `<div style="margin-top:6px;font-size:.9em;opacity:.85">${b.sub}</div>` : ''}${im ? `<img class="bx" src="${im}" loading="lazy" decoding="async" onclick="zoom(this)" alt="">` : ''}</div>` }
     case 'nasheed': return `<div class="blk nas">${lbl('f001', 'نشيد')}<div>${(b.lines || []).join('<br>')}</div>${b.note ? `<small style="display:block;margin-top:8px;font-weight:700;color:#456">${b.note}</small>` : ''}</div>`;
