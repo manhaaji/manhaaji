@@ -1,0 +1,8 @@
+#!/bin/sh
+# Data gate: no data file goes out with a broken generated numeric grid.
+# Installed by tools/verify/install-hooks.sh
+cd "$(git rev-parse --show-toplevel)" || exit 1
+FILES=$(git diff --name-only origin/main -- data | grep '\.js$' || true)
+[ -z "$FILES" ] && exit 0
+echo "[pre-push] table-check on: $FILES"
+node tools/verify/table-check.js $FILES
