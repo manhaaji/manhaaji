@@ -872,6 +872,15 @@
                        .replace(/\s+/g, ' ').trim();
         }
 
+        // Matching chips are compared by the text they show, not by their id.
+        // Two chips can legitimately show the same value (e.g. two questions whose
+        // answers are both 36); pairing a question with either chip is correct.
+        // Kept separate from normalizeText so that function's behaviour is unchanged.
+        function normalizeMatchChip(text) {
+            if(text === null || text === undefined) return "";
+            return normalizeText(String(text));
+        }
+
         function processGrading() {
             clearInterval(timerInterval); document.getElementById('loader').style.display = 'flex';
             let rawScore = 0; let maxRawScore = 0; let htmlReview = '';
@@ -914,8 +923,16 @@
                     let questionScore = 0;
                     let totalPairs = Object.keys(correctConnections).length;
                     let correctCount = 0;
+                    // Map chip id -> chip text so answers are matched by value.
+                    // If colB is missing, fall back to the old id comparison.
+                    const chipTextById = {};
+                    (q.colB || []).forEach(function(c) { chipTextById[String(c.id)] = normalizeMatchChip(c.text); });
+                    const chipValue = function(id) {
+                        const k = String(id);
+                        return (k in chipTextById) ? chipTextById[k] : k;
+                    };
                     for (let key in userConnections) {
-                        if (userConnections[key] === correctConnections[key]) {
+                        if (chipValue(userConnections[key]) === chipValue(correctConnections[key])) {
                             correctCount++;
                         }
                     }
