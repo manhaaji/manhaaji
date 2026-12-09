@@ -1,0 +1,60 @@
+name: g5-math-u1-l56
+on: push
+permissions:
+  contents: write
+env:
+  B64: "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"
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          python3 - <<'PYEOF'
+          # -*- coding: utf-8 -*-
+          import json,base64,os
+          ST='style="width:100%;border-collapse:collapse;font-size:13px;text-align:center;margin:6px 0"'
+          TD='style="border:1px solid #b9a6d8;padding:4px 3px"'
+          def strategies():
+              h=['<table '+ST+'>']
+              h.append('<tr><td '+TD+' colspan="3"><b>إستراتيجيات التقدير</b><br><span style="font-weight:normal">(حاول استخدام الكثير من الإستراتيجيات قدر الإمكان).</span></td></tr>')
+              h.append('<tr><td '+TD+'>تقدير العدد من خلال أول رقم من اليسار<br>التقريب إلى أقرب وحدة</td>'
+                       '<td '+TD+'>كسور عشرية لها قيمة عددية مميزة<br>التقريب إلى أقرب جزء من عشرة</td>'
+                       '<td '+TD+'>الفصل بين الكل والجزء<br>التقريب إلى أقرب جزء من مائة</td></tr>')
+              h.append('</table>')
+              h.append('<div style="font-size:12px;opacity:.75">— المصدر: كتاب الطالب، ص ٢٠</div>')
+              return ''.join(h)
+
+          def patch(d):
+              log=[]
+              s5=d[0]['sections'][5]['steps'][1]['blocks']
+              if not any(b.get('t')=='img' for b in s5):
+                  s5.insert(1,{'t':'img','src':'media/primary/g5/pri_g5_t1_math/u1-l5-lines.webp',
+                               'alt':'خطا أعداد رأسيان: الأول من ٧ إلى ٨، والثاني من ١٥ إلى ١٦، وفي منتصف كل منهما مستطيل فارغ — المصدر: كتاب الطالب، ص ١٧'})
+                  log.append('L5fig')
+              s6=d[0]['sections'][6]['steps'][1]['blocks']
+              if not any('إستراتيجيات التقدير' in json.dumps(b,ensure_ascii=False) for b in s6):
+                  s6.insert(1,{'t':'teach','html':strategies()}); log.append('L6table')
+              return log
+
+          os.makedirs("media/primary/g5/pri_g5_t1_math",exist_ok=True)
+          open("media/primary/g5/pri_g5_t1_math/u1-l5-lines.webp","wb").write(base64.b64decode(os.environ["B64"]))
+          P='data/primary/g5/pri_g5_t1_math.js'
+          t=open(P,encoding='utf-8').read()
+          i=t.index('['); j=t.rindex(']')+1
+          d=json.loads(t[i:j])
+          log=patch(d)
+          out=t[:i]+json.dumps(d,ensure_ascii=False)+t[j:]
+          json.loads(out[out.index('['):out.rindex(']')+1])
+          open(P,'w',encoding='utf-8').write(out)
+          print('OK',log)
+
+          PYEOF
+      - name: commit
+        run: |
+          git config user.name "manahaji-bot"
+          git config user.email "bot@manahaji.com"
+          git add -A
+          git commit -m "g5 math u1-5/1-6: number-line figure (p.17) and estimation strategies table (p.20) [skip ci]" || echo nothing
+          git push
