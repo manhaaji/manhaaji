@@ -93,7 +93,7 @@
         .section-content.active { display: block; }
         
         .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; align-items: start; }
-        .card { background: var(--white); border-radius: 12px; padding: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); border-top: 4px solid var(--secondary); transition: transform 0.3s ease, box-shadow 0.3s ease; position: relative; display: flex; flex-direction: column; }
+        .card { background: var(--white); border-radius: 12px; padding: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); border-top: 4px solid var(--secondary); transition: transform 0.3s ease, box-shadow 0.3s ease; position: relative; display: flex; flex-direction: column; min-width: 0; }
         .card:hover { transform: translateY(-7px); box-shadow: 0 12px 25px rgba(0,0,0,0.12); }
         .q-number { position: absolute; top: -15px; left: 20px; background: var(--accent); color: var(--white); padding: 5px 15px; border-radius: 20px; font-weight: 700; font-family: 'Poppins', sans-serif; font-size: 0.9rem; box-shadow: 0 2px 5px rgba(255, 107, 107, 0.4); }
         
