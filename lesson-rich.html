@@ -213,6 +213,19 @@ const BOOK_DIR = /_english(_revision)?$/.test(SUBJ) ? 'ltr' : 'rtl';
 const s = document.createElement('script'); s.src = 'data/' + SUBJ + '.js';
 s.onload = init; document.head.appendChild(s);
 const AD='٠١٢٣٤٥٦٧٨٩'; const ad = n => String(n).split('').map(c=>AD[+c]).join('');
+/* الإجابة في الداتا بتحمل علامة مراجعة: "(derived)" للإجابة اللي حسبناها بنفسنا،
+   و"إجابة مقترحة" للإجابة المقترحة. العلامة دي معلومة مهمة للمراجع وبتفضل في الداتا،
+   لكن الطالب مش المفروض يقراها، فبتتشال هنا وقت العرض بس. */
+const cleanAnswer = h => {
+  const inside = /\s*\((?:derived|إجابة مقترحة|اجتهادية)(?:\s+من\s+الصورة)?\)[.،؛]?/giu;
+  const edge = /^(?:إجابة مقترحة|اجتهادية)\s*/u;
+  const raw = String(h || '');
+  if (!/\((?:derived|إجابة مقترحة|اجتهادية)|(?:^|\s)(?:إجابة مقترحة|اجتهادية)/iu.test(raw)) return raw;
+  let t = raw.replace(inside, ' ');
+  t = t.replace(edge, '');
+  t = t.replace(/\s*(?:إجابة مقترحة|اجتهادية)\s*$/u, '');
+  return t.replace(/[ \t]{2,}/g, ' ').replace(/\s+([.،؛])/g, '$1').trim();
+};
 let D, unit;
 function init(){
   D = window.richLessonData;
@@ -283,7 +296,7 @@ function renderBlock(b){
     case 'think': return `<div class="think">${b.html}</div>`;
     case 'bigex': return `<div class="bigex ${b.g||'g1'}">${b.html}${b.sub?`<div class="sub">${b.sub}</div>`:''}</div>`;
     case 'reveal': { const id='rv'+Math.random().toString(36).slice(2,8);
-      return `<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':this.dataset.q" data-q="${b.q}">${b.q}</button><div class="reveal-ans" id="${id}">${b.a}${/[✓✗]/.test(b.a) ? '<div style="font-size:11px;font-weight:800;opacity:.65;margin-top:6px">✓ = الإجابة الصحيحة</div>' : ''}</div>`; }
+      return `<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':this.dataset.q" data-q="${b.q}">${b.q}</button><div class="reveal-ans" id="${id}">${cleanAnswer(b.a)}${/[✓✗]/.test(b.a) ? '<div style="font-size:11px;font-weight:800;opacity:.65;margin-top:6px">✓ = الإجابة الصحيحة</div>' : ''}</div>`; }
     case 'numline': { const marks=b.marks||[], X0=22, X1=318, Y=34; let dots='',labels='';
       for(let i=0;i<=10;i++){ const x=X0+(X1-X0)*i/10, on=marks.includes(i);
         dots+=`<circle cx="${x}" cy="${Y}" r="${on?8:4}" fill="${on?'#ff6b6b':'#00a8cc'}"/>`;
