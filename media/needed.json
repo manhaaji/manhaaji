@@ -1,5 +1,5 @@
 {
- "count": 42,
+ "count": 38,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -129,70 +129,6 @@
    "stepTitle": "تطبيقات الهمزة المتطرفة + التحدث والتعبير (ص١٣٣-١٣٥)",
    "description": "نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( )",
    "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تطبيقات الهمزة المتطرفة + التحدث والتعبير (ص١٣٣-١٣٥) — نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
-  },
-  {
-   "path": "media/primary/g1/pri_g1_t1_english/u3-l3-s2.webp",
-   "key": "primary/g1/pri_g1_t1_english",
-   "slot": "u3-l3-s2",
-   "subject": "English",
-   "stage": "ابتدائي",
-   "grade": 1,
-   "term": 1,
-   "unit": 3,
-   "lesson": 3,
-   "step": 2,
-   "lessonTitle": "🔤 Lesson 2: Phonics (Nn – Pp)",
-   "stepTitle": "تدريبات الكتاب",
-   "description": "تدريبات الكتاب (ص47-51): Trace letter (Nn) و Trace letter (Pp) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 1 English language lesson. Show: تدريبات الكتاب — تدريبات الكتاب (ص47-51): Trace letter (Nn) و Trace letter (Pp) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
-  },
-  {
-   "path": "media/primary/g1/pri_g1_t1_english/u3-l5-s2.webp",
-   "key": "primary/g1/pri_g1_t1_english",
-   "slot": "u3-l5-s2",
-   "subject": "English",
-   "stage": "ابتدائي",
-   "grade": 1,
-   "term": 1,
-   "unit": 3,
-   "lesson": 5,
-   "step": 2,
-   "lessonTitle": "🔤 Lesson 4: Phonics (Hh – Dd)",
-   "stepTitle": "تدريبات الكتاب",
-   "description": "تدريبات الكتاب (ص56-60): Trace letter (Hh) و Trace letter (Dd) في الشكلين الكبير والصغير، و Look, say, then trace the beginning letter (drum, dog, hair, horse, doll, hands)، و Trace the object and the letter, then color (duck – house) — نفّذها في كتابك.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 1 English language lesson. Show: تدريبات الكتاب — تدريبات الكتاب (ص56-60): Trace letter (Hh) و Trace letter (Dd) في الشكلين الكبير والصغير، و Look, say, then trace the beginning letter (drum, dog, hair, horse, doll, hands)، و Trace the object and the letter, then color (duck – house) — نفّذها في كتابك.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
-  },
-  {
-   "path": "media/primary/g1/pri_g1_t1_english/u4-l3-s2.webp",
-   "key": "primary/g1/pri_g1_t1_english",
-   "slot": "u4-l3-s2",
-   "subject": "English",
-   "stage": "ابتدائي",
-   "grade": 1,
-   "term": 1,
-   "unit": 4,
-   "lesson": 3,
-   "step": 2,
-   "lessonTitle": "🔤 Lesson 2: Phonics (Rr – Ee)",
-   "stepTitle": "تدريبات الكتاب",
-   "description": "تدريبات الكتاب (ص70-73): Trace and write the letter (Rr) (ص70 ص71) و (Ee) (ص72 ص73) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 1 English language lesson. Show: تدريبات الكتاب — تدريبات الكتاب (ص70-73): Trace and write the letter (Rr) (ص70 ص71) و (Ee) (ص72 ص73) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
-  },
-  {
-   "path": "media/primary/g1/pri_g1_t1_english/u4-l5-s2.webp",
-   "key": "primary/g1/pri_g1_t1_english",
-   "slot": "u4-l5-s2",
-   "subject": "English",
-   "stage": "ابتدائي",
-   "grade": 1,
-   "term": 1,
-   "unit": 4,
-   "lesson": 5,
-   "step": 2,
-   "lessonTitle": "🔤 Lesson 4: Phonics (Cc – Kk)",
-   "stepTitle": "تدريبات الكتاب",
-   "description": "تدريبات الكتاب (ص79-83): Trace and write the letter (Cc) (ص79 ص80) و (Kk) (ص81 ص82) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 1 English language lesson. Show: تدريبات الكتاب — تدريبات الكتاب (ص79-83): Trace and write the letter (Cc) (ص79 ص80) و (Kk) (ص81 ص82) في الشكلين الكبير والصغير — تتبّع الحرفين في كتابك.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g1/pri_g1_t1_religion/u1-l2-s3.webp",
