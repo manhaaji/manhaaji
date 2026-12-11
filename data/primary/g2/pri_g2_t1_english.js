@@ -692,6 +692,11 @@ window.richLessonData = {
               "title": "أهداف الوحدة Learning Outcomes",
               "blocks": [
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-cover.webp",
+                  "alt": "صفحة افتتاح الوحدة: ثلاثة تلاميذ في الفصل ومكتوب Colors, Shapes, and Numbers — المصدر: كتاب الطالب، ص ١٧"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Unit 2: Colors, Shapes, and Numbers</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Name and describe colors, numbers, and shapes using simple sentences.<br>• Ask and answer questions about colors, numbers, and shapes.<br>• Recognize and repeat phonics sounds for short \"o\", short \"u\", and long \"a\".<br><br><b>Listening</b><br>• Identify color, number, and shape names when heard in simple instructions or descriptions.<br>• Respond to simple questions appropriately.<br>• Identify numbers from 1 to 10 and count by tens.<br><br><b>Reading</b><br>• Differentiate between singular and plural nouns.<br>• Match written words to corresponding colored shapes.<br><br><b>Writing</b><br>• Write color, number, and shape words accurately.<br>• Reorder words to form correct sentences.<br>• Develop basic spelling skills by reordering letters to make words.<br>• Label drawings using accurate color and shape words."
                 }
@@ -720,8 +725,43 @@ window.richLessonData = {
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-dialog.webp",
+                  "alt": "بنت وولد يتحدّثان في بداية درس Colors and Shapes — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Colors and Shapes</b><br><b>What is this? This is a red circle.</b><br><br><b>Shapes:</b><br>• <b>circle</b> = دائرة<br>• <b>square</b> = مربع<br>• <b>triangle</b> = مثلث<br><br><b>Colors:</b><br>• <b>red</b> = أحمر<br>• <b>blue</b> = أزرق<br>• <b>orange</b> = برتقالي<br>• <b>green</b> = أخضر<br>• <b>yellow</b> = أصفر"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-circle.webp",
+                  "alt": "بطاقة الشكل: دائرة حمراء ومكتوب تحتها circle — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-square.webp",
+                  "alt": "بطاقة الشكل: مربع بنفسجي ومكتوب تحته square — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-triangle.webp",
+                  "alt": "بطاقة الشكل: مثلث أصفر ومكتوب تحته triangle — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-blue.webp",
+                  "alt": "بطاقة اللون: لطخة زرقاء ومكتوب تحتها blue — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-orange.webp",
+                  "alt": "بطاقة اللون: لطخة برتقالية ومكتوب تحتها orange — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-green.webp",
+                  "alt": "بطاقة اللون: لطخة خضراء ومكتوب تحتها green — المصدر: كتاب الطالب، ص ١٨"
                 }
               ]
             },
@@ -729,25 +769,35 @@ window.richLessonData = {
               "title": "2) تدريبات الكتاب ص18",
               "blocks": [
                 {
-                  "t": "reveal",
-                  "q": "Choose the correct answer — الشكل الأزرق المربع: a) This is a blue square.  b) This is a green square.  c) This is a blue triangle.",
-                  "a": "a) This is a blue square. ✓"
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-ex2.webp",
+                  "alt": "تدريب ٢: مربع أزرق ومثلث أخضر ودائرة حمراء على مكتب، ومع كل صورة ثلاثة اختيارات — المصدر: كتاب الطالب، ص ١٨"
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose the correct answer — المثلث الأخضر: a) I see a blue triangle.  b) I see a green triangle.  c) I see a red triangle.",
-                  "a": "b) I see a green triangle. ✓"
+                  "q": "Choose the correct answer — الشكل الأزرق المربع: (a) This is a blue square.  (b) This is a green square.  (c) This is a blue triangle.",
+                  "a": "(a) This is a blue square. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose the correct answer — الدائرة الحمراء فوق المكتب: a) The red square is on the desk.  b) The green square is on the desk.  c) The red circle is on the desk.",
-                  "a": "c) The red circle is on the desk. ✓"
+                  "q": "Choose the correct answer — المثلث الأخضر: (a) I see a blue triangle.  (b) I see a green triangle.  (c) I see a red triangle.",
+                  "a": "(b) I see a green triangle. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — الدائرة الحمراء فوق المكتب: (a) The red square is on the desk.  (b) The green square is on the desk.  (c) The red circle is on the desk.",
+                  "a": "(c) The red circle is on the desk. ✓"
                 }
               ]
             },
             {
               "title": "3) تدريبات الكتاب ص19",
               "blocks": [
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-ex3.webp",
+                  "alt": "تدريب ٣: مثلث برتقالي ومربع أخضر ودائرة زرقاء وتحتها جمل ناقصة — المصدر: كتاب الطالب، ص ١٩"
+                },
                 {
                   "t": "reveal",
                   "q": "Read and complete — This is an orange ____. (صورة المثلث البرتقالي)",
@@ -769,6 +819,11 @@ window.richLessonData = {
                   "label": "🎧 Say and Write: What color is this?"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-saywrite.webp",
+                  "alt": "Say and Write: ثلاث جمل فيها فراغ، وصندوق كلمات circle / green / square / blue، ومثال This is a red triangle، وصورتان — المصدر: كتاب الطالب، ص ١٩"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Say and Write</b><br>• What color is this? <b>It is blue.</b><br>• What color is this? <b>It is red.</b><br>• What color is this? It is ____. (the book leaves this one blank for the student)<br><br>ونقول عن الشكل واللون: <b>This is a red triangle.</b>"
                 },
@@ -783,14 +838,19 @@ window.richLessonData = {
                   "a": "blue square ✓"
                 },
                 {
-                  "t": "reveal",
-                  "q": "Choose the correct answer 1: What color is this? (صورة اللون الأزرق) a) red  b) green  c) blue",
-                  "a": "c) blue ✓"
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-ex4.webp",
+                  "alt": "تدريب ٤: لطخة زرقاء ومثلث وردي، ومع كل صورة ثلاثة اختيارات — المصدر: كتاب الطالب، ص ١٩"
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose the correct answer 2: What shape is this? (صورة المثلث) a) a circle  b) a triangle  c) a square",
-                  "a": "b) a triangle ✓"
+                  "q": "Choose the correct answer 1: What color is this? (صورة اللون الأزرق) (a) red  (b) green  (c) blue",
+                  "a": "(c) blue ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer 2: What shape is this? (صورة المثلث) (a) a circle  (b) a triangle  (c) a square",
+                  "a": "(b) a triangle ✓"
                 }
               ]
             },
@@ -813,8 +873,18 @@ window.richLessonData = {
                   "a": "What is this? ✓"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-colorsay.webp",
+                  "alt": "Color and say: كرة وكتاب ومثلث مع تعليمات التلوين — المصدر: كتاب الطالب، ص ٢٠"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Color and say</b>: Color the ball red. / Color the book blue. / Color the triangle yellow.<br>لوّن في كتابك حسب التعليمات ثم قل ما لوّنته."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l1-colorshapes.webp",
+                  "alt": "تدريب ٧: دائرة ومربع ومثلث بفراغات، وصندوق ألوان blue / green / orange — المصدر: كتاب الطالب، ص ٢٠"
                 },
                 {
                   "t": "reveal",
@@ -882,8 +952,18 @@ window.richLessonData = {
                   "label": "🎧 Listen and repeat"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l2-ph-o1.webp",
+                  "alt": "بطاقات صوت o القصير: dog و box و fox ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ٢١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l2-ph-o2.webp",
+                  "alt": "بقية بطاقات صوت u القصير: sun و cup و bun ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ٢١"
+                },
+                {
                   "t": "teach",
-                  "html": "<b>Phonics Focus: Short \"o\" and \"u\" sounds</b><br>• <b>dog</b> = كلب — <b>box</b> = صندوق — <b>fox</b> = ثعلب (صوت o القصير /ɒ/)<br>• <b>sun</b> = شمس — <b>cup</b> = كوب — <b>bun</b> = خبز صغير (صوت u القصير /ʌ/)"
+                  "html": "• <b>dog</b> = كلب — <b>box</b> = صندوق — <b>fox</b> = ثعلب (صوت o القصير /ɒ/)<br>• <b>sun</b> = شمس — <b>cup</b> = كوب — <b>bun</b> = خبز صغير (صوت u القصير /ʌ/)"
                 },
                 {
                   "t": "reveal",
@@ -921,6 +1001,11 @@ window.richLessonData = {
               "title": "3) تدريبات الكتاب ص22",
               "blocks": [
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l2-trace.webp",
+                  "alt": "Trace the words: الكلمات المنقّطة dog, box, fox, sun, cup, bun — المصدر: كتاب الطالب، ص ٢٢"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Trace the words</b>: dog – box – fox – sun – cup – bun. تتبّع الكلمات في كتابك."
                 },
@@ -953,6 +1038,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Fill using (o) or (u) 6: b_n",
                   "a": "u — bun ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l2-rearr.webp",
+                  "alt": "تدريب ٦: ستّ صور (dog, box, fox, sun, cup, bun) وحروف مبعثرة تحت كل صورة — المصدر: كتاب الطالب، ص ٢٢"
                 },
                 {
                   "t": "reveal",
@@ -990,6 +1080,11 @@ window.richLessonData = {
               "title": "4) تدريبات الكتاب ص23",
               "blocks": [
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l2-ex1.webp",
+                  "alt": "Label the pictures from the word box: شمس وكلب وكوب وصندوق كلمات dog / sun / cup — المصدر: كتاب الطالب، ص ٢٣"
+                },
+                {
                   "t": "reveal",
                   "q": "Label the pictures from the word box — صورة الشمس",
                   "a": "sun ✓"
@@ -1003,6 +1098,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Label the pictures from the word box — صورة الكوب الأخضر",
                   "a": "cup ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l2-ex2ex.webp",
+                  "alt": "Draw, color, and write: المثال This is a blue ball مع صورة كرة زرقاء — المصدر: كتاب الطالب، ص ٢٣"
                 },
                 {
                   "t": "teach",
@@ -1024,14 +1124,74 @@ window.richLessonData = {
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-girls.webp",
+                  "alt": "ولد بقبعة وفتاتان يحملون قلماً كبيراً وأدوات مدرسية في درس الأعداد — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Numbers and Counting</b><br><b>How many pencils do you have? I have ____ pencils.</b><br><br>• <b>one</b> = 1<br>• <b>two</b> = 2<br>• <b>three</b> = 3<br>• <b>four</b> = 4<br>• <b>five</b> = 5<br>• <b>six</b> = 6<br>• <b>seven</b> = 7<br>• <b>eight</b> = 8<br>• <b>nine</b> = 9<br>• <b>ten</b> = 10"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-one.webp",
+                  "alt": "بطاقة العدد ١ ومكتوب تحتها one — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-two.webp",
+                  "alt": "بطاقة العدد ٢ ومكتوب تحتها two — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-three.webp",
+                  "alt": "بطاقة العدد ٣ ومكتوب تحتها three — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-four.webp",
+                  "alt": "بطاقة العدد ٤ ومكتوب تحتها four — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-five.webp",
+                  "alt": "بطاقة العدد ٥ ومكتوب تحتها five — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-six.webp",
+                  "alt": "بطاقة العدد ٦ ومكتوب تحتها six — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-seven.webp",
+                  "alt": "بطاقة العدد ٧ ومكتوب تحتها seven — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-eight.webp",
+                  "alt": "بطاقة العدد ٨ ومكتوب تحتها eight — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-nine.webp",
+                  "alt": "بطاقة العدد ٩ ومكتوب تحتها nine — المصدر: كتاب الطالب، ص ٢٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-ten.webp",
+                  "alt": "بطاقة العدد ١٠ ومكتوب تحتها ten — المصدر: كتاب الطالب، ص ٢٤"
                 }
               ]
             },
             {
               "title": "2) تدريبات الكتاب ص24",
               "blocks": [
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-ex2.webp",
+                  "alt": "تدريب ٢: حقيبة ودفاتر ومسطرة وأقلام مع جمل Listen, match, and write — المصدر: كتاب الطالب، ص ٢٤"
+                },
                 {
                   "t": "reveal",
                   "q": "Listen, match, and write 1: I have ____ ruler. (صورة مسطرة واحدة)",
@@ -1063,13 +1223,28 @@ window.richLessonData = {
                   "label": "🎧 Practice Classroom Phrases"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-photo.webp",
+                  "alt": "صورة بنت وولد يتحدّثان في Listening and Speaking — المصدر: كتاب الطالب، ص ٢٥"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Practice Classroom Phrases</b><br>• How many desks are there? <b>I see four desks.</b><br>• <b>There are ten students.</b><br>• <b>Let's count the books.</b><br><br><b>How many…?</b><br>Student A: How many pens do you have?<br>Student B: I have five pens.<br>Switch roles and repeat."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-balloons.webp",
+                  "alt": "تدريب ٤: بالونات ملوّنة وأرقام six / ten / five / three / four، وأربعة أطفال (بنتان وولدان) يرفعون أيديهم تحت البالونات — المصدر: كتاب الطالب، ص ٢٥"
                 },
                 {
                   "t": "reveal",
                   "q": "Count the red balloons then circle the right number: six / ten / five / three / four",
                   "a": "four ✓ (4 بالونات حمراء)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-hands.webp",
+                  "alt": "تدريب ٥: أيدٍ تحمل بطاقات الأعداد من ١ إلى ١٠ وتحتها كلمات الأعداد — المصدر: كتاب الطالب، ص ٢٥"
                 },
                 {
                   "t": "reveal",
@@ -1106,6 +1281,11 @@ window.richLessonData = {
                   "html": "<b>Singular and Plural</b><br>• \"I have <b>one book</b>.\"<br>• \"I have <b>two chairs</b>.\"<br>• \"I have <b>three chairs</b>.\"<br><br><b>Singular</b> ← One — Example: 1 pencil<br><b>Plural</b> ← More than one (<b>add -s</b>) — Example: 2 pencils, 3 books, 5 pens<br>We say \"book\" for one and \"books\" for more than one."
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-lookwrite.webp",
+                  "alt": "Look and write: مثال How many bags are there? There are three bags، ثم سؤالان عن الأقلام والكتب — المصدر: كتاب الطالب، ص ٢٦"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Look and write</b> — مثال من الكتاب: How many bags are there? <b>There are three bags.</b>"
                 },
@@ -1120,14 +1300,19 @@ window.richLessonData = {
                   "a": "five ✓"
                 },
                 {
-                  "t": "reveal",
-                  "q": "Choose the correct answer — How many rulers? (ثماني مساطر) a) Three rulers  b) Eight rulers  c) Two rulers",
-                  "a": "b) Eight rulers ✓"
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l3-ex4.webp",
+                  "alt": "تدريب ٧: مساطر وكراسي مع اختيارات How many rulers و How many chairs — المصدر: كتاب الطالب، ص ٢٦"
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose the correct answer — How many chairs? (ستة كراسي) a) Four chairs  b) Six chairs  c) Ten chairs",
-                  "a": "b) Six chairs ✓"
+                  "q": "Choose the correct answer — How many rulers? (ثماني مساطر) (a) Three rulers  (b) Eight rulers  (c) Two rulers",
+                  "a": "(b) Eight rulers ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — How many chairs? (ستة كراسي) (a) Four chairs  (b) Six chairs  (c) Ten chairs",
+                  "a": "(b) Six chairs ✓"
                 }
               ]
             }
@@ -1139,6 +1324,11 @@ window.richLessonData = {
             {
               "title": "1) تدريبات الكتاب ص27",
               "blocks": [
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-ex1.webp",
+                  "alt": "تدريب ١: صندوق كلمات one / two / three ومثال There is one board وجملتان فيهما فراغ — المصدر: كتاب الطالب، ص ٢٧"
+                },
                 {
                   "t": "teach",
                   "html": "<b>Read and complete</b> — مثال من الكتاب: <b>There is one board.</b>"
@@ -1154,14 +1344,19 @@ window.richLessonData = {
                   "a": "three ✓"
                 },
                 {
-                  "t": "reveal",
-                  "q": "Choose the correct answer — How many bags? (سبع حقائب) a) Seven bags  b) Three bags  c) Nine bags",
-                  "a": "a) Seven bags ✓"
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-ex2.webp",
+                  "alt": "تدريب ٢: سبع حقائب وأربع نوافذ مع اختيارات العدد — المصدر: كتاب الطالب، ص ٢٧"
                 },
                 {
                   "t": "reveal",
-                  "q": "Choose the correct answer — How many windows? (أربع نوافذ) a) One window  b) Ten windows  c) Four windows",
-                  "a": "c) Four windows ✓"
+                  "q": "Choose the correct answer — How many bags? (سبع حقائب) (a) Seven bags  (b) Three bags  (c) Nine bags",
+                  "a": "(a) Seven bags ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Choose the correct answer — How many windows? (أربع نوافذ) (a) One window  (b) Ten windows  (c) Four windows",
+                  "a": "(c) Four windows ✓"
                 },
                 {
                   "t": "reveal",
@@ -1172,6 +1367,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Reorder the words 2: books. / eight / are / There",
                   "a": "There are eight books. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-ex3.webp",
+                  "alt": "تدريب ٤: دفاتر وحقائب مع حروف مبعثرة o / t / w و n / e / n / i — المصدر: كتاب الطالب، ص ٢٧"
                 },
                 {
                   "t": "reveal",
@@ -1194,8 +1394,23 @@ window.richLessonData = {
                   "label": "🎧 Listen and repeat"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-ph-a1.webp",
+                  "alt": "بطاقات صوت a الطويل: cake و lake و gate ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ٢٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-ph-a2.webp",
+                  "alt": "بقية بطاقات صوت a الطويل: cave و snake و grapes ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ٢٨"
+                },
+                {
                   "t": "teach",
-                  "html": "<b>Phonics Focus: Long \"a\" sound</b> /eɪ/<br>• <b>cake</b> = كعكة<br>• <b>lake</b> = بحيرة<br>• <b>gate</b> = بوابة<br>• <b>cave</b> = كهف<br>• <b>snake</b> = ثعبان<br>• <b>grapes</b> = عنب"
+                  "html": "<b>/eɪ/</b> • <b>cake</b> = كعكة<br>• <b>lake</b> = بحيرة<br>• <b>gate</b> = بوابة<br>• <b>cave</b> = كهف<br>• <b>snake</b> = ثعبان<br>• <b>grapes</b> = عنب"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-match.webp",
+                  "alt": "تدريب ٦: عنب وكهف وكعكة وبحيرة مع بطاقات الكلمات — المصدر: كتاب الطالب، ص ٢٨"
                 },
                 {
                   "t": "reveal",
@@ -1253,6 +1468,11 @@ window.richLessonData = {
               "title": "3) تدريبات الكتاب ص29 — العد بالعشرات",
               "blocks": [
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-trace.webp",
+                  "alt": "Trace the words: الكلمات المنقّطة cake, lake, gate, snake, cave, grapes — المصدر: كتاب الطالب، ص ٢٩"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Trace the words</b>: cake – lake – gate – snake – cave – grapes."
                 },
@@ -1262,8 +1482,18 @@ window.richLessonData = {
                   "label": "🎧 Listen, read, and say"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-numbers.webp",
+                  "alt": "Listen, read, and say: الأعداد من ١٠ إلى ١٠٠ بالعشرات — المصدر: كتاب الطالب، ص ٢٩"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Listen, read, and say</b><br>10 ten — 20 twenty — 30 thirty — 40 forty — 50 fifty<br>60 sixty — 70 seventy — 80 eighty — 90 ninety — 100 one hundred"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u2-l4-numberline.webp",
+                  "alt": "تدريبان ١٠ و١١: الفراغات في خط الأعداد، وشبكة الأعداد للإحاطة بالعشرات — المصدر: كتاب الطالب، ص ٢٩"
                 },
                 {
                   "t": "reveal",
