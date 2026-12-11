@@ -1,12 +1,13 @@
 window.richLessonData = {
   "pageTitle": "الابتدائية | الصف الثاني | اللغة الإنجليزية | الترم الأول",
+  "edition": "طبعة ٢٠٢٦-٢٠٢٧",
   "units": [
     {
       "id": 1,
       "title": "Unit 1: Let's Get Started!",
       "description": "الوحدة الأولى: التحيات والتعريف بالنفس (Hello, I'm Ali. What's your name? Good morning, Ms. Amira. May I sit down? Goodbye)، وأدوات الفصل (teacher, chair, desk, eraser, book, ruler, bag, window, door, board, pencil case)، وتركيب This is a… / That is a… / He is a…، والأصوات القصيرة للحروف a و e و i (cat, hat, cap — pen, ten, hen — zip, fig, bin).",
       "vid": "https://www.youtube.com/watch?v=svN65PF7h-c",
-      "pdf": "https://drive.google.com/uc?id=1DQehjHtJQ9WRAkT8kVegKqusttuONmiY&export=download",
+      "pdf": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/English_language_prim2_t1.pdf",
       "sections": [
         {
           "title": "🌟 الوحدة الأولى: Let's Get Started!",
@@ -14,6 +15,11 @@ window.richLessonData = {
             {
               "title": "أهداف الوحدة Learning Outcomes",
               "blocks": [
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-cover.webp",
+                  "alt": "صفحة افتتاح الوحدة: معلّمة وولدان يلوّحان في الفصل ومكتوب Let's Get Started — المصدر: كتاب الطالب، ص ٥",
+                  "t": "img"
+                },
                 {
                   "t": "teach",
                   "html": "<b>Unit 1: Let's Get Started!</b><br><b>Learning Outcomes</b><br><br><b>Speaking</b><br>• Use basic greetings and respond appropriately.<br>• Name at least 5–7 classroom objects correctly when shown pictures or real items.<br>• Ask and answer simple questions about classroom objects.<br>• Recognize and repeat phonics sounds for short vowels \"a\", \"e\", \"i\" in familiar words.<br><br><b>Listening</b><br>• Respond to simple greetings when spoken by the teacher or in short audio recordings.<br>• Identify vocabulary related to classroom objects.<br>• Follow simple classroom instructions during listening activities.<br><br><b>Reading</b><br>• Recognize and read common greeting words.<br>• Match written words to pictures of classroom objects.<br>• Recognize simple sentences describing classroom objects.<br><br><b>Writing</b><br>• Write the names of classroom objects next to pictures.<br>• Complete simple sentences using classroom vocabulary.<br>• Reorder words to make correct sentences."
@@ -43,6 +49,11 @@ window.richLessonData = {
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l1-greetings.webp",
+                  "alt": "بنت تحمل كتابًا وولد يلوّح بيده للتحية — المصدر: كتاب الطالب، ص ٦",
+                  "t": "img"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Greetings</b> — استمع وردّد:<br>• <b>Hello, I'm Ali.</b> = مرحبًا، أنا علي.<br>• <b>What's your name?</b> = ما اسمك؟<br>• <b>Good morning, Ms. Amira.</b> = صباح الخير يا أستاذة أميرة.<br>• <b>May I sit down?</b> = هل يمكنني الجلوس؟<br>• <b>Goodbye.</b> = وداعًا."
                 }
@@ -57,9 +68,14 @@ window.richLessonData = {
                   "label": "🎧 Listen to the dialog"
                 },
                 {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l1-practice.webp",
+                  "alt": "بنت تنظر وولد يبتسم ويتحدّث في حوار التعارف — المصدر: كتاب الطالب، ص ٦",
+                  "t": "img"
+                },
+                {
                   "t": "story",
                   "emoji": "💬",
-                  "text": "Student A: Hello, what is your name?\nStudent B: My name is _____.\n(Switch roles and repeat.)"
+                  "text": "Student A: \"Hello, what is your name?\"\nStudent B: \"My name is _____.\"\n(Switch roles and repeat.)"
                 },
                 {
                   "t": "teach",
@@ -70,6 +86,11 @@ window.richLessonData = {
             {
               "title": "3) تدريبات الكتاب ص6",
               "blocks": [
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l1-ex2.webp",
+                  "alt": "تدريب ٢: ثلاث صور (مكتب، معلّم عند السبورة، ولد يلوّح) ومع كل صورة اختيارات a و b و c — المصدر: كتاب الطالب، ص ٦",
+                  "t": "img"
+                },
                 {
                   "t": "reveal",
                   "q": "Choose the correct answer — صورة المكتب (desk): a) Goodbye  b) Hello  c) desk",
@@ -94,6 +115,11 @@ window.richLessonData = {
             {
               "title": "4) تدريبات الكتاب ص7",
               "blocks": [
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l1-ex3.webp",
+                  "alt": "تدريب ٣: خمس كلمات (Hello, teacher, chair, desk, student) وخمس صور تحتها فراغات الحروف — المصدر: كتاب الطالب، ص ٧",
+                  "t": "img"
+                },
                 {
                   "t": "reveal",
                   "q": "Look, read, and write — كلمة تحت صورة الكرسي الأخضر: c____",
@@ -120,6 +146,10 @@ window.richLessonData = {
                   "a": "Hello ✓"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>Example:</b> <b>Hello. My name is Ahmed.</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "Read and complete 1: I sit on a c____ at school.",
                   "a": "chair ✓"
@@ -135,14 +165,19 @@ window.richLessonData = {
                   "a": "goodbye ✓"
                 },
                 {
-                  "t": "reveal",
-                  "q": "Complete the text 1: I sit on a ____. (a) desk  b) chair  c) ruler)",
-                  "a": "b) chair ✓"
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l1-ex5.webp",
+                  "alt": "تدريب ٥: صورتان (كرسي، معلّمة) ومع كل صورة اختيارات a و b و c — المصدر: كتاب الطالب، ص ٧",
+                  "t": "img"
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete the text 2: This is my ____. She teaches me. (a) friend  b) teacher  c) pencil)",
-                  "a": "b) teacher ✓"
+                  "q": "Complete the text 1: I sit on a ____. (a) desk  (b) chair  (c) ruler",
+                  "a": "(b) chair ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "Complete the text 2: This is my ____. She teaches me. (a) friend  (b) teacher  (c) pencil",
+                  "a": "(b) teacher ✓"
                 }
               ]
             }
@@ -154,6 +189,10 @@ window.richLessonData = {
             {
               "title": "1) Reading and Writing — Let's Play: Write, Pick, and Stick!",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>كلمات الصندوق:</b> desk - board - chair - window - door - pen - book - notebook - bag"
+                },
                 {
                   "t": "teach",
                   "html": "<b>Let's Play: Write, Pick, and Stick!</b><br>Write classroom object words on small papers. Put them in a box, then pick a paper, read the word, and stick it on the correct classroom object!<br><b>Example: This is a chair.</b>"
@@ -169,8 +208,23 @@ window.richLessonData = {
                   "label": "🎧 Listen and repeat"
                 },
                 {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ph-a1.webp",
+                  "alt": "بطاقات صوت a القصير: cat و hat و fan، ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ٨",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ph-a2.webp",
+                  "alt": "بقية بطاقات صوت a القصير: man و map و cap، ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ٨",
+                  "t": "img"
+                },
+                {
                   "t": "teach",
-                  "html": "<b>Phonics Focus: Short \"a\" sound</b> — صوت /æ/ القصير<br>• <b>cat</b> = قطة<br>• <b>hat</b> = قبعة<br>• <b>fan</b> = مروحة<br>• <b>man</b> = رجل<br>• <b>map</b> = خريطة<br>• <b>cap</b> = قبعة برأس (كاب)<br><br>كل هذه الكلمات تحتوي على صوت <b>a</b> القصير /æ/."
+                  "html": "صوت /æ/ القصير<br>• <b>cat</b> = قطة<br>• <b>hat</b> = قبعة<br>• <b>fan</b> = مروحة<br>• <b>man</b> = رجل<br>• <b>map</b> = خريطة<br>• <b>cap</b> = قبعة (كاب)<br><br>كل هذه الكلمات تحتوي على صوت <b>a</b> القصير /æ/."
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ex2.webp",
+                  "alt": "تدريب ٢: بطاقات الكلمات الست ثم الكلمات المنقّطة للتتبّع (hat, cat, cap, map, man, fan) — المصدر: كتاب الطالب، ص ٨",
+                  "t": "img"
                 },
                 {
                   "t": "teach",
@@ -181,6 +235,11 @@ window.richLessonData = {
             {
               "title": "3) تدريبات الكتاب ص9",
               "blocks": [
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ex3.webp",
+                  "alt": "تدريب ٣: ستّ صور (hat, man, map, fan, cap, cat) وستّ بطاقات كلمات للتوصيل — المصدر: كتاب الطالب، ص ٩",
+                  "t": "img"
+                },
                 {
                   "t": "reveal",
                   "q": "Read and match — كلمة تحت صورة القبعة (hat)",
@@ -210,6 +269,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Read and match — كلمة تحت صورة القطة (cat)",
                   "a": "cat ✓"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ex4.webp",
+                  "alt": "تدريب ٤: ستّ صور وتحت كل صورة كلمتان للإحاطة (cat/cut، hot/hat، fin/fan، cap/cop، man/men، mop/map) — المصدر: كتاب الطالب، ص ٩",
+                  "t": "img"
                 },
                 {
                   "t": "reveal",
@@ -247,6 +311,11 @@ window.richLessonData = {
               "title": "4) تدريبات الكتاب ص10",
               "blocks": [
                 {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ex5.webp",
+                  "alt": "تدريب ٥: أربع جمل مبعثرة الكلمات ومع كل جملة صورة صغيرة — المصدر: كتاب الطالب، ص ١٠",
+                  "t": "img"
+                },
+                {
                   "t": "reveal",
                   "q": "Reorder the words 1: is / This / a / desk.",
                   "a": "This is a desk. ✓"
@@ -265,6 +334,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Reorder the words 4: is / chair. / a / This",
                   "a": "This is a chair. ✓"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l2-ex6.webp",
+                  "alt": "تدريب ٦: خمس صور (chair, desk, teacher, girl waving, BYE) وتحتها حروف مبعثرة — المصدر: كتاب الطالب، ص ١٠",
+                  "t": "img"
                 },
                 {
                   "t": "reveal",
@@ -307,6 +381,41 @@ window.richLessonData = {
                   "label": "🎧 Listen, repeat, and practice"
                 },
                 {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-board.webp",
+                  "alt": "صورة سبورة ومكتوب أسفلها board — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-pencilcase.webp",
+                  "alt": "صورة مقلمة ومكتوب أسفلها pencil case — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-window.webp",
+                  "alt": "صورة نافذة ومكتوب أسفلها window — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-eraser.webp",
+                  "alt": "صورة ممحاة ومكتوب أسفلها eraser — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-door.webp",
+                  "alt": "صورة باب ومكتوب أسفلها door — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-bag.webp",
+                  "alt": "صورة حقيبة ومكتوب أسفلها bag — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ruler.webp",
+                  "alt": "صورة مسطرة ومكتوب أسفلها ruler — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Our Classroom Objects</b><br>• <b>board</b> = سبورة<br>• <b>pencil case</b> = مقلمة<br>• <b>window</b> = نافذة<br>• <b>eraser</b> = ممحاة (أستيكة)<br>• <b>door</b> = باب<br>• <b>bag</b> = حقيبة<br>• <b>ruler</b> = مسطرة"
                 }
@@ -318,6 +427,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>What is this?</b> — <b>This is an eraser.</b><br>نسأل عن الأداة القريبة بـ <b>This is a …</b>، ونستخدم <b>an</b> قبل الكلمات التي تبدأ بصوت متحرك مثل <b>an eraser</b>.<br>ونسأل عن الأداة البعيدة بـ <b>That is a …</b>"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ex2.webp",
+                  "alt": "تدريب ٢: ثلاثة أسئلة What is this? وصور سبورة وباب وحقيبة، ومعه ولدان يتحدّثان — المصدر: كتاب الطالب، ص ١١",
+                  "t": "img"
                 },
                 {
                   "t": "reveal",
@@ -339,6 +453,11 @@ window.richLessonData = {
             {
               "title": "3) تدريبات الكتاب ص12",
               "blocks": [
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ex3.webp",
+                  "alt": "تدريب ٣: أربع صور (باب، سبورة، ممحاة، حقيبة) ومع كل صورة ثلاثة اختيارات — المصدر: كتاب الطالب، ص ١٢",
+                  "t": "img"
+                },
                 {
                   "t": "reveal",
                   "q": "Choose and write — صورة الباب: a) That is a bag.  b) That is a window.  c) That is a door.",
@@ -381,13 +500,18 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Where is the…?</b><br>Student A: <b>Where is the door?</b><br>Student B: <b>It's over there.</b><br>Switch roles and repeat."
+                  "html": "<b>Where is the…?</b><br>Student A: <b>\"Where is the door?\"</b><br>Student B: <b>\"It's over there.\"</b><br>Switch roles and repeat."
                 }
               ]
             },
             {
               "title": "4) تدريبات الكتاب ص13",
               "blocks": [
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ex5.webp",
+                  "alt": "تدريب ٥: أربع صور (نافذة، مسطرة، مكتب، كرسي) وتحتها حروف مبعثرة — المصدر: كتاب الطالب، ص ١٣",
+                  "t": "img"
+                },
                 {
                   "t": "reveal",
                   "q": "Reorder the letters 1: n/d/i/w/w/o",
@@ -411,11 +535,26 @@ window.richLessonData = {
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/06-phonics-short-e-i.mp3",
-                  "label": "🎧 Phonics Focus: Short \"e\" and \"i\" sounds"
+                  "label": "🎧 Listen and repeat"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ph-ei1.webp",
+                  "alt": "بطاقات صوتَي e و i: pen و ten و hen، ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ١٣",
+                  "t": "img"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ph-ei2.webp",
+                  "alt": "بقية بطاقات صوتَي e و i: zip و fig و bin، ومكتوب تحت كل صورة كلمتها — المصدر: كتاب الطالب، ص ١٣",
+                  "t": "img"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Phonics Focus: Short \"e\" and \"i\" sounds</b><br>• <b>pen</b> = قلم جاف — <b>ten</b> = عشرة — <b>hen</b> = دجاجة<br>• <b>zip</b> = سحّاب — <b>fig</b> = تين — <b>bin</b> = سلة قمامة<br><br>pen / ten / hen فيها صوت <b>e</b> القصير /e/، و zip / fig / bin فيها صوت <b>i</b> القصير /ɪ/."
+                  "html": "<b>Phonics Focus: Short \"e\" and \"i\" sounds</b><br>• <b>pen</b> = قلم جاف — <b>ten</b> = عشرة — <b>hen</b> = دجاجة<br>• <b>zip</b> = سحّاب — <b>fig</b> = تين — <b>bin</b> = صندوق قمامة<br><br>pen / ten / hen فيها صوت <b>e</b> القصير /e/، و zip / fig / bin فيها صوت <b>i</b> القصير /ɪ/."
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l3-ex7.webp",
+                  "alt": "تدريب ٧: ستّ كلمات ناقصها حرف (p_n, t_n, h-n, z_p, f_g, b_n) — المصدر: كتاب الطالب، ص ١٣",
+                  "t": "img"
                 },
                 {
                   "t": "reveal",
@@ -429,7 +568,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Listen and fill 3: h_n",
+                  "q": "Listen and fill 3: h - n",
                   "a": "hen ✓ (الحرف e)"
                 },
                 {
@@ -461,6 +600,11 @@ window.richLessonData = {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g2/pri_g2_t1_english/u1/07-write-pen-ten-hen.mp3",
                   "label": "🎧 Listen and repeat"
+                },
+                {
+                  "src": "media/primary/g2/pri_g2_t1_english/u1-l4-ex1.webp",
+                  "alt": "تدريب ١: بطاقات pen, ten, hen, zip, bin, fig ثم الكلمات المنقّطة للتتبّع — المصدر: كتاب الطالب، ص ١٤",
+                  "t": "img"
                 },
                 {
                   "t": "teach",
