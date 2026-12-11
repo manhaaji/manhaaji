@@ -459,7 +459,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8. (إجابة مقترحة)",
+                  "q": "8. Write 3 sentences about brother/sister's daily habits using adverbs of frequency. (إجابة مقترحة)",
                   "a": "My sister always checks her emails in the morning. She usually watches videos on her phone. She sometimes plays online games. ✓"
                 }
               ]
@@ -1149,7 +1149,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8.4 (إجابة مقترحة)",
+                  "q": "8.4 My favorite subject is English; I can't speak it very well.",
                   "a": "My favorite subject is English; I can speak it very well. ✓"
                 }
               ]
@@ -1845,7 +1845,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "7.4 (إجابة مقترحة)",
+                  "q": "7.4 She isn't visiting her grandpa.",
                   "a": "She didn't visit her grandpa. ✓"
                 },
                 {
@@ -2548,7 +2548,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "5.5 (إجابة مقترحة)",
+                  "q": "5.5 The cat sat (on / under) the mat.",
                   "a": "on ✓"
                 },
                 {
@@ -4250,7 +4250,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "9.7 (إجابة مقترحة)",
+                  "q": "9.7 We ............ (collect) information before we started the project.",
                   "a": "collected ✓"
                 }
               ]
