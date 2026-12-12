@@ -1782,6 +1782,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> identify the main idea and specific details of a text about Artificial Intelligence; recognize meaning of words from the context.<br><b>Writing:</b> write about the benefits of AI in the future; write an email about the future use of AI; use vocabulary related to AI in meaningful contexts.<br><b>Listening:</b> identify the main idea and specific details in audio texts related to AI.<br><b>Speaking:</b> express expectations for the future use of AI; share opinions on AI's impact on jobs, education, and daily life.<br><b>Language:</b> use the future simple active / passive voice to describe future actions."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p41.webp",
+                  "alt": "الوحدة ٣ — ص41 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -1800,6 +1806,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. What is Artificial Intelligence?<br>2. Would you like a robot to help you with homework? Why / why not?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p42a.webp",
+                  "alt": "الوحدة ٣ — ص42 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -1838,6 +1849,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "3. What are two limits of robots and AI?",
                   "a": " (إجابة مقترحة) They can't truly understand emotions, and they often need humans to help or program them (also: making smart robots is expensive)."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p42b.webp",
+                  "alt": "الوحدة ٣ — ص42 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -1890,6 +1906,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "\"Do you think AI will be able to replace humans?\" — \"No, I don't think so.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p43.webp",
+                  "alt": "الوحدة ٣ — ص43 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -1908,6 +1929,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. What are some good things and bad things about using AI?<br>2. Will you ever use AI to help you write a story? Why?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p44.webp",
+                  "alt": "الوحدة ٣ — ص44 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -2090,6 +2116,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. How do you use technology at school?<br>2. Have you ever used an AI app, or a learning website to help you study?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p46a.webp",
+                  "alt": "الوحدة ٣ — ص46 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -2110,6 +2141,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "emoji": "🤖",
                   "text": "One rainy morning, Sara walked into her classroom and saw something <b>surprising</b>. Her teacher wasn't there. Instead, a <b>shiny</b> robot stood at the front of the room.\n\n\"Good morning, students,\" it said. \"I am a robot teacher. I will be your AI teacher this week.\"\n\nThe students were <b>confused</b>. The robot teacher explained, \"I will help each of you learn in a special way. At the end of the week, your lessons will be <b>customized</b> just for you.\"\n\nThe robot teacher knew what each student needed. It gave Sara extra grammar practice. Nader was given fun math games. All homework was checked <b>instantly</b>, and no one had to wait long for <b>feedback</b>.\n\n\"You will be taught so much by Friday,\" the robot teacher said.\n\nBut after a few days, Sara missed her real teacher. The robot teacher was helpful, but it didn't smile or <b>notice</b> when students felt tired or sad.\n\nBy the time their human teacher returned, everyone had improved. But they had also learned something important: technology can help, but it cannot replace the care and <b>connection</b> of a real teacher. In the future, AI will be used in many classrooms—but it will not replace real teachers completely.",
                   "note": "Read the text and guess the meanings of the words in bold."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p46b.webp",
+                  "alt": "الوحدة ٣ — ص46 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -2176,6 +2213,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "\"Do you think robots will replace teachers?\" — \"No, I don't think so.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p47.webp",
+                  "alt": "الوحدة ٣ — ص47 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -2219,6 +2261,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "Could the team solve the problem they faced?",
                   "a": " (إجابة مقترحة) Yes. They changed their plan, researched suitable plants, built a better watering system, and the garden started to look better."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p48.webp",
+                  "alt": "الوحدة ٣ — ص48 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -2304,6 +2352,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "• How do you imagine AI will help people in the future?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p50.webp",
+                  "alt": "الوحدة ٣ — ص50 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -2387,6 +2440,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "\"What do you think the risks are with AI making decisions instead of humans?\" — \"AI doesn't have real feelings, this can be a problem. But I believe humans will still control it to make sure we are safe.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p51.webp",
+                  "alt": "الوحدة ٣ — ص51 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -2425,6 +2483,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Helpful Hints:</b> Start your email with: Hi [friend's name]. Say why you are writing. Use short and simple sentences. Finish your email with a closing sentence/phrase like: Write back soon! or Talk to you later!"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p52.webp",
+                  "alt": "الوحدة ٣ — ص52 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -2478,6 +2542,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "3. AI can ___ music and write poetry. a. do / b. feel / c. imagine / d. compose",
                   "a": " (إجابة مقترحة) d. compose"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p53.webp",
+                  "alt": "الوحدة ٣ — ص53 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -2525,6 +2594,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Listening:</b> I can find the main idea of a conversation and an audio text about AI. I can find specific details about AI in a conversation and audio texts.<br><b>Speaking:</b> I can express expectations of what AI can do in the future. I can share my opinion about AI's impact on future jobs, education, and daily life.<br><b>Reading:</b> I can find the main idea of a reading text about AI. I can find specific details. I can understand the meaning of new words from the context.<br><b>Writing:</b> I can write a descriptive paragraph about the benefits of AI in the future. I can use the future simple tense to describe future actions.<br><b>Vocabulary:</b> I can use vocabulary accurately when speaking and writing.<br><b>Language:</b> I can use the future simple passive voice to talk and write about AI.<br><b>Life Skills &amp; Values:</b> I can show determination to face problems. I can identify problems and suggest solutions. I can work with friends to solve problems."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u3-p54.webp",
+                  "alt": "الوحدة ٣ — ص54 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
