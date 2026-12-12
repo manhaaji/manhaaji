@@ -17,6 +17,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 1: Let’s Learn Together!</b><br><br><b>Speaking</b><br>• Use common greetings in everyday conversations.<br>• Use simple phrases for everyday classroom use.<br>• Describe daily routines using simple sentences and time expressions.<br>• Use simple sentences to describe oneself and others.<br>• Pronounce the digraph ‘wh’ in common English words correctly.<br><br><b>Listening</b><br>• Respond appropriately to common greetings in a variety of classroom contexts.<br>• Follow basic classroom instructions during teacher-led activities.<br>• Identify simple descriptive sentences about people in short listening texts.<br>• Recognize the digraph ‘wh’ and related words during structured listening tasks.<br><br><b>Reading</b><br>• Read simple sentences and short dialogs about greetings, describing others, and daily routines.<br>• Interpret phrases related to basic classroom rules.<br><br><b>Writing</b><br>• Write full sentences describing others and daily routines using the present simple tense."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-cover.webp",
+                  "alt": "ولد وبنت قاعدين على مكتب في الفصل قدامهم كتاب مفتوح وأقلام ملوّنة — المصدر: كتاب الطالب، ص ٥"
                 }
               ]
             }
@@ -64,6 +69,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "4. See you later!",
                   "a": "C (derived)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l1-greetings.webp",
+                  "alt": "أطفال في فصل يتبادلون التحية وواحد منهم بيقول Good morning — المصدر: كتاب الطالب، ص ٦"
                 }
               ]
             },
