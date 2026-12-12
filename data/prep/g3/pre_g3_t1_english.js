@@ -4616,6 +4616,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
               "title": "What you will learn",
               "blocks": [
                 {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p85.webp",
+                  "alt": "الوحدة ٦ — ص85 — المصدر: كتاب الطالب",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>Reading:</b> identify main ideas and details in informational and fictional texts about stories; understand the elements of a story (setting, conflict, climax, solution); recognize the purpose of stories in shaping thinking and values.<br><b>Listening:</b> understand main ideas and details in conversations about stories; identify how stories can help in real-life situations.<br><b>Speaking:</b> retell stories using sequence words clearly; share opinions on the value of stories; present a personal story clearly and confidently.<br><b>Writing:</b> write a short narrative story using correct sequence words and tenses; use target vocabulary related to stories; plan and structure stories with a clear beginning, middle, and end.<br><b>Language:</b> use reported speech to retell what others have said; apply the present simple and past simple accurately in storytelling; use sequence words to structure oral and written narratives."
                 }
@@ -4629,6 +4635,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
             {
               "title": "Before you start",
               "blocks": [
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p86.webp",
+                  "alt": "الوحدة ٦ — ص86 — المصدر: كتاب الطالب",
+                  "tall": true
+                },
                 {
                   "t": "teach",
                   "html": "1. Answer the following questions."
@@ -4738,6 +4750,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "5. Ask and answer about \"The importance of Reading Stories\"<br>• <b>Topic:</b> The importance of Reading Stories.<br>1. <b>Think:</b> Is reading stories useful?<br>2. <b>Pair:</b> Ask your partner:<br>– Why is reading stories important?<br>– How is reading stories important in learning, developing imagination and personality?<br>3. <b>Share:</b> Your ideas with the class."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p87.webp",
+                  "alt": "الوحدة ٦ — ص87 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -4749,6 +4766,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
             {
               "title": "Before you start",
               "blocks": [
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p88.webp",
+                  "alt": "الوحدة ٦ — ص88 — المصدر: كتاب الطالب",
+                  "tall": true
+                },
                 {
                   "t": "teach",
                   "html": "1. Answer the following questions."
@@ -4936,6 +4959,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p90a.webp",
+                  "alt": "الوحدة ٦ — ص90 — المصدر: كتاب الطالب"
+                },
+                {
                   "t": "teach",
                   "html": "1. Answer the following questions."
                 },
@@ -4951,6 +4979,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "2. Read this story. How was the crow after she started to sing? Why?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p90b.webp",
+                  "alt": "الوحدة ٦ — ص90 — المصدر: كتاب الطالب",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -4971,6 +5005,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "How was the crow after she started to sing? Why?",
                   "a": " (إجابة مقترحة) She was happy when she started to sing, but she lost her cheese because she opened her beak (the fox caught it)."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p90c.webp",
+                  "alt": "الوحدة ٦ — ص90 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -5064,6 +5103,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "When can small ideas lead to big changes?",
                   "a": " (إجابة مقترحة) When people believe in them."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p92.webp",
+                  "alt": "الوحدة ٦ — ص92 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -5158,6 +5203,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "- What makes a story interesting to you: characters, setting, message, or something else?<br>- Can stories teach us something important? Give an example."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p94a.webp",
+                  "alt": "الوحدة ٦ — ص94 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -5200,6 +5250,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Conversation Tip:</b> When discussing stories or ideas, try sharing personal experiences or examples. It helps make the conversation more exciting."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p94b.webp",
+                  "alt": "الوحدة ٦ — ص94 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -5213,6 +5268,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Real Talk Tip:</b> When someone shares a story, listen carefully to understand their points of view. That's how real connections are made."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p95.webp",
+                  "alt": "الوحدة ٦ — ص95 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -5271,6 +5332,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "<b>Your task:</b> Write your story of about (110 words). Make sure you follow the story writing tips.<br>You can use:<br>- Once upon a time, there was .........<br>- One day, something strange happened .........<br>- Finally, everything changed ........."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p97.webp",
+                  "alt": "الوحدة ٦ — ص97 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -5282,6 +5348,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
             {
               "title": "A. Vocabulary",
               "blocks": [
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p98.webp",
+                  "alt": "الوحدة ٦ — ص98 — المصدر: كتاب الطالب"
+                },
                 {
                   "t": "teach",
                   "html": "1. Fill in the sentences with the correct word from the box.<br><i>conflicts – sparked – aware – responded</i>"
@@ -5371,6 +5442,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> I can find the main ideas and details in the stories I read. I can understand the parts of a story, like the setting and conflict. I can explain how stories can help us think and learn.<br><b>Listening:</b> I can understand the main ideas in conversations about stories. I can find examples of how stories help in real life when I listen.<br><b>Speaking:</b> I can retell a story using sequence words. I can share my opinions about stories and what I learned from them. I can present my own story clearly to others.<br><b>Writing:</b> I can write a short story using sequence words and correct tenses. I can use new words from the unit when writing stories. I can plan and write a story with a clear beginning, middle, and end.<br><b>Life Skills and Core Values:</b> I can show empathy and respect when discussing stories with others. I can work with others and share ideas during storytelling activities. I can use stories to help me think about solving problems and making good choices."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u6-p99.webp",
+                  "alt": "الوحدة ٦ — ص99 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
