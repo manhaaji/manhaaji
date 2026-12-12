@@ -2741,6 +2741,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. How many hours do you spend on screens every day?<br>2. Do you think it is good to spend much time on screens? Why / Why not?"
                 }
@@ -2750,6 +2754,10 @@ window.richLessonData = {
               "title": "Reading: Screen Time",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u4/01-reading-screen-time.mp3",
                   "label": "🎧 Listen to the text"
@@ -2757,7 +2765,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "📱",
-                  "text": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers scroll through social media, and families watch movies on the weekend.\n\nBut not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and mentally. It causes tired eyes, headaches, and trouble sleeping.\n\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
+                  "text": "Screen time means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities. Students use laptops for homework, teenagers <b>scroll</b> through social media, and families watch movies on the weekend.\n\nBut not all screen time is the same. Some of it is <b>useful</b>, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. <b>Experts</b> say young people should not spend more than two hours a day on <b>entertainment</b> screen time. It's important to <b>balance</b> screen use with <b>physical</b> activity, face-to-face time with friends, and rest. Spending too much time on screens can also affect your health physically and <b>mentally</b>. It causes tired eyes, headaches, and trouble sleeping.\n\nMoreover, it can also make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.",
                   "note": "Is all screen time the same? Why?"
                 },
                 {
@@ -2771,6 +2779,10 @@ window.richLessonData = {
               "title": "Think about this",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>3. Answer the following questions.</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "1. What is the main idea of the text?",
                   "a": " (إجابة مقترحة) Screen time can be useful or harmful, so we need to balance it with other activities."
@@ -2782,7 +2794,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "3. Can you imagine a day without screens? What would you do instead? (open)"
+                  "html": "3. Can you imagine a day without screens? What would you do instead?"
                 }
               ]
             },
@@ -2791,7 +2803,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Write the correct word in bold in front of its definition."
+                  "html": "<b>4. Read the text again, then in pairs, write the correct word in bold in front of its definition.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2830,7 +2842,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: Managing screen time</b><br>Model: How much time should I spend using computers a day? — You shouldn't spend more than two hours.<br>1. <b>Think:</b> What is screen time?<br>2. <b>Pair:</b> How much entertainment screen time do experts recommend for teens? What are some healthy activities to balance screen use?<br>3. <b>Share:</b> Your answers with your class."
+                  "html": "<b>5. With a partner, ask and answer the following questions:</b><br><b>Topic: Managing screen time</b><br>Model: How much time should I spend using computers a day? — You shouldn't spend more than two hours.<br>1. <b>Think:</b> What is screen time?<br>2. <b>Pair:</b><br>- How much entertainment screen time do experts recommend for teens?<br>- What are some healthy activities to balance screen use?<br>3. <b>Share:</b> Your answers with your class."
                 },
                 {
                   "t": "reveal",
@@ -2839,7 +2851,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles on the page: \"How much time should I spend using computers a day?\" — \"You shouldn't spend more than two hours.\""
+                  "html": "\"How much time should I spend using computers a day?\" — \"You shouldn't spend more than two hours.\""
                 }
               ]
             }
@@ -2852,6 +2864,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. Are there smart cities in Egypt?<br>2. Is using technology for learning important?"
                 }
@@ -2860,6 +2876,10 @@ window.richLessonData = {
             {
               "title": "Listening: Smart Habits for Egypt's Smart Future",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Listen to the audio \"Smart Habits for Egypt's Smart Future\" and match the words to their definitions."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u4/02-listen-smart-habits.mp3",
@@ -2873,8 +2893,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: 1. smart 2. focused 3. modern 4. distraction",
+                  "q": "A: 1. smart 2. focused 3. modern 4. distraction<br>B: not easily distracted / something that takes attention away / uses technology / something new and advanced",
                   "a": " (إجابة مقترحة) smart → uses technology; focused → not easily distracted; modern → something new and advanced; distraction → something that takes attention away."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Listen again to the audio and complete the sentences.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2903,7 +2927,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: Egypt's smart future</b><br>1. <b>Think:</b> What great projects are achieved in Egypt now?<br>2. <b>Pair:</b> Is Egypt building new modern roads? Why do you think building new modern roads is important?<br>3. <b>Share:</b> Your answer with your class."
+                  "html": "<b>4. In pairs, ask and answer the following questions:</b><br><b>Topic: Egypt's smart future</b><br>1. <b>Think:</b> What great projects are achieved in Egypt now?<br>2. <b>Pair:</b><br>- Is Egypt building new modern roads?<br>- Why do you think building new modern roads is important?<br>3. <b>Share:</b> Your answer with your class."
                 }
               ]
             },
@@ -2913,6 +2937,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Tip (1) — Using Modals \"must / can / can't / should\":</b> We use \"must\" for obligation (You must follow safety rules). We use \"can\" / \"can't\" for permission (You can change your settings). We use \"mustn't\" for prohibition (You mustn't lie about your identity online). We use \"should\" / \"shouldn't\" for advice (You should limit your screen time).<br><b>Tip (2) — Connectors:</b> We use \"While / Although / Even though\" for contrast (Although he is rich, he isn't happy). We use \"On one hand / On the other hand\" for balance (On one hand, studying online is easy. On the other hand, it can be hard to focus at home.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Read and complete the sentences using modal verbs.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2940,53 +2968,65 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) should"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>6. Write sentences using modal verbs in the correct form.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Sentence 1: users / read / the privacy / policy",
+                  "q": "1. users / read / the privacy / policy",
                   "a": " (إجابة مقترحة) Users must (should) read the privacy policy."
                 },
                 {
                   "t": "reveal",
-                  "q": "Sentence 2: you / post photos / without / asking",
+                  "q": "2. you / post photos / without / asking",
                   "a": " (إجابة مقترحة) You mustn't post photos without asking."
                 },
                 {
                   "t": "reveal",
-                  "q": "Sentence 3: students / quiet / in the class",
+                  "q": "3. students / quiet / in the class",
                   "a": " (إجابة مقترحة) Students must be quiet in the class."
                 },
                 {
                   "t": "reveal",
-                  "q": "Sentence 4: you / go / before / 5:00 p.m.",
+                  "q": "4. you / go / before / 5:00 p.m.",
                   "a": " (إجابة مقترحة) You must go before 5:00 p.m. (or: You should go before 5:00 p.m.)"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>7. Read and complete the following sentences with a suitable connector.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Connector 1. ___ it was raining, we went outside.",
+                  "q": "1. ___ it was raining, we went outside.",
                   "a": " (إجابة مقترحة) Although / Even though"
                 },
                 {
                   "t": "reveal",
-                  "q": "Connector 2. ___ it is useful, it sometimes has lots of disadvantages.",
+                  "q": "2. ___ it is useful, it sometimes has lots of disadvantages.",
                   "a": " (إجابة مقترحة) While / Although"
                 },
                 {
                   "t": "reveal",
-                  "q": "Connector 3. ___, technology helps us. On the other hand, it causes distractions.",
+                  "q": "3. ___, technology helps us. On the other hand, it causes distractions.",
                   "a": " (إجابة مقترحة) On one hand"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>8. Write meaningful sentences using the following words.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Write: he / tired / Even though / finished / his homework",
+                  "q": "1. he / tired / Even though / finished / his homework",
                   "a": " (إجابة مقترحة) He was tired even though he had finished his homework."
                 },
                 {
                   "t": "reveal",
-                  "q": "Write: I / like / pizza / while / My brother / pasta",
+                  "q": "2. I / like / pizza / while / My brother / pasta",
                   "a": " (إجابة مقترحة) I like pizza while my brother likes pasta."
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles on the page: \"Do you think teens should limit social media use for mental health?\" — \"On one hand, social media helps students know a lot of things. On the other hand, social media can waste time.\""
+                  "html": "\"Do you think teens should limit social media use for mental health?\" — \"On one hand, social media helps students know a lot of things. On the other hand, social media can waste time.\""
                 }
               ]
             }
@@ -2999,6 +3039,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. How many hours do you spend online every day?<br>2. What activities do you usually do on screen?"
                 }
@@ -3008,6 +3052,10 @@ window.richLessonData = {
               "title": "Reading: Balancing Screen Time",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the text and guess the meanings of the words in bold."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u4/03-reading-balancing-screen-time.mp3",
                   "label": "🎧 Listen to the text"
@@ -3015,7 +3063,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "⏱️",
-                  "text": "Last weekend, I checked my screen time report. I was shocked—I used my phone for almost six hours each day! I didn't realize how often I picked it up. I want to make a change.\n\nThis week, I made a new plan. I will only use my phone for one hour after school. I will turn off social media notifications and keep my phone away when I study. Before bedtime, I will read a book or write in my journal. I also plan to spend more time outside and meet my friends in person.\n\nI hope this plan helps me sleep better, feel less stressed, and have more time for fun activities. I know it won't be easy, but I want to feel more in control of my time. Little by little, I believe I can improve.",
+                  "text": "Last weekend, I checked my screen time report. I was <b>shocked</b>—I used my phone for almost six hours each day! I didn't <b>realize</b> how often I picked it up. I want to make a change.\n\nThis week, I made a new plan. I will only use my phone for one hour after school. I will turn off social media <b>notifications</b> and keep my phone away when I study. Before bedtime, I will read a book or write in my journal. I also plan to spend more time outside and meet my friends in person.\n\nI hope this plan helps me sleep better, feel less <b>stressed</b>, and have more time for fun activities. I know it won't be easy, but I want to feel more <b>in control</b> of my time. Little by little, I believe I can improve.",
                   "note": "Read the text and guess the meanings of the words in bold."
                 }
               ]
@@ -3023,6 +3071,10 @@ window.richLessonData = {
             {
               "title": "Read again",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>a. Read again</b><br>• Then, do the following tasks in pairs:<br>• Choose the correct answer from a, b, c or d."
+                },
                 {
                   "t": "reveal",
                   "q": "1. Last weekend, the writer was surprised because he/she ___. a. lost their phone while they were at school / b. watched a movie for six hours / c. used their phone for six hours a day / d. had no internet connection",
@@ -3044,13 +3096,17 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) b. relaxed"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>b. In pairs or groups. Discuss the following questions.</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "5. Why does the writer want to change their phone habits?",
                   "a": " (إجابة مقترحة) Because he/she used the phone almost six hours a day and wants to sleep better, feel less stressed and be more in control of time."
                 },
                 {
                   "t": "think",
-                  "html": "6. If you were the writer, what habits would you hope to improve? (open)"
+                  "html": "6. If you were the writer, what habits would you hope to improve?"
                 }
               ]
             }
@@ -3063,6 +3119,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What does success mean to you?<br>2. How can we learn from our mistakes?"
                 }
@@ -3072,6 +3132,10 @@ window.richLessonData = {
               "title": "Reading: Chapter Four",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u4/04-story-school-garden-ch4.mp3",
                   "label": "🎧 Listen to the story"
@@ -3079,12 +3143,12 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\n\nZeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.\n\nThe students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.\n\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\n\nThe garden had changed the school—and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
+                  "text": "After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.\n\nZeina learned something new about being <b>a leader</b>. It didn't mean she always had the answers. It meant being <b>responsible</b> for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't <b>blame</b> anyone. Instead, she worked with the team to find solutions.\n\nThe students also learned about <b>global responsibility</b>. They used <b>eco-friendly</b> methods: no harmful chemicals, only <b>natural fertilizers</b>. This also helped the soil and reduced trash.\n\nStudents from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden.\n\nThe garden had changed the school—and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.",
                   "note": "How would you behave, if you were a leader?"
                 },
                 {
                   "t": "think",
-                  "html": "How would you behave, if you were a leader? (open)"
+                  "html": "How would you behave, if you were a leader?"
                 }
               ]
             },
@@ -3093,8 +3157,12 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: 1. leader 2. eco-friendly 3. global responsibility 4. blame 5. natural fertilizers",
+                  "q": "<b>3. Match the words from column A with their suitable meanings from column B.</b><br>A: 1. leader 2. eco-friendly 3. global responsibility 4. blame 5. natural fertilizers<br>B: to say that someone is responsible for a mistake / a person who guides or is in charge of a group / not harmful to nature / caring for the Earth and future generations / materials used to help plants grow",
                   "a": " (إجابة مقترحة) leader → a person who guides or is in charge of a group; eco-friendly → not harmful to nature; global responsibility → caring for the Earth and future generations; blame → to say that someone is responsible for a mistake; natural fertilizers → materials used to help plants grow."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Choose the correct answer from a, b, c or d:</b>"
                 },
                 {
                   "t": "reveal",
@@ -3115,6 +3183,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "4. Leadership means being ___ for both successes and mistakes. a. runner / b. responsible / c. athlete / d. sports person",
                   "a": " (إجابة مقترحة) b. responsible"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Answer the following questions.</b>"
                 },
                 {
                   "t": "reveal",
@@ -3142,6 +3214,10 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) The text says the methods helped the soil and reduced trash, and the students learned about global responsibility."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>6. Choose the correct answer from a, b, c or d:</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "1. The Egyptians are ___ of their glorious past. a. natural / b. proud / c. eco-friendly / d. fertile",
                   "a": " (إجابة مقترحة) b. proud"
@@ -3162,8 +3238,12 @@ window.richLessonData = {
               "title": "Critical thinking",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>7. Critical thinking.</b><br>Answer the following questions."
+                },
+                {
                   "t": "think",
-                  "html": "1. Can a small project like a garden really help the world? How?<br>2. Why is it important to accept mistakes when you're leading a group?<br>3. Why do you think Zeina didn't blame anyone when the plants didn't grow well? (open)"
+                  "html": "1. Can a small project like a garden really help the world? How?<br>2. Why is it important to accept mistakes when you're leading a group?<br>3. Why do you think Zeina didn't blame anyone when the plants didn't grow well?"
                 }
               ]
             }
@@ -3173,17 +3253,21 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk - Talking About Screen Time",
           "steps": [
             {
-              "title": "Before you read",
+              "title": "Before you read this conversation, ask a classmate",
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Ask a classmate: Do you think screen time affects your daily activities?"
+                  "html": "• Do you think screen time affects your daily activities?"
                 }
               ]
             },
             {
               "title": "Conversation: Talking About Screen Time",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the following dialog in pairs.</b> How can we achieve balance between screen time and other activities?"
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u4/05-dialogue-screen-time.mp3",
@@ -3198,6 +3282,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Conversation Tip:</b> Use connectors to make your ideas clear. Words like \"but,\" \"so,\" \"also,\" and \"because\" help you explain your thoughts better and make conversations easier to follow. For example: \"I like screens because they help me learn.\" \"Screens can be fun, but they can also be distracting.\""
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. In pairs, ask and answer questions, then switch roles.</b>"
                 },
                 {
                   "t": "reveal",
@@ -3225,6 +3313,10 @@ window.richLessonData = {
               "title": "Role-Play",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>3. Take turns being Nader and Gamal. Try to include modal verbs and connectors to make the conversation smooth and polite.</b>"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u4/06-roleplay-nader-gamal.mp3",
                   "label": "🎧 Listen to the model"
@@ -3241,21 +3333,41 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "Fill in the gaps with: on – away – off – up. 1. Turn the lights ___ when you don't need them. 2. I bought a good jacket. I picked it ___ from a famous website. 3. Joury keeps her phone ___ when she is studying."
+                  "html": "<b>4. Fill in the gaps with the correct preposition.</b><br><i>on – away – off – up</i>"
                 },
                 {
                   "t": "reveal",
-                  "q": "Prepositions",
-                  "a": " (إجابة مقترحة) 1. off; 2. up; 3. away"
+                  "q": "1. Turn the lights ___ when you don't need them.",
+                  "a": "  off"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. I bought a good jacket. I picked it ___ from a famous website.",
+                  "a": "  up"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. Joury keeps her phone ___ when she is studying.",
+                  "a": "  away"
                 },
                 {
                   "t": "teach",
-                  "html": "Use a suitable connector: and – so – because – but. 1. My mobile distracts me, ___ I can't control my time on it. 2. My eyes started to hurt, ___ I have to spend less time on screens. 3. You are always tired ___ you don't get enough sleep."
+                  "html": "<b>5. Use a suitable connector in each of the following gaps.</b><br><i>and – so – because – but</i>"
                 },
                 {
                   "t": "reveal",
-                  "q": "Connectors",
-                  "a": " (إجابة مقترحة) 1. so; 2. so; 3. because"
+                  "q": "1. My mobile distracts me, ___ I can't control my time on it.",
+                  "a": "  so"
+                },
+                {
+                  "t": "reveal",
+                  "q": "2. My eyes started to hurt, ___ I have to spend less time on screens.",
+                  "a": "  so"
+                },
+                {
+                  "t": "reveal",
+                  "q": "3. You are always tired ___ you don't get enough sleep.",
+                  "a": "  because"
                 }
               ]
             }
@@ -3270,6 +3382,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Target language:</b> You should try harder to achieve your goals. You must focus on your dream to be successful. You can use technological tools wisely."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target vocabulary</b><br>Try to include at least 6 of these words in your blog post."
                 },
                 {
                   "t": "chips",
@@ -3297,7 +3413,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Words: goal – online – citizen – connected – Egyptian"
+                  "html": "<b>Writing</b><br>Read and complete the following blog post."
+                },
+                {
+                  "t": "teach",
+                  "html": "<i>goal – online – citizen – connected – Egyptian</i>"
                 },
                 {
                   "t": "story",
@@ -3312,7 +3432,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "<b>Your task:</b> Write a blog post of about 110 words on: \"How can you improve your screen time habits?\""
+                  "html": "<b>Your task</b><br>- Write a blog post of about 110 words on: \"How can you improve your screen time habits?\""
                 }
               ]
             }
@@ -3326,16 +3446,20 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Match: 1. balance 2. modern 3. distraction 4. smart 5. useful. Meanings: something that takes attention away; advanced; helpful; using or doing wisely; to keep things in the right amount."
+                  "html": "<b>1. Match the words in column A with the suitable meanings from column B.</b><br>A: 1. balance 2. modern 3. distraction 4. smart 5. useful<br>B: something that takes attention away / advanced / helpful / using or doing wisely / to keep things in the right amount"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match",
+                  "q": " ",
                   "a": " (إجابة مقترحة) 1 balance → to keep things in the right amount; 2 modern → advanced; 3 distraction → something that takes attention away; 4 smart → using or doing wisely; 5 useful → helpful."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>2. Fill in the blanks with the correct word.</b><br><i>focused – screen – future – healthy</i>"
+                },
+                {
                   "t": "reveal",
-                  "q": "1. (focused – screen – future – healthy) Too much ___ time can affect sleep and mood.",
+                  "q": "1. Too much ___ time can affect sleep and mood.",
                   "a": " (إجابة مقترحة) screen"
                 },
                 {
@@ -3350,7 +3474,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Fill 4. Young people are the ___ of Egypt.",
+                  "q": "4. Young people are the ___ of Egypt.",
                   "a": " (إجابة مقترحة) future"
                 }
               ]
@@ -3358,6 +3482,10 @@ window.richLessonData = {
             {
               "title": "B. Language",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. Read and circle the correct word of the words between brackets.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. B: Of course, you (can – can't) use it.",
@@ -3380,7 +3508,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a paragraph of about (110) words about \"Screen Time Habits\". (open)"
+                  "html": "<b>4.</b> Write a paragraph of about (110) words about \"Screen Time Habits\"."
                 }
               ]
             },
