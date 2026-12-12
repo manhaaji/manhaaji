@@ -104,6 +104,35 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 .reveal-btn { display:block; width:100%; background:#fff; border:2px dashed var(--accent); color:var(--accent); border-radius:12px; padding:11px; font-family:'Cairo'; font-weight:800; font-size:1rem; cursor:pointer; margin:10px 0; }
 .reveal-ans { display:none; background:#e8f5e9; border:1.5px solid var(--success); color:#1e7e34; border-radius:12px; padding:11px; font-weight:800; font-size:1.05rem; text-align:center; margin:10px 0; animation:pop .3s ease; }
 .reveal-ans.show { display:block; }
+/* --- vertical arithmetic (chapter 8) --- */
+.vsum-wrap { margin:14px 0; }
+.vsum { display:flex; align-items:flex-start; justify-content:center; gap:12px; direction:rtl; background:#f7fbff; border:1.5px solid #d6e6f5; border-radius:14px; padding:12px 14px; position:relative; }
+.vsum .vs-nums { display:flex; flex-direction:column; align-items:flex-end; direction:ltr; font-family:'Cairo'; font-weight:800; font-size:1.45rem; color:#1c3d5a; }
+.vsum .vs-row { display:flex; align-items:center; justify-content:flex-end; line-height:1.25; }
+.vsum .vs-nums { --cw:1.6675rem; }
+.vsum .vs-nums.vs-grid { --cw:4.93rem; }
+.vsum .vs-d { display:inline-block; width:var(--cw); text-align:center; }
+.vsum .vs-nums.vs-grid .vs-d { box-shadow:inset 0 0 0 1px #d9e8f6; border-radius:3px; line-height:1.5em; }
+.vsum .vs-nums.vs-grid .vs-ansrow .vs-d { min-height:1.5em; }
+.vsum .vs-cc0 { background:#fff6cf; border-radius:4px; }
+.vsum .vs-cc1 { background:#fbd9e6; border-radius:4px; }
+.vsum .vs-cc2 { background:#dcf2d4; border-radius:4px; }
+.vsum .vs-hd { font-size:.66rem; font-weight:800; color:#33475b; padding:1px 0; }
+.vsum .vs-cy { font-size:.78rem; font-weight:800; color:#e05252; height:1em; line-height:1; }
+.vsum .vs-ansrow.vs-on { opacity:1; }
+.vs-arrow { text-align:center; font-size:1.5rem; font-weight:800; color:#e8743b; line-height:1; margin:2px 0 8px; }
+.vsum .vs-op { display:inline-block; width:1.6675rem; text-align:center; color:#e05252; }
+.vsum .vs-nums.vs-grid .vs-op { width:var(--cw); }
+.vsum .vs-nums.vs-grid .vs-carry .vs-d { box-shadow:none; background:none; }
+.vsum .vs-ansrow .vs-d:empty { display:inline-block; }
+.vsum .vs-line { align-self:flex-end; height:0; border-bottom:2.5px solid #1c3d5a; margin:2px 0 0 0; }
+.vsum .vs-nums.vs-grid .vs-line { align-self:stretch; }
+.vsum .vs-ansrow { opacity:0; transition:opacity .18s ease; color:#1e7e34; }
+.vsum.show .vs-ansrow { opacity:1; }
+.vsum .vs-label { position:absolute; top:7px; right:12px; font-weight:800; font-size:1.05rem; color:#0056b3; }
+.vsum.has-label { padding-top:34px; }
+.vsum .vs-nums.vs-grid .vs-op { box-shadow:inset 0 0 0 1px #d9e8f6; border-radius:3px; line-height:1.5em; min-height:1.5em; }
+
 .numline { margin:14px 0 6px; }
 .compare-box { display:flex; align-items:center; justify-content:center; gap:12px; margin:12px 0; flex-wrap:wrap; }
 .cmp-sym { font-size:2.2rem; font-weight:900; color:var(--accent); }
@@ -297,6 +326,21 @@ function renderBlock(b){
     case 'bigex': return `<div class="bigex ${b.g||'g1'}">${b.html}${b.sub?`<div class="sub">${b.sub}</div>`:''}</div>`;
     case 'reveal': { const id='rv'+Math.random().toString(36).slice(2,8);
       return `<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':this.dataset.q" data-q="${cleanAnswer(b.q)}">${cleanAnswer(b.q)}</button><div class="reveal-ans" id="${id}">${cleanAnswer(b.a)}${/[✓✗]/.test(b.a) ? '<div style="font-size:11px;font-weight:800;opacity:.65;margin-top:6px">✓ = الإجابة الصحيحة</div>' : ''}</div>`; }
+    case 'vsum': { const id='vs'+Math.random().toString(36).slice(2,8);
+      const top=String(b.top||''), bot=String(b.bottom||''), ans=b.a!==undefined?String(b.a):'';
+      const part=b.partial!==undefined?String(b.partial):'';
+      const cols=Array.isArray(b.cols)?b.cols:null;
+      const w=Math.max(top.length,bot.length,ans.length,part.length,cols?cols.length:0);
+      const cls=col=>cols&&col<cols.length?' vs-cc'+col:'';
+      const cells=s=>s.padStart(w,' ').split('').map((c,ix)=>{const col=w-1-ix;return `<span class="vs-d${cls(col)}">${c===' '?(cols?'\u00a0':''):c}</span>`;}).join('');
+      const head=cols?[...Array(w)].map((_,ix)=>{const col=w-1-ix;return `<span class="vs-d vs-hd${cls(col)}">${cols[col]||''}</span>`;}).join(''):'';
+      const brow=Array.isArray(b.borrow)?[...Array(w)].map((_,ix)=>{const col=w-1-ix;const m=b.borrow.find(x=>x&&x.c===col);return `<span class="vs-d vs-bw">${m?m.t:''}</span>`;}).join(''):'';
+      const car=Array.isArray(b.carry)?[...Array(w)].map((_,ix)=>{const col=w-1-ix;return `<span class="vs-d vs-cy">${b.carry.includes(col)?'١':''}</span>`;}).join(''):'';
+      const shown=part||ans, isStatic=b.reveal===false;
+      const opSp='<span class="vs-op"></span>', opCell=`<span class="vs-op">${b.op||'+'}</span>`;
+      return `<div class="vsum-wrap"><div class="vsum${b.label?' has-label':''}" id="${id}">${b.label?`<span class="vs-label">${b.label}</span>`:''}<div class="vs-nums${cols?' vs-grid':''}">${cols?`<div class="vs-row vs-head">${head}${opSp}</div>`:''}${brow?`<div class="vs-row vs-carry">${brow}${opSp}</div>`:''}${Array.isArray(b.carry)?`<div class="vs-row vs-carry">${car}${opSp}</div>`:''}<div class="vs-row">${cells(top)}${opSp}</div><div class="vs-row">${cells(bot)}${opCell}</div><div class="vs-line"${cols?'':' style="width:calc(var(--cw) * '+w+')"'}></div><div class="vs-row vs-ansrow${isStatic?' vs-on':''}">${shown||cols?cells(shown):''}${opSp}</div></div></div>`+
+        (shown&&!isStatic?`<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':'اعرض الإجابة'">اعرض الإجابة</button>`:'')+
+        (b.arrow?`<div class="vs-arrow">↓</div>`:'')+`</div>`; }
     case 'numline': { const marks=b.marks||[], X0=22, X1=318, Y=34; let dots='',labels='';
       for(let i=0;i<=10;i++){ const x=X0+(X1-X0)*i/10, on=marks.includes(i);
         dots+=`<circle cx="${x}" cy="${Y}" r="${on?8:4}" fill="${on?'#ff6b6b':'#00a8cc'}"/>`;
