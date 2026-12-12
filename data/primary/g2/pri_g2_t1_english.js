@@ -1656,9 +1656,9 @@ window.richLessonData = {
                   "a": "a) reading ✓"
                 },
                 {
-                  "t": "reveal",
-                  "q": "Choose the correct answer — The girl is ____. (صورة البنت بين الألوان والأقلام) a) cleaning  b) standing  c) reading",
-                  "a": "الكتاب لا يحدد الإجابة بوضوح من الصورة (لا يوجد مفتاح)"
+                  "t": "teach",
+                  "html": "<b>Choose the correct answer — The girl is ____.</b> (صورة البنت في الفصل وسط الألوان والأقلام)<br>a) cleaning &nbsp; b) standing &nbsp; c) reading<br>اختار من الخيارات اللي في الكتاب.",
+                  "_exp": "مراجعة: صورة الكتاب (ص34 س5 رقم 2) مش مطابقة لأي خيار بوضوح — البنت قاعدة وسط أدوات الرسم، فمفيش إجابة مؤكدة من الكتاب. متسجّلة كقرار مازن في G2ENG-GAPS."
                 },
                 {
                   "t": "reveal",
@@ -1861,7 +1861,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Use the words below to label the pictures</b> (12 صورة): write, read, draw, color, clean, play, sit, stand, raise, open, close, sing.<br>الكتاب لا يعطي مفتاحًا؛ بعض الصور (color / draw / write) غير واضحة، فلا نحدد إجابتها هنا."
+                  "html": "<b>Use the words below to label the pictures</b> (12 صورة): write, read, draw, color, clean, play, sit, stand, raise, open, close, sing.",
+                  "_exp": "مراجعة: الكتاب فيه ١٢ صورة و١٢ كلمة بدون مفتاح، وبعض الصور غير واضحة (color / draw / write / clean / open / close)، فالأجوبة الواضحة فقط اتحطّت reveal والباقي متسجّل كقرار مازن في G2ENG-GAPS."
                 },
                 {
                   "t": "reveal",
@@ -1900,7 +1901,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "تتمة التمرين في الكتاب: <b>d) I clean my desk.</b> — <b>f) I sit on my chair.</b> — <b>g) I stand up.</b> (الكتاب لا يحدد صورها بوضوح؛ لا مفتاح)."
+                  "html": "تتمة التمرين في الكتاب: <b>d) I clean my desk.</b> — <b>f) I sit on my chair.</b> — <b>g) I stand up.</b>",
+                  "_exp": "مراجعة: الكتاب فيه ٧ جمل (a–g) و٦ صور بس، فجملة واحدة بدون صورة. مش هنستنتج الصور الناقصة — قرار مازن في G2ENG-GAPS."
                 },
                 {
                   "t": "reveal",
@@ -3443,6 +3445,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
+                  "q": "Where do you eat?",
+                  "a": "I eat in the kitchen. ✓"
+                },
+                {
+                  "t": "reveal",
                   "q": "Where do you watch TV?",
                   "a": "I watch TV in the living room. ✓"
                 },
@@ -3455,6 +3462,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Where is the bed?",
                   "a": "It is next to the window. ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "What is in your house?",
+                  "a": "There is a bathroom. ✓"
                 }
               ]
             },
