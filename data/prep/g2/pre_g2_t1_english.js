@@ -35,32 +35,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "What does Gen Alpha rarely do?",
-                  "a": "Gen Alpha rarely spends a day without using technology. (إجابة مقترحة)"
+                  "a": "Gen Alpha rarely spends a day without using technology."
                 },
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of this text?",
-                  "a": "Gen Alpha are digital natives who use technology and social media to learn, connect and express themselves, and they are learning to balance it with real life. (إجابة مقترحة)"
+                  "a": "Gen Alpha are digital natives who use technology and social media to learn, connect and express themselves, and they are learning to balance it with real life."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Why do Gen Alpha children use social media?",
-                  "a": "To learn about the world and to connect with others. (إجابة مقترحة)"
+                  "a": "To learn about the world and to connect with others."
                 },
                 {
                   "t": "reveal",
                   "q": "3. According to the passage, why is Gen Alpha called \"digital natives\"?",
-                  "a": "Because they learn to use technology before they can read. (إجابة مقترحة)"
+                  "a": "Because they learn to use technology before they can read."
                 },
                 {
                   "t": "reveal",
                   "q": "4. How does Gen Alpha express their feelings online?",
-                  "a": "They share memes and send emojis instead of words, and they create short videos. (إجابة مقترحة)"
+                  "a": "They share memes and send emojis instead of words, and they create short videos."
                 },
                 {
                   "t": "reveal",
                   "q": "5. What are parents currently trying to balance for Gen Alpha regarding technology?",
-                  "a": "They are trying to limit screen time while also encouraging useful digital skills. (إجابة مقترحة)"
+                  "a": "They are trying to limit screen time while also encouraging useful digital skills."
                 }
               ]
             },
@@ -74,32 +74,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Match: digital natives → ?",
-                  "a": "individuals who have grown up with technology, such as computers, the internet, and mobile devices (إجابة مقترحة)"
+                  "a": "individuals who have grown up with technology, such as computers, the internet, and mobile devices"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: trends → ?",
-                  "a": "popular new developments, often seen in digital content or social behavior (إجابة مقترحة)"
+                  "a": "popular new developments, often seen in digital content or social behavior"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: emojis → ?",
-                  "a": "small digital images or icons used to express ideas or emotions in electronic communication (إجابة مقترحة)"
+                  "a": "small digital images or icons used to express ideas or emotions in electronic communication"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: screen time → ?",
-                  "a": "the amount of time spent looking at a screen (إجابة مقترحة)"
+                  "a": "the amount of time spent looking at a screen"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: balance → ?",
-                  "a": "a situation in which different things are of equal or proper weight or amount (إجابة مقترحة)"
+                  "a": "a situation in which different things are of equal or proper weight or amount"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: generation → ?",
-                  "a": "a group of people born around the same time (إجابة مقترحة)"
+                  "a": "a group of people born around the same time"
                 },
                 {
                   "t": "teach",
@@ -132,47 +132,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Listen to the audio. What is the audio talking about?",
-                  "a": "It is talking about Gen Alpha: who they are, how they use technology, and how they balance screen time. (إجابة مقترحة)"
+                  "a": "It is talking about Gen Alpha: who they are, how they use technology, and how they balance screen time."
                 },
                 {
                   "t": "reveal",
                   "q": "Listen again. True or False: 1. Gen Alpha can read before they use technology.",
-                  "a": "False ✗ (many learn to use apps before they can read)  (إجابة مقترحة)"
+                  "a": "False ✗ (many learn to use apps before they can read)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Parents are trying to limit screen time.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The speaker believes that all screen time is bad for Gen Alpha.",
-                  "a": "False ✗ (too much screen time can affect health; technology can also improve education)  (إجابة مقترحة)"
+                  "a": "False ✗ (too much screen time can affect health; technology can also improve education)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Gen Alpha are slow learners and they aren't adaptive.",
-                  "a": "False ✗ (they are quick learners and very adaptive)  (إجابة مقترحة)"
+                  "a": "False ✗ (they are quick learners and very adaptive)"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Gen Alpha is also learning to balance online activities with real-life connections.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "Complete with balance / limit / emojis: 1. Leila tries hard to ____ her work with her personal life.",
-                  "a": "balance (إجابة مقترحة)"
+                  "a": "balance"
                 },
                 {
                   "t": "reveal",
                   "q": "2. You should ____ your screen time. It's good for you.",
-                  "a": "limit (إجابة مقترحة)"
+                  "a": "limit"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Some ____ express our feelings.",
-                  "a": "emojis (إجابة مقترحة)"
+                  "a": "emojis"
                 },
                 {
                   "t": "teach",
@@ -190,72 +190,72 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 7.1 He (write) his posts in English now.",
-                  "a": "He is writing his posts in English now. (إجابة مقترحة)"
+                  "a": "He is writing his posts in English now."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.2 Now, they (do) a new project on how to use the internet safely.",
-                  "a": "Now, they are doing a new project on how to use the internet safely. (إجابة مقترحة)"
+                  "a": "Now, they are doing a new project on how to use the internet safely."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.3 Look! Many children (read) in the library.",
-                  "a": "Look! Many children are reading in the library. (إجابة مقترحة)"
+                  "a": "Look! Many children are reading in the library."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.4 Nader (volunteer) to help his classmates today.",
-                  "a": "Nader is volunteering to help his classmates today. (إجابة مقترحة)"
+                  "a": "Nader is volunteering to help his classmates today."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.5 The ship (sail) on Monday next week. It is arranged.",
-                  "a": "The ship is sailing on Monday next week. (إجابة مقترحة)"
+                  "a": "The ship is sailing on Monday next week."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.1 (They / go / to school / now)",
-                  "a": "They are going to school now. (إجابة مقترحة)"
+                  "a": "They are going to school now."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.2 (I / not / watch / TV / at the moment)",
-                  "a": "I am not watching TV at the moment. (إجابة مقترحة)"
+                  "a": "I am not watching TV at the moment."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.3 (He / play / football / next Friday)",
-                  "a": "He is playing football next Friday. (إجابة مقترحة)"
+                  "a": "He is playing football next Friday."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.4 (We / study / English / this week)",
-                  "a": "We are studying English this week. (إجابة مقترحة)"
+                  "a": "We are studying English this week."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.5 (you / eat / breakfast / now?)",
-                  "a": "Are you eating breakfast now? (إجابة مقترحة)"
+                  "a": "Are you eating breakfast now?"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 9.1 Find the mistake: He plays online games next week.",
-                  "a": "plays ✗ → is playing ✓  (إجابة مقترحة)"
+                  "a": "plays ✗ → is playing ✓"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 9.2 Rahma eats apples at the moment.",
-                  "a": "eats ✗ → is eating ✓  (إجابة مقترحة)"
+                  "a": "eats ✗ → is eating ✓"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 9.3 Ali doesn't visit his cousins at this moment.",
-                  "a": "doesn't visit ✗ → isn't visiting ✓  (إجابة مقترحة)"
+                  "a": "doesn't visit ✗ → isn't visiting ✓"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 9.4 Listen! The children are sing in their room.",
-                  "a": "sing ✗ → singing ✓  (إجابة مقترحة)"
+                  "a": "sing ✗ → singing ✓"
                 }
               ]
             }
@@ -284,42 +284,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What is the passage mostly about? (a. Playing sports  b. Digital trends connecting Gen Z and Gen Alpha  c. Traveling to different countries  d. How to use a computer)",
-                  "a": "b. Digital trends connecting Gen Z and Gen Alpha (إجابة مقترحة)"
+                  "a": "b. Digital trends connecting Gen Z and Gen Alpha"
                 },
                 {
                   "t": "reveal",
                   "q": "2. When were Gen Z people born? (a. 2000 to 2020  b. 1990 to 2000  c. 1997 to 2012  d. 2010 to 2025)",
-                  "a": "c. 1997 to 2012 (إجابة مقترحة)"
+                  "a": "c. 1997 to 2012"
                 },
                 {
                   "t": "reveal",
                   "q": "3. What do Gen Z and Gen Alpha both enjoy? (a. Riding bikes  b. Using digital devices and apps  c. Reading newspapers  d. Playing only board games)",
-                  "a": "b. Using digital devices and apps (إجابة مقترحة)"
+                  "a": "b. Using digital devices and apps"
                 },
                 {
                   "t": "reveal",
                   "q": "4. What do these generations care about? (a. Only video games  b. Pets and animals  c. The environment and fairness  d. Nothing at all)",
-                  "a": "c. The environment and fairness (إجابة مقترحة)"
+                  "a": "c. The environment and fairness"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: connect → ?",
-                  "a": "to join or link with someone or something (إجابة مقترحة)"
+                  "a": "to join or link with someone or something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: include → ?",
-                  "a": "to be part of something (إجابة مقترحة)"
+                  "a": "to be part of something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: in common → ?",
-                  "a": "having similar ideas and interests (إجابة مقترحة)"
+                  "a": "having similar ideas and interests"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: far apart → ?",
-                  "a": "being in distant places (إجابة مقترحة)"
+                  "a": "being in distant places"
                 },
                 {
                   "t": "teach",
@@ -352,97 +352,97 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Why do children call Amal \"strange\"?",
-                  "a": "Because she loves to build things and her room is full of old toys, wires and little machines. (إجابة مقترحة)"
+                  "a": "Because she loves to build things and her room is full of old toys, wires and little machines."
                 },
                 {
                   "t": "reveal",
                   "q": "Match: identity → ?",
-                  "a": "this is who you are (إجابة مقترحة)"
+                  "a": "this is who you are"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: passionate → ?",
-                  "a": "very strong feeling or excitement about something (إجابة مقترحة)"
+                  "a": "very strong feeling or excitement about something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: permission → ?",
-                  "a": "being allowed to do something (إجابة مقترحة)"
+                  "a": "being allowed to do something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: curious → ?",
-                  "a": "wanting to know or learn something (إجابة مقترحة)"
+                  "a": "wanting to know or learn something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: fair → ?",
-                  "a": "an event when people gather to show something (إجابة مقترحة)"
+                  "a": "an event when people gather to show something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: special → ?",
-                  "a": "different from others in a good way (إجابة مقترحة)"
+                  "a": "different from others in a good way"
                 },
                 {
                   "t": "reveal",
                   "q": "1. Amal was ____.",
-                  "a": "c. curious (إجابة مقترحة)"
+                  "a": "c. curious"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Amal's parents always advised her to ____ herself.",
-                  "a": "b. express (إجابة مقترحة)"
+                  "a": "b. express"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Yara ____ Amal to be herself.",
-                  "a": "c. encouraged (إجابة مقترحة)"
+                  "a": "c. encouraged"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Amal asked ____ permission before downloading anything.",
-                  "a": "d. for (إجابة مقترحة)"
+                  "a": "d. for"
                 },
                 {
                   "t": "reveal",
                   "q": "1. What kind of things did Amal like to build?",
-                  "a": "She liked to build things like little machines (and a talking robot). (إجابة مقترحة)"
+                  "a": "She liked to build things like little machines (and a talking robot)."
                 },
                 {
                   "t": "reveal",
                   "q": "2. How did Amal feel when she thought other children laughed at her?",
-                  "a": "She felt worried (and afraid they would laugh at her again). (إجابة مقترحة)"
+                  "a": "She felt worried (and afraid they would laugh at her again)."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What was the \"Creative Fair\"?",
-                  "a": "An event where each child presented something they were passionate about. (إجابة مقترحة)"
+                  "a": "An event where each child presented something they were passionate about."
                 },
                 {
                   "t": "reveal",
                   "q": "4. How did Yara help Amal feel better?",
-                  "a": "She encouraged her: \"Just be yourself, Amal. We believe in you.\" (إجابة مقترحة)"
+                  "a": "She encouraged her: \"Just be yourself, Amal. We believe in you.\""
                 },
                 {
                   "t": "reveal",
                   "q": "5. What steps did Amal take to stay safe online?",
-                  "a": "She used the internet safely, asked for permission before downloading anything, and never shared her personal information. (إجابة مقترحة)"
+                  "a": "She used the internet safely, asked for permission before downloading anything, and never shared her personal information."
                 },
                 {
                   "t": "reveal",
                   "q": "6. What do you think of Amal?",
-                  "a": "She is curious, hard-working and true to herself. Other children laughed at her, but she kept building her talking robot, and she also used the internet responsibly: she asked for permission before downloading anything and never shared her personal information. (إجابة مقترحة)"
+                  "a": "She is curious, hard-working and true to herself. Other children laughed at her, but she kept building her talking robot, and she also used the internet responsibly: she asked for permission before downloading anything and never shared her personal information."
                 },
                 {
                   "t": "reveal",
                   "q": "7. Why did Amal ask for permission before downloading anything?",
-                  "a": "To stay safe online and show digital responsibility. (إجابة مقترحة)"
+                  "a": "To stay safe online and show digital responsibility."
                 },
                 {
                   "t": "reveal",
                   "q": "8. What do you admire about Amal's actions and choices?",
-                  "a": "I admire that she did not give up when the other children laughed at her, that she worked day and night on her robot, and that she stayed responsible online by asking for permission before downloading anything and by never sharing her personal information. (إجابة مقترحة)"
+                  "a": "I admire that she did not give up when the other children laughed at her, that she worked day and night on her robot, and that she stayed responsible online by asking for permission before downloading anything and by never sharing her personal information."
                 }
               ]
             }
@@ -475,22 +475,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. How does Saja describe her daily screen time?",
-                  "a": "Around 5 to 6 hours, including homework. (إجابة مقترحة)"
+                  "a": "Around 5 to 6 hours, including homework."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What does she use her smartphone for?",
-                  "a": "Homework, researching, chatting, and sometimes watching memes or short videos. (إجابة مقترحة)"
+                  "a": "Homework, researching, chatting, and sometimes watching memes or short videos."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Do you agree with Saja's tips about using phones carefully? Why or why not?",
-                  "a": "Yes, I agree. Saja puts her phone away during meals, limits her screen time before bed, and spends more time outside with friends or doing sports. These tips keep the screen from controlling her, which is exactly her own advice at the end: it is okay to enjoy your screen, but you should not let it control you. (إجابة مقترحة)"
+                  "a": "Yes, I agree. Saja puts her phone away during meals, limits her screen time before bed, and spends more time outside with friends or doing sports. These tips keep the screen from controlling her, which is exactly her own advice at the end: it is okay to enjoy your screen, but you should not let it control you."
                 },
                 {
                   "t": "reveal",
                   "q": "4. What would you add to Saja's advice?",
-                  "a": "I would add three tips: turn off notifications while you study, keep the phone out of the bedroom at night, and agree with your family on a fixed time for screens every day. (إجابة مقترحة)"
+                  "a": "I would add three tips: turn off notifications while you study, keep the phone out of the bedroom at night, and agree with your family on a fixed time for screens every day."
                 }
               ]
             },
@@ -513,32 +513,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Gap (1) Zeinab: ___ don't you think that's too much use of your (2) ___ ?",
-                  "a": "(1) I understand, but ... (2) smartphone (إجابة مقترحة)"
+                  "a": "(1) I understand, but ... (2) smartphone"
                 },
                 {
                   "t": "reveal",
                   "q": "(3) Lujain: Our ___ grew up with phones and tablets.",
-                  "a": "generation (إجابة مقترحة)"
+                  "a": "generation"
                 },
                 {
                   "t": "reveal",
                   "q": "(4) Zeinab: ___ we still need (5) ___.",
-                  "a": "(4) That's true, but ... (5) balance (إجابة مقترحة)"
+                  "a": "(4) That's true, but ... (5) balance"
                 },
                 {
                   "t": "reveal",
                   "q": "(6) Lujain: ___ it's also how I (7) ___ with people.",
-                  "a": "(6) I get it, but ... (7) connect (إجابة مقترحة)"
+                  "a": "(6) I get it, but ... (7) connect"
                 },
                 {
                   "t": "reveal",
                   "q": "(8) Zeinab: build better ___ like putting the phone away during meals.",
-                  "a": "digital habits (إجابة مقترحة)"
+                  "a": "digital habits"
                 },
                 {
                   "t": "reveal",
                   "q": "(9) Lujain: Some ___ online are fun.",
-                  "a": "trends (إجابة مقترحة)"
+                  "a": "trends"
                 }
               ]
             }
@@ -562,47 +562,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Blog gap (1)",
-                  "a": "digital (إجابة مقترحة)"
+                  "a": "digital"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (2)",
-                  "a": "trends (إجابة مقترحة)"
+                  "a": "trends"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (3)",
-                  "a": "emojis (إجابة مقترحة)"
+                  "a": "emojis"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (4)",
-                  "a": "games (إجابة مقترحة)"
+                  "a": "games"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (5)",
-                  "a": "screen time (إجابة مقترحة)"
+                  "a": "screen time"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (6)",
-                  "a": "smartphones (إجابة مقترحة)"
+                  "a": "smartphones"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (7)",
-                  "a": "connect (إجابة مقترحة)"
+                  "a": "connect"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (8)",
-                  "a": "in common (إجابة مقترحة)"
+                  "a": "in common"
                 },
                 {
                   "t": "reveal",
                   "q": "Blog gap (9)",
-                  "a": "balance (إجابة مقترحة)"
+                  "a": "balance"
                 },
                 {
                   "t": "think",
@@ -626,62 +626,62 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.1 What things does Gen Alpha like doing online? Name two.",
-                  "a": "Watching videos, creating content, chatting with friends (any two). (إجابة مقترحة)"
+                  "a": "Watching videos, creating content, chatting with friends (any two)."
                 },
                 {
                   "t": "reveal",
                   "q": "A.2 Why do you think parents want to limit screen time?",
-                  "a": "Because too much screen time can affect children's health, sleep and schoolwork, and because they also need real-life time for sport, family and friends. Limiting it helps them build a balance between their online life and their real life. (إجابة مقترحة)"
+                  "a": "Because too much screen time can affect children's health, sleep and schoolwork, and because they also need real-life time for sport, family and friends. Limiting it helps them build a balance between their online life and their real life."
                 },
                 {
                   "t": "reveal",
                   "q": "B. Match: digital native → ?",
-                  "a": "someone who grows up using technology (إجابة مقترحة)"
+                  "a": "someone who grows up using technology"
                 },
                 {
                   "t": "reveal",
                   "q": "B. Match: trend → ?",
-                  "a": "a popular new idea or style (إجابة مقترحة)"
+                  "a": "a popular new idea or style"
                 },
                 {
                   "t": "reveal",
                   "q": "B. Match: emoji → ?",
-                  "a": "a small icon or image to show feelings online (إجابة مقترحة)"
+                  "a": "a small icon or image to show feelings online"
                 },
                 {
                   "t": "reveal",
                   "q": "B. Match: connect → ?",
-                  "a": "join or link with someone (إجابة مقترحة)"
+                  "a": "join or link with someone"
                 },
                 {
                   "t": "reveal",
                   "q": "B. Match: screen time → ?",
-                  "a": "the amount of time spent using a device (إجابة مقترحة)"
+                  "a": "the amount of time spent using a device"
                 },
                 {
                   "t": "reveal",
                   "q": "C.1 Heba (used / is using) social media now.",
-                  "a": "is using (إجابة مقترحة)"
+                  "a": "is using"
                 },
                 {
                   "t": "reveal",
                   "q": "C.2 Right now, Ahmed (watches / is watching) short videos.",
-                  "a": "is watching (إجابة مقترحة)"
+                  "a": "is watching"
                 },
                 {
                   "t": "reveal",
                   "q": "C.3 Look! They (share / are sharing) memes with their friends.",
-                  "a": "are sharing (إجابة مقترحة)"
+                  "a": "are sharing"
                 },
                 {
                   "t": "reveal",
                   "q": "C.4 I (do / am doing) my homework online at the moment.",
-                  "a": "am doing (إجابة مقترحة)"
+                  "a": "am doing"
                 },
                 {
                   "t": "reveal",
                   "q": "C.5 I (visit / am visiting) my grandma next Monday.",
-                  "a": "am visiting (future arrangement) (إجابة مقترحة)"
+                  "a": "am visiting (future arrangement)"
                 },
                 {
                   "t": "teach",
@@ -727,27 +727,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of this text?",
-                  "a": "To stay safe online and protect your privacy by using strong passwords, checking privacy settings and thinking before you share. (إجابة مقترحة)"
+                  "a": "To stay safe online and protect your privacy by using strong passwords, checking privacy settings and thinking before you share."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What is a digital footprint?",
-                  "a": "Everything you do online (websites you visit, things you post) leaves a trace, like a footprint. (إجابة مقترحة)"
+                  "a": "Everything you do online (websites you visit, things you post) leaves a trace, like a footprint."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why is it important to have a strong password?",
-                  "a": "To keep your information safe from people you don't know. (إجابة مقترحة)"
+                  "a": "To keep your information safe from people you don't know."
                 },
                 {
                   "t": "reveal",
                   "q": "4. Find a word from the text that is the antonym of \"careless\".",
-                  "a": "careful (إجابة مقترحة)"
+                  "a": "careful"
                 },
                 {
                   "t": "reveal",
                   "q": "5. How can your actions online affect your life?",
-                  "a": "They can have real effects, because what you post is hard to remove later. (إجابة مقترحة)"
+                  "a": "They can have real effects, because what you post is hard to remove later."
                 }
               ]
             },
@@ -757,37 +757,37 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Vocabulary Ex. 4. Match: digital footprint → ?",
-                  "a": "the path or history of your activities online (إجابة مقترحة)"
+                  "a": "the path or history of your activities online"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: privacy → ?",
-                  "a": "the state of being free from public attention (إجابة مقترحة)"
+                  "a": "the state of being free from public attention"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: secure → ?",
-                  "a": "free from danger or risk (إجابة مقترحة)"
+                  "a": "free from danger or risk"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: password → ?",
-                  "a": "a secret word or phrase used to access personal information (إجابة مقترحة)"
+                  "a": "a secret word or phrase used to access personal information"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: data → ?",
-                  "a": "information processed or stored by a computer (إجابة مقترحة)"
+                  "a": "information processed or stored by a computer"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: trace → ?",
-                  "a": "a mark or impression left by something (إجابة مقترحة)"
+                  "a": "a mark or impression left by something"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: setting → ?",
-                  "a": "the environment in which something is set (إجابة مقترحة)"
+                  "a": "the environment in which something is set"
                 },
                 {
                   "t": "teach",
@@ -824,67 +824,67 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Before you start Ex. 1.1: What should you do before posting something online?",
-                  "a": "Think carefully before you post. (إجابة مقترحة)"
+                  "a": "Think carefully before you post."
                 },
                 {
                   "t": "reveal",
                   "q": "Before you start Ex. 1.2: What should your strong password include?",
-                  "a": "It should be like a secret code that only you know (letters, numbers and symbols). (إجابة مقترحة)"
+                  "a": "It should be like a secret code that only you know (letters, numbers and symbols)."
                 },
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 2: What should you do if you experience something uncomfortable online?",
-                  "a": "Talk to a trusted adult. (إجابة مقترحة)"
+                  "a": "Talk to a trusted adult."
                 },
                 {
                   "t": "reveal",
                   "q": "Match: private → ?",
-                  "a": "something that is personal and not meant to be shared with everyone (إجابة مقترحة)"
+                  "a": "something that is personal and not meant to be shared with everyone"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: trusted → ?",
-                  "a": "believed to be honest (إجابة مقترحة)"
+                  "a": "believed to be honest"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: experience → ?",
-                  "a": "the knowledge or skill that you get from doing, seeing or feeling things (إجابة مقترحة)"
+                  "a": "the knowledge or skill that you get from doing, seeing or feeling things"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: adult → ?",
-                  "a": "a person who is fully grown up (إجابة مقترحة)"
+                  "a": "a person who is fully grown up"
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 1. You should think carelessly before posting personal information online.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False ✗"
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 2. It's important to keep our passwords private.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 3. If something online makes you uncomfortable, ignore it.",
-                  "a": "False ✗ (talk to a trusted adult)  (إجابة مقترحة)"
+                  "a": "False ✗ (talk to a trusted adult)"
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 4. A strong password is like a secret code.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking 1. What are some ways to create a strong password?",
-                  "a": "Use letters, numbers and symbols, don't use easy words like your name, and change it often. (إجابة مقترحة)"
+                  "a": "Use letters, numbers and symbols, don't use easy words like your name, and change it often."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking 2. What do privacy settings allow you to do?",
-                  "a": "They allow you to control who sees your information. (إجابة مقترحة)"
+                  "a": "They allow you to control who sees your information."
                 },
                 {
                   "t": "teach",
@@ -902,47 +902,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 7.1 People upload videos on social media. (passive)",
-                  "a": "Videos are uploaded on social media (by people). (إجابة مقترحة)"
+                  "a": "Videos are uploaded on social media (by people)."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.2 You should protect your privacy on the internet.",
-                  "a": "Your privacy should be protected on the internet. (إجابة مقترحة)"
+                  "a": "Your privacy should be protected on the internet."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.3 Teachers explain the rules of behavior in the classroom.",
-                  "a": "The rules of behavior are explained in the classroom (by teachers). (إجابة مقترحة)"
+                  "a": "The rules of behavior are explained in the classroom (by teachers)."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.4 We use strong passwords to protect our data.",
-                  "a": "Strong passwords are used to protect our data. (إجابة مقترحة)"
+                  "a": "Strong passwords are used to protect our data."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.5 Students should follow the school rules.",
-                  "a": "The school rules should be followed (by students). (إجابة مقترحة)"
+                  "a": "The school rules should be followed (by students)."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.1 Passwords ____ by users often. (a. should change  b. should be changed  c. are changing  d. change)",
-                  "a": "b. should be changed (إجابة مقترحة)"
+                  "a": "b. should be changed"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.2 Important data ____ by the system every hour. (a. is saved  b. are saving  c. be saved  d. saves)",
-                  "a": "a. is saved (إجابة مقترحة)"
+                  "a": "a. is saved"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.3 Online profiles ____ carefully. (a. should design  b. are design  c. should be designed  d. designed)",
-                  "a": "c. should be designed (إجابة مقترحة)"
+                  "a": "c. should be designed"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8.4 Personal photos ____ without permission. (a. have not shared  b. should not share  c. should not be shared  d. not shared)",
-                  "a": "c. should not be shared (إجابة مقترحة)"
+                  "a": "c. should not be shared"
                 }
               ]
             }
@@ -971,32 +971,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What is the difference between active and passive footprints?",
-                  "a": "Active footprints happen when you choose to share something online. Passive footprints happen without your knowing, like when websites collect information about what you look for. (إجابة مقترحة)"
+                  "a": "Active footprints happen when you choose to share something online. Passive footprints happen without your knowing, like when websites collect information about what you look for."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What can happen if you post something unkind or unsafe online?",
-                  "a": "People (friends, teachers, future schools) may see it and get a bad idea of who you are. (إجابة مقترحة)"
+                  "a": "People (friends, teachers, future schools) may see it and get a bad idea of who you are."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why is your digital footprint important?",
-                  "a": "Because everything you do online builds your online identity. (إجابة مقترحة)"
+                  "a": "Because everything you do online builds your online identity."
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 1. Your digital footprint only happens when you post something online.",
-                  "a": "False ✗ (there are also passive footprints)  (إجابة مقترحة)"
+                  "a": "False ✗ (there are also passive footprints)"
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 2. Social media can show others who you are.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "T/F 3. It's safe to post anything online because it disappears quickly.",
-                  "a": "False ✗ (it's forever)  (إجابة مقترحة)"
+                  "a": "False ✗ (it's forever)"
                 }
               ]
             },
@@ -1006,22 +1006,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Vocabulary Ex. 5. Match: clue → ?",
-                  "a": "a small piece of information that helps you solve a problem (إجابة مقترحة)"
+                  "a": "a small piece of information that helps you solve a problem"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: collect → ?",
-                  "a": "to gather items, usually over time (إجابة مقترحة)"
+                  "a": "to gather items, usually over time"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: forever → ?",
-                  "a": "for all time; always (إجابة مقترحة)"
+                  "a": "for all time; always"
                 },
                 {
                   "t": "reveal",
                   "q": "Match: online identity → ?",
-                  "a": "the way a person presents themselves on the internet (إجابة مقترحة)"
+                  "a": "the way a person presents themselves on the internet"
                 },
                 {
                   "t": "teach",
@@ -1030,32 +1030,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. It's important to stay ____ by doing sports or going for walks.",
-                  "a": "active (إجابة مقترحة)"
+                  "a": "active"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The officer found a ____ that helped identify the thief.",
-                  "a": "clue (إجابة مقترحة)"
+                  "a": "clue"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Rodayna likes to ____ coins and stamps.",
-                  "a": "collect (إجابة مقترحة)"
+                  "a": "collect"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Ashraf thinks the internet will last ____.",
-                  "a": "forever (إجابة مقترحة)"
+                  "a": "forever"
                 },
                 {
                   "t": "reveal",
                   "q": "5. You should protect your ____ and never share personal details online.",
-                  "a": "online identity (إجابة مقترحة)"
+                  "a": "online identity"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7 Use online dictionaries to find synonyms and antonyms for: active, adult, forever, private, secure, trace, trusted",
-                  "a": "Model answer (other correct pairs are accepted): active - synonym: energetic, antonym: inactive | adult - synonym: grown-up, antonym: child | forever - synonym: always, antonym: never | private - synonym: personal, antonym: public | secure - synonym: safe, antonym: unsafe | trace - synonym: track, antonym: lose track of | trusted - synonym: reliable, antonym: unreliable. (إجابة مقترحة)"
+                  "a": "Model answer (other correct pairs are accepted): active - synonym: energetic, antonym: inactive | adult - synonym: grown-up, antonym: child | forever - synonym: always, antonym: never | private - synonym: personal, antonym: public | secure - synonym: safe, antonym: unsafe | trace - synonym: track, antonym: lose track of | trusted - synonym: reliable, antonym: unreliable."
                 }
               ]
             }
@@ -1084,47 +1084,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Amal faced many problems as the fair day came closer, such as the robot didn't talk and the wires ____. (a. changed colors  b. kept warm  c. kept breaking  d. got shorter)",
-                  "a": "c. kept breaking (إجابة مقترحة)"
+                  "a": "c. kept breaking"
                 },
                 {
                   "t": "reveal",
                   "q": "2. When Amal felt like giving up, she remembered her parents' words and decided to ____. (a. go home  b. persevere  c. hide  d. cry)",
-                  "a": "b. persevere (إجابة مقترحة)"
+                  "a": "b. persevere"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Yara helped Amal by giving ideas, and she showed ____ when she felt frustrated. (a. anger  b. surprise  c. empathy  d. confusion)",
-                  "a": "c. empathy (إجابة مقترحة)"
+                  "a": "c. empathy"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Amal made sure she never copied others' work without ____. (a. thinking  b. permission  c. trying  d. asking a question)",
-                  "a": "b. permission (إجابة مقترحة)"
+                  "a": "b. permission"
                 },
                 {
                   "t": "reveal",
                   "q": "1. What problems did Amal face as the fair day came closer?",
-                  "a": "The robot wouldn't talk, the wires kept breaking, and some children laughed behind her back. (إجابة مقترحة)"
+                  "a": "The robot wouldn't talk, the wires kept breaking, and some children laughed behind her back."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Who helped Amal when she felt frustrated?",
-                  "a": "Yara. (إجابة مقترحة)"
+                  "a": "Yara."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why did Amal decide not to give up?",
-                  "a": "Because she remembered her parents' words. (إجابة مقترحة)"
+                  "a": "Because she remembered her parents' words."
                 },
                 {
                   "t": "reveal",
                   "q": "Critical thinking 1. \"It's okay to make mistakes.\" Why was this an important thing for Yara to say?",
-                  "a": "Because Amal felt like giving up after the robot would not talk and the wires kept breaking, so she needed to hear that a mistake does not mean failure. Yara's words helped her persevere and try again instead of stopping. (إجابة مقترحة)"
+                  "a": "Because Amal felt like giving up after the robot would not talk and the wires kept breaking, so she needed to hear that a mistake does not mean failure. Yara's words helped her persevere and try again instead of stopping."
                 },
                 {
                   "t": "reveal",
                   "q": "Critical thinking 2. What does it tell us about Amal that she didn't give up?",
-                  "a": "It tells us that she is determined and that she perseveres. She remembered her parents' words, kept fixing the robot little by little, and stayed true to her values until the robot said \"Hello!\" on the night before the fair. (إجابة مقترحة)"
+                  "a": "It tells us that she is determined and that she perseveres. She remembered her parents' words, kept fixing the robot little by little, and stayed true to her values until the robot said \"Hello!\" on the night before the fair."
                 }
               ]
             }
@@ -1157,17 +1157,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What does Hana say about using the internet safely?",
-                  "a": "She uses strong passwords, doesn't share personal data online, and says to think before you post because it stays online forever. (إجابة مقترحة)"
+                  "a": "She uses strong passwords, doesn't share personal data online, and says to think before you post because it stays online forever."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Do you agree with Hana's advice? Why or why not?",
-                  "a": "Yes, I agree. Hana uses strong passwords, does not share her personal data online, and says you should think before you post because once something is online it stays online forever. Salma adds checking your privacy settings and keeping your apps updated, and both tips protect your digital footprint. (إجابة مقترحة)"
+                  "a": "Yes, I agree. Hana uses strong passwords, does not share her personal data online, and says you should think before you post because once something is online it stays online forever. Salma adds checking your privacy settings and keeping your apps updated, and both tips protect your digital footprint."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What would you add to Hana's tips?",
-                  "a": "I would add: use a different password for each account, never accept requests from people you do not know, and look at your account from time to time to check for strange activity. (إجابة مقترحة)"
+                  "a": "I would add: use a different password for each account, never accept requests from people you do not know, and look at your account from time to time to check for strange activity."
                 }
               ]
             },
@@ -1190,42 +1190,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Dialog gap (1) social media ____ and what I post",
-                  "a": "account (إجابة مقترحة)"
+                  "a": "account"
                 },
                 {
                   "t": "reveal",
                   "q": "(2) That sounds a bit ____, sir.",
-                  "a": "scary (إجابة مقترحة)"
+                  "a": "scary"
                 },
                 {
                   "t": "reveal",
                   "q": "(3) trying to ____ into my account",
-                  "a": "hack (إجابة مقترحة)"
+                  "a": "hack"
                 },
                 {
                   "t": "reveal",
                   "q": "(4) That's why we always say ____ to use strong, special passwords",
-                  "a": "it is important (إجابة مقترحة)"
+                  "a": "it is important"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) I usually use my name and birth year as my ____",
-                  "a": "password (إجابة مقترحة)"
+                  "a": "password"
                 },
                 {
                   "t": "reveal",
                   "q": "(6) to keep your account ____",
-                  "a": "secure (إجابة مقترحة)"
+                  "a": "secure"
                 },
                 {
                   "t": "reveal",
                   "q": "(7) always check your account's ____ settings",
-                  "a": "privacy (إجابة مقترحة)"
+                  "a": "privacy"
                 },
                 {
                   "t": "reveal",
                   "q": "(8) ____ we should think twice before posting or clicking anything online.",
-                  "a": "I believe (إجابة مقترحة)"
+                  "a": "I believe"
                 }
               ]
             }
@@ -1252,7 +1252,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Complete the list of dangers and tips (empty table)",
-                  "a": "Example line: Danger: sharing personal information - Tip: your full name, address or school should not be shared online. Model completion of the table: weak passwords - use a strong password of letters, numbers and symbols and never share it; posting private or angry words - think before you post, because what is online stays online; strange links and messages - do not click a link from someone you do not know; old apps without updates - keep your device and your apps updated; public Wi-Fi - avoid opening your important accounts on it. (إجابة مقترحة)"
+                  "a": "Example line: Danger: sharing personal information - Tip: your full name, address or school should not be shared online. Model completion of the table: weak passwords - use a strong password of letters, numbers and symbols and never share it; posting private or angry words - think before you post, because what is online stays online; strange links and messages - do not click a link from someone you do not know; old apps without updates - keep your device and your apps updated; public Wi-Fi - avoid opening your important accounts on it."
                 }
               ]
             }
@@ -1272,77 +1272,77 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.1 You can always delete what you post online.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False ✗"
                 },
                 {
                   "t": "reveal",
                   "q": "A.2 Digital footprints can affect your future.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "A.3 It is safe to share personal information with strangers.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False ✗"
                 },
                 {
                   "t": "reveal",
                   "q": "A.4 Thinking before you post is important.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "(Box: footprint – password – privacy – share – secure) B.1 Always keep your accounts ____ by using strong passwords.",
-                  "a": "secure (إجابة مقترحة)"
+                  "a": "secure"
                 },
                 {
                   "t": "reveal",
                   "q": "B.2 Never ____ personal information with strangers.",
-                  "a": "share (إجابة مقترحة)"
+                  "a": "share"
                 },
                 {
                   "t": "reveal",
                   "q": "B.3 Your digital ____ shows what you do online.",
-                  "a": "footprint (إجابة مقترحة)"
+                  "a": "footprint"
                 },
                 {
                   "t": "reveal",
                   "q": "B.4 Good ____ settings help you protect your information.",
-                  "a": "privacy (إجابة مقترحة)"
+                  "a": "privacy"
                 },
                 {
                   "t": "reveal",
                   "q": "B.5 Use a strong ____ to protect your social media accounts.",
-                  "a": "password (إجابة مقترحة)"
+                  "a": "password"
                 },
                 {
                   "t": "reveal",
                   "q": "C.1 Emails sent to my friends every day.",
-                  "a": "Emails are sent to my friends every day. (إجابة مقترحة)"
+                  "a": "Emails are sent to my friends every day."
                 },
                 {
                   "t": "reveal",
                   "q": "C.2 Passwords should been chosen well.",
-                  "a": "Passwords should be chosen well. (إجابة مقترحة)"
+                  "a": "Passwords should be chosen well."
                 },
                 {
                   "t": "reveal",
                   "q": "C.3 These trees are cutting to build a new road.",
-                  "a": "These trees are cut to build a new road. (إجابة مقترحة)"
+                  "a": "These trees are cut to build a new road."
                 },
                 {
                   "t": "reveal",
                   "q": "C.4 Screen time should limit by teenagers.",
-                  "a": "Screen time should be limited by teenagers. (إجابة مقترحة)"
+                  "a": "Screen time should be limited by teenagers."
                 },
                 {
                   "t": "reveal",
                   "q": "C.5 Does breakfast prepared by your mom every morning?",
-                  "a": "Is breakfast prepared by your mom every morning? (إجابة مقترحة)"
+                  "a": "Is breakfast prepared by your mom every morning?"
                 },
                 {
                   "t": "reveal",
                   "q": "D. Write 3 tips to stay safe online.",
-                  "a": "1. Use a strong password and keep it secret. 2. Do not share your personal information, such as your address or your school, with strangers. 3. Think before you post, because everything you put online becomes part of your digital footprint. (إجابة مقترحة)"
+                  "a": "1. Use a strong password and keep it secret. 2. Do not share your personal information, such as your address or your school, with strangers. 3. Think before you post, because everything you put online becomes part of your digital footprint."
                 },
                 {
                   "t": "teach",
@@ -1388,52 +1388,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 4.1. What challenge did Soha face in her English class?",
-                  "a": "Grammar lessons became very difficult, especially the passive voice. (إجابة مقترحة)"
+                  "a": "Grammar lessons became very difficult, especially the passive voice."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.2. How did Soha show determination?",
-                  "a": "She watched videos, practiced with a friend, and made grammar posters instead of giving up. (إجابة مقترحة)"
+                  "a": "She watched videos, practiced with a friend, and made grammar posters instead of giving up."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.3. What lesson can we learn from Soha's experience?",
-                  "a": "That determination beats difficulty. Soha failed a quiz and felt discouraged, but she did not give up: she took the advice to go one rule at a time, worked harder by watching videos, practising with a friend and making posters, and slowly improved until she passed. Her own words are the lesson: it takes courage to keep going, even when something feels difficult. (إجابة مقترحة)"
+                  "a": "That determination beats difficulty. Soha failed a quiz and felt discouraged, but she did not give up: she took the advice to go one rule at a time, worked harder by watching videos, practising with a friend and making posters, and slowly improved until she passed. Her own words are the lesson: it takes courage to keep going, even when something feels difficult."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.1. Which word best describes Soha's feeling after passing the quiz? (a. Lazy  b. Determined  c. Sorry  d. Proud)",
-                  "a": "d. Proud (إجابة مقترحة)"
+                  "a": "d. Proud"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.2. What was the main problem Soha faced? (a. Speaking English with others  b. Understanding grammar rules  c. Finding English videos  d. Remembering vocabulary)",
-                  "a": "b. Understanding grammar rules (إجابة مقترحة)"
+                  "a": "b. Understanding grammar rules"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.3. What helped Soha overcome her challenge? (a. Giving up on English  b. Copying her friend's answers  c. Practicing regularly and asking for help  d. Changing subjects)",
-                  "a": "c. Practicing regularly and asking for help (إجابة مقترحة)"
+                  "a": "c. Practicing regularly and asking for help"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Match: courage → ?",
-                  "a": "being brave when facing difficulties (إجابة مقترحة)"
+                  "a": "being brave when facing difficulties"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Match: challenge → ?",
-                  "a": "a difficult situation or task (إجابة مقترحة)"
+                  "a": "a difficult situation or task"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Match: determination → ?",
-                  "a": "not giving up easily (إجابة مقترحة)"
+                  "a": "not giving up easily"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Match: obstacle → ?",
-                  "a": "something that blocks your path (إجابة مقترحة)"
+                  "a": "something that blocks your path"
                 },
                 {
                   "t": "teach",
@@ -1471,42 +1471,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 2: How did Laila prepare for the race before the race day?",
-                  "a": "Every morning she went for a run in the park, practiced her breathing and tried to eat healthy food. (إجابة مقترحة)"
+                  "a": "Every morning she went for a run in the park, practiced her breathing and tried to eat healthy food."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.1. What challenge did Laila face at the beginning of the story?",
-                  "a": "She was training to run a long race in her city. (إجابة مقترحة)"
+                  "a": "She was training to run a long race in her city."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.2. How long had Laila been training for the long race?",
-                  "a": "Six months. (إجابة مقترحة)"
+                  "a": "Six months."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.3. How did Laila feel on the race day?",
-                  "a": "Excited, but also a little nervous. (إجابة مقترحة)"
+                  "a": "Excited, but also a little nervous."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.4. What lesson does the story teach you?",
-                  "a": "That not giving up is a win in itself. Laila fell, her knee bled and she was slower than she wanted, but she stood up and finished the race. Her own words give the lesson: she did not win a race or a medal, but she won against her fear. (إجابة مقترحة)"
+                  "a": "That not giving up is a win in itself. Laila fell, her knee bled and she was slower than she wanted, but she stood up and finished the race. Her own words give the lesson: she did not win a race or a medal, but she won against her fear."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.1. Why was Laila proud after the race? (a. She lost the race.  b. She won the race.  c. She won against her fear.  d. She forgot to train.)",
-                  "a": "c. She won against her fear. (إجابة مقترحة)"
+                  "a": "c. She won against her fear."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.2. Laila felt ____ when she fell down. (a. upset  b. strong  c. excited  d. confused)",
-                  "a": "a. upset (إجابة مقترحة)"
+                  "a": "a. upset"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.3. Which word best describes Laila's attitude? (a. Lazy  b. Negative  c. Determined  d. Careless)",
-                  "a": "c. Determined (إجابة مقترحة)"
+                  "a": "c. Determined"
                 },
                 {
                   "t": "teach",
@@ -1524,57 +1524,57 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 6.1. While I (walked / was walking) to school, I (saw / was seeing) my friend.",
-                  "a": "was walking / saw (إجابة مقترحة)"
+                  "a": "was walking / saw"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.2. We (ate / were eating) dinner when the phone (rang / was ringing).",
-                  "a": "were eating / rang (إجابة مقترحة)"
+                  "a": "were eating / rang"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.3. My brother (arrived / was arriving) while I (did / was doing) my homework.",
-                  "a": "arrived / was doing (إجابة مقترحة)"
+                  "a": "arrived / was doing"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.4. It (rained / was raining) when we (left / were leaving) the house.",
-                  "a": "was raining / left (إجابة مقترحة)"
+                  "a": "was raining / left"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.5. The students (worked / were working) quietly when the teacher (came / was coming) in.",
-                  "a": "were working / came (إجابة مقترحة)"
+                  "a": "were working / came"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.1. As I (walk) to school, it (begin) to rain.",
-                  "a": "was walking / began (إجابة مقترحة)"
+                  "a": "was walking / began"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.2. She (cook) dinner when the phone (ring).",
-                  "a": "was cooking / rang (إجابة مقترحة)"
+                  "a": "was cooking / rang"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.3. They (play) football yesterday.",
-                  "a": "played (إجابة مقترحة)"
+                  "a": "played"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.4. I (break) my arm while I (ride) my bike.",
-                  "a": "broke / was riding (إجابة مقترحة)"
+                  "a": "broke / was riding"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.5. My dad (drive) to work when he (have) a flat tire.",
-                  "a": "was driving / had (إجابة مقترحة)"
+                  "a": "was driving / had"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.6. Zein (watch) a movie last night.",
-                  "a": "watched (إجابة مقترحة)"
+                  "a": "watched"
                 },
                 {
                   "t": "think",
@@ -1583,7 +1583,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 8 (4 sentences about your weekend)",
-                  "a": "Open task (your own weekend); model answer using both tenses: On Friday, while I was helping my mother in the kitchen, my friend called me. We went out and played football in the park. While we were playing, it started to rain, so we ran home. I was watching a film with my family when my father came back with sweets. (إجابة مقترحة)"
+                  "a": "Open task (your own weekend); model answer using both tenses: On Friday, while I was helping my mother in the kitchen, my friend called me. We went out and played football in the park. While we were playing, it started to rain, so we ran home. I was watching a film with my family when my father came back with sweets."
                 }
               ]
             }
@@ -1612,92 +1612,92 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3.1. What is one result of traffic jams in Cairo? (a. Clean air  b. Less travel  c. Pollution  d. Empty streets)",
-                  "a": "c. Pollution (إجابة مقترحة)"
+                  "a": "c. Pollution"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.2. Which one of these bridges helps solve traffic problems? (a. Nile River Bridge  b. Tahya Misr Bridge  c. Peace Bridge  d. Freedom Bridge)",
-                  "a": "b. Tahya Misr Bridge (إجابة مقترحة)"
+                  "a": "b. Tahya Misr Bridge"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.3. What public transport projects are being built in Egypt now? (a. New airports  b. More taxis  c. Electric train and monorail  d. Highway cameras)",
-                  "a": "c. Electric train and monorail (إجابة مقترحة)"
+                  "a": "c. Electric train and monorail"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3.4. Why does Egypt want more metro lines and roads? (a. To sell more cars  b. To make travel easier and cleaner  c. To reduce walking  d. To stop people from driving)",
-                  "a": "b. To make travel easier and cleaner (إجابة مقترحة)"
+                  "a": "b. To make travel easier and cleaner"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.1. How do bridges and flyovers help solve traffic problems?",
-                  "a": "They help cars move faster. (إجابة مقترحة)"
+                  "a": "They help cars move faster."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.2. What other ideas do you have for reducing traffic in Cairo?",
-                  "a": "Ideas of my own, on top of the metro, monorail, bridges and flyovers in the text: encourage car-sharing and school buses, give buses a lane that cars may not use, raise parking fees in the centre and spend the money on public transport, let some employees work from home one or two days a week, and add safe bicycle lanes for short trips. (إجابة مقترحة)"
+                  "a": "Ideas of my own, on top of the metro, monorail, bridges and flyovers in the text: encourage car-sharing and school buses, give buses a lane that cars may not use, raise parking fees in the centre and spend the money on public transport, let some employees work from home one or two days a week, and add safe bicycle lanes for short trips."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.Match: flyover → ?",
-                  "a": "a road that passes over another road on a bridge (إجابة مقترحة)"
+                  "a": "a road that passes over another road on a bridge"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.Match: monorail → ?",
-                  "a": "a train that runs on a single rail, usually above the ground (إجابة مقترحة)"
+                  "a": "a train that runs on a single rail, usually above the ground"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.Match: move around → ?",
-                  "a": "to travel or go from place to place (إجابة مقترحة)"
+                  "a": "to travel or go from place to place"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.Match: stressed → ?",
-                  "a": "feeling worried, nervous, or under pressure (إجابة مقترحة)"
+                  "a": "feeling worried, nervous, or under pressure"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.Match: traffic jam → ?",
-                  "a": "long lines of cars that cannot move or are moving very slowly (إجابة مقترحة)"
+                  "a": "long lines of cars that cannot move or are moving very slowly"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.Match: tunnel → ?",
-                  "a": "a passage built under the ground or through a mountain (إجابة مقترحة)"
+                  "a": "a passage built under the ground or through a mountain"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6 (box: flyover - monorail - move around - stressed - traffic jam - tunnel) 1. I was late for school because we got stuck in a ____.",
-                  "a": "traffic jam (إجابة مقترحة)"
+                  "a": "traffic jam"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.2. The train went through a dark ____ under the mountain.",
-                  "a": "tunnel (إجابة مقترحة)"
+                  "a": "tunnel"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.3. A new ____ was built to help cars cross the busy road below.",
-                  "a": "flyover (إجابة مقترحة)"
+                  "a": "flyover"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.4. The city uses a ____ to help people travel faster above the streets.",
-                  "a": "monorail (إجابة مقترحة)"
+                  "a": "monorail"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.5. During exams, I often feel very ____.",
-                  "a": "stressed (إجابة مقترحة)"
+                  "a": "stressed"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.6. In big cities, it's easier to ____ using buses, bikes, or trains.",
-                  "a": "move around (إجابة مقترحة)"
+                  "a": "move around"
                 }
               ]
             }
@@ -1726,77 +1726,77 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3.Why did Amal feel proud at the end of the fair?",
-                  "a": "Because she had expressed herself honestly, used digital tools responsibly, and showed empathy to others (not because she won a prize). (إجابة مقترحة)"
+                  "a": "Because she had expressed herself honestly, used digital tools responsibly, and showed empathy to others (not because she won a prize)."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.1. On the day of the fair, Amal presented her robot and the robot ____. (a. sang a song  b. made a noise  c. spoke  d. fell over)",
-                  "a": "c. spoke (إجابة مقترحة)"
+                  "a": "c. spoke"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.2. The children who once laughed at Amal now ____ her hard work and creativity. (a. ignored  b. questioned  c. admired  d. criticized)",
-                  "a": "c. admired (إجابة مقترحة)"
+                  "a": "c. admired"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.3. The teacher told Amal she showed determination and ____. (a. a bad attitude  b. sadness  c. great humor  d. honesty)",
-                  "a": "d. honesty (إجابة مقترحة)"
+                  "a": "d. honesty"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4.4. Amal showed ____ to others. (a. anger  b. indifference  c. empathy  d. fear)",
-                  "a": "c. empathy (إجابة مقترحة)"
+                  "a": "c. empathy"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.1. What message did Amal's robot give at the fair?",
-                  "a": "\"Be yourself. Never give up!\" (إجابة مقترحة)"
+                  "a": "\"Be yourself. Never give up!\""
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.2. How did the children who once laughed at Amal react to her presentation?",
-                  "a": "Everyone clapped and admired her hard work and creativity. (إجابة مقترحة)"
+                  "a": "Everyone clapped and admired her hard work and creativity."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.3. How did Amal inspire others to follow their dreams?",
-                  "a": "She inspired others to follow their dreams, express themselves, and help one another. (إجابة مقترحة)"
+                  "a": "She inspired others to follow their dreams, express themselves, and help one another."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Critical thinking 1. What do you think changed the children's opinions of Amal?",
-                  "a": "Her work at the fair. When the robot spoke and said \"Be yourself. Never give up!\", the children who once laughed at her saw her hard work and creativity, clapped for her, and admired her instead. (إجابة مقترحة)"
+                  "a": "Her work at the fair. When the robot spoke and said \"Be yourself. Never give up!\", the children who once laughed at her saw her hard work and creativity, clapped for her, and admired her instead."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.Critical thinking 2. What lesson can we learn from Amal's story?",
-                  "a": "That being different is not a fault, and that hard work, honesty and determination pay off. Amal stayed true to herself, kept trying until the robot spoke, and in the end inspired others to follow their dreams. (إجابة مقترحة)"
+                  "a": "That being different is not a fault, and that hard work, honesty and determination pay off. Amal stayed true to herself, kept trying until the robot spoke, and in the end inspired others to follow their dreams."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.Match: creativity → ?",
-                  "a": "coming up with new and original ideas (إجابة مقترحة)"
+                  "a": "coming up with new and original ideas"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.Match: display → ?",
-                  "a": "to show something so others see it (إجابة مقترحة)"
+                  "a": "to show something so others see it"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.Match: honestly → ?",
-                  "a": "in a trustful way; not lying or deceiving (إجابة مقترحة)"
+                  "a": "in a trustful way; not lying or deceiving"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.Match: inspire → ?",
-                  "a": "to be a role model for others in doing good things (إجابة مقترحة)"
+                  "a": "to be a role model for others in doing good things"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.Match: determination → ?",
-                  "a": "not giving up, even when there are difficulties (إجابة مقترحة)"
+                  "a": "not giving up, even when there are difficulties"
                 }
               ]
             }
@@ -1829,22 +1829,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2.1. What was Hany's challenge? How did he handle it?",
-                  "a": "He gave a short speech to his class; he stayed calm and kept going. (إجابة مقترحة)"
+                  "a": "He gave a short speech to his class; he stayed calm and kept going."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2.2. Why did Hany feel discouraged while giving his speech?",
-                  "a": "Because he made a mistake while he was speaking. (إجابة مقترحة)"
+                  "a": "Because he made a mistake while he was speaking."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2.3. How did Hany show determination during the difficult moment?",
-                  "a": "He told himself to stay calm and was sure he could do it; he did not give up. (إجابة مقترحة)"
+                  "a": "He told himself to stay calm and was sure he could do it; he did not give up."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2.4. How can students use determination to overcome obstacles?",
-                  "a": "By not stopping at the first difficulty. Hany stayed calm, admitted honestly that he was not sure of an answer and promised to research it, and finished his speech. So a student can take one small step at a time, ask for help, accept mistakes, and keep going with honesty. (إجابة مقترحة)"
+                  "a": "By not stopping at the first difficulty. Hany stayed calm, admitted honestly that he was not sure of an answer and promised to research it, and finished his speech. So a student can take one small step at a time, ask for help, accept mistakes, and keep going with honesty."
                 }
               ]
             },
@@ -1867,22 +1867,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Gap (1) ____, Dad. I have to stand in front of the whole class tomorrow.",
-                  "a": "To be honest (إجابة مقترحة)"
+                  "a": "To be honest"
                 },
                 {
                   "t": "reveal",
                   "q": "Gap (2) ____? Just take a deep breath and try to relax.",
-                  "a": "Really (إجابة مقترحة)"
+                  "a": "Really"
                 },
                 {
                   "t": "reveal",
                   "q": "Gap (3) ____. But anyway, the important thing is not to be scared.",
-                  "a": "I don't expect that (إجابة مقترحة)"
+                  "a": "I don't expect that"
                 },
                 {
                   "t": "reveal",
                   "q": "Gap (4) ____, that's not easy.",
-                  "a": "I agree (إجابة مقترحة)"
+                  "a": "I agree"
                 }
               ]
             }
@@ -1906,17 +1906,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What is the topic sentence?",
-                  "a": "Facing challenges helps us grow stronger and more confident. (إجابة مقترحة)"
+                  "a": "Facing challenges helps us grow stronger and more confident."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Identify 3 supporting sentences.",
-                  "a": "When we deal with problems, we learn new skills. / Each challenge also teaches us something useful about ourselves and the world. / Even when it feels hard, not giving up makes us braver. (إجابة مقترحة)"
+                  "a": "When we deal with problems, we learn new skills. / Each challenge also teaches us something useful about ourselves and the world. / Even when it feels hard, not giving up makes us braver."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What's the concluding sentence?",
-                  "a": "In the end, facing challenges makes us better prepared for the future. (إجابة مقترحة)"
+                  "a": "In the end, facing challenges makes us better prepared for the future."
                 },
                 {
                   "t": "think",
@@ -1925,7 +1925,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (paragraph of 90-100 words)",
-                  "a": "A challenge I faced was speaking English in front of my class. Last year our teacher asked each of us to give a short talk, and I felt discouraged because I was afraid of making mistakes. At first I wanted to give up, but I decided to prepare a little every day. I practised in front of the mirror, recorded my voice, and asked my sister to listen. On the day I was stressed, but I kept going and finished my talk. That challenge taught me that determination and courage make an obstacle smaller. (إجابة مقترحة)"
+                  "a": "A challenge I faced was speaking English in front of my class. Last year our teacher asked each of us to give a short talk, and I felt discouraged because I was afraid of making mistakes. At first I wanted to give up, but I decided to prepare a little every day. I practised in front of the mirror, recorded my voice, and asked my sister to listen. On the day I was stressed, but I kept going and finished my talk. That challenge taught me that determination and courage make an obstacle smaller."
                 }
               ]
             }
@@ -1945,52 +1945,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. What did Amina want to do?",
-                  "a": "She wanted to grow a small vegetable garden. (إجابة مقترحة)"
+                  "a": "She wanted to grow a small vegetable garden."
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. What problem did she face first?",
-                  "a": "The soil in her yard was very dry and the seeds did not grow. (إجابة مقترحة)"
+                  "a": "The soil in her yard was very dry and the seeds did not grow."
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. What did Amina do to solve the problem?",
-                  "a": "She watered the soil every day and moved the plants to a sunnier place. (إجابة مقترحة)"
+                  "a": "She watered the soil every day and moved the plants to a sunnier place."
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. What lesson did Amina learn in the end?",
-                  "a": "Hard work and patience can help her overcome challenges. (إجابة مقترحة)"
+                  "a": "Hard work and patience can help her overcome challenges."
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. The company ____ that they would open a new office next year. (a. guessed  b. whispered  c. announced  d. hid)",
-                  "a": "c. announced (إجابة مقترحة)"
+                  "a": "c. announced"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. Many people experience a feeling of ____ when they stand on a very high place. (a. fear  b. hunger  c. thirst  d. boredom)",
-                  "a": "a. fear (إجابة مقترحة)"
+                  "a": "a. fear"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. After practicing a lot, she felt ____ about giving her presentation. (a. nervous  b. confused  c. shy  d. confident)",
-                  "a": "d. confident (إجابة مقترحة)"
+                  "a": "d. confident"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. She was ____ a big challenge. (a. listening  b. reading  c. looking  d. facing)",
-                  "a": "d. facing (إجابة مقترحة)"
+                  "a": "d. facing"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3. While I (walk) to school, I (see) an accident.",
-                  "a": "was walking / saw (إجابة مقترحة)"
+                  "a": "was walking / saw"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3. I (read) a book when my friend (call) me.",
-                  "a": "was reading / called (إجابة مقترحة)"
+                  "a": "was reading / called"
                 },
                 {
                   "t": "teach",
@@ -2020,22 +2020,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 1.1. What can Gen Alpha do before writing? (a. Drive cars  b. Swim professionally  c. Scroll screens  d. Cook meals)",
-                  "a": "c. Scroll screens (إجابة مقترحة)"
+                  "a": "c. Scroll screens"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 1.2. How do Alphas prefer to communicate? (a. Through long letters  b. Using images and emojis  c. By sending faxes  d. With radio messages)",
-                  "a": "b. Using images and emojis (إجابة مقترحة)"
+                  "a": "b. Using images and emojis"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 1.3. What do they need help with? (a. Using apps  b. Balancing screen time  c. Taking selfies  d. Finding Wi-Fi)",
-                  "a": "b. Balancing screen time (إجابة مقترحة)"
+                  "a": "b. Balancing screen time"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 1.4. What makes them \"digital natives\"? (a. They avoid technology.  b. They fear computers.  c. They learn technology naturally.  d. They prefer newspapers.)",
-                  "a": "c. They learn technology naturally. (إجابة مقترحة)"
+                  "a": "c. They learn technology naturally."
                 },
                 {
                   "t": "audio",
@@ -2050,22 +2050,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 2.1. What can Gen Alpha do well? (a. Read handwritten letters  b. use many apps  c. Use typewriters  d. Avoid social media)",
-                  "a": "b. Use many apps (إجابة مقترحة)"
+                  "a": "b. Use many apps"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2.2. What did the teacher warn about? (a. Using too many pencils  b. Neglecting offline skills  c. Watching TV  d. Eating while typing)",
-                  "a": "b. Neglecting offline skills (إجابة مقترحة)"
+                  "a": "b. Neglecting offline skills"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2.3. How is Ali's sister different at age 7? (a. She hates technology.  b. She edits videos.  c. She prefers board games.  d. She can't use smartphones.)",
-                  "a": "b. She edits videos. (إجابة مقترحة)"
+                  "a": "b. She edits videos."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2.4. What subject is discussed in this topic? (a. History  b. ICT  c. Physical Education  d. Music)",
-                  "a": "b. ICT (إجابة مقترحة)"
+                  "a": "b. ICT"
                 }
               ]
             },
@@ -2075,7 +2075,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 1 Ex. 3 (box: trends - safely - digital natives - footprint - communicate) Fill: Gen Alpha are true (1) ____ who follow online (2) ____. They (3) ____ differently from older generations. Every online action leaves a (4) ____, so always post (5) ____.",
-                  "a": "(1) digital natives (2) trends (3) communicate (4) footprint (5) safely (إجابة مقترحة)"
+                  "a": "(1) digital natives (2) trends (3) communicate (4) footprint (5) safely"
                 },
                 {
                   "t": "think",
@@ -2084,97 +2084,97 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 1 (box: passive - active - choose - collected) Fill: Your (1) ____ footprint includes posts you (2) ____ to share, while your (3) ____ footprint includes hidden data (4) ____ by websites.",
-                  "a": "(1) active (2) choose (3) passive (4) collected (إجابة مقترحة)"
+                  "a": "(1) active (2) choose (3) passive (4) collected"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2.Grammar 1. While I ____, I fell down. (a. run  b. am running  c. was running  d. ran)",
-                  "a": "c. was running (إجابة مقترحة)"
+                  "a": "c. was running"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2.2. They ____ football when it started to rain. (a. played  b. were playing  c. are playing  d. play)",
-                  "a": "b. were playing (إجابة مقترحة)"
+                  "a": "b. were playing"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2.3. She ____ her leg while she ____. (a. broke / skated  b. was breaking / skated  c. broke / was skating  d. breaks / is skating)",
-                  "a": "c. broke / was skating (إجابة مقترحة)"
+                  "a": "c. broke / was skating"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2.4. When the teacher arrived, we ____ loudly. (a. talks  b. were talking  c. talk  d. are talking)",
-                  "a": "b. were talking (إجابة مقترحة)"
+                  "a": "b. were talking"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2.5. I ____ a strange noise while I ____ to sleep. (a. hear / am trying  b. heard / was trying  c. was hearing / tried  d. heard / tried)",
-                  "a": "b. heard / was trying (إجابة مقترحة)"
+                  "a": "b. heard / was trying"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2.6. The students ____ when the fire alarm ____. (a. studied / was going off  b. were studying / went off  c. studied / went off  d. study / goes off)",
-                  "a": "b. were studying / went off (إجابة مقترحة)"
+                  "a": "b. were studying / went off"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.Words 1. Gen Alpha are true ____ because they grew up with technology everywhere. (a. digital natives  b. designers  c. experts  d. conflicts)",
-                  "a": "a. digital natives (إجابة مقترحة)"
+                  "a": "a. digital natives"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.2. Always think before you post online to protect your ____. (a. creativity  b. digital footprint  c. point of view  d. schedule)",
-                  "a": "b. digital footprint (إجابة مقترحة)"
+                  "a": "b. digital footprint"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.3. Many kids use apps to ____ with friends through short videos. (a. brainstorm  b. communicate  c. stress  d. disappoint)",
-                  "a": "b. communicate (إجابة مقترحة)"
+                  "a": "b. communicate"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.4. A good online ____ includes time for both learning and fun. (a. empathy  b. balance  c. notification  d. moral)",
-                  "a": "b. balance (إجابة مقترحة)"
+                  "a": "b. balance"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.5. Gen Alpha often ____ new trends faster than adults. (a. misunderstand  b. discover  c. frustrate  d. limit)",
-                  "a": "b. discover (إجابة مقترحة)"
+                  "a": "b. discover"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.6. Showing ____ means understanding how others feel. (a. empathy  b. distraction  c. integrity  d. background)",
-                  "a": "a. empathy (إجابة مقترحة)"
+                  "a": "a. empathy"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.7. Your ____ includes everything you choose to share online. (a. active footprint  b. passive footprint  c. entertainment  d. strength)",
-                  "a": "a. active footprint (إجابة مقترحة)"
+                  "a": "a. active footprint"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3.8. ____ like YouTube and Instagram are popular with Gen Z and Gen Alpha. (a. Conflicts  b. Social media  c. Moral values  d. Practical skills)",
-                  "a": "b. Social media (إجابة مقترحة)"
+                  "a": "b. Social media"
                 },
                 {
                   "t": "reveal",
                   "q": "The Story Ex. 4 A.1 Yara helped her friend Amal by giving her ____. (a. tools  b. books  c. money  d. ideas)",
-                  "a": "d. ideas (إجابة مقترحة)"
+                  "a": "d. ideas"
                 },
                 {
                   "t": "reveal",
                   "q": "The Story Ex. 4 A.2 Amal was a ____ girl living in a village. (a. brave  b. curious  c. confident  d. a, b & c)",
-                  "a": "d. a, b & c (إجابة مقترحة)"
+                  "a": "d. a, b & c"
                 },
                 {
                   "t": "reveal",
                   "q": "The Story Ex. 4 B.1 What did Amal decide to make for the Creative Fair?",
-                  "a": "A talking robot. (إجابة مقترحة)"
+                  "a": "A talking robot."
                 },
                 {
                   "t": "reveal",
                   "q": "The Story Ex. 4 B.2 In your opinion, how did Amal use digital tools responsibly?",
-                  "a": "She used the internet only to look for ideas for her robot, she checked her sources to be sure she was learning from safe, trustworthy places, she asked for permission before downloading anything, and she never copied other people's work or shared her personal information. (إجابة مقترحة)"
+                  "a": "She used the internet only to look for ideas for her robot, she checked her sources to be sure she was learning from safe, trustworthy places, she asked for permission before downloading anything, and she never copied other people's work or shared her personal information."
                 }
               ]
             }
@@ -2216,27 +2216,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Where can you see different artworks?",
-                  "a": "In a gallery. (إجابة مقترحة)"
+                  "a": "In a gallery."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. Which of the following best describes the main goal of an artwork? (a. To match the colors in a room  b. To express personal thoughts and feelings  c. To follow artistic traditions and styles  d. To copy other famous artists' works)",
-                  "a": "b. To express personal thoughts and feelings (إجابة مقترحة)"
+                  "a": "b. To express personal thoughts and feelings"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. What message does the passage suggest every artwork carries? (a. A copy of the artist's previous work  b. Instructions on how to make artwork  c. A hidden story or emotional meaning  d. A historical fact or date)",
-                  "a": "c. A hidden story or emotional meaning (إجابة مقترحة)"
+                  "a": "c. A hidden story or emotional meaning"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. Why is creativity considered an important life skill?",
-                  "a": "It helps us solve problems, think in new and original ways, and express ourselves. (إجابة مقترحة)"
+                  "a": "It helps us solve problems, think in new and original ways, and express ourselves."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. What can you discover when you look closely at a piece of art?",
-                  "a": "New and interesting things, like the artist's hidden story or strong feeling. (إجابة مقترحة)"
+                  "a": "New and interesting things, like the artist's hidden story or strong feeling."
                 }
               ]
             },
@@ -2246,47 +2246,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: artwork → ?",
-                  "a": "a piece of creative work (إجابة مقترحة)"
+                  "a": "a piece of creative work"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: sculpture → ?",
-                  "a": "objects made by shaping materials like stone, wood, etc. (إجابة مقترحة)"
+                  "a": "objects made by shaping materials like stone, wood, etc."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: special → ?",
-                  "a": "more important than usual (إجابة مقترحة)"
+                  "a": "more important than usual"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: valuable → ?",
-                  "a": "worth a lot of money (إجابة مقترحة)"
+                  "a": "worth a lot of money"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: original → ?",
-                  "a": "the first copy of its kind (إجابة مقترحة)"
+                  "a": "the first copy of its kind"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6 (box: imagination - gallery - amazing - materials) 1. The painting is so ____ and colorful.",
-                  "a": "amazing (إجابة مقترحة)"
+                  "a": "amazing"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 2. Artists can use different ____ in their artwork.",
-                  "a": "materials (إجابة مقترحة)"
+                  "a": "materials"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 3. We went to the art ____ to see the new paintings.",
-                  "a": "gallery (إجابة مقترحة)"
+                  "a": "gallery"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 4. With a little ____, you can change simple ideas into amazing works of art.",
-                  "a": "imagination (إجابة مقترحة)"
+                  "a": "imagination"
                 },
                 {
                   "t": "teach",
@@ -2323,62 +2323,62 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 1. What challenging materials does the artist use?",
-                  "a": "Clay and metal. (إجابة مقترحة)"
+                  "a": "Clay and metal."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Match: colorful → ?",
-                  "a": "made up of many bright or different colors (إجابة مقترحة)"
+                  "a": "made up of many bright or different colors"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Match: clay → ?",
-                  "a": "a material used for making pottery and sculptures (إجابة مقترحة)"
+                  "a": "a material used for making pottery and sculptures"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Match: engage with → ?",
-                  "a": "to take part in something or become involved (إجابة مقترحة)"
+                  "a": "to take part in something or become involved"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Match: incredible → ?",
-                  "a": "very hard to believe; amazing (إجابة مقترحة)"
+                  "a": "very hard to believe; amazing"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Match: interactive → ?",
-                  "a": "allowing people to take part or respond directly (إجابة مقترحة)"
+                  "a": "allowing people to take part or respond directly"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Match: message → ?",
-                  "a": "information that you send to or receive from someone (إجابة مقترحة)"
+                  "a": "information that you send to or receive from someone"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 1. Youssef enjoys sharing his studio with others.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 2. Youssef believes every artwork should have a clear and strong message.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 3. Youssef only works with clay for his sculptures.",
-                  "a": "False (he uses clay, metal and paints) (إجابة مقترحة)"
+                  "a": "False (he uses clay, metal and paints)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 4. Youssef uses colorful paints to show different emotions.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 5. Youssef's next exhibit will not include interactive pieces.",
-                  "a": "False (it will include interactive pieces) (إجابة مقترحة)"
+                  "a": "False (it will include interactive pieces)"
                 },
                 {
                   "t": "teach",
@@ -2396,67 +2396,67 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 5 (use because, so, but, or although) 1. I failed my first test, ____ I didn't give up.",
-                  "a": "but (إجابة مقترحة)"
+                  "a": "but"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.2. ____ he was afraid of speaking, he still gave the presentation.",
-                  "a": "Although (إجابة مقترحة)"
+                  "a": "Although"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.3. He showed great effort, ____ the teacher was proud of him.",
-                  "a": "so (إجابة مقترحة)"
+                  "a": "so"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.4. I was nervous ____ it was my first time on stage.",
-                  "a": "because (إجابة مقترحة)"
+                  "a": "because"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5.5. She got high marks ____ the exam was difficult.",
-                  "a": "although (إجابة مقترحة)"
+                  "a": "although"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.1. I felt tired ____ I went to bed early. (a. because  b. but  c. although  d. so)",
-                  "a": "d. so (إجابة مقترحة)"
+                  "a": "d. so"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.2. Rahma was smiling ____ she wasn't feeling well. (a. although  b. and  c. so  d. because)",
-                  "a": "a. although (إجابة مقترحة)"
+                  "a": "a. although"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.3. Omar didn't study, ____ he failed the test. (a. because  b. so  c. but  d. although)",
-                  "a": "b. so (إجابة مقترحة)"
+                  "a": "b. so"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6.4. Malik wanted to go out ____ it was raining. (a. so  b. and  c. although  d. because)",
-                  "a": "c. although (إجابة مقترحة)"
+                  "a": "c. although"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7 (box: but - Although - because - so) 1. I was hungry. I made a sandwich.",
-                  "a": "I was hungry, so I made a sandwich. (إجابة مقترحة)"
+                  "a": "I was hungry, so I made a sandwich."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.2. Basem felt sick. He went to school.",
-                  "a": "Basem felt sick, but he went to school. (or: Although Basem felt sick, he went to school.) (إجابة مقترحة)"
+                  "a": "Basem felt sick, but he went to school. (or: Although Basem felt sick, he went to school.)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.3. Rodayna stayed home. She was unwell.",
-                  "a": "Rodayna stayed home because she was unwell. (إجابة مقترحة)"
+                  "a": "Rodayna stayed home because she was unwell."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7.4. They were nervous. They behaved quietly.",
-                  "a": "Although they were nervous, they behaved quietly. (إجابة مقترحة)"
+                  "a": "Although they were nervous, they behaved quietly."
                 }
               ]
             }
@@ -2485,62 +2485,62 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 2. When did Mahmoud Mokhtar die?",
-                  "a": "In 1934. (إجابة مقترحة)"
+                  "a": "In 1934."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. Where did Mahmoud Mokhtar go to art schools?",
-                  "a": "In Egypt and Paris. (إجابة مقترحة)"
+                  "a": "In Egypt and Paris."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. What were Mokhtar's most famous sculptures?",
-                  "a": "Nahdat Misr Statue and al-Khamaseen. (إجابة مقترحة)"
+                  "a": "Nahdat Misr Statue and al-Khamaseen."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. Why was Mokhtar's art important to Egypt?",
-                  "a": "He mixed old Egyptian art with new European styles, promoted Egyptian identity, and his work became a big symbol of Egypt. (إجابة مقترحة)"
+                  "a": "He mixed old Egyptian art with new European styles, promoted Egyptian identity, and his work became a big symbol of Egypt."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. When was Mahmoud Mokhtar born? (a. 1891  b. 1991  c. 1881  d. 1189)",
-                  "a": "a. 1891 (إجابة مقترحة)"
+                  "a": "a. 1891"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. What does al-Khamaseen sculpture show? (a. His trip to Paris  b. The opening of the art school  c. A woman and a storm  d. Meeting a famous singer)",
-                  "a": "c. A woman and a storm (إجابة مقترحة)"
+                  "a": "c. A woman and a storm"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. What kind of art did Mokhtar mix together? (a. Old Roman and Greek art  b. Ancient Egyptian and modern European art  c. African and Asian art  d. Only modern European art)",
-                  "a": "b. Ancient Egyptian and modern European art (إجابة مقترحة)"
+                  "a": "b. Ancient Egyptian and modern European art"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 (box: promote - national - recognition - participate - sculptor) 1. The museum held a ____ art competition to celebrate young artists.",
-                  "a": "national (إجابة مقترحة)"
+                  "a": "national"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 2. The ____ used clay to create a statue that showed the life of ordinary people.",
-                  "a": "sculptor (إجابة مقترحة)"
+                  "a": "sculptor"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 3. Many students ____ in the school's art fair.",
-                  "a": "participate (إجابة مقترحة)"
+                  "a": "participate"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 4. The artist received ____ for his work after it was displayed in a famous gallery.",
-                  "a": "recognition (إجابة مقترحة)"
+                  "a": "recognition"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 5. The school organized an exhibition to ____ creativity and teamwork.",
-                  "a": "promote (إجابة مقترحة)"
+                  "a": "promote"
                 }
               ]
             }
@@ -2569,62 +2569,62 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. What did the friends find one sunny morning?",
-                  "a": "An old map that showed a \"Hidden Island\" across the sea. (إجابة مقترحة)"
+                  "a": "An old map that showed a \"Hidden Island\" across the sea."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. The friends found an old map that showed a \"Hidden Island\" across the ____. (a. mountain  b. forest  c. river  d. sea)",
-                  "a": "d. sea (إجابة مقترحة)"
+                  "a": "d. sea"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. Before they left, the friends agreed that no one was the boss, and they would ____ together. (a. argue  b. work  c. eat  d. race)",
-                  "a": "b. work (إجابة مقترحة)"
+                  "a": "b. work"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. Malik enjoyed ____ the scenery as they sailed to the island. (a. singing  b. eating  c. drawing  d. sleeping)",
-                  "a": "c. drawing (إجابة مقترحة)"
+                  "a": "c. drawing"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 4. Although they were all different, the friends ____ each other's thoughts. (a. ignored  b. criticized  c. respected  d. forgot)",
-                  "a": "c. respected (إجابة مقترحة)"
+                  "a": "c. respected"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 1. What did the group of friends find one sunny morning?",
-                  "a": "An old map of the Hidden Island. (إجابة مقترحة)"
+                  "a": "An old map of the Hidden Island."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 2. Who was the bravest friend who suggested going on an adventure?",
-                  "a": "Hany. (إجابة مقترحة)"
+                  "a": "Hany."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 3. How did Sami feel when he shared his ideas for the first time?",
-                  "a": "He felt free. (إجابة مقترحة)"
+                  "a": "He felt free."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 1. Why did they agree that \"no one is the boss\"?",
-                  "a": "Because they were all different and each of them had ideas to give. The rule meant they would work together and listen to everyone, so nobody would give orders and shy Sami could share his ideas for the first time. (إجابة مقترحة)"
+                  "a": "Because they were all different and each of them had ideas to give. The rule meant they would work together and listen to everyone, so nobody would give orders and shy Sami could share his ideas for the first time."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 2. How did having respect help the group?",
-                  "a": "Respect let them be different and still act as one team: they appreciated nature and each other, Malik drew what he loved, Sami felt free to speak, and they all listened to each other's thoughts, so the adventure went well. (إجابة مقترحة)"
+                  "a": "Respect let them be different and still act as one team: they appreciated nature and each other, Malik drew what he loved, Sami felt free to speak, and they all listened to each other's thoughts, so the adventure went well."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 3. Why did Sami feel free to share his ideas for the first time?",
-                  "a": "Because the group agreed that no one is the boss and that everyone's ideas are listened to, and because they respected each other's thoughts. In that safe atmosphere his shyness did not stop him. (إجابة مقترحة)"
+                  "a": "Because the group agreed that no one is the boss and that everyone's ideas are listened to, and because they respected each other's thoughts. In that safe atmosphere his shyness did not stop him."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. Critical thinking 4. What would happen if someone refused to listen to others' ideas?",
-                  "a": "The rule that no one is the boss would break: the shy members would stop sharing, the group would lose ideas and could argue, and the adventure would be less fun. Listening to each other is what kept them together. (إجابة مقترحة)"
+                  "a": "The rule that no one is the boss would break: the shy members would stop sharing, the group would lose ideas and could argue, and the adventure would be less fun. Listening to each other is what kept them together."
                 }
               ]
             }
@@ -2657,22 +2657,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2. 1. What kind of materials did the artist use to make the special sculpture?",
-                  "a": "Paper and metal. (إجابة مقترحة)"
+                  "a": "Paper and metal."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2. 2. Why doesn't all art receive recognition immediately?",
-                  "a": "Because it can take time for people to connect with an artist's style. (إجابة مقترحة)"
+                  "a": "Because it can take time for people to connect with an artist's style."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2. 3. What does the tourist believe about simple art?",
-                  "a": "Even simple art can have a powerful message. (إجابة مقترحة)"
+                  "a": "Even simple art can have a powerful message."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2. 4. If you were an artist, what would you like to make? Why?",
-                  "a": "If I were an artist, I would like to make a sculpture from simple materials like paper and metal, because the text shows that ordinary materials can become something original and special, and I would like people to find a message in it. (إجابة مقترحة)"
+                  "a": "If I were an artist, I would like to make a sculpture from simple materials like paper and metal, because the text shows that ordinary materials can become something original and special, and I would like people to find a message in it."
                 }
               ]
             },
@@ -2695,27 +2695,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Dialog (1) This painting is so ____. I love its bright colors.",
-                  "a": "amazing (إجابة مقترحة)"
+                  "a": "amazing"
                 },
                 {
                   "t": "reveal",
                   "q": "(2) The artist used different ____ like (3) ____ and metal.",
-                  "a": "(2) materials (3) fabric (إجابة مقترحة)"
+                  "a": "(2) materials (3) fabric"
                 },
                 {
                   "t": "reveal",
                   "q": "(4) His work is ____.",
-                  "a": "original (إجابة مقترحة)"
+                  "a": "original"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) he used a lot of imagination and ____.",
-                  "a": "creativity (إجابة مقترحة)"
+                  "a": "creativity"
                 },
                 {
                   "t": "reveal",
                   "q": "(6) I think he ____ more (7) ____.",
-                  "a": "(6) deserves (7) recognition (إجابة مقترحة)"
+                  "a": "(6) deserves (7) recognition"
                 }
               ]
             }
@@ -2739,32 +2739,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Email gap (1) and (2)",
-                  "a": "creativity and imagination (إجابة مقترحة)"
+                  "a": "creativity and imagination"
                 },
                 {
                   "t": "reveal",
                   "q": "(3) An ____ can be a painter, a musician...",
-                  "a": "artist (إجابة مقترحة)"
+                  "a": "artist"
                 },
                 {
                   "t": "reveal",
                   "q": "(4) acted in many ____ movies",
-                  "a": "amazing (إجابة مقترحة)"
+                  "a": "amazing"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) made him a ____ of Egyptian cinema",
-                  "a": "star (إجابة مقترحة)"
+                  "a": "star"
                 },
                 {
                   "t": "reveal",
                   "q": "(6) a famous Egyptian ____",
-                  "a": "actress (إجابة مقترحة)"
+                  "a": "actress"
                 },
                 {
                   "t": "reveal",
                   "q": "(7) Her ____ roles as a kind mother",
-                  "a": "original (إجابة مقترحة)"
+                  "a": "original"
                 },
                 {
                   "t": "think",
@@ -2773,7 +2773,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (email of 90-100 words)",
-                  "a": "Hi Eyad,\nHow are you? I hope you are well. I am writing to tell you about the kind of art I like most: painting. I like it because it lets me express my feelings and my imagination without words. My favourite artist uses bright colours and simple shapes, and his pictures look original and amazing. Sometimes I copy a small part of his work to learn from it. I also like that a painting can carry a message that each person understands differently. Write back soon and tell me about your favourite art.\nYours,\nMona (إجابة مقترحة)"
+                  "a": "Hi Eyad,\nHow are you? I hope you are well. I am writing to tell you about the kind of art I like most: painting. I like it because it lets me express my feelings and my imagination without words. My favourite artist uses bright colours and simple shapes, and his pictures look original and amazing. Sometimes I copy a small part of his work to learn from it. I also like that a painting can carry a message that each person understands differently. Write back soon and tell me about your favourite art.\nYours,\nMona"
                 }
               ]
             }
@@ -2788,57 +2788,57 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. The clever students ____ a plan for the school project. (a. make  b. throw  c. point  d. neglect)",
-                  "a": "a. make (إجابة مقترحة)"
+                  "a": "a. make"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. Rodyna can ____ her thoughts through writing stories. (a. finish  b. paint  c. damage  d. express)",
-                  "a": "d. express (إجابة مقترحة)"
+                  "a": "d. express"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. Children have strong ____ to create stories. (a. imagination  b. bag  c. pencil  d. picture)",
-                  "a": "a. imagination (إجابة مقترحة)"
+                  "a": "a. imagination"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. Their ____ allows them to invent new things. (a. model  b. creativity  c. routine  d. laziness)",
-                  "a": "b. creativity (إجابة مقترحة)"
+                  "a": "b. creativity"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. The painting was so (amazing - boring) that everyone loved it.",
-                  "a": "amazing (إجابة مقترحة)"
+                  "a": "amazing"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. The gallery was full of (heavy - creative) artwork.",
-                  "a": "creative (إجابة مقترحة)"
+                  "a": "creative"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. ...to make her painting (colorful - quiet).",
-                  "a": "colorful (إجابة مقترحة)"
+                  "a": "colorful"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 3 (use because - so - but - although).The painting was colorful, ____ it didn't win the competition.",
-                  "a": "but (or although) (إجابة مقترحة)"
+                  "a": "but (or although)"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 3 (use because - so - but - although).She loves drawing, ____ she takes an art class every week.",
-                  "a": "so (إجابة مقترحة)"
+                  "a": "so"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 3 (use because - so - but - although).He didn't finish the sculpture ____ he ran out of time.",
-                  "a": "because (إجابة مقترحة)"
+                  "a": "because"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 3 (use because - so - but - although).____ the painting is creative, some people don't like it.",
-                  "a": "Although (إجابة مقترحة)"
+                  "a": "Although"
                 },
                 {
                   "t": "think",
@@ -2847,7 +2847,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "C. Writing Ex. 4 (email of 90-100 words)",
-                  "a": "Hi Salma,\nHow are you? I want to tell you about something interesting I learned in this unit. I learned that art is much more than painting: it can be a sculpture, a song, a performance, or even a short video. Our teacher told us about Omar Sharif and Amina Rizk, and how their talent made them stars of Egyptian cinema. I also learned that many artists are recognised only later, when people finally connect with their style. I now look at museum pieces in a new way. Write back soon!\nYours,\nNour (إجابة مقترحة)"
+                  "a": "Hi Salma,\nHow are you? I want to tell you about something interesting I learned in this unit. I learned that art is much more than painting: it can be a sculpture, a song, a performance, or even a short video. Our teacher told us about Omar Sharif and Amina Rizk, and how their talent made them stars of Egyptian cinema. I also learned that many artists are recognised only later, when people finally connect with their style. I now look at museum pieces in a new way. Write back soon!\nYours,\nNour"
                 },
                 {
                   "t": "teach",
@@ -2893,42 +2893,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Was Rokaya happy with her two visits?",
-                  "a": "Yes, she was. She called both countries full of rich culture and unforgettable experiences. (إجابة مقترحة)"
+                  "a": "Yes, she was. She called both countries full of rich culture and unforgettable experiences."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. What two countries did Rokaya visit last year?",
-                  "a": "Japan and Morocco. (إجابة مقترحة)"
+                  "a": "Japan and Morocco."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. From the text, which city do you think was quieter, Tokyo or Marrakech?",
-                  "a": "Tokyo (Marrakech had stronger energy in the streets). (إجابة مقترحة: inference)"
+                  "a": "Tokyo (Marrakech had stronger energy in the streets). (inference)"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. Which city has more population, Tokyo or Marrakech?",
-                  "a": "Tokyo. (إجابة مقترحة)"
+                  "a": "Tokyo."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 4. What does Rokaya think of Mount Fuji?",
-                  "a": "She thinks it is quiet, powerful, and more impressive than any mountain she has visited before. (إجابة مقترحة)"
+                  "a": "She thinks it is quiet, powerful, and more impressive than any mountain she has visited before."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. Rokaya visited ____. (a. Asia  b. America  c. Europe  d. Australia)",
-                  "a": "a. Asia (إجابة مقترحة)"
+                  "a": "a. Asia"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. Rokaya said the people of Tokyo are ____. (a. noisy  b. impolite  c. lazy  d. respectful)",
-                  "a": "d. respectful (إجابة مقترحة)"
+                  "a": "d. respectful"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. What traditional food did Rokaya have in Morocco? (a. Sushi  b. Tagine  c. Ramen  d. Pizza)",
-                  "a": "b. Tagine (إجابة مقترحة)"
+                  "a": "b. Tagine"
                 }
               ]
             },
@@ -2938,52 +2938,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 5 (match column A with column B) Match: continent → ?",
-                  "a": "a group of countries on one large land area (إجابة مقترحة)"
+                  "a": "a group of countries on one large land area"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: capital → ?",
-                  "a": "the main city of a country (إجابة مقترحة)"
+                  "a": "the main city of a country"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: landmark → ?",
-                  "a": "a famous place or building people visit (إجابة مقترحة)"
+                  "a": "a famous place or building people visit"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: population → ?",
-                  "a": "the number of people living in a place (إجابة مقترحة)"
+                  "a": "the number of people living in a place"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: tradition → ?",
-                  "a": "a custom that people do regularly (إجابة مقترحة)"
+                  "a": "a custom that people do regularly"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6 (box: ceremony - explored - population - culture - unforgettable) 1. We ____ the old city and took many photos.",
-                  "a": "explored (إجابة مقترحة)"
+                  "a": "explored"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 2. Cairo has a large ____ of over 20 million people.",
-                  "a": "population (إجابة مقترحة)"
+                  "a": "population"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 3. Egyptian ____ includes ancient history, music, and food.",
-                  "a": "culture (إجابة مقترحة)"
+                  "a": "culture"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 4. The trip to Cairo was ____ because I saw the pyramids.",
-                  "a": "unforgettable (إجابة مقترحة)"
+                  "a": "unforgettable"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 6. 5. We watched a traditional wedding ____ during the festival.",
-                  "a": "ceremony (إجابة مقترحة)"
+                  "a": "ceremony"
                 },
                 {
                   "t": "teach",
@@ -3020,62 +3020,62 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 2. Circle the words you hear: the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask.",
-                  "a": "All of them except \"hospital\". (إجابة مقترحة)"
+                  "a": "All of them except \"hospital\"."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Match: treasure → ?",
-                  "a": "a collection of valuable things like gold, silver, or jewels (إجابة مقترحة)"
+                  "a": "a collection of valuable things like gold, silver, or jewels"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Match: souvenirs → ?",
-                  "a": "small things people buy or keep to remember a place or trip (إجابة مقترحة)"
+                  "a": "small things people buy or keep to remember a place or trip"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Match: mysterious → ?",
-                  "a": "something strange or unknown that makes you curious (إجابة مقترحة)"
+                  "a": "something strange or unknown that makes you curious"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Match: mummies → ?",
-                  "a": "dead bodies that have been preserved for a long time, especially in ancient Egypt (إجابة مقترحة)"
+                  "a": "dead bodies that have been preserved for a long time, especially in ancient Egypt"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Match: mask → ?",
-                  "a": "a cover for the face, often used in celebrations, shows, or for protection (إجابة مقترحة)"
+                  "a": "a cover for the face, often used in celebrations, shows, or for protection"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. Where is the Grand Egyptian Museum located? (a. In the New Administrative Capital  b. Near the Pyramids of Giza  c. In Khan El-Khalili Bazaar  d. In Tahrir Square)",
-                  "a": "b. Near the Pyramids of Giza (إجابة مقترحة)"
+                  "a": "b. Near the Pyramids of Giza"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. What can visitors do at Khan El-Khalili Bazaar? (a. See ancient mummies  b. Take photos of the Sphinx  c. Buy souvenirs  d. Visit government offices)",
-                  "a": "c. Buy souvenirs (إجابة مقترحة)"
+                  "a": "c. Buy souvenirs"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. What is the New Administrative Capital? (a. A new museum near the pyramids  b. A modern city built to help with life in Cairo  c. The place where Tutankhamun's mask is kept  d. An old market in central Cairo)",
-                  "a": "b. A modern city built to help with life in Cairo (إجابة مقترحة)"
+                  "a": "b. A modern city built to help with life in Cairo"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 1. What is the name of the tour guide?",
-                  "a": "Karim. (إجابة مقترحة)"
+                  "a": "Karim."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 2. How old are the Pyramids of Giza?",
-                  "a": "Over 4500 years old. (إجابة مقترحة)"
+                  "a": "Over 4500 years old."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 3. What does the Sphinx look like?",
-                  "a": "It has the body of a lion and the head of a human. (إجابة مقترحة)"
+                  "a": "It has the body of a lion and the head of a human."
                 },
                 {
                   "t": "teach",
@@ -3093,52 +3093,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 1. The population in Marrakech is (smaller / the smallest) than Tokyo's.",
-                  "a": "smaller (إجابة مقترحة)"
+                  "a": "smaller"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 2. Tokyo is one of the (most / more) organized places I've ever seen.",
-                  "a": "most (إجابة مقترحة)"
+                  "a": "most"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 3. Cairo is the (bigger / biggest) city in Egypt.",
-                  "a": "biggest (إجابة مقترحة)"
+                  "a": "biggest"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 4. Mount Fuji is the (most / more) impressive than any mountain I've visited before.",
-                  "a": "more (\"more impressive than\") (إجابة مقترحة)"
+                  "a": "more (\"more impressive than\")"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 5. Salma is (more / the most) intelligent girl in the class.",
-                  "a": "the most (إجابة مقترحة)"
+                  "a": "the most"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 1. This museum is much ____ (interesting) than the one we visited last week.",
-                  "a": "more interesting (إجابة مقترحة)"
+                  "a": "more interesting"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 2. July is usually the ____ (hot) month of the year in Egypt.",
-                  "a": "hottest (إجابة مقترحة)"
+                  "a": "hottest"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 3. My hometown is ____ (quiet) than Cairo.",
-                  "a": "quieter (إجابة مقترحة)"
+                  "a": "quieter"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 4. That was the ____ (expensive) meal I've ever had on a trip!",
-                  "a": "most expensive (إجابة مقترحة)"
+                  "a": "most expensive"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 5. I think traveling by train is ____ (comfortable) than flying.",
-                  "a": "more comfortable (إجابة مقترحة)"
+                  "a": "more comfortable"
                 }
               ]
             }
@@ -3167,67 +3167,67 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. What is the main idea of the passage?",
-                  "a": "It tells about four amazing places to visit around the world: Petra, Machu Picchu, Reykjavik and Chefchaouen. (إجابة مقترحة)"
+                  "a": "It tells about four amazing places to visit around the world: Petra, Machu Picchu, Reykjavik and Chefchaouen."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. How can visitors reach Machu Picchu?",
-                  "a": "By train or by hiking the famous Inca Trail. (إجابة مقترحة)"
+                  "a": "By train or by hiking the famous Inca Trail."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. Why is the city of Chefchaouen special?",
-                  "a": "It is famous for its blue streets and houses; walking there feels like being inside a painting. (إجابة مقترحة)"
+                  "a": "It is famous for its blue streets and houses; walking there feels like being inside a painting."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 4. Which of these places would you most like to visit and why?",
-                  "a": "I would most like to visit Petra in Jordan, because it is an ancient city carved into red rocks, more than 2,000 years old, and its most famous building, the Treasury, is one of the New Seven Wonders of the World. The choice is the student's own: any of the four places is right if the reason comes from the text, for example Chefchaouen, whose blue streets were believed to bring peace and happiness. (إجابة مقترحة)"
+                  "a": "I would most like to visit Petra in Jordan, because it is an ancient city carved into red rocks, more than 2,000 years old, and its most famous building, the Treasury, is one of the New Seven Wonders of the World. The choice is the student's own: any of the four places is right if the reason comes from the text, for example Chefchaouen, whose blue streets were believed to bring peace and happiness."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4 (box: memories - Lagoon - carved - trading - destinations) 1. Paris and Tokyo are popular travel ____ for tourists around the world.",
-                  "a": "destinations (إجابة مقترحة)"
+                  "a": "destinations"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. My trip to the mountains gave me great ____ that I will never forget.",
-                  "a": "memories (إجابة مقترحة)"
+                  "a": "memories"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. Tourists enjoy the Blue ____ in Iceland.",
-                  "a": "Lagoon (إجابة مقترحة)"
+                  "a": "Lagoon"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 4. The ancient statue was ____ from a single piece of stone.",
-                  "a": "carved (إجابة مقترحة)"
+                  "a": "carved"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 5. Long ago, this city became rich by ____ spices and silk.",
-                  "a": "trading (إجابة مقترحة)"
+                  "a": "trading"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: trail → ?",
-                  "a": "a path or way for walking (إجابة مقترحة)"
+                  "a": "a path or way for walking"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: lagoon → ?",
-                  "a": "a small lake near the sea (إجابة مقترحة)"
+                  "a": "a small lake near the sea"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: charm → ?",
-                  "a": "a special beauty or attraction (إجابة مقترحة)"
+                  "a": "a special beauty or attraction"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: glacier → ?",
-                  "a": "a large mass of ice that moves slowly (إجابة مقترحة)"
+                  "a": "a large mass of ice that moves slowly"
                 },
                 {
                   "t": "teach",
@@ -3260,52 +3260,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. They found strange plants, colorful birds, and mysterious ____. (a. houses  b. cars  c. caves  d. schools)",
-                  "a": "c. caves (إجابة مقترحة)"
+                  "a": "c. caves"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. Hany suggested they split into pairs to explore, but told them to stay close and ____. (a. quiet  b. safe  c. fast  d. noisy)",
-                  "a": "b. safe (إجابة مقترحة)"
+                  "a": "b. safe"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. Malik used his creativity to ____ maps of the island. (a. buy  b. tear  c. draw  d. read)",
-                  "a": "c. draw (إجابة مقترحة)"
+                  "a": "c. draw"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 4. Sami said he felt free to ____ when they sat by the water. (a. leave  b. be himself  c. argue  d. eat more)",
-                  "a": "b. be himself (إجابة مقترحة)"
+                  "a": "b. be himself"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. Where did the friends find strange plants and mysterious caves?",
-                  "a": "On the Hidden Island. (إجابة مقترحة)"
+                  "a": "On the Hidden Island."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. What did Hany discover on the island?",
-                  "a": "The text does not say that Hany discovered anything himself. Together the friends found beautiful shells, shiny stones and a waterfall; the hidden cave was Sami's discovery and the maps were Malik's. Hany suggested splitting into pairs and staying close and safe. (إجابة مقترحة)"
+                  "a": "The text does not say that Hany discovered anything himself. Together the friends found beautiful shells, shiny stones and a waterfall; the hidden cave was Sami's discovery and the maps were Malik's. Hany suggested splitting into pairs and staying close and safe."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. Why did the friends smile when Sami said he felt free to be himself?",
-                  "a": "Because they knew freedom isn't about doing anything you want, but about respecting one another, listening and working together. (إجابة مقترحة)"
+                  "a": "Because they knew freedom isn't about doing anything you want, but about respecting one another, listening and working together."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 4. What did Hany suggest doing?",
-                  "a": "To split into pairs and explore, but stay close and safe. (إجابة مقترحة)"
+                  "a": "To split into pairs and explore, but stay close and safe."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 1. Why do you think Hany asked the group to stay close and safe?",
-                  "a": "Because the island was strange and unknown: they had found strange plants, colourful birds and mysterious caves, so staying close and in pairs meant nobody would get lost or hurt. Faris then led his group carefully to make sure no one was hurt, which is exactly what Hany wanted. (إجابة مقترحة)"
+                  "a": "Because the island was strange and unknown: they had found strange plants, colourful birds and mysterious caves, so staying close and in pairs meant nobody would get lost or hurt. Faris then led his group carefully to make sure no one was hurt, which is exactly what Hany wanted."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 2. What lesson did the friends learn at the end?",
-                  "a": "That freedom is not doing anything you want: it is respecting one another, listening and working together. Sami says he feels free to be himself, and the friends smile because they understand that this freedom comes with respect. (إجابة مقترحة)"
+                  "a": "That freedom is not doing anything you want: it is respecting one another, listening and working together. Sami says he feels free to be himself, and the friends smile because they understand that this freedom comes with respect."
                 }
               ]
             }
@@ -3338,22 +3338,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 1. What continent has Noura visited?",
-                  "a": "Europe. (إجابة مقترحة)"
+                  "a": "Europe."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 2. What is the most impressive landmark Noura has seen?",
-                  "a": "The Colosseum. (إجابة مقترحة)"
+                  "a": "The Colosseum."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 3. Why do people bring souvenirs from their travels?",
-                  "a": "To keep a memory of the place. Nada bought a necklace in London and calls it the most beautiful souvenir she has ever had, and in the dialog about the Temple of Horus a small statue of Horus reminds Rodayna of her visit. A souvenir also carries part of the local culture, because it is often made by a local artist. (إجابة مقترحة)"
+                  "a": "To keep a memory of the place. Nada bought a necklace in London and calls it the most beautiful souvenir she has ever had, and in the dialog about the Temple of Horus a small statue of Horus reminds Rodayna of her visit. A souvenir also carries part of the local culture, because it is often made by a local artist."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (ask and answer questions, then switch roles). 4. How is travel helpful for learning about different cultures?",
-                  "a": "Because you meet the landmarks and the local traditions yourself instead of only reading about them: Noura visited the Colosseum and learned about many local traditions, and she says travel is one of the best ways to learn about the world. You also try traditional food, hear a new language and see how people live. (إجابة مقترحة)"
+                  "a": "Because you meet the landmarks and the local traditions yourself instead of only reading about them: Noura visited the Colosseum and learned about many local traditions, and she says travel is one of the best ways to learn about the world. You also try traditional food, hear a new language and see how people live."
                 }
               ]
             },
@@ -3376,42 +3376,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1) It was one of the most ____ trips we've ever had!",
-                  "a": "impressive (إجابة مقترحة)"
+                  "a": "impressive"
                 },
                 {
                   "t": "reveal",
                   "q": "(2) beautifully ____ statues of ancient Egyptian kings",
-                  "a": "carved (إجابة مقترحة)"
+                  "a": "carved"
                 },
                 {
                   "t": "reveal",
                   "q": "(3) We stayed for ____.",
-                  "a": "a while (إجابة مقترحة)"
+                  "a": "a while"
                 },
                 {
                   "t": "reveal",
                   "q": "(4) I bought a small statue of Horus as a ____.",
-                  "a": "souvenir (إجابة مقترحة)"
+                  "a": "souvenir"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) It's made by a ____ artist from Edfu.",
-                  "a": "local (إجابة مقترحة)"
+                  "a": "local"
                 },
                 {
                   "t": "reveal",
                   "q": "(6) They were so ____, with pictures of the temple at sunset.",
-                  "a": "colorful (إجابة مقترحة)"
+                  "a": "colorful"
                 },
                 {
                   "t": "reveal",
                   "q": "(7) I had a sense of ____.",
-                  "a": "peace (إجابة مقترحة)"
+                  "a": "peace"
                 },
                 {
                   "t": "reveal",
                   "q": "(8) this trip gave us the best ____ we'll keep forever.",
-                  "a": "memory (إجابة مقترحة)"
+                  "a": "memory"
                 }
               ]
             }
@@ -3435,27 +3435,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Post gap (1)",
-                  "a": "organized (إجابة مقترحة)"
+                  "a": "organized"
                 },
                 {
                   "t": "reveal",
                   "q": "Post gap (2)",
-                  "a": "culture (إجابة مقترحة)"
+                  "a": "culture"
                 },
                 {
                   "t": "reveal",
                   "q": "Post gap (3)",
-                  "a": "ceremony (إجابة مقترحة)"
+                  "a": "ceremony"
                 },
                 {
                   "t": "reveal",
                   "q": "Post gap (4)",
-                  "a": "souvenirs (إجابة مقترحة)"
+                  "a": "souvenirs"
                 },
                 {
                   "t": "reveal",
                   "q": "Post gap (5)",
-                  "a": "treasures (إجابة مقترحة)"
+                  "a": "treasures"
                 },
                 {
                   "t": "think",
@@ -3464,7 +3464,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (social media post of 90-100 words)",
-                  "a": "My trip to Aswan was unforgettable! I started at a Nubian village, where the houses are painted in bright colours. The people were so kind and told us about their traditional music. I watched a beautiful ceremony at sunset and took a boat on the Nile. I bought small souvenirs made by local artists and tasted traditional food that I will never forget. The best part was learning how old and rich this culture is. If you love history and friendly people, Aswan is the place for you! #Aswan #Egypt #Travel (إجابة مقترحة)"
+                  "a": "My trip to Aswan was unforgettable! I started at a Nubian village, where the houses are painted in bright colours. The people were so kind and told us about their traditional music. I watched a beautiful ceremony at sunset and took a boat on the Nile. I bought small souvenirs made by local artists and tasted traditional food that I will never forget. The best part was learning how old and rich this culture is. If you love history and friendly people, Aswan is the place for you! #Aswan #Egypt #Travel"
                 }
               ]
             }
@@ -3484,72 +3484,72 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1 (T or F) 1 Traveling helps you learn about other cultures.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1 (T or F) 2 Most people travel only to places they know.",
-                  "a": "False (إجابة مقترحة)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1 (T or F) 3 You can hear new languages when you travel.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1 (T or F) 4 Traveling can help you understand people better.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2 (box: continent - capital - tradition - explore - population) 1 Cairo is the ____ city of Egypt.",
-                  "a": "capital (إجابة مقترحة)"
+                  "a": "capital"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2 2 Asia is the largest ____ in the world.",
-                  "a": "continent (إجابة مقترحة)"
+                  "a": "continent"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2 3 We want to ____ different countries and cultures.",
-                  "a": "explore (إجابة مقترحة)"
+                  "a": "explore"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2 4 Giving gifts at Eid is an important ____ in many countries.",
-                  "a": "tradition (إجابة مقترحة)"
+                  "a": "tradition"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2 5 The ____ of China is more than one billion people.",
-                  "a": "population (إجابة مقترحة)"
+                  "a": "population"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3 (C comparative / S superlative) 1 Alexandria is bigger than Tanta.",
-                  "a": "C (comparative) (إجابة مقترحة)"
+                  "a": "C (comparative)"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3 (C comparative / S superlative) 2 Cairo is Africa's largest city.",
-                  "a": "S (superlative) (إجابة مقترحة)"
+                  "a": "S (superlative)"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3 (C comparative / S superlative) 3 This is the biggest museum in the city.",
-                  "a": "S (superlative) (إجابة مقترحة)"
+                  "a": "S (superlative)"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3 (C comparative / S superlative) 4 Sama is tall, but Ahmed is taller.",
-                  "a": "C (comparative) (إجابة مقترحة)"
+                  "a": "C (comparative)"
                 },
                 {
                   "t": "reveal",
                   "q": "C.Ex. 3 (C comparative / S superlative) 5 Canada is colder than Mexico.",
-                  "a": "C (comparative) (إجابة مقترحة)"
+                  "a": "C (comparative)"
                 },
                 {
                   "t": "think",
@@ -3558,7 +3558,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "D. Writing Ex. 4 (paragraph of 90-100 words)",
-                  "a": "A country I like very much is Italy. It is famous for its long history, its art and its food. Rome has the Colosseum, one of the oldest landmarks in the world, and Venice has streets of water instead of roads. I would love to try traditional Italian pizza and pasta in the place where they were made. Italians also celebrate many colourful ceremonies and festivals, so there is always something to see. Italy is more crowded than my city, but its culture makes it a country I hope to visit one day. (إجابة مقترحة)"
+                  "a": "A country I like very much is Italy. It is famous for its long history, its art and its food. Rome has the Colosseum, one of the oldest landmarks in the world, and Venice has streets of water instead of roads. I would love to try traditional Italian pizza and pasta in the place where they were made. Italians also celebrate many colourful ceremonies and festivals, so there is always something to see. Italy is more crowded than my city, but its culture makes it a country I hope to visit one day."
                 },
                 {
                   "t": "teach",
@@ -3600,32 +3600,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. The first step in turning an idea into an invention is ____. (a. building a model  b. making a plan  c. finding a problem  d. showing it to other people)",
-                  "a": "c. finding a problem (إجابة مقترحة)"
+                  "a": "c. finding a problem"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. A \"model\" of an idea is used for ____. (a. selling the invention  b. testing if the idea works  c. finding a problem to solve  d. drawing a picture of the invention)",
-                  "a": "b. testing if the idea works (إجابة مقترحة)"
+                  "a": "b. testing if the idea works"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. The final step mentioned in the text is ____. (a. thinking of ways to solve the problem  b. testing the model  c. making a plan  d. showing or selling the invention)",
-                  "a": "d. showing or selling the invention (إجابة مقترحة)"
+                  "a": "d. showing or selling the invention"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 4. According to the text, the most important thing about an invention is ____. (a. how big it is  b. how difficult it is  c. the people who make it  d. the impact it has on people)",
-                  "a": "d. the impact it has on people (إجابة مقترحة)"
+                  "a": "d. the impact it has on people"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. How do inventors start to think of ways to solve a problem?",
-                  "a": "They look at the world, ask \"What could be better?\", find a problem and then think of ways to solve it. (إجابة مقترحة)"
+                  "a": "They look at the world, ask \"What could be better?\", find a problem and then think of ways to solve it."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. Why is it important to test your model and make changes if it doesn't work well?",
-                  "a": "To check that it works, is safe and can be better; if it doesn't work, you change it and test it again. (إجابة مقترحة)"
+                  "a": "To check that it works, is safe and can be better; if it doesn't work, you change it and test it again."
                 }
               ]
             },
@@ -3635,27 +3635,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: complex → ?",
-                  "a": "something that has many parts and may be difficult to understand (إجابة مقترحة)"
+                  "a": "something that has many parts and may be difficult to understand"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: impact → ?",
-                  "a": "a strong effect that something has on someone or something (إجابة مقترحة)"
+                  "a": "a strong effect that something has on someone or something"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: step → ?",
-                  "a": "an action in a series that is part of a process or procedure (إجابة مقترحة)"
+                  "a": "an action in a series that is part of a process or procedure"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: thought → ?",
-                  "a": "an idea, opinion, or something that comes to your mind (إجابة مقترحة)"
+                  "a": "an idea, opinion, or something that comes to your mind"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. Match: version → ?",
-                  "a": "a particular form of something that is different from others of the same type (إجابة مقترحة)"
+                  "a": "a particular form of something that is different from others of the same type"
                 },
                 {
                   "t": "teach",
@@ -3697,67 +3697,67 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 2. 1. Ahmed Zewail was born in ____. (a. Cairo  b. Alexandria  c. Damanhur  d. Giza)",
-                  "a": "c. Damanhur (إجابة مقترحة)"
+                  "a": "c. Damanhur"
                 },
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 2. 2. Zewail became a professor of chemistry at ____. (a. Harvard University  b. Cairo University  c. Oxford University  d. California Institute of Technology)",
-                  "a": "d. California Institute of Technology (إجابة مقترحة)"
+                  "a": "d. California Institute of Technology"
                 },
                 {
                   "t": "reveal",
                   "q": "Listening Ex. 2. 3. The Nobel Prize Zewail received was in ____. (a. Physics  b. Medicine  c. Chemistry  d. Literature)",
-                  "a": "c. Chemistry (إجابة مقترحة)"
+                  "a": "c. Chemistry"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 (T or F). T/F 1. Zewail's most famous discovery was in astronomy.",
-                  "a": "False (إجابة مقترحة)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 (T or F). T/F 2. He studied first at Alexandria University.",
-                  "a": "True (إجابة مقترحة)"
+                  "a": "True"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 (T or F). T/F 3. Zewail was the second Arab scientist to receive the Nobel Prize in Chemistry.",
-                  "a": "False (إجابة مقترحة)"
+                  "a": "False"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. In which year did Zewail win the Nobel Prize?",
-                  "a": "In 1999. (إجابة مقترحة)"
+                  "a": "In 1999."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. If Zewail were alive, what would he do?",
-                  "a": "He would be proud of a lot of young inventors. (إجابة مقترحة)"
+                  "a": "He would be proud of a lot of young inventors."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. What did Zewail always believe in?",
-                  "a": "The power of education. He always advised young people to work hard, read more and never give up. (إجابة مقترحة)"
+                  "a": "The power of education. He always advised young people to work hard, read more and never give up."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 (box: inventors - workhard - scientific - success) 1. Zewail's ____ discovery opened the door for new research.",
-                  "a": "scientific (إجابة مقترحة)"
+                  "a": "scientific"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 2. He always advised young people to ____.",
-                  "a": "work hard (إجابة مقترحة)"
+                  "a": "work hard"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 3. If students work hard like Zewail, they will achieve great ____.",
-                  "a": "success (إجابة مقترحة)"
+                  "a": "success"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5. 4. Zewail inspired a lot of young scientists and ____.",
-                  "a": "inventors (إجابة مقترحة)"
+                  "a": "inventors"
                 },
                 {
                   "t": "teach",
@@ -3775,57 +3775,57 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 1. If it rained tomorrow, we (stay) at home.",
-                  "a": "would stay (إجابة مقترحة)"
+                  "a": "would stay"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 2. If I (have) a plane, I would fly around the world.",
-                  "a": "had (إجابة مقترحة)"
+                  "a": "had"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 3. If you study, you (pass) the test.",
-                  "a": "will pass (إجابة مقترحة)"
+                  "a": "will pass"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 4. If I (get) up early, I would not be late.",
-                  "a": "got (إجابة مقترحة)"
+                  "a": "got"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 5. If you help me, I (finish) faster.",
-                  "a": "will finish (إجابة مقترحة)"
+                  "a": "will finish"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 6. If I finish my homework, I (play) video games.",
-                  "a": "will play (إجابة مقترحة)"
+                  "a": "will play"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 7. 7. If I (am) a bird, I would fly to school.",
-                  "a": "were (إجابة مقترحة)"
+                  "a": "were"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 1. If it will rain tomorrow, we will cancel the picnic.",
-                  "a": "If it rains tomorrow, we will cancel the picnic. (إجابة مقترحة)"
+                  "a": "If it rains tomorrow, we will cancel the picnic."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 2. If I had a car, I will drive to school.",
-                  "a": "If I had a car, I would drive to school. (إجابة مقترحة)"
+                  "a": "If I had a car, I would drive to school."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 3. If she study hard, she'll pass the exam.",
-                  "a": "If she studies hard, she'll pass the exam. (إجابة مقترحة)"
+                  "a": "If she studies hard, she'll pass the exam."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 8. 4. If I wins the race, I will be happy.",
-                  "a": "If I win the race, I will be happy. (إجابة مقترحة)"
+                  "a": "If I win the race, I will be happy."
                 }
               ]
             }
@@ -3858,47 +3858,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 2. Who is the text about?",
-                  "a": "Hany Azer, a famous Egyptian engineer. (إجابة مقترحة)"
+                  "a": "Hany Azer, a famous Egyptian engineer."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. What big project did Hany Azer work on in Germany?",
-                  "a": "He was the chief engineer for the Berlin Main Station. (إجابة مقترحة)"
+                  "a": "He was the chief engineer for the Berlin Main Station."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. What do Hany Azer and his relative believe in?",
-                  "a": "Using science and technology to help people live better lives. (إجابة مقترحة)"
+                  "a": "Using science and technology to help people live better lives."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. Why is Hany Azer considered a role model?",
-                  "a": "He supports science and young inventors, and he is a role model for many students. (إجابة مقترحة)"
+                  "a": "He supports science and young inventors, and he is a role model for many students."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4 (box: chief - biomedical - engineer - sensors - inventors) 1. Hany Azer is a famous Egyptian ____.",
-                  "a": "engineer (إجابة مقترحة)"
+                  "a": "engineer"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. He worked as the ____ engineer for the Berlin Main Station.",
-                  "a": "chief (إجابة مقترحة)"
+                  "a": "chief"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. His relative is a ____ engineer.",
-                  "a": "biomedical (إجابة مقترحة)"
+                  "a": "biomedical"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 4. Biomedical engineers use tools like ____ to help patients.",
-                  "a": "sensors (إجابة مقترحة)"
+                  "a": "sensors"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 5. Hany Azer is a role model because he supports young ____.",
-                  "a": "inventors (إجابة مقترحة)"
+                  "a": "inventors"
                 }
               ]
             }
@@ -3927,57 +3927,57 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 1. The children agreed that their ____ grew stronger. (a. boat  b. hunger  c. friendship  d. map)",
-                  "a": "c. friendship (إجابة مقترحة)"
+                  "a": "c. friendship"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 2. Hany said that leadership is about caring for others and helping them ____. (a. disappear  b. shine  c. cry  d. hide)",
-                  "a": "b. shine (إجابة مقترحة)"
+                  "a": "b. shine"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 3. They sailed back home under the ____ sky. (a. dark  b. gray  c. cloudy  d. pink)",
-                  "a": "d. pink (إجابة مقترحة)"
+                  "a": "d. pink"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. 4. The four friends became known as \"The Island ____\". (a. Teachers  b. Chiefs  c. Explorers  d. Builders)",
-                  "a": "c. Explorers (إجابة مقترحة)"
+                  "a": "c. Explorers"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 1. What did the children agree on as they prepared to leave the island?",
-                  "a": "That their friendship grew stronger. (إجابة مقترحة)"
+                  "a": "That their friendship grew stronger."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. Who said, \"Creativity makes every adventure more fun!\"?",
-                  "a": "Malik. (إجابة مقترحة)"
+                  "a": "Malik."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 3. How did the friends inspire other children back in the village?",
-                  "a": "They shared their story, inspiring them to explore, create, and lead with kindness, respect, and teamwork. (إجابة مقترحة)"
+                  "a": "They shared their story, inspiring them to explore, create, and lead with kindness, respect, and teamwork."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 4. What important lesson did the friends share?",
-                  "a": "Leadership is caring for others and helping them shine; appreciate freedom and show respect. (إجابة مقترحة)"
+                  "a": "Leadership is caring for others and helping them shine; appreciate freedom and show respect."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 1. Why is helping others important in leadership?",
-                  "a": "Because leadership is not about being the loudest, it is about caring for others and helping them shine, as Hany says when the children leave the island. A leader who helps others makes the whole team stronger and keeps the friendship together. (إجابة مقترحة)"
+                  "a": "Because leadership is not about being the loudest, it is about caring for others and helping them shine, as Hany says when the children leave the island. A leader who helps others makes the whole team stronger and keeps the friendship together."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 2. Why do group names make people kinder?",
-                  "a": "Because a name like \"The Island Explorers\" gives the group a shared identity and reminds them of what they agreed to: appreciate freedom, show respect, and let creativity lead the way. Being part of a named team makes people feel responsible for each other and for the team's good name. (إجابة مقترحة)"
+                  "a": "Because a name like \"The Island Explorers\" gives the group a shared identity and reminds them of what they agreed to: appreciate freedom, show respect, and let creativity lead the way. Being part of a named team makes people feel responsible for each other and for the team's good name."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 Critical Thinking. 3. What message would you share with the village?",
-                  "a": "I would tell them what the four friends learned: that teamwork and respect make every adventure better, that a leader is the one who helps others shine, and that creativity is worth sharing. I would invite the village children to explore, create and lead with kindness. (إجابة مقترحة)"
+                  "a": "I would tell them what the four friends learned: that teamwork and respect make every adventure better, that a leader is the one who helps others shine, and that creativity is worth sharing. I would invite the village children to explore, create and lead with kindness."
                 }
               ]
             }
@@ -4010,22 +4010,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 1. Why does Lina say it's important to brainstorm?",
-                  "a": "Because if they brainstormed together, they might come up with a great idea. (إجابة مقترحة)"
+                  "a": "Because if they brainstormed together, they might come up with a great idea."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 2. What kind of innovation helped a town in the past?",
-                  "a": "A water-saving device. (إجابة مقترحة)"
+                  "a": "A water-saving device."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 3. Why is feedback important when testing a model?",
-                  "a": "Because with honest feedback they will know how to improve it. (إجابة مقترحة)"
+                  "a": "Because with honest feedback they will know how to improve it."
                 },
                 {
                   "t": "reveal",
                   "q": "Speaking Ex. 2 (in pairs, ask and answer questions, then switch roles). 4. What kind of impact do you think young people can have if they innovate?",
-                  "a": "A big one, because young people see everyday problems clearly. Zeina tells of a student whose water-saving device made a big impact on her town, and the dialog says innovations do not have to be perfect at first, they only need to solve a real problem. So one small idea from a young person can help many people. (إجابة مقترحة)"
+                  "a": "A big one, because young people see everyday problems clearly. Zeina tells of a student whose water-saving device made a big impact on her town, and the dialog says innovations do not have to be perfect at first, they only need to solve a real problem. So one small idea from a young person can help many people."
                 }
               ]
             },
@@ -4048,32 +4048,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "(1) I'm designing a ____ water pump for farms in dry areas.",
-                  "a": "solar-powered (إجابة مقترحة)"
+                  "a": "solar-powered"
                 },
                 {
                   "t": "reveal",
                   "q": "(2) If you ____ a good design, it can really help poor communities.",
-                  "a": "come up with (إجابة مقترحة)"
+                  "a": "come up with"
                 },
                 {
                   "t": "reveal",
                   "q": "(3) I want to ____ by saving both water and energy.",
-                  "a": "make a difference (إجابة مقترحة)"
+                  "a": "make a difference"
                 },
                 {
                   "t": "reveal",
                   "q": "(4) Did you test the ____ system?",
-                  "a": "water saving (إجابة مقترحة)"
+                  "a": "water saving"
                 },
                 {
                   "t": "reveal",
                   "q": "(5) I still need to get some ____ from my science teacher.",
-                  "a": "feedback (إجابة مقترحة)"
+                  "a": "feedback"
                 },
                 {
                   "t": "reveal",
                   "q": "(6) you may miss the ____.",
-                  "a": "deadline (إجابة مقترحة)"
+                  "a": "deadline"
                 }
               ]
             }
@@ -4097,32 +4097,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Biography gap (1)",
-                  "a": "army (إجابة مقترحة)"
+                  "a": "army"
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": "smart (إجابة مقترحة)"
+                  "a": "smart"
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": "enemy (إجابة مقترحة)"
+                  "a": "enemy"
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": "secretly (إجابة مقترحة)"
+                  "a": "secretly"
                 },
                 {
                   "t": "reveal",
                   "q": "(5)",
-                  "a": "honored (إجابة مقترحة)"
+                  "a": "honored"
                 },
                 {
                   "t": "reveal",
                   "q": "(6)",
-                  "a": "victory (إجابة مقترحة)"
+                  "a": "victory"
                 },
                 {
                   "t": "think",
@@ -4131,7 +4131,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Your Task (biography of 90-100 words about your role model)",
-                  "a": "My role model is my grandfather, Hassan. He grew up in a small village with little money, so he could not go to university. Instead he worked in a workshop and secretly taught himself engineering from old books. He was smart and patient, and after many years he built a small company of his own. He never forgot his village: he honoured his promise and paid for young people there to study. For me he is a hero of quiet victory, and I want to be as generous and hard-working as he is. (إجابة مقترحة)"
+                  "a": "My role model is my grandfather, Hassan. He grew up in a small village with little money, so he could not go to university. Instead he worked in a workshop and secretly taught himself engineering from old books. He was smart and patient, and after many years he built a small company of his own. He never forgot his village: he honoured his promise and paid for young people there to study. For me he is a hero of quiet victory, and I want to be as generous and hard-working as he is."
                 }
               ]
             }
@@ -4146,42 +4146,42 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. We need to ____ the model before making the final product. (a. present  b. test  c. impact  d. think)",
-                  "a": "b. test (إجابة مقترحة)"
+                  "a": "b. test"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. An ____ is someone who creates new ideas, products, or ways of doing things. (a. innovator  b. scientist  c. teacher  d. doctor)",
-                  "a": "a. innovator (إجابة مقترحة)"
+                  "a": "a. innovator"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. To ____ something means to make it better or more effective. (a. improve  b. explain  c. decide  d. break)",
-                  "a": "a. improve (إجابة مقترحة)"
+                  "a": "a. improve"
                 },
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1. The ____ of Yasmine's invention was that it cleaned water and produced biofuel at the same time. (a. challenge  b. solution  c. impact  d. risk)",
-                  "a": "c. impact (إجابة مقترحة)"
+                  "a": "c. impact"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. If we (wins) the championship, we will take part in the FIFA World Cup.",
-                  "a": "win (إجابة مقترحة)"
+                  "a": "win"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. If Hala studied more carefully, she (make) fewer mistakes.",
-                  "a": "would make (إجابة مقترحة)"
+                  "a": "would make"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. If they (have) more time, they would finish the project.",
-                  "a": "had (إجابة مقترحة)"
+                  "a": "had"
                 },
                 {
                   "t": "reveal",
                   "q": "B.Ex. 2. If you combine effort with creativity, you (make) something amazing.",
-                  "a": "will make (إجابة مقترحة)"
+                  "a": "will make"
                 },
                 {
                   "t": "think",
@@ -4190,7 +4190,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "C. Writing Ex. 3 (biography of 90-100 words)",
-                  "a": "Ahmed Idris was a Nubian soldier in the Egyptian army who served in the Border Guard in the 1970s. In 1973, before the October War, he had a smart idea: to use the Nubian language as a secret code for the army. His idea worked because the language was not written and only Nubian people knew it, so the enemy could not understand the messages and the army sent them safely and secretly. In 2017, President Abdel Fattah El-Sisi honoured him with the Order of the Sinai Star for his great role in the victory. (إجابة مقترحة)"
+                  "a": "Ahmed Idris was a Nubian soldier in the Egyptian army who served in the Border Guard in the 1970s. In 1973, before the October War, he had a smart idea: to use the Nubian language as a secret code for the army. His idea worked because the language was not written and only Nubian people knew it, so the enemy could not understand the messages and the army sent them safely and secretly. In 2017, President Abdel Fattah El-Sisi honoured him with the Order of the Sinai Star for his great role in the victory."
                 },
                 {
                   "t": "teach",
@@ -4220,52 +4220,52 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 1 Ex. 1 A. A.1 What did Dina dream of becoming? (a. A writer  b. A sculptor  c. A painter  d. A musician)",
-                  "a": "b. A sculptor (إجابة مقترحة)"
+                  "a": "b. A sculptor"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 1 Ex. 1 A. A.2 Where was Dina's final artwork displayed? (a. At school  b. In her home  c. In the city gallery  d. At a museum)",
-                  "a": "c. In the city gallery (إجابة مقترحة)"
+                  "a": "c. In the city gallery"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 1 Ex. 1 A. A.3 What did Dina's final piece become a symbol of? (a. Nature  b. Building  c. Hope  d. Agriculture)",
-                  "a": "c. Hope (إجابة مقترحة)"
+                  "a": "c. Hope"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 1 B. B. Dina was always full of ____.",
-                  "a": "imagination (إجابة مقترحة)"
+                  "a": "imagination"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 1 B. B. Her first ____ was not perfect.",
-                  "a": "model (إجابة مقترحة)"
+                  "a": "model"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 1 B. B. She believes that with passion and ____, anyone can achieve their dreams.",
-                  "a": "innovation (إجابة مقترحة)"
+                  "a": "innovation"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. My brother's artwork is ____ than mine. (a. good  b. better  c. best  d. well)",
-                  "a": "b. better (إجابة مقترحة)"
+                  "a": "b. better"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. She decided to study biomedical engineering ____ she wanted to help people with new technology. (a. but  b. although  c. so  d. because)",
-                  "a": "d. because (إجابة مقترحة)"
+                  "a": "d. because"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. The ancient Egyptians developed new methods for ____ in the fertile Nile Valley. (a. innovation  b. agriculture  c. tradition  d. recognition)",
-                  "a": "b. agriculture (إجابة مقترحة)"
+                  "a": "b. agriculture"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 2. The Great Pyramids are an ____ example of ancient architecture. (a. hidden  b. curious  c. impressive  d. biomedical)",
-                  "a": "c. impressive (إجابة مقترحة)"
+                  "a": "c. impressive"
                 },
                 {
                   "t": "story",
@@ -4275,32 +4275,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3 A. A.1 What did mother use to check if she was walking too much? (a. A special phone  b. A map  c. A wristband  d. Pictures of Mt. Fuji)",
-                  "a": "c. A wristband (إجابة مقترحة)"
+                  "a": "c. A wristband"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 A. A.2 What helped Amir get more energy when he was tired? (a. Drinking water  b. Seeing pictures of Mt. Fuji  c. The map on the phone  d. Mother's wristband)",
-                  "a": "b. Seeing pictures of Mt. Fuji (إجابة مقترحة)"
+                  "a": "b. Seeing pictures of Mt. Fuji"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 B.3. What did Father use to find his way to Mt. Fuji?",
-                  "a": "A special phone with a map. (إجابة مقترحة)"
+                  "a": "A special phone with a map."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 B.4. What kind of technology was Mother's wristband?",
-                  "a": "Biomedical technology. (إجابة مقترحة)"
+                  "a": "Biomedical technology."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 B.5. How did the special devices help the family on their trip?",
-                  "a": "They helped them stay safe and happy and made travel easy. (إجابة مقترحة)"
+                  "a": "They helped them stay safe and happy and made travel easy."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3 B.6. Why did the family feel like \"real explorers\"?",
-                  "a": "Because of all the new things that made their trip so much fun. (إجابة مقترحة)"
+                  "a": "Because of all the new things that made their trip so much fun."
                 },
                 {
                   "t": "think",
@@ -4309,7 +4309,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 1 Ex. 4 (paragraph of 90-100 words)",
-                  "a": "Innovation is important in modern life because it solves real problems. In the text about the family trip to Mount Fuji, a phone with a map showed them the way and a wristband reminded Mother to rest and drink water, so the journey was safe and easy. Dina's statue became a symbol of hope, and a student's water-saving device helped a whole town. Innovation does not have to be perfect at first, it only has to be useful, and that is why we should encourage young people to try new ideas. (إجابة مقترحة)"
+                  "a": "Innovation is important in modern life because it solves real problems. In the text about the family trip to Mount Fuji, a phone with a map showed them the way and a wristband reminded Mother to rest and drink water, so the journey was safe and easy. Dina's statue became a symbol of hope, and a student's water-saving device helped a whole town. Innovation does not have to be perfect at first, it only has to be useful, and that is why we should encourage young people to try new ideas."
                 }
               ]
             },
@@ -4319,7 +4319,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 1 (box: treasures - mysterious - promote) Ancient Egypt is famous for its rich culture. Many pharaohs built tombs full of amazing (1) ____. But their secrets often remain (2) ____. Today, efforts are made to (3) ____ understanding of this ancient civilization.",
-                  "a": "(1) treasures (2) mysterious (3) promote (إجابة مقترحة)"
+                  "a": "(1) treasures (2) mysterious (3) promote"
                 },
                 {
                   "t": "story",
@@ -4329,47 +4329,47 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2 (complete the dialog; two friends talking about a recent visit to an art gallery) Dialog (1) The ____ was truly amazing.",
-                  "a": "exhibition (other suitable words are accepted, for example gallery or museum) (إجابة مقترحة)"
+                  "a": "exhibition (other suitable words are accepted, for example gallery or museum)"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (2) What was the most ____ piece you saw?",
-                  "a": "impressive (other suitable adjectives are accepted, for example amazing or beautiful) (إجابة مقترحة)"
+                  "a": "impressive (other suitable adjectives are accepted, for example amazing or beautiful)"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (3) a sculpture by a famous ____.",
-                  "a": "artist (or sculptor) (إجابة مقترحة)"
+                  "a": "artist (or sculptor)"
                 },
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 3. Rewrite 1. If she works harder, she will pass the exam. (lazily)",
-                  "a": "If she works lazily, she will not pass the exam. (إجابة مقترحة)"
+                  "a": "If she works lazily, she will not pass the exam."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Rewrite 2. Ahmed's project is more impressive than Yara's. (less)",
-                  "a": "Yara's project is less impressive than Ahmed's. (إجابة مقترحة)"
+                  "a": "Yara's project is less impressive than Ahmed's."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Rewrite 3. I missed the bus because I woke up late. (so)",
-                  "a": "I woke up late, so I missed the bus. (إجابة مقترحة)"
+                  "a": "I woke up late, so I missed the bus."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Rewrite 4. I love the beach, but it gets very crowded in summer. (although)",
-                  "a": "Although I love the beach, it gets very crowded in summer. (إجابة مقترحة)"
+                  "a": "Although I love the beach, it gets very crowded in summer."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Rewrite 5. Give me enough time and I will finish the report. (If)",
-                  "a": "If you give me enough time, I will finish the report. (إجابة مقترحة)"
+                  "a": "If you give me enough time, I will finish the report."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 3. Rewrite 6. Although it was raining, we went to the park. (but)",
-                  "a": "It was raining, but we went to the park. (إجابة مقترحة)"
+                  "a": "It was raining, but we went to the park."
                 },
                 {
                   "t": "think",
@@ -4378,32 +4378,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 4 (email of 90-100 words)",
-                  "a": "Hi Laila,\nHow are you? Last Friday our class visited the Egyptian Museum, and I want to tell you about it. The most impressive thing I saw was a small golden statue of a cat, so shiny that it looked new although it is thousands of years old. Our guide explained that the cat was a symbol of protection in ancient Egypt, and that people made such statues to honour their gods. It made me understand how much of our culture comes from that time. You would love it. Write back soon!\nYours,\nHana (إجابة مقترحة)"
+                  "a": "Hi Laila,\nHow are you? Last Friday our class visited the Egyptian Museum, and I want to tell you about it. The most impressive thing I saw was a small golden statue of a cat, so shiny that it looked new although it is thousands of years old. Our guide explained that the cat was a symbol of protection in ancient Egypt, and that people made such statues to honour their gods. It made me understand how much of our culture comes from that time. You would love it. Write back soon!\nYours,\nHana"
                 },
                 {
                   "t": "reveal",
                   "q": "Story Ex. 5 A (box: island - boss - compass - leadership). 1. They packed food, water, notebooks and a ____.",
-                  "a": "compass (إجابة مقترحة)"
+                  "a": "compass"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 A. 2. Malik drew maps for the ____.",
-                  "a": "island (إجابة مقترحة)"
+                  "a": "island"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 A. 3. Hany thought that ____ means caring for others and helping them shine.",
-                  "a": "leadership (إجابة مقترحة)"
+                  "a": "leadership"
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 B. 1. How did the Island Explorers' adventure affect the village children?",
-                  "a": "It inspired them to explore, create, and lead with kindness, respect and teamwork. (إجابة مقترحة)"
+                  "a": "It inspired them to explore, create, and lead with kindness, respect and teamwork."
                 },
                 {
                   "t": "reveal",
                   "q": "Ex. 5 B. 2. What did they find on the Hidden Island?",
-                  "a": "Strange plants, colorful birds, mysterious caves, shells, shiny stones and a waterfall. (إجابة مقترحة)"
+                  "a": "Strange plants, colorful birds, mysterious caves, shells, shiny stones and a waterfall."
                 }
               ]
             }

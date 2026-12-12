@@ -21,7 +21,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Nada : Hi, Hana! I’m fine, thank you. (1) ………… ?",
-                  "a": "And you? (إجابة مقترحة)",
+                  "a": "And you?",
                 },
                 {
                   "t": "reveal",
@@ -238,7 +238,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Why do you think we should take breaks from screens?",
-                  "a": "(إجابة مقترحة) Because looking at a screen for a long time hurts your eyes and makes you tired. Tarek's parents remind him to take a break, and he uses the night mode so the screen does not hurt his eyes. A short break rests your eyes and your mind, and then you can go back to your work with more focus.",
+                  "a": " Because looking at a screen for a long time hurts your eyes and makes you tired. Tarek's parents remind him to take a break, and he uses the night mode so the screen does not hurt his eyes. A short break rests your eyes and your mind, and then you can go back to your work with more focus.",
                   "exp": "The blog says: \"My parents always remind me to take breaks from the screen\" and he uses the night mode \"so the screen doesn't hurt my eyes\".",
                 },
                 {
@@ -259,7 +259,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website. (إجابة مقترحة)",
+                  "q": "4. Classify the words: digital, screen, amazing, remind, search, website.",
                   "a": "Noun: screen, website. Verb: remind, search. Adjective: digital, amazing. ✓"
                 },
                 {
@@ -459,7 +459,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "8. Write 3 sentences about brother/sister's daily habits using adverbs of frequency. (إجابة مقترحة)",
+                  "q": "8. Write 3 sentences about brother/sister's daily habits using adverbs of frequency.",
                   "a": "My sister always checks her emails in the morning. She usually watches videos on her phone. She sometimes plays online games. ✓"
                 }
               ]
@@ -496,7 +496,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. How many digital devices does Joury use?",
-                  "a": "(إجابة مقترحة) The email names eight: the computer, the keyboard, the mouse, the headphones or speakers, the webcam, the microphone and the printer, and the smartboard her teacher uses at school.",
+                  "a": " The email names eight: the computer, the keyboard, the mouse, the headphones or speakers, the webcam, the microphone and the printer, and the smartboard her teacher uses at school.",
                   "exp": "Joury writes: \"Today I want to tell you about the digital devices I use every day to achieve my tasks.\" The email lists them one by one; it does not print a number, so the count is made from the list.",
                 }
               ]
@@ -562,13 +562,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "4. Complete the word families. (إجابة مقترحة)",
+                  "q": "4. Complete the word families.",
                   "a": "phone: smartphone, headphones, telephone, phone call.<br>web: website, webcam, webpage, web browser. ✓"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Create a word family for two more words.",
-                  "a": "(إجابة مقترحة) book: notebook, textbook, bookshelf, bookmark.<br>teach: teacher, teaching, taught.",
+                  "a": " book: notebook, textbook, bookshelf, bookmark.<br>teach: teacher, teaching, taught.",
                   "exp": "The book's example families are board (keyboard, board game, smartboard, noticeboard) and work (worker, homework, workbook, schoolwork); the words are taken from the student's own knowledge, so other correct families are accepted.",
                 }
               ]
@@ -669,7 +669,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.2 Why do you think sharing ideas is useful?",
-                  "a": "(إجابة مقترحة) Because one child alone may not find the answer, but when everyone shares an idea the group can put the ideas together and solve the problem. In the story the children \"shared ideas and solved the challenge by working as a team\", and the locked box opened.",
+                  "a": " Because one child alone may not find the answer, but when everyone shares an idea the group can put the ideas together and solve the problem. In the story the children \"shared ideas and solved the challenge by working as a team\", and the locked box opened.",
                   "exp": "The text says: \"They shared ideas and solved the challenge by working as a team.\" The question asks what the student thinks, so there is no single correct answer; this one is built on the story's own words.",
                 }
               ]
@@ -771,13 +771,13 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 2.1 Advice for a younger student",
-                  "a": "(إجابة مقترحة) Use technology to learn, not only to play. Ask an adult before you download a new game or app. Keep your password secret, and do not give your name, school or address to anyone online. Take a break every twenty minutes so your eyes can rest. And if something on the screen frightens you or makes you feel uncomfortable, tell your teacher or your parents at once.",
+                  "a": " Use technology to learn, not only to play. Ask an adult before you download a new game or app. Keep your password secret, and do not give your name, school or address to anyone online. Take a break every twenty minutes so your eyes can rest. And if something on the screen frightens you or makes you feel uncomfortable, tell your teacher or your parents at once.",
                   "exp": "A group-discussion question: the book asks the group to give advice and prints no single answer, so this is a model. It uses the safety points of the unit (passwords, personal information, screen breaks, telling an adult).",
                 },
                 {
                   "t": "reveal",
                   "q": "Activity 2.2 Most important thing before going online",
-                  "a": "(إجابة مقترحة) The most important thing is to think before you click or share. Do not give your personal information to anyone, do not open a link from someone you do not know, and remember that anything you post can stay online for a long time.",
+                  "a": " The most important thing is to think before you click or share. Do not give your personal information to anyone, do not open a link from someone you do not know, and remember that anything you post can stay online for a long time.",
                   "exp": "A group-discussion question with no printed answer; this model answer follows the online-safety advice of the unit.",
                 },
                 {
@@ -829,7 +829,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "B.2 (إجابة مقترحة)",
+                  "q": "B.2",
                   "a": "1. I always check my phone in the morning. 2. I usually do my homework on my laptop. 3. I often watch videos. 4. I sometimes play online games. 5. I never use my phone in class. ✓"
                 },
                 {
@@ -1251,13 +1251,13 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Complete the spidergram.",
-                  "a": "(إجابة مقترحة) Centre: My Favorite Learning App. Legs: 1. It is free. 2. It is easy to use. 3. It has short videos and pictures. 4. It works without the internet.",
+                  "a": " Centre: My Favorite Learning App. Legs: 1. It is free. 2. It is easy to use. 3. It has short videos and pictures. 4. It works without the internet.",
                   "exp": "The spidergram is personal: each student fills the four legs about their own favourite app, so other sensible legs are accepted. The book's own model spidergram puts the main idea in the middle and supporting ideas on the legs.",
                 },
                 {
                   "t": "reveal",
                   "q": "5. Write one thing you learned today in your group.",
-                  "a": "(إجابة مقترحة) Today I learned that I understand a lesson better when I explain it to a classmate, because I have to put the idea in my own words.",
+                  "a": " Today I learned that I understand a lesson better when I explain it to a classmate, because I have to put the idea in my own words.",
                   "exp": "A personal reflection question; the book prints no answer. The speaking tip gives sentence starters such as \"I learned that... because...\".",
                 }
               ]
@@ -1284,7 +1284,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.2 How does courage help you pass hard situations?",
-                  "a": "(إجابة مقترحة) Because courage makes you take the first step even when you are afraid. In the story the children stepped onto the invisible bridge although they were scared, and every brave step made the bridge appear under their feet, so they reached the other side.",
+                  "a": " Because courage makes you take the first step even when you are afraid. In the story the children stepped onto the invisible bridge although they were scared, and every brave step made the bridge appear under their feet, so they reached the other side.",
                   "exp": "The story says: \"Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet.\" The question asks for the student's own view, so this is a model built on the story.",
                 },
                 {
@@ -1406,7 +1406,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete My Learning Plan (إجابة مقترحة)",
+                  "q": "Complete My Learning Plan",
                   "a": "(1) sit (2) write (3) listen (4) watch (5) practicing (6) talk / speak ✓"
                 },
                 {
@@ -1486,7 +1486,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Activity 2.1 Why is thinking about our learning important?",
-                  "a": "(إجابة مقترحة) Because when you know how you learn best, you can choose the right methods and study in a way that works for you. You can also see what is difficult and ask for help early, so you learn faster and with less stress.",
+                  "a": " Because when you know how you learn best, you can choose the right methods and study in a way that works for you. You can also see what is difficult and ask for help early, so you learn faster and with less stress.",
                   "exp": "A group-discussion question with no printed answer. This model answer follows the unit's reading: \"When you know how you learn best, you can choose the right methods for yourself.\"",
                 },
                 {
@@ -2081,7 +2081,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.1 Critical thinking: How do you think the children helped Omar to change?",
-                  "a": "(إجابة مقترحة) They encouraged him and believed in him. Zain told him \"We'll do it together\", his friends cheered him on when he hesitated on the bridge, and he learned to try even when he was scared. In the final room he says, \"I had courage because my friends believed in me.\"",
+                  "a": " They encouraged him and believed in him. Zain told him \"We'll do it together\", his friends cheered him on when he hesitated on the bridge, and he learned to try even when he was scared. In the final room he says, \"I had courage because my friends believed in me.\"",
                   "exp": "The text says: \"When Omar hesitated, his friends cheered him on, reminding him he wasn't alone\", and Omar says: \"I had courage because my friends believed in me.\" The question asks what the student thinks, so this is a model answer built on those words.",
                 },
                 {
@@ -2518,7 +2518,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "4. Complete the dialog",
-                  "a": "(إجابة مقترحة) (1) Can I help you?<br>(2) You should try a mind-map app; it helps you see the connections visually.",
+                  "a": " (1) Can I help you?<br>(2) You should try a mind-map app; it helps you see the connections visually.",
                   "exp": "Mariam answers \"Oh, thank you!\", so Ahmed's first line offers help. Ahmed says he just writes everything down, and after Mariam's second line he says \"Wow, that's smart! I often find it hard to remember all the details\", so her line recommends the app she is using. Other suitable lines are accepted.",
                 },
                 {
@@ -2635,7 +2635,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3.4 What do you think of Youssef's decision?",
-                  "a": "(إجابة مقترحة) I think it was a wise and fair decision. He was polite, he explained his reasons, and he encouraged the two boys to be more responsible in the future. They understood and respected him, and one even promised to improve, so nobody felt hurt.",
+                  "a": " I think it was a wise and fair decision. He was polite, he explained his reasons, and he encouraged the two boys to be more responsible in the future. They understood and respected him, and one even promised to improve, so nobody felt hurt.",
                   "exp": "The question asks for the student's own opinion and the book prints no answer. The text says: \"Youssef made a responsible and polite decision ... To his surprise, they understood and respected his decision.\"",
                 }
               ]
@@ -3058,13 +3058,13 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "7.1 Critical thinking: Why do you think we should have honesty?",
-                  "a": "(إجابة مقترحة) Because honesty makes the team trust each other. If everyone says honestly what worked and what did not, the team can fix the problem instead of hiding it, and nobody is treated unfairly.",
+                  "a": " Because honesty makes the team trust each other. If everyone says honestly what worked and what did not, the team can fix the problem instead of hiding it, and nobody is treated unfairly.",
                   "exp": "Karim says in the story: \"We must have honesty. Let's make honest choices and think carefully.\" The question asks what the student thinks, so there is no single printed answer.",
                 },
                 {
                   "t": "reveal",
                   "q": "7.2 What might happen if other children didn't refuse what Omar did?",
-                  "a": "(إجابة مقترحة) If the others had not stopped Omar, he would have finished quickly and taken the lead, and Lily's ideas would have been ignored. Lily would have stayed left out, the team would have lost her eco-friendly materials, and they would not have worked together to improve the machine.",
+                  "a": " If the others had not stopped Omar, he would have finished quickly and taken the lead, and Lily's ideas would have been ignored. Lily would have stayed left out, the team would have lost her eco-friendly materials, and they would not have worked together to improve the machine.",
                   "exp": "The text says: \"Omar wanted to finish quickly and take the lead. Lily felt left out because her ideas were ignored. Sara stopped and said gently, 'We need to be fair.'\" The question asks what might happen, so this is a model answer.",
                 }
               ]
@@ -3812,7 +3812,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1 (إجابة مقترحة)",
+                  "q": "6.1",
                   "a": "He is going to watch a movie. ✓"
                 },
                 {
@@ -4471,7 +4471,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "6.2 2. Do you think values are more important than a trophy? Why?",
-                  "a": "(إجابة مقترحة) Yes, because a trophy stays on a shelf, but the values stay with you for life. Honesty, cooperation and teamwork help you in school, at work and with your friends, and they make people trust you. A prize can be lost or forgotten; good values make you a better person.",
+                  "a": " Yes, because a trophy stays on a shelf, but the values stay with you for life. Honesty, cooperation and teamwork help you in school, at work and with your friends, and they make people trust you. A prize can be lost or forgotten; good values make you a better person.",
                   "exp": "The question asks for the student's own opinion, so the book prints no answer. The teacher in the story says: \"These values are more important than any trophy.\"",
                 }
               ]
@@ -4495,7 +4495,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete the post (إجابة مقترحة)",
+                  "q": "Complete the post",
                   "a": "(1) world (2) proud (3) share (4) actions (5) respect ✓"
                 },
                 {
@@ -4766,7 +4766,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3 Dialog (إجابة مقترحة)",
+                  "q": "3 Dialog",
                   "a": "(1) great (2) must ✓"
                 },
                 {

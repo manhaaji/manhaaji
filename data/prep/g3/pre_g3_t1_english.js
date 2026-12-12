@@ -69,22 +69,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. How does Ahmed feel about social media?",
-                  "a": " (إجابة مقترحة) Sometimes he feels stressed by social media, which pushes him to change how he acts or dresses."
+                  "a": " Sometimes he feels stressed by social media, which pushes him to change how he acts or dresses."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What helps him stay confident?",
-                  "a": " (إجابة مقترحة) Reminding himself that being real is more important than being popular; through self-discovery he found more confidence."
+                  "a": " Reminding himself that being real is more important than being popular; through self-discovery he found more confidence."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What values does Ahmed mention?",
-                  "a": " (إجابة مقترحة) Hard work and kindness."
+                  "a": " Hard work and kindness."
                 },
                 {
                   "t": "reveal",
                   "q": "4. What message is Ahmed trying to give from this text?",
-                  "a": " (إجابة مقترحة) That identity is not what others see but who you really are inside, and that being real is more important than being popular. Ahmed accepts his simple background and his quiet strength as a listener, and he grows through self-discovery instead of changing himself to fit in."
+                  "a": " That identity is not what others see but who you really are inside, and that being real is more important than being popular. Ahmed accepts his simple background and his quiet strength as a listener, and he grows through self-discovery instead of changing himself to fit in."
                 },
                 {
                   "t": "img",
@@ -100,28 +100,28 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. background 2. identity 3. self-discovery 4. value. B: a. learning more about who you are / b. have a high opinion of someone or something / c. who a person is / d. where someone comes from",
-                  "a": " (إجابة مقترحة) 1 → d; 2 → c; 3 → a; 4 → b.",
+                  "a": " 1 → d; 2 → c; 3 → a; 4 → b.",
                   "_exp": "letters follow the printed order of column B"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Fill in the blanks using these words: confidence – value – Strength – stressed. 1. ___ helps you overcome life’s challenges.",
-                  "a": " (إجابة مقترحة) Strength"
+                  "a": " Strength"
                 },
                 {
                   "t": "reveal",
                   "q": "2. So much homework usually makes students feel ___ .",
-                  "a": " (إجابة مقترحة) stressed"
+                  "a": " stressed"
                 },
                 {
                   "t": "reveal",
                   "q": "3. His ___ grew after he scored three goals in the final match.",
-                  "a": " (إجابة مقترحة) confidence"
+                  "a": " confidence"
                 },
                 {
                   "t": "reveal",
                   "q": "4. People usually ___ those who do something useful like scientists.",
-                  "a": " (إجابة مقترحة) value"
+                  "a": " value"
                 }
               ]
             },
@@ -187,12 +187,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What challenges do you think Leila faced?",
-                  "a": " (إجابة مقترحة) Two challenges come from her own words: when she was younger she thought being quiet was a weakness and she had to learn to see it as a strength, and she had to keep her own interests (reading, problem solving, volunteering) while growing up in a big family that values traditions. She also needed the confidence to believe her voice matters."
+                  "a": " Two challenges come from her own words: when she was younger she thought being quiet was a weakness and she had to learn to see it as a strength, and she had to keep her own interests (reading, problem solving, volunteering) while growing up in a big family that values traditions. She also needed the confidence to believe her voice matters."
                 },
                 {
                   "t": "reveal",
                   "q": "2. According to Leila, what does identity mean?",
-                  "a": " (إجابة مقترحة) It is not just your name or where you are from; it is your personality, values and dreams."
+                  "a": " It is not just your name or where you are from; it is your personality, values and dreams."
                 },
                 {
                   "t": "teach",
@@ -201,12 +201,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Leila's main message is \"......\". a. Be like others to succeed / b. Identity never changes / c. Individuality and growth are important / d. Science fairs are for everyone",
-                  "a": " (إجابة مقترحة) c. Individuality and growth are important"
+                  "a": " c. Individuality and growth are important"
                 },
                 {
                   "t": "reveal",
                   "q": "2. ...... helped Leila gain confidence. a. Winning a sports competition / b. Reading books / c. Support from her teachers / d. Changing her school",
-                  "a": " (إجابة مقترحة) c. Support from her teachers"
+                  "a": " c. Support from her teachers"
                 }
               ]
             },
@@ -231,12 +231,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What did Dr. Magdi Yacoub enjoy reading about when he was young?",
-                  "a": " (إجابة مقترحة) Science and medicine."
+                  "a": " Science and medicine."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What was his true purpose in life?",
-                  "a": " (إجابة مقترحة) To save lives."
+                  "a": " To save lives."
                 }
               ]
             },
@@ -263,27 +263,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. I (studied / have studied) English since I was six.",
-                  "a": " (إجابة مقترحة) have studied"
+                  "a": " have studied"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The lesson (has explained / has been explained).",
-                  "a": " (إجابة مقترحة) has been explained"
+                  "a": " has been explained"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The visitors have (just left / just been left).",
-                  "a": " (إجابة مقترحة) just left"
+                  "a": " just left"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The museum (has visited / has been visited) by many tourists.",
-                  "a": " (إجابة مقترحة) has been visited"
+                  "a": " has been visited"
                 },
                 {
                   "t": "reveal",
                   "q": "5. They (have never been / were never) to Alexandria.",
-                  "a": " (إجابة مقترحة) have never been"
+                  "a": " have never been"
                 },
                 {
                   "t": "teach",
@@ -292,38 +292,38 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. My sister ___ (break) her phone again!",
-                  "a": " (إجابة مقترحة) has broken"
+                  "a": " has broken"
                 },
                 {
                   "t": "reveal",
                   "q": "2. I ___ (not see) that movie yet.",
-                  "a": " (إجابة مقترحة) haven't seen"
+                  "a": " haven't seen"
                 },
                 {
                   "t": "reveal",
                   "q": "3. We ___ (read) three chapters already.",
-                  "a": " (إجابة مقترحة) have read"
+                  "a": " have read"
                 },
                 {
                   "t": "reveal",
                   "q": "4. ___ (Has) you ever ___ (eat) falafel?",
-                  "a": " (إجابة مقترحة) Have you ever eaten falafel?",
+                  "a": " Have you ever eaten falafel?",
                   "_exp": "الكتاب مطبوع فيه «Has» قبل «you» — الصيغة الصحيحة «Have»."
                 },
                 {
                   "t": "reveal",
                   "q": "5. She ___ (study) English since she was a child.",
-                  "a": " (إجابة مقترحة) has studied"
+                  "a": " has studied"
                 },
                 {
                   "t": "reveal",
                   "q": "6. Have you ___ (never be) to Aswan?",
-                  "a": " (إجابة مقترحة) been"
+                  "a": " been"
                 },
                 {
                   "t": "reveal",
                   "q": "7. The window has ___ (broken).",
-                  "a": " (إجابة مقترحة) broken"
+                  "a": " broken"
                 },
                 {
                   "t": "teach",
@@ -332,32 +332,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The movie have been watched.",
-                  "a": " (إجابة مقترحة) The movie has been watched."
+                  "a": " The movie has been watched."
                 },
                 {
                   "t": "reveal",
                   "q": "2. He has never saw snow.",
-                  "a": " (إجابة مقترحة) He has never seen snow."
+                  "a": " He has never seen snow."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Lunch hasn't cooked yet.",
-                  "a": " (إجابة مقترحة) Lunch hasn't been cooked yet."
+                  "a": " Lunch hasn't been cooked yet."
                 },
                 {
                   "t": "reveal",
                   "q": "4. We has gone to the market.",
-                  "a": " (إجابة مقترحة) We have gone to the market."
+                  "a": " We have gone to the market."
                 },
                 {
                   "t": "reveal",
                   "q": "5. She have just finished her work.",
-                  "a": " (إجابة مقترحة) She has just finished her work."
+                  "a": " She has just finished her work."
                 },
                 {
                   "t": "reveal",
                   "q": "6. She has supported by her friends.",
-                  "a": " (إجابة مقترحة) She has been supported by her friends."
+                  "a": " She has been supported by her friends."
                 }
               ]
             }
@@ -400,7 +400,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "What does Leila think about Nour's portraits?",
-                  "a": " (إجابة مقترحة) She liked them: she gave Nour a thumbs-up after she finished."
+                  "a": " She liked them: she gave Nour a thumbs-up after she finished."
                 },
                 {
                   "t": "img",
@@ -420,17 +420,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Nour stood in front of the mirror because she was trying to ...... a. draw her face / b. talk to herself / c. practice for a play / d. have a look at herself",
-                  "a": " (إجابة مقترحة) d. have a look at herself"
+                  "a": " d. have a look at herself"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Nour loved drawing ...... a. perfect faces / b. real faces / c. animals / d. flowers",
-                  "a": " (إجابة مقترحة) b. real faces"
+                  "a": " b. real faces"
                 },
                 {
                   "t": "reveal",
                   "q": "3. When Ms. Hanan introduced the project, Nour felt ...... a. angry / b. happy but ashamed / c. confused / d. proud of herself",
-                  "a": " (إجابة مقترحة) c. confused",
+                  "a": " c. confused",
                   "_exp": "the text says she panicked: \"Who am I?\""
                 },
                 {
@@ -440,17 +440,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What does Nour like to do in her free time?",
-                  "a": " (إجابة مقترحة) She likes drawing faces in her sketchbook."
+                  "a": " She likes drawing faces in her sketchbook."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What assignment did Ms. Hanan give the class?",
-                  "a": " (إجابة مقترحة) To create an Identity Map showing who they are: their dreams, values and challenges."
+                  "a": " To create an Identity Map showing who they are: their dreams, values and challenges."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What does Leila think of Nour's portrait?",
-                  "a": " (إجابة مقترحة) She gave her a thumbs-up.",
+                  "a": " She gave her a thumbs-up.",
                   "_exp": "the class clapped"
                 },
                 {
@@ -465,23 +465,23 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. curious 2. values 3. adjusting 4. confident. B: a. interested in discovering new things / b. feeling sure about your abilities, qualities or decisions / c. the beliefs and principles that guide how we live / d. changing something a little to make it better",
-                  "a": " (إجابة مقترحة) 1 → a; 2 → c; 3 → d; 4 → b.",
+                  "a": " 1 → a; 2 → c; 3 → d; 4 → b.",
                   "_exp": "letters follow the printed order of column B"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Complete with the words in the box: strong – adjust – curious. 1. The child was ___ about how the toys work.",
-                  "a": " (إجابة مقترحة) curious"
+                  "a": " curious"
                 },
                 {
                   "t": "reveal",
                   "q": "2. After failing the exam, she stayed ___ and studied harder.",
-                  "a": " (إجابة مقترحة) strong"
+                  "a": " strong"
                 },
                 {
                   "t": "reveal",
                   "q": "3. New students should ___ to their new school quickly.",
-                  "a": " (إجابة مقترحة) adjust"
+                  "a": " adjust"
                 }
               ]
             }
@@ -524,7 +524,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Why wouldn't Zeina's idea be easy?",
-                  "a": " (إجابة مقترحة) It would need time, hard work, help and maybe money, and she was a new student who did not know if anyone would listen."
+                  "a": " It would need time, hard work, help and maybe money, and she was a new student who did not know if anyone would listen."
                 },
                 {
                   "t": "img",
@@ -540,7 +540,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "3. Read and match the words to their meaning. A: 1. worth 2. proud 3. depressing 4. honest. B: a. always telling the truth / b. good enough to deserve the time, effort, or money / c. something that makes you feel sad / d. feeling good about success",
-                  "a": " (إجابة مقترحة) 1 → b (good enough to deserve the time, effort, or money); 2 → d (feeling good about success); 3 → c (something that makes you feel sad); 4 → a (always telling the truth)."
+                  "a": " 1 → b (good enough to deserve the time, effort, or money); 2 → d (feeling good about success); 3 → c (something that makes you feel sad); 4 → a (always telling the truth)."
                 },
                 {
                   "t": "teach",
@@ -549,32 +549,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Why did Zeina feel sad when she saw the playground?",
-                  "a": " (إجابة مقترحة) Because it was large but empty and gray, with concrete ground, a few old benches and trash on the ground."
+                  "a": " Because it was large but empty and gray, with concrete ground, a few old benches and trash on the ground."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What idea did Zeina have?",
-                  "a": " (إجابة مقترحة) To change the playground by planting a garden."
+                  "a": " To change the playground by planting a garden."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why wasn't Zeina sure anyone would listen to her?",
-                  "a": " (إجابة مقترحة) Because she was a new student."
+                  "a": " Because she was a new student."
                 },
                 {
                   "t": "reveal",
                   "q": "4. What did Nancy think of the garden idea?",
-                  "a": " (إجابة مقترحة) She looked surprised and asked: \"Do you know how to grow plants?\""
+                  "a": " She looked surprised and asked: \"Do you know how to grow plants?\""
                 },
                 {
                   "t": "reveal",
                   "q": "5. How did Zeina show honesty?",
-                  "a": " (إجابة مقترحة) She admitted she did not really know how to grow plants, but said she wanted to learn."
+                  "a": " She admitted she did not really know how to grow plants, but said she wanted to learn."
                 },
                 {
                   "t": "reveal",
                   "q": "6. What are some small actions students can take to improve their school environment?",
-                  "a": " (إجابة مقترحة) Small actions like Zeina's: notice what is wrong with the place, suggest one clear idea to a teacher or the student council, say honestly what you do not know yet and offer to learn it, ask classmates to join, and keep caring for what you started, for example watering the plants and keeping the garden clean."
+                  "a": " Small actions like Zeina's: notice what is wrong with the place, suggest one clear idea to a teacher or the student council, say honestly what you do not know yet and offer to learn it, ask classmates to join, and keep caring for what you started, for example watering the plants and keeping the garden clean."
                 },
                 {
                   "t": "teach",
@@ -583,22 +583,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Zeina felt that the school playground was full of life.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Zeina wanted to plant a garden although she didn't know much about planting.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Nancy was a dishonest person.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Zeina believed that the garden could bring the school community together.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 }
               ]
             },
@@ -653,12 +653,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What have Hala and Omar learned about personal identity?",
-                  "a": " (إجابة مقترحة) That everyone is different and special in their own way, and that respecting identity means understanding different experiences."
+                  "a": " That everyone is different and special in their own way, and that respecting identity means understanding different experiences."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Which words in the conversation show the importance of being yourself?",
-                  "a": " (إجابة مقترحة) \"act with honesty\", \"stayed true to who they are\", \"accept myself\", \"self-respect\"."
+                  "a": " \"act with honesty\", \"stayed true to who they are\", \"accept myself\", \"self-respect\"."
                 },
                 {
                   "t": "think",
@@ -710,22 +710,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blank 1 (Salma)",
-                  "a": " (إجابة مقترحة) We talked about personal identity."
+                  "a": " We talked about personal identity."
                 },
                 {
                   "t": "reveal",
                   "q": "Blank 2 (Mariam)",
-                  "a": " (إجابة مقترحة) What did you learn from it?"
+                  "a": " What did you learn from it?"
                 },
                 {
                   "t": "reveal",
                   "q": "Blank 3 (Mariam, after \"True.\")",
-                  "a": " (إجابة مقترحة) I agree, everyone should be proud of who they are. Any suitable sentence is accepted, because the page gives this conversation with blank lines and no word box, and this line has to lead into Salma's \"Being yourself is more important than trying to copy others.\""
+                  "a": " I agree, everyone should be proud of who they are. Any suitable sentence is accepted, because the page gives this conversation with blank lines and no word box, and this line has to lead into Salma's \"Being yourself is more important than trying to copy others.\""
                 },
                 {
                   "t": "reveal",
                   "q": "Blank 4 (Mariam, last question)",
-                  "a": " (إجابة مقترحة) Did your teacher give you any advice?"
+                  "a": " Did your teacher give you any advice?"
                 }
               ]
             }
@@ -801,17 +801,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. A journalist needs to be ...... to look for new news. a. indifferent / b. kind / c. curious / d. lazy",
-                  "a": " (إجابة مقترحة) c. curious"
+                  "a": " c. curious"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Sama's ...... helps her overcome different situations. a. weakness / b. curiosity / c. strength / d. popularity",
-                  "a": " (إجابة مقترحة) c. strength"
+                  "a": " c. strength"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Being a talented programmer, Rodina soon became ...... in the world of digital technology. a. self-respect / b. unpopular / c. unknown / d. popular",
-                  "a": " (إجابة مقترحة) d. popular"
+                  "a": " d. popular"
                 },
                 {
                   "t": "img",
@@ -830,32 +830,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. They ___ (just finish) the science project.",
-                  "a": " (إجابة مقترحة) have just finished"
+                  "a": " have just finished"
                 },
                 {
                   "t": "reveal",
                   "q": "2. We ___ (live) in this city since 2017.",
-                  "a": " (إجابة مقترحة) have lived"
+                  "a": " have lived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. ___ you ever ___ (ride) a horse?",
-                  "a": " (إجابة مقترحة) Have you ever ridden a horse?"
+                  "a": " Have you ever ridden a horse?"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Ahmed ___ (not see) that movie yet.",
-                  "a": " (إجابة مقترحة) hasn't seen"
+                  "a": " hasn't seen"
                 },
                 {
                   "t": "reveal",
                   "q": "5. ___ she ___ (start) her new job yet?",
-                  "a": " (إجابة مقترحة) Has she started her new job yet?"
+                  "a": " Has she started her new job yet?"
                 },
                 {
                   "t": "reveal",
                   "q": "6. The task ___ (carry) out already.",
-                  "a": " (إجابة مقترحة) has already been carried out"
+                  "a": " has already been carried out"
                 }
               ]
             },
@@ -957,7 +957,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "How can we create stronger relationships?",
-                  "a": " (إجابة مقترحة) Through kind words, active listening and thoughtful messages; by talking openly, honestly and respectfully."
+                  "a": " Through kind words, active listening and thoughtful messages; by talking openly, honestly and respectfully."
                 }
               ]
             },
@@ -971,27 +971,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Do you think good communication can solve problems? How?",
-                  "a": " (إجابة مقترحة) Yes. Open, respectful conversations help to solve problems and build trust."
+                  "a": " Yes. Open, respectful conversations help to solve problems and build trust."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What does strong communication create?",
-                  "a": " (إجابة مقترحة) Stronger relationships."
+                  "a": " Stronger relationships."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What is the main idea of the passage?",
-                  "a": " (إجابة مقترحة) Good communication, which includes listening and caring, is the key to strong relationships."
+                  "a": " Good communication, which includes listening and caring, is the key to strong relationships."
                 },
                 {
                   "t": "reveal",
                   "q": "4. What can cause conflict between people?",
-                  "a": " (إجابة مقترحة) Misunderstood messages and miscommunication (texting, social media); conflicts also happen even in close relationships."
+                  "a": " Misunderstood messages and miscommunication (texting, social media); conflicts also happen even in close relationships."
                 },
                 {
                   "t": "reveal",
                   "q": "5. According to the passage, what is a good way to solve problems in relationships?",
-                  "a": " (إجابة مقترحة) Calm, honest discussion."
+                  "a": " Calm, honest discussion."
                 }
               ]
             },
@@ -1005,37 +1005,37 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. ___ is failure to understand correctly.",
-                  "a": " (إجابة مقترحة) Misunderstanding"
+                  "a": " Misunderstanding"
                 },
                 {
                   "t": "reveal",
                   "q": "2. A ___ is a strong connection between people.",
-                  "a": " (إجابة مقترحة) bond"
+                  "a": " bond"
                 },
                 {
                   "t": "reveal",
                   "q": "3. I have three ___: two brothers and a sister.",
-                  "a": " (إجابة مقترحة) siblings"
+                  "a": " siblings"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Showing care and regard for others means you are ___.",
-                  "a": " (إجابة مقترحة) respectful"
+                  "a": " respectful"
                 },
                 {
                   "t": "reveal",
                   "q": "5. To be ___ means giving help or encouragement.",
-                  "a": " (إجابة مقترحة) supportive"
+                  "a": " supportive"
                 },
                 {
                   "t": "reveal",
                   "q": "6. To ___ means to share thoughts, feelings, or ideas.",
-                  "a": " (إجابة مقترحة) communicate"
+                  "a": " communicate"
                 },
                 {
                   "t": "reveal",
                   "q": "7. To ___ is to find a solution to a problem or conflict.",
-                  "a": " (إجابة مقترحة) resolve"
+                  "a": " resolve"
                 }
               ]
             },
@@ -1106,12 +1106,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What caused the misunderstanding with Mariam's friend? a. They had different opinions. / b. They didn't talk face-to-face. / c. They forgot to turn in a project. / d. They were both late.",
-                  "a": " (إجابة مقترحة) b. They didn't talk face-to-face."
+                  "a": " b. They didn't talk face-to-face."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What helps communication in Mariam's opinion? a. Speaking loudly / b. Arguing to win / c. Listening, being honest, and staying calm / d. Avoiding serious topics",
-                  "a": " (إجابة مقترحة) c. Listening, being honest, and staying calm"
+                  "a": " c. Listening, being honest, and staying calm"
                 },
                 {
                   "t": "teach",
@@ -1120,22 +1120,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Mariam prefers texting when she has serious problems with friends.",
-                  "a": " (إجابة مقترحة) F (she prefers to talk face-to-face)"
+                  "a": " F (she prefers to talk face-to-face)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. She talks to her parents mostly during dinner or car rides.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Mariam believes listening is not as important as talking.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Mariam says respect is important in communication.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 }
               ]
             },
@@ -1168,17 +1168,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. If I have studied hard, I'd have passed the exam.",
-                  "a": " (إجابة مقترحة) If I had studied hard, I would have passed the exam."
+                  "a": " If I had studied hard, I would have passed the exam."
                 },
                 {
                   "t": "reveal",
                   "q": "2. If she had left early, she would have catch the train.",
-                  "a": " (إجابة مقترحة) If she had left early, she would have caught the train."
+                  "a": " If she had left early, she would have caught the train."
                 },
                 {
                   "t": "reveal",
                   "q": "3. If we had brought the map, we won't have gotten lost.",
-                  "a": " (إجابة مقترحة) If we had brought the map, we wouldn't have gotten lost."
+                  "a": " If we had brought the map, we wouldn't have gotten lost."
                 },
                 {
                   "t": "teach",
@@ -1187,22 +1187,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. If I had brought my umbrella, I ___ (not/get) wet.",
-                  "a": " (إجابة مقترحة) wouldn't have gotten"
+                  "a": " wouldn't have gotten"
                 },
                 {
                   "t": "reveal",
                   "q": "2. If Ahmed ___ (study) more, he would have passed the exam.",
-                  "a": " (إجابة مقترحة) had studied"
+                  "a": " had studied"
                 },
                 {
                   "t": "reveal",
                   "q": "3. If we had left earlier, we ___ (catch) the bus.",
-                  "a": " (إجابة مقترحة) would have caught"
+                  "a": " would have caught"
                 },
                 {
                   "t": "reveal",
                   "q": "4. If it had rained, we ___ (not / go) out.",
-                  "a": " (إجابة مقترحة) wouldn't have gone"
+                  "a": " wouldn't have gone"
                 },
                 {
                   "t": "teach",
@@ -1219,17 +1219,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. If he had driven carefully, he ___ the accident. a. would avoid / b. would have avoided / c. had avoided / d. will avoid",
-                  "a": " (إجابة مقترحة) b. would have avoided"
+                  "a": " b. would have avoided"
                 },
                 {
                   "t": "reveal",
                   "q": "2. If we had gone to the museum, we ___ the new exhibition. a. would see / b. saw / c. would have seen / d. see",
-                  "a": " (إجابة مقترحة) c. would have seen"
+                  "a": " c. would have seen"
                 },
                 {
                   "t": "reveal",
                   "q": "3. If she ___ the instructions, she wouldn't have done it incorrectly. a. had read / b. hadn't done / c. reads / d. read",
-                  "a": " (إجابة مقترحة) a. had read"
+                  "a": " a. had read"
                 }
               ]
             }
@@ -1272,7 +1272,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "What can families do to stay connected?",
-                  "a": " (إجابة مقترحة) Speak honestly and listen to each other, even with a few simple words."
+                  "a": " Speak honestly and listen to each other, even with a few simple words."
                 }
               ]
             },
@@ -1290,17 +1290,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the best title of the passage? a. Food traditions / b. Family discipline / c. Reconnecting / d. School stress",
-                  "a": " (إجابة مقترحة) c. Reconnecting"
+                  "a": " c. Reconnecting"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Why did Omar and his parents become distant? a. They were spending too much money. / b. They moved to a new house. / c. They were busy and distracted. / d. They didn't enjoy meals anymore.",
-                  "a": " (إجابة مقترحة) c. They were busy and distracted."
+                  "a": " c. They were busy and distracted."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What helped Omar's family start talking again? a. A big family meeting / b. An honest and simple sentence / c. A written letter / d. A holiday trip",
-                  "a": " (إجابة مقترحة) b. An honest and simple sentence"
+                  "a": " b. An honest and simple sentence"
                 },
                 {
                   "t": "teach",
@@ -1309,17 +1309,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "4. How did the silence at dinner feel to Omar?",
-                  "a": " (إجابة مقترحة) Strange, heavy and awkward."
+                  "a": " Strange, heavy and awkward."
                 },
                 {
                   "t": "reveal",
                   "q": "5. What was Omar's small act of communication?",
-                  "a": " (إجابة مقترحة) He spoke up and said he missed how they used to talk."
+                  "a": " He spoke up and said he missed how they used to talk."
                 },
                 {
                   "t": "reveal",
                   "q": "6. What lesson do you think this story teaches us about communication?",
-                  "a": " (إجابة مقترحة) That silence can grow between people who love each other, and one honest, simple sentence is enough to break it. Omar said he missed how they used to talk, and from that moment the family started talking again. The lesson is to say what you feel instead of staying silent."
+                  "a": " That silence can grow between people who love each other, and one honest, simple sentence is enough to break it. Omar said he missed how they used to talk, and from that moment the family started talking again. The lesson is to say what you feel instead of staying silent."
                 }
               ]
             },
@@ -1333,32 +1333,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. A movement or action that shows emotion.",
-                  "a": " (إجابة مقترحة) gesture"
+                  "a": " gesture"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Feeling annoyed or upset.",
-                  "a": " (إجابة مقترحة) frustrated"
+                  "a": " frustrated"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Having a purpose or deep importance.",
-                  "a": " (إجابة مقترحة) meaningful"
+                  "a": " meaningful"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The absence of sound.",
-                  "a": " (إجابة مقترحة) silence"
+                  "a": " silence"
                 },
                 {
                   "t": "reveal",
                   "q": "5. To build a relationship again after distance.",
-                  "a": " (إجابة مقترحة) reconnect"
+                  "a": " reconnect"
                 },
                 {
                   "t": "reveal",
                   "q": "6. Something that stops you from paying attention.",
-                  "a": " (إجابة مقترحة) distraction"
+                  "a": " distraction"
                 }
               ]
             }
@@ -1401,7 +1401,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Why is teamwork important in a school project?",
-                  "a": " (إجابة مقترحة) Because everyone has different talents, and together they can make the project succeed."
+                  "a": " Because everyone has different talents, and together they can make the project succeed."
                 },
                 {
                   "t": "img",
@@ -1421,37 +1421,37 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. A plan or suggestion for others to consider is a ___.",
-                  "a": " (إجابة مقترحة) proposal"
+                  "a": " proposal"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Looking for information about something means to ___.",
-                  "a": " (إجابة مقترحة) research"
+                  "a": " research"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Not giving up until achieving something means ___.",
-                  "a": " (إجابة مقترحة) determination"
+                  "a": " determination"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Given or used by more than one person means ___.",
-                  "a": " (إجابة مقترحة) shared"
+                  "a": " shared"
                 },
                 {
                   "t": "reveal",
                   "q": "5. The ability to do something different or when you are not afraid means ___.",
-                  "a": " (إجابة مقترحة) courage"
+                  "a": " courage"
                 },
                 {
                   "t": "reveal",
                   "q": "6. To be worthy of something because of what you did means ___.",
-                  "a": " (إجابة مقترحة) deserves"
+                  "a": " deserves"
                 },
                 {
                   "t": "reveal",
                   "q": "7. A natural ability to do something well means ___.",
-                  "a": " (إجابة مقترحة) talent"
+                  "a": " talent"
                 },
                 {
                   "t": "teach",
@@ -1460,22 +1460,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Zeina wrote a simple proposal about her idea.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Zeina explained the good and difficult sides of her proposal.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Zeina showed weakness when she spoke at the student council meeting.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Ms. Hoda liked Zeina's determination.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "teach",
@@ -1484,27 +1484,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. How did Zeina prepare to share her idea?",
-                  "a": " (إجابة مقترحة) She researched school gardens online and wrote a simple proposal."
+                  "a": " She researched school gardens online and wrote a simple proposal."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What happened at the student council meeting?",
-                  "a": " (إجابة مقترحة) She spoke about her garden idea and asked for help; some students laughed at her."
+                  "a": " She spoke about her garden idea and asked for help; some students laughed at her."
                 },
                 {
                   "t": "reveal",
                   "q": "3. How did Zeina react when students laughed at her?",
-                  "a": " (إجابة مقترحة) She felt hurt but ignored the comment and said that it is her school too."
+                  "a": " She felt hurt but ignored the comment and said that it is her school too."
                 },
                 {
                   "t": "reveal",
                   "q": "4. What role did Ms. Hoda play?",
-                  "a": " (إجابة مقترحة) She liked Zeina's determination and helped her speak to different students."
+                  "a": " She liked Zeina's determination and helped her speak to different students."
                 },
                 {
                   "t": "reveal",
                   "q": "5. What skills did the other students bring to the project?",
-                  "a": " (إجابة مقترحة) Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized."
+                  "a": " Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized."
                 }
               ]
             },
@@ -1556,7 +1556,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "What do we need most to keep good relations?",
-                  "a": " (إجابة مقترحة) Communication (Naglaa: \"Communication makes such a big difference.\")"
+                  "a": " Communication (Naglaa: \"Communication makes such a big difference.\")"
                 },
                 {
                   "t": "teach",
@@ -1565,17 +1565,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What caused the misunderstanding between Naglaa and her cousin?",
-                  "a": " (إجابة مقترحة) They did not communicate well (a little misunderstanding last weekend)."
+                  "a": " They did not communicate well (a little misunderstanding last weekend)."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What could Naglaa and Mona have done differently to avoid their misunderstanding situations?",
-                  "a": " (إجابة مقترحة) They could have communicated better and been more honest."
+                  "a": " They could have communicated better and been more honest."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why is being honest important in communication?",
-                  "a": " (إجابة مقترحة) Because honesty stops a small problem from turning into a big one. Naglaa says that if they had communicated better they would not have argued at all, and that talking openly made it easier to rebuild the bond. People trust each other and understand each other when they say what they really feel."
+                  "a": " Because honesty stops a small problem from turning into a big one. Naglaa says that if they had communicated better they would not have argued at all, and that talking openly made it easier to rebuild the bond. People trust each other and understand each other when they say what they really feel."
                 },
                 {
                   "t": "think",
@@ -1602,7 +1602,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Match the phrases",
-                  "a": " (إجابة مقترحة) 1 → b; 2 → f; 3 → d; 4 → e; 5 → c; 6 → a.",
+                  "a": " 1 → b; 2 → f; 3 → d; 4 → e; 5 → c; 6 → a.",
                   "_exp": "the book's Real-Talk tip confirms: That's cool = that's nice; For sure = no doubt"
                 },
                 {
@@ -1692,7 +1692,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Match the words in column A with the suitable meanings in column B.<br>A: 1. awkward 2. gesture 3. reconnect 4. frustrated 5. meaningful<br>B: a) a sign or action that shows feeling or intent b) feeling upset due to difficulty c) feeling uncomfortable or strange d) to build a relationship again e) full of importance or feeling",
-                  "a": " (إجابة مقترحة) 1 → c; 2 → a; 3 → d; 4 → b; 5 → e"
+                  "a": " 1 → c; 2 → a; 3 → d; 4 → b; 5 → e"
                 },
                 {
                   "t": "img",
@@ -1711,22 +1711,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. If I ___ (do) my homework, the teacher ___ (not be) angry.",
-                  "a": " (إجابة مقترحة) had done / wouldn't have been"
+                  "a": " had done / wouldn't have been"
                 },
                 {
                   "t": "reveal",
                   "q": "2. If she ___ (know) about the test, she ___ (study) harder.",
-                  "a": " (إجابة مقترحة) had known / would have studied"
+                  "a": " had known / would have studied"
                 },
                 {
                   "t": "reveal",
                   "q": "3. They ___ (win) the game if they ___ (practice) more.",
-                  "a": " (إجابة مقترحة) would have won / had practiced"
+                  "a": " would have won / had practiced"
                 },
                 {
                   "t": "reveal",
                   "q": "4. If we ___ (bring) a map, we ___ (not get) lost.",
-                  "a": " (إجابة مقترحة) had brought / wouldn't have gotten"
+                  "a": " had brought / wouldn't have gotten"
                 },
                 {
                   "t": "teach",
@@ -1838,17 +1838,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the difference between a robot and AI?",
-                  "a": " (إجابة مقترحة) A robot is a machine that can move and do tasks; AI is the \"brain\" that can go inside a robot and lets it make decisions and learn."
+                  "a": " A robot is a machine that can move and do tasks; AI is the \"brain\" that can go inside a robot and lets it make decisions and learn."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Give two examples of robots that use AI.",
-                  "a": " (إجابة مقترحة) A robot vacuum cleaner that learns the shape of a room; robots in hospitals (bringing medicine or helping in surgery); robot dogs."
+                  "a": " A robot vacuum cleaner that learns the shape of a room; robots in hospitals (bringing medicine or helping in surgery); robot dogs."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What are two limits of robots and AI?",
-                  "a": " (إجابة مقترحة) They can't truly understand emotions, and they often need humans to help or program them (also: making smart robots is expensive)."
+                  "a": " They can't truly understand emotions, and they often need humans to help or program them (also: making smart robots is expensive)."
                 },
                 {
                   "t": "img",
@@ -1867,32 +1867,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Feelings like happiness, sadness, anger, or fear",
-                  "a": " (إجابة مقترحة) emotions"
+                  "a": " emotions"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The way someone or something acts or responds",
-                  "a": " (إجابة مقترحة) behavior"
+                  "a": " behavior"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Very modern, developed, or complex; not basic",
-                  "a": " (إجابة مقترحة) advanced"
+                  "a": " advanced"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The point where something stops or cannot go further",
-                  "a": " (إجابة مقترحة) limits"
+                  "a": " limits"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Jobs or actions that need to be done",
-                  "a": " (إجابة مقترحة) tasks"
+                  "a": " tasks"
                 },
                 {
                   "t": "reveal",
                   "q": "6. People; men, women, and children",
-                  "a": " (إجابة مقترحة) humans"
+                  "a": " humans"
                 }
               ]
             },
@@ -1958,7 +1958,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "<b>Match the words in column A to their synonyms in column B.</b><br>A: 1. innovation 2. compose 3. creative<br>B: create or produce / producing or using unusual ideas / invention and improvement",
-                  "a": " (إجابة مقترحة) innovation → invention and improvement; compose → create or produce; creative → producing or using unusual ideas."
+                  "a": " innovation → invention and improvement; compose → create or produce; creative → producing or using unusual ideas."
                 },
                 {
                   "t": "teach",
@@ -1967,17 +1967,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Lina read about how to make an advertisement.",
-                  "a": " (إجابة مقترحة) F (she read that AI can make art and music)"
+                  "a": " F (she read that AI can make art and music)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. AI can actually create pictures, songs, and even stories.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "3. AI is just a tool, not a replacement.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 }
               ]
             },
@@ -2002,12 +2002,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is one benefit of AI mentioned in the article? a. It gets tired quickly. / b. It replaces students at school. / c. It reduces human errors. / d. It works only at night.",
-                  "a": " (إجابة مقترحة) c. It reduces human errors."
+                  "a": " c. It reduces human errors."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Where is AI used today? a. In schools only. / b. In games only. / c. In many fields like medicine, transportation and education. / d. In factories only.",
-                  "a": " (إجابة مقترحة) c. In many fields like medicine, transportation and education."
+                  "a": " c. In many fields like medicine, transportation and education."
                 }
               ]
             },
@@ -2034,27 +2034,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The exam papers will ___ (check) by the teacher.",
-                  "a": " (إجابة مقترحة) be checked"
+                  "a": " be checked"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Our essays will ___ (return) next week.",
-                  "a": " (إجابة مقترحة) be returned"
+                  "a": " be returned"
                 },
                 {
                   "t": "reveal",
                   "q": "3. We will ___ (used) driverless cars.",
-                  "a": " (إجابة مقترحة) use (active: We will use driverless cars.)"
+                  "a": " use (active: We will use driverless cars.)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The homework ___ (will correct).",
-                  "a": " (إجابة مقترحة) will be corrected"
+                  "a": " will be corrected"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Father ___ (fix) his car tomorrow.",
-                  "a": " (إجابة مقترحة) will fix"
+                  "a": " will fix"
                 },
                 {
                   "t": "teach",
@@ -2063,22 +2063,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. problem / will / solved / the engineer",
-                  "a": " (إجابة مقترحة) The problem will be solved by the engineer."
+                  "a": " The problem will be solved by the engineer."
                 },
                 {
                   "t": "reveal",
                   "q": "2. all students / invite / to / the event",
-                  "a": " (إجابة مقترحة) All students will be invited to the event."
+                  "a": " All students will be invited to the event."
                 },
                 {
                   "t": "reveal",
                   "q": "3. room / be cleaned / my sister",
-                  "a": " (إجابة مقترحة) The room will be cleaned by my sister."
+                  "a": " The room will be cleaned by my sister."
                 },
                 {
                   "t": "reveal",
                   "q": "4. lunch / serve / at 1 p.m",
-                  "a": " (إجابة مقترحة) Lunch will be served at 1 p.m."
+                  "a": " Lunch will be served at 1 p.m."
                 },
                 {
                   "t": "teach",
@@ -2087,17 +2087,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The test will corrected by the teacher.",
-                  "a": " (إجابة مقترحة) The test will be corrected by the teacher."
+                  "a": " The test will be corrected by the teacher."
                 },
                 {
                   "t": "reveal",
                   "q": "2. The letter will be send next week.",
-                  "a": " (إجابة مقترحة) The letter will be sent next week."
+                  "a": " The letter will be sent next week."
                 },
                 {
                   "t": "reveal",
                   "q": "3. The report will be preparing by the manager.",
-                  "a": " (إجابة مقترحة) The report will be prepared by the manager."
+                  "a": " The report will be prepared by the manager."
                 }
               ]
             }
@@ -2160,17 +2160,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Sara saw something ___ in the classroom. a. ordinary / b. surprising / c. dangerous / d. normal",
-                  "a": " (إجابة مقترحة) b. surprising"
+                  "a": " b. surprising"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Sara and her classmates ___ their real teacher. a. missed / b. lost / c. hated / d. congratulated",
-                  "a": " (إجابة مقترحة) a. missed"
+                  "a": " a. missed"
                 },
                 {
                   "t": "reveal",
                   "q": "3. We understand from the story that AI can't ___ humans. a. benefit / b. help / c. replace / d. wait",
-                  "a": " (إجابة مقترحة) c. replace"
+                  "a": " c. replace"
                 },
                 {
                   "t": "teach",
@@ -2179,27 +2179,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "4. Why were the students confused?",
-                  "a": " (إجابة مقترحة) Because their teacher wasn't there and a robot teacher was standing at the front."
+                  "a": " Because their teacher wasn't there and a robot teacher was standing at the front."
                 },
                 {
                   "t": "reveal",
                   "q": "5. What is the difference between technology and humans?",
-                  "a": " (إجابة مقترحة) Technology can help, but it cannot replace the care and connection of a real teacher; the robot didn't smile or notice when students felt tired or sad."
+                  "a": " Technology can help, but it cannot replace the care and connection of a real teacher; the robot didn't smile or notice when students felt tired or sad."
                 },
                 {
                   "t": "reveal",
                   "q": "6. Why do you think robots can't replace humans?",
-                  "a": " (إجابة مقترحة) Because a robot can give information and follow instructions, but it cannot give the care and the connection a real teacher gives. In the story the students missed their teacher, and the unit's own text says technology can help but it cannot replace the care and connection of a human. A machine has no feelings and does not notice how a student feels."
+                  "a": " Because a robot can give information and follow instructions, but it cannot give the care and the connection a real teacher gives. In the story the students missed their teacher, and the unit's own text says technology can help but it cannot replace the care and connection of a human. A machine has no feelings and does not notice how a student feels."
                 },
                 {
                   "t": "reveal",
                   "q": "7. In your opinion, who is smarter: humans or AI? Why?",
-                  "a": " (إجابة مقترحة) This is an opinion question and both answers can be argued if a reason is given. The stronger answer is humans: AI can store and process far more information and answer instantly, but it only does what people designed it to do, while a human has imagination, feelings and judgement, and a person decides how the AI is used."
+                  "a": " This is an opinion question and both answers can be argued if a reason is given. The stronger answer is humans: AI can store and process far more information and answer instantly, but it only does what people designed it to do, while a human has imagination, feelings and judgement, and a person decides how the AI is used."
                 },
                 {
                   "t": "reveal",
                   "q": "<b>3. Match the words in column A to their meanings in column B.</b><br>A: 1. customize 2. connection 3. instantly 4. confused 5. notice<br>B: to see or become aware of something / feeling unsure or puzzled / without any delay / a link between people, things or ideas / to change something to make it the way you want.",
-                  "a": " (إجابة مقترحة) customize → to change something to make it the way you want; connection → a link between people, things or ideas; instantly → without any delay; confused → feeling unsure or puzzled; notice → to see or become aware of something."
+                  "a": " customize → to change something to make it the way you want; connection → a link between people, things or ideas; instantly → without any delay; confused → feeling unsure or puzzled; notice → to see or become aware of something."
                 }
               ]
             },
@@ -2260,7 +2260,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Could the team solve the problem they faced?",
-                  "a": " (إجابة مقترحة) Yes. They changed their plan, researched suitable plants, built a better watering system, and the garden started to look better."
+                  "a": " Yes. They changed their plan, researched suitable plants, built a better watering system, and the garden started to look better."
                 },
                 {
                   "t": "img",
@@ -2276,7 +2276,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "<b>3. Match the words in column A with their meanings in column B.</b><br>A: 1. initiative 2. donations 3. quit 4. climate 5. disappointed<br>B: money or gifts given to help a project / taking action without waiting for others / to stop doing something because it's too hard / feeling sad when something doesn't work out / the usual weather in a place",
-                  "a": " (إجابة مقترحة) initiative → taking action without waiting for others; donations → money or gifts given to help a project; quit → to stop doing something because it's too hard; climate → the usual weather in a place; disappointed → feeling sad when something doesn't work out."
+                  "a": " initiative → taking action without waiting for others; donations → money or gifts given to help a project; quit → to stop doing something because it's too hard; climate → the usual weather in a place; disappointed → feeling sad when something doesn't work out."
                 },
                 {
                   "t": "teach",
@@ -2285,17 +2285,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. When the project ran into trouble, Zeina showed ___. a. donation / b. climate / c. initiative / d. sadness",
-                  "a": " (إجابة مقترحة) c. initiative"
+                  "a": " c. initiative"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Some members wanted to ___, but Zeina encouraged them to go on. a. quit / b. compose / c. create / d. innovate",
-                  "a": " (إجابة مقترحة) a. quit"
+                  "a": " a. quit"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The students considered which plants suit their ___ best. a. behavior / b. emotion / c. limit / d. climate",
-                  "a": " (إجابة مقترحة) d. climate"
+                  "a": " d. climate"
                 },
                 {
                   "t": "teach",
@@ -2304,27 +2304,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What problem did the team face first?",
-                  "a": " (إجابة مقترحة) They needed money to buy seeds, tools, and soil."
+                  "a": " They needed money to buy seeds, tools, and soil."
                 },
                 {
                   "t": "reveal",
                   "q": "2. How did Zeina try to get money for the project?",
-                  "a": " (إجابة مقترحة) She asked the local community for donations and was honest about how the money would be used."
+                  "a": " She asked the local community for donations and was honest about how the money would be used."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What happened after it rained for two weeks?",
-                  "a": " (إجابة مقترحة) Some of their first plants died."
+                  "a": " Some of their first plants died."
                 },
                 {
                   "t": "reveal",
                   "q": "4. What was Amal's reaction? What was Zeina's?",
-                  "a": " (إجابة مقترحة) Amal was upset and wanted to quit; Zeina felt disappointed but showed determination and encouraged her."
+                  "a": " Amal was upset and wanted to quit; Zeina felt disappointed but showed determination and encouraged her."
                 },
                 {
                   "t": "reveal",
                   "q": "5. How did the team solve the plant problem?",
-                  "a": " (إجابة مقترحة) They changed their plan, researched plants that grow best in their climate, protected them from rain and built a better watering system."
+                  "a": " They changed their plan, researched plants that grow best in their climate, protected them from rain and built a better watering system."
                 }
               ]
             },
@@ -2385,7 +2385,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "What do Eman and Ali agree about?",
-                  "a": " (إجابة مقترحة) That AI will be very useful in the future but has limits and must be controlled by humans."
+                  "a": " That AI will be very useful in the future but has limits and must be controlled by humans."
                 },
                 {
                   "t": "teach",
@@ -2394,17 +2394,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. How will AI be used in the future, according to Ali and Eman?",
-                  "a": " (إجابة مقترحة) In schools, hospitals, and at home; robots will be customized to help people."
+                  "a": " In schools, hospitals, and at home; robots will be customized to help people."
                 },
                 {
                   "t": "reveal",
                   "q": "2. How do they feel about AI being able to understand emotions?",
-                  "a": " (إجابة مقترحة) They are not sure; it is a limit now, but AI may be improved to recognize emotions better."
+                  "a": " They are not sure; it is a limit now, but AI may be improved to recognize emotions better."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What does \"AI will be customized\" mean?",
-                  "a": " (إجابة مقترحة) AI will be changed to suit different people's needs."
+                  "a": " AI will be changed to suit different people's needs."
                 },
                 {
                   "t": "think",
@@ -2431,7 +2431,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blanks in order",
-                  "a": " (إجابة مقترحة) will change; will be customized; will be; will learn; will improve; will be controlled; will grow; will create"
+                  "a": " will change; will be customized; will be; will learn; will improve; will be controlled; will grow; will create"
                 },
                 {
                   "t": "teach",
@@ -2508,7 +2508,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": " (إجابة مقترحة) will be driven; will be discovered; will be protected; will be created"
+                  "a": " will be driven; will be discovered; will be protected; will be created"
                 },
                 {
                   "t": "think",
@@ -2531,17 +2531,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The word ___ means the point where something stops or cannot go further. a. advanced / b. limits / c. tasks / d. feelings",
-                  "a": " (إجابة مقترحة) b. limits"
+                  "a": " b. limits"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Robots can't truly understand ___. a. emotions / b. orders / c. technology / d. music",
-                  "a": " (إجابة مقترحة) a. emotions"
+                  "a": " a. emotions"
                 },
                 {
                   "t": "reveal",
                   "q": "3. AI can ___ music and write poetry. a. do / b. feel / c. imagine / d. compose",
-                  "a": " (إجابة مقترحة) d. compose"
+                  "a": " d. compose"
                 },
                 {
                   "t": "img",
@@ -2560,22 +2560,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Driverless cars will ___ (use) everywhere.",
-                  "a": " (إجابة مقترحة) be used"
+                  "a": " be used"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Nader will ___ (traveled) to London next week.",
-                  "a": " (إجابة مقترحة) travel"
+                  "a": " travel"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Robots will ___ (being) developed to do important tasks.",
-                  "a": " (إجابة مقترحة) be"
+                  "a": " be"
                 },
                 {
                   "t": "reveal",
                   "q": "4. How do you think new technology will be ___ (improve)?",
-                  "a": " (إجابة مقترحة) improved"
+                  "a": " improved"
                 }
               ]
             },
@@ -2622,27 +2622,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": " (إجابة مقترحة) It's going really well, thank you. The page prints this conversation with blank lines only, so any suitable friendly opening is accepted; it must fit Sarah's next line, \"That's great! What exactly are you working on?\""
+                  "a": " It's going really well, thank you. The page prints this conversation with blank lines only, so any suitable friendly opening is accepted; it must fit Sarah's next line, \"That's great! What exactly are you working on?\""
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": " (إجابة مقترحة) I'm working on a project about how AI can help students learn better. Any suitable sentence naming the project is accepted."
+                  "a": " I'm working on a project about how AI can help students learn better. Any suitable sentence naming the project is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": " (إجابة مقترحة) How did you choose this topic? A question is needed here, because the line ends with a question mark and Ahmed answers it next."
+                  "a": " How did you choose this topic? A question is needed here, because the line ends with a question mark and Ahmed answers it next."
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": " (إجابة مقترحة) Yes, I think they will, because students already use AI in their phones and apps every day. Any suitable answer to \"Do you think people will understand AI easily?\" is accepted."
+                  "a": " Yes, I think they will, because students already use AI in their phones and apps every day. Any suitable answer to \"Do you think people will understand AI easily?\" is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(5)",
-                  "a": " (إجابة مقترحة) And where would you like to present it? A question is needed, because Ahmed answers with his plan to present at the national science fair."
+                  "a": " And where would you like to present it? A question is needed, because Ahmed answers with his plan to present at the national science fair."
                 }
               ]
             },
@@ -2652,7 +2652,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "<b>2. Match the words with their correct meanings.</b><br>A: 1. determination 2. misunderstood 3. customized<br>B: made to suit a particular person's needs / strong decision to achieve something / not correctly interpreted",
-                  "a": " (إجابة مقترحة) determination → strong decision to achieve something; misunderstood → not correctly interpreted; customized → made to suit a particular person's needs."
+                  "a": " determination → strong decision to achieve something; misunderstood → not correctly interpreted; customized → made to suit a particular person's needs."
                 },
                 {
                   "t": "teach",
@@ -2661,27 +2661,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The teacher has already ___ (notice) the improvement in your work.",
-                  "a": " (إجابة مقترحة) noticed"
+                  "a": " noticed"
                 },
                 {
                   "t": "reveal",
                   "q": "2. If students ___ (be) more respectful, classroom management would have been easier.",
-                  "a": " (إجابة مقترحة) had been"
+                  "a": " had been"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Many teenagers feel ___ (stress) during exam periods.",
-                  "a": " (إجابة مقترحة) stressed"
+                  "a": " stressed"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The school has ___ (initiative) several programs to support struggling students.",
-                  "a": " (إجابة مقترحة) initiated"
+                  "a": " initiated"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Students who show ___ (honest) are usually trusted more by their teachers.",
-                  "a": " (إجابة مقترحة) honesty"
+                  "a": " honesty"
                 },
                 {
                   "t": "teach",
@@ -2690,7 +2690,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": " (إجابة مقترحة) (1) confidence (2) determination (3) customize (4) confused (5) different"
+                  "a": " (1) confidence (2) determination (3) customize (4) confused (5) different"
                 }
               ]
             },
@@ -2715,17 +2715,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
-                  "a": " (إجابة مقترحة) b. Smart technology"
+                  "a": " b. Smart technology"
                 },
                 {
                   "t": "reveal",
                   "q": "2. What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
-                  "a": " (إجابة مقترحة) b. Solar power"
+                  "a": " b. Solar power"
                 },
                 {
                   "t": "reveal",
                   "q": "3. One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
-                  "a": " (إجابة مقترحة) b. overpopulation"
+                  "a": " b. overpopulation"
                 },
                 {
                   "t": "teach",
@@ -2734,12 +2734,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "4. Why is Egypt investing in solar power?",
-                  "a": " (إجابة مقترحة) To produce clean energy."
+                  "a": " To produce clean energy."
                 },
                 {
                   "t": "reveal",
                   "q": "5. How are young Egyptians shaping the future?",
-                  "a": " (إجابة مقترحة) Through technology and social media businesses."
+                  "a": " Through technology and social media businesses."
                 }
               ]
             },
@@ -2758,12 +2758,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
-                  "a": " (إجابة مقترحة) b. Technology in education has both benefits and downsides."
+                  "a": " b. Technology in education has both benefits and downsides."
                 },
                 {
                   "t": "reveal",
                   "q": "2. According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
-                  "a": " (إجابة مقترحة) b. Customize lessons for individual students."
+                  "a": " b. Customize lessons for individual students."
                 },
                 {
                   "t": "teach",
@@ -2772,12 +2772,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "3. How might parents feel about technology in education? Why?",
-                  "a": " (إجابة مقترحة) Worried, because technology might replace human connection in education."
+                  "a": " Worried, because technology might replace human connection in education."
                 },
                 {
                   "t": "reveal",
                   "q": "4. Summarize how schools are helping students develop strength.",
-                  "a": " (إجابة مقترحة) According to the passage, schools use advanced technologies and AI to find each student's strengths and weaknesses and to give personalized support and immediate feedback, which supports confidence, reduces stress and keeps students motivated. The passage names no other method."
+                  "a": " According to the passage, schools use advanced technologies and AI to find each student's strengths and weaknesses and to give personalized support and immediate feedback, which supports confidence, reduces stress and keeps students motivated. The passage names no other method."
                 },
                 {
                   "t": "think",
@@ -2790,17 +2790,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. If she had studied harder, she ___ (pass) the exam.",
-                  "a": " (إجابة مقترحة) would have passed"
+                  "a": " would have passed"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The new library ___ (build) next year.",
-                  "a": " (إجابة مقترحة) will be built"
+                  "a": " will be built"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Many books about AI have ___ (write).",
-                  "a": " (إجابة مقترحة) been written"
+                  "a": " been written"
                 }
               ]
             },
@@ -2814,47 +2814,47 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. She has always been ___ about new technology. She always wants to learn more. a. frustrated / b. curious / c. disappointed / d. confusing",
-                  "a": " (إجابة مقترحة) b. curious"
+                  "a": " b. curious"
                 },
                 {
                   "t": "reveal",
                   "q": "2. If he ___ his limits, he wouldn't have got injured. a. knew / b. had known / c. knows / d. has known",
-                  "a": " (إجابة مقترحة) b. had known"
+                  "a": " b. had known"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The message ___ to everyone next week. a. will send / b. will be sent / c. has sent / d. sent",
-                  "a": " (إجابة مقترحة) b. will be sent"
+                  "a": " b. will be sent"
                 },
                 {
                   "t": "reveal",
                   "q": "4. His ___ helped him overcome many difficulties. a. distraction / b. strength / c. emotion / d. donation",
-                  "a": " (إجابة مقترحة) b. strength"
+                  "a": " b. strength"
                 },
                 {
                   "t": "reveal",
                   "q": "5. The ___ of this new app is that it can adapt to each user's needs. a. background / b. distraction / c. strength / d. curiosity",
-                  "a": " (إجابة مقترحة) c. strength (derived; the best fit among the options)"
+                  "a": " c. strength (derived; the best fit among the options)"
                 },
                 {
                   "t": "reveal",
                   "q": "6. If I ___ more time, I would have finished the project earlier. a. have / b. had had / c. will have / d. would have",
-                  "a": " (إجابة مقترحة) b. had had"
+                  "a": " b. had had"
                 },
                 {
                   "t": "reveal",
                   "q": "7. She felt ___ when she couldn't understand the advanced mathematics. a. curious / b. confused / c. creative / d. confident",
-                  "a": " (إجابة مقترحة) b. confused"
+                  "a": " b. confused"
                 },
                 {
                   "t": "reveal",
                   "q": "8. The prefix \"dis-\" in \"disappointed\" means ___. a. again / b. not / c. very / d. together",
-                  "a": " (إجابة مقترحة) b. not"
+                  "a": " b. not"
                 },
                 {
                   "t": "reveal",
                   "q": "9. The students showed great ___ when they continued working despite difficulties. a. honesty / b. determination / c. curiosity / d. courage",
-                  "a": " (إجابة مقترحة) b. determination"
+                  "a": " b. determination"
                 }
               ]
             },
@@ -2874,7 +2874,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "2. How did Zeina try to get money for the project?",
-                  "a": " (إجابة مقترحة) She asked the local community for donations."
+                  "a": " She asked the local community for donations."
                 },
                 {
                   "t": "teach",
@@ -2884,12 +2884,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Zeina felt ___ when students laughed at her. a. happy / b. tired / c. hurt / d. ignored",
-                  "a": " (إجابة مقترحة) c. hurt"
+                  "a": " c. hurt"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The team could build a better watering ___. a. system / b. fence / c. garden / d. tools",
-                  "a": " (إجابة مقترحة) a. system"
+                  "a": " a. system"
                 }
               ]
             }
@@ -2966,7 +2966,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Is all screen time the same? Why?",
-                  "a": " (إجابة مقترحة) No. Some is useful (schoolwork, learning a skill) and some, like hours of videos or games, may not be helpful."
+                  "a": " No. Some is useful (schoolwork, learning a skill) and some, like hours of videos or games, may not be helpful."
                 },
                 {
                   "t": "img",
@@ -2985,12 +2985,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of the text?",
-                  "a": " (إجابة مقترحة) Screen time can be useful or harmful, so we need to balance it with other activities."
+                  "a": " Screen time can be useful or harmful, so we need to balance it with other activities."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Why is it important to limit screen time?",
-                  "a": " (إجابة مقترحة) Too much screen time can cause tired eyes, headaches, trouble sleeping, stress and make it harder to focus."
+                  "a": " Too much screen time can cause tired eyes, headaches, trouble sleeping, stress and make it harder to focus."
                 },
                 {
                   "t": "think",
@@ -3008,32 +3008,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Related to the body.",
-                  "a": " (إجابة مقترحة) physical"
+                  "a": " physical"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Fun activities like games or watching TV.",
-                  "a": " (إجابة مقترحة) entertainment"
+                  "a": " entertainment"
                 },
                 {
                   "t": "reveal",
                   "q": "3. A person who knows a lot about something.",
-                  "a": " (إجابة مقترحة) expert"
+                  "a": " expert"
                 },
                 {
                   "t": "reveal",
                   "q": "4. To keep things equal or in the right amount.",
-                  "a": " (إجابة مقترحة) balance"
+                  "a": " balance"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Helpful for learning or work.",
-                  "a": " (إجابة مقترحة) useful"
+                  "a": " useful"
                 },
                 {
                   "t": "reveal",
                   "q": "6. The time spent looking at a screen.",
-                  "a": " (إجابة مقترحة) screen time"
+                  "a": " screen time"
                 }
               ]
             },
@@ -3047,7 +3047,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Model answers",
-                  "a": " (إجابة مقترحة) Experts recommend no more than two hours a day. Healthy activities: physical activity, face-to-face time with friends, rest."
+                  "a": " Experts recommend no more than two hours a day. Healthy activities: physical activity, face-to-face time with friends, rest."
                 },
                 {
                   "t": "think",
@@ -3104,7 +3104,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "A: 1. smart 2. focused 3. modern 4. distraction<br>B: not easily distracted / something that takes attention away / uses technology / something new and advanced",
-                  "a": " (إجابة مقترحة) smart → uses technology; focused → not easily distracted; modern → something new and advanced; distraction → something that takes attention away."
+                  "a": " smart → uses technology; focused → not easily distracted; modern → something new and advanced; distraction → something that takes attention away."
                 },
                 {
                   "t": "teach",
@@ -3113,7 +3113,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Egypt is working on smart ___ like the Monorail.",
-                  "a": " (إجابة مقترحة) projects"
+                  "a": " projects"
                 },
                 {
                   "t": "reveal",
@@ -3123,12 +3123,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "3. By building strong ___, we get ready to build a better country.",
-                  "a": " (إجابة مقترحة) habits"
+                  "a": " habits"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Young people are the ___ of Egypt.",
-                  "a": " (إجابة مقترحة) future (engineers, designers, and leaders)"
+                  "a": " future (engineers, designers, and leaders)"
                 }
               ]
             },
@@ -3155,27 +3155,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. You ___ make noise in the library.",
-                  "a": " (إجابة مقترحة) mustn't"
+                  "a": " mustn't"
                 },
                 {
                   "t": "reveal",
                   "q": "2. You ___ cross the road when the light is red.",
-                  "a": " (إجابة مقترحة) mustn't"
+                  "a": " mustn't"
                 },
                 {
                   "t": "reveal",
                   "q": "3. You ___ use a strong password.",
-                  "a": " (إجابة مقترحة) should / must"
+                  "a": " should / must"
                 },
                 {
                   "t": "reveal",
                   "q": "4. She ___ use her laptop at school.",
-                  "a": " (إجابة مقترحة) can"
+                  "a": " can"
                 },
                 {
                   "t": "reveal",
                   "q": "5. We ___ help elderly people.",
-                  "a": " (إجابة مقترحة) should"
+                  "a": " should"
                 },
                 {
                   "t": "teach",
@@ -3184,22 +3184,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. users / read / the privacy / policy",
-                  "a": " (إجابة مقترحة) Users must (should) read the privacy policy."
+                  "a": " Users must (should) read the privacy policy."
                 },
                 {
                   "t": "reveal",
                   "q": "2. you / post photos / without / asking",
-                  "a": " (إجابة مقترحة) You mustn't post photos without asking."
+                  "a": " You mustn't post photos without asking."
                 },
                 {
                   "t": "reveal",
                   "q": "3. students / quiet / in the class",
-                  "a": " (إجابة مقترحة) Students must be quiet in the class."
+                  "a": " Students must be quiet in the class."
                 },
                 {
                   "t": "reveal",
                   "q": "4. you / go / before / 5:00 p.m.",
-                  "a": " (إجابة مقترحة) You must go before 5:00 p.m. (or: You should go before 5:00 p.m.)"
+                  "a": " You must go before 5:00 p.m. (or: You should go before 5:00 p.m.)"
                 },
                 {
                   "t": "teach",
@@ -3208,17 +3208,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. ___ it was raining, we went outside.",
-                  "a": " (إجابة مقترحة) Although / Even though"
+                  "a": " Although / Even though"
                 },
                 {
                   "t": "reveal",
                   "q": "2. ___ it is useful, it sometimes has lots of disadvantages.",
-                  "a": " (إجابة مقترحة) While / Although"
+                  "a": " While / Although"
                 },
                 {
                   "t": "reveal",
                   "q": "3. ___, technology helps us. On the other hand, it causes distractions.",
-                  "a": " (إجابة مقترحة) On one hand"
+                  "a": " On one hand"
                 },
                 {
                   "t": "teach",
@@ -3227,12 +3227,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. he / tired / Even though / finished / his homework",
-                  "a": " (إجابة مقترحة) He was tired even though he had finished his homework."
+                  "a": " He was tired even though he had finished his homework."
                 },
                 {
                   "t": "reveal",
                   "q": "2. I / like / pizza / while / My brother / pasta",
-                  "a": " (إجابة مقترحة) I like pizza while my brother likes pasta."
+                  "a": " I like pizza while my brother likes pasta."
                 },
                 {
                   "t": "think",
@@ -3293,22 +3293,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Last weekend, the writer was surprised because he/she ___. a. lost their phone while they were at school / b. watched a movie for six hours / c. used their phone for six hours a day / d. had no internet connection",
-                  "a": " (إجابة مقترحة) c. used their phone for six hours a day"
+                  "a": " c. used their phone for six hours a day"
                 },
                 {
                   "t": "reveal",
                   "q": "2. To focus better while studying, the writer decided to ___. a. listen to music before bedtime / b. keep their phone nearby / c. turn off social media notifications / d. text friends during breaks",
-                  "a": " (إجابة مقترحة) c. turn off social media notifications"
+                  "a": " c. turn off social media notifications"
                 },
                 {
                   "t": "reveal",
                   "q": "3. In the evening, the writer plans to ___. a. play games online / b. read a book / c. call friends / d. watch TV",
-                  "a": " (إجابة مقترحة) b. read a book"
+                  "a": " b. read a book"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The underlined word \"stressed\" is the opposite of ___. a. worried / b. relaxed / c. angry / d. nervous",
-                  "a": " (إجابة مقترحة) b. relaxed"
+                  "a": " b. relaxed"
                 },
                 {
                   "t": "teach",
@@ -3317,7 +3317,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "5. Why does the writer want to change their phone habits?",
-                  "a": " (إجابة مقترحة) Because he/she used the phone almost six hours a day and wants to sleep better, feel less stressed and be more in control of time."
+                  "a": " Because he/she used the phone almost six hours a day and wants to sleep better, feel less stressed and be more in control of time."
                 },
                 {
                   "t": "think",
@@ -3379,7 +3379,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "<b>3. Match the words from column A with their suitable meanings from column B.</b><br>A: 1. leader 2. eco-friendly 3. global responsibility 4. blame 5. natural fertilizers<br>B: to say that someone is responsible for a mistake / a person who guides or is in charge of a group / not harmful to nature / caring for the Earth and future generations / materials used to help plants grow",
-                  "a": " (إجابة مقترحة) leader → a person who guides or is in charge of a group; eco-friendly → not harmful to nature; global responsibility → caring for the Earth and future generations; blame → to say that someone is responsible for a mistake; natural fertilizers → materials used to help plants grow."
+                  "a": " leader → a person who guides or is in charge of a group; eco-friendly → not harmful to nature; global responsibility → caring for the Earth and future generations; blame → to say that someone is responsible for a mistake; natural fertilizers → materials used to help plants grow."
                 },
                 {
                   "t": "teach",
@@ -3388,22 +3388,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The students used ___ methods, only natural fertilizers. a. chemical / b. eco-friendly / c. harmful / d. hard",
-                  "a": " (إجابة مقترحة) b. eco-friendly"
+                  "a": " b. eco-friendly"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The students were no longer just classmates, they were ___. a. teachers / b. a team / c. a game / d. a tourist",
-                  "a": " (إجابة مقترحة) b. a team"
+                  "a": " b. a team"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Zeina learned something new about being a ___. a. gardener / b. visitor / c. leader / d. student",
-                  "a": " (إجابة مقترحة) c. leader"
+                  "a": " c. leader"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Leadership means being ___ for both successes and mistakes. a. runner / b. responsible / c. athlete / d. sports person",
-                  "a": " (إجابة مقترحة) b. responsible"
+                  "a": " b. responsible"
                 },
                 {
                   "t": "teach",
@@ -3412,27 +3412,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What positive changes happened in the garden after three months?",
-                  "a": " (إجابة مقترحة) The garden looked amazing, students ate lunch outside among vegetables and flowers, and the cafeteria used some vegetables."
+                  "a": " The garden looked amazing, students ate lunch outside among vegetables and flowers, and the cafeteria used some vegetables."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What did Zeina learn about being a leader?",
-                  "a": " (إجابة مقترحة) A leader doesn't always have the answers; she is responsible for both successes and mistakes."
+                  "a": " A leader doesn't always have the answers; she is responsible for both successes and mistakes."
                 },
                 {
                   "t": "reveal",
                   "q": "3. How did the students help the environment?",
-                  "a": " (إجابة مقترحة) They used eco-friendly methods, no harmful chemicals, only natural fertilizers; this helped the soil and reduced trash."
+                  "a": " They used eco-friendly methods, no harmful chemicals, only natural fertilizers; this helped the soil and reduced trash."
                 },
                 {
                   "t": "reveal",
                   "q": "4. How did the garden affect students who weren't on the team?",
-                  "a": " (إجابة مقترحة) They visited the garden, some asked how to help and others enjoyed it."
+                  "a": " They visited the garden, some asked how to help and others enjoyed it."
                 },
                 {
                   "t": "reveal",
                   "q": "5. Why did they use eco-friendly methods?",
-                  "a": " (إجابة مقترحة) The text says the methods helped the soil and reduced trash, and the students learned about global responsibility."
+                  "a": " The text says the methods helped the soil and reduced trash, and the students learned about global responsibility."
                 },
                 {
                   "t": "teach",
@@ -3441,17 +3441,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The Egyptians are ___ of their glorious past. a. natural / b. proud / c. eco-friendly / d. fertile",
-                  "a": " (إجابة مقترحة) b. proud"
+                  "a": " b. proud"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Using solar energy is ___. a. friendly / b. unfriendly / c. eco-friendly / d. a & b",
-                  "a": " (إجابة مقترحة) c. eco-friendly"
+                  "a": " c. eco-friendly"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Sama faces problems and ___ solutions. a. finds / b. solves / c. resolves / d. takes",
-                  "a": " (إجابة مقترحة) a. finds"
+                  "a": " a. finds"
                 }
               ]
             },
@@ -3516,22 +3516,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "How can we achieve balance between screen time and other activities?",
-                  "a": " (إجابة مقترحة) Set specific times for studying and breaks, avoid screens at meals and before bedtime, turn off notifications, and do outdoor activities and reading."
+                  "a": " Set specific times for studying and breaks, avoid screens at meals and before bedtime, turn off notifications, and do outdoor activities and reading."
                 },
                 {
                   "t": "reveal",
                   "q": "1. How does the son feel about using screens for studying?",
-                  "a": " (إجابة مقترحة) He thinks screens help him stay focused when he studies."
+                  "a": " He thinks screens help him stay focused when he studies."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What problems can screens cause, according to the mother?",
-                  "a": " (إجابة مقترحة) They can be a big distraction, and make you tired."
+                  "a": " They can be a big distraction, and make you tired."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What are some ways to make screen time more useful?",
-                  "a": " (إجابة مقترحة) Set specific times for studying and breaks; turn off notifications; avoid screens during meals or before bedtime."
+                  "a": " Set specific times for studying and breaks; turn off notifications; avoid screens during meals or before bedtime."
                 }
               ]
             },
@@ -3659,7 +3659,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": " (إجابة مقترحة) (1) Egyptian (2) online (3) goal (4) connected (5) citizen"
+                  "a": " (1) Egyptian (2) online (3) goal (4) connected (5) citizen"
                 },
                 {
                   "t": "think",
@@ -3682,7 +3682,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": " ",
-                  "a": " (إجابة مقترحة) 1 balance → to keep things in the right amount; 2 modern → advanced; 3 distraction → something that takes attention away; 4 smart → using or doing wisely; 5 useful → helpful."
+                  "a": " 1 balance → to keep things in the right amount; 2 modern → advanced; 3 distraction → something that takes attention away; 4 smart → using or doing wisely; 5 useful → helpful."
                 },
                 {
                   "t": "teach",
@@ -3691,22 +3691,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Too much ___ time can affect sleep and mood.",
-                  "a": " (إجابة مقترحة) screen"
+                  "a": " screen"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Staying ___ during class helps us learn more.",
-                  "a": " (إجابة مقترحة) focused"
+                  "a": " focused"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Good habits make our minds and bodies ___.",
-                  "a": " (إجابة مقترحة) healthy"
+                  "a": " healthy"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Young people are the ___ of Egypt.",
-                  "a": " (إجابة مقترحة) future"
+                  "a": " future"
                 },
                 {
                   "t": "img",
@@ -3725,17 +3725,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. B: Of course, you (can – can't) use it.",
-                  "a": " (إجابة مقترحة) can"
+                  "a": " can"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Students (must – mustn't) come to school on time.",
-                  "a": " (إجابة مقترحة) must"
+                  "a": " must"
                 },
                 {
                   "t": "reveal",
                   "q": "3. You shouldn't (make – making) noise.",
-                  "a": " (إجابة مقترحة) make"
+                  "a": " make"
                 }
               ]
             },
@@ -3837,7 +3837,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Designer skills mentioned",
-                  "a": " (إجابة مقترحة) Creativity, listening, and curiosity."
+                  "a": " Creativity, listening, and curiosity."
                 },
                 {
                   "t": "img",
@@ -3856,22 +3856,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What can designers create?",
-                  "a": " (إجابة مقترحة) Things that are useful, easy to understand, and fun to use: a building, a phone app, a daily schedule."
+                  "a": " Things that are useful, easy to understand, and fun to use: a building, a phone app, a daily schedule."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What is a \"prototype\"?",
-                  "a": " (إجابة مقترحة) A simple model of a design that designers test."
+                  "a": " A simple model of a design that designers test."
                 },
                 {
                   "t": "reveal",
                   "q": "3. How can designers explore ideas?",
-                  "a": " (إجابة مقترحة) From different points of view, and by testing prototypes."
+                  "a": " From different points of view, and by testing prototypes."
                 },
                 {
                   "t": "reveal",
                   "q": "4. Besides style, what is important when designing a backpack?",
-                  "a": " (إجابة مقترحة) Comfort, weight, space, and safety."
+                  "a": " Comfort, weight, space, and safety."
                 }
               ]
             },
@@ -3885,32 +3885,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Attractive in a fashionable way",
-                  "a": " (إجابة مقترحة) stylish"
+                  "a": " stylish"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Ability to make new ideas",
-                  "a": " (إجابة مقترحة) creativity"
+                  "a": " creativity"
                 },
                 {
                   "t": "reveal",
                   "q": "3. A way of looking at something",
-                  "a": " (إجابة مقترحة) point of view"
+                  "a": " point of view"
                 },
                 {
                   "t": "reveal",
                   "q": "4. A simple model of a design",
-                  "a": " (إجابة مقترحة) prototype"
+                  "a": " prototype"
                 },
                 {
                   "t": "reveal",
                   "q": "5. A list of planned activities",
-                  "a": " (إجابة مقترحة) schedule"
+                  "a": " schedule"
                 },
                 {
                   "t": "reveal",
                   "q": "6. A way to solve a problem",
-                  "a": " (إجابة مقترحة) solution"
+                  "a": " solution"
                 },
                 {
                   "t": "teach",
@@ -3919,22 +3919,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. I value a strong ___ with my family.",
-                  "a": " (إجابة مقترحة) relationship"
+                  "a": " relationship"
                 },
                 {
                   "t": "reveal",
                   "q": "2. We need to check the train ___ before we leave.",
-                  "a": " (إجابة مقترحة) schedule"
+                  "a": " schedule"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The old chair offered surprising ___",
-                  "a": " (إجابة مقترحة) comfort"
+                  "a": " comfort"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Her new outfit was very ___ and comfortable.",
-                  "a": " (إجابة مقترحة) stylish"
+                  "a": " stylish"
                 }
               ]
             },
@@ -4000,7 +4000,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "A: 1. practical 2. sprint 3. crazy 4. ideation<br>B: brainstorming or coming up with ideas / very unusual / effective or suitable / a process of solving complex problems",
-                  "a": " (إجابة مقترحة) practical → effective or suitable; sprint → a process of solving complex problems; crazy → very unusual; ideation → brainstorming or coming up with ideas."
+                  "a": " practical → effective or suitable; sprint → a process of solving complex problems; crazy → very unusual; ideation → brainstorming or coming up with ideas."
                 },
                 {
                   "t": "teach",
@@ -4009,17 +4009,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What was the main problem?",
-                  "a": " (إجابة مقترحة) How to help students eat healthier lunches at school (healthy food takes too long to get)."
+                  "a": " How to help students eat healthier lunches at school (healthy food takes too long to get)."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Which solution did students prefer?",
-                  "a": " (إجابة مقترحة) The healthy food express line."
+                  "a": " The healthy food express line."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What was the crazy idea mentioned in the text?",
-                  "a": " (إجابة مقترحة) A robot chef."
+                  "a": " A robot chef."
                 },
                 {
                   "t": "teach",
@@ -4028,17 +4028,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Students brainstormed over 50 ideas.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "2. They didn't test the idea.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Solving a real problem is impossible in design thinking.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 }
               ]
             },
@@ -4065,7 +4065,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. First, identify the problem by talking to users.<br>2. ___ brainstorm many different solutions.<br>3. ___ define the problem clearly.<br>4. ___ build a simple prototype to test.<br>5. ___ test the prototype with real users.",
-                  "a": " (إجابة مقترحة) 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users."
+                  "a": " 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users."
                 },
                 {
                   "t": "teach",
@@ -4074,17 +4074,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. ___ open the window. It's very cold outside. a. Do / b. Don't / c. Isn't / d. Haven't",
-                  "a": " (إجابة مقترحة) b. Don't (the sentence needs a negative imperative)"
+                  "a": " b. Don't (the sentence needs a negative imperative)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Never ___ smoking. It's harmful. a. tries / b. try / c. trying / d. tried",
-                  "a": " (إجابة مقترحة) b. try"
+                  "a": " b. try"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Don't ___ afraid of cats. They're cute. a. being / b. been / c. is / d. be",
-                  "a": " (إجابة مقترحة) d. be"
+                  "a": " d. be"
                 },
                 {
                   "t": "teach",
@@ -4093,32 +4093,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Then, brainstorm the ideas. Next, test the phototypes.",
-                  "a": " (إجابة مقترحة) Then, brainstorm the ideas. Next, test the prototypes."
+                  "a": " Then, brainstorm the ideas. Next, test the prototypes."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Please, to modify your phototypes.",
-                  "a": " (إجابة مقترحة) Please, modify your prototypes."
+                  "a": " Please, modify your prototypes."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Didn't explore ideas from only one person or point of view.",
-                  "a": " (إجابة مقترحة) Don't explore ideas from only one person or point of view."
+                  "a": " Don't explore ideas from only one person or point of view."
                 },
                 {
                   "t": "reveal",
                   "q": "4. In end, hard work leads to true success.",
-                  "a": " (إجابة مقترحة) In the end (or: In conclusion), hard work leads to true success."
+                  "a": " In the end (or: In conclusion), hard work leads to true success."
                 },
                 {
                   "t": "reveal",
                   "q": "5. Eman, listens carefully to what I say.",
-                  "a": " (إجابة مقترحة) Eman, listen carefully to what I say."
+                  "a": " Eman, listen carefully to what I say."
                 },
                 {
                   "t": "reveal",
                   "q": "6. Dessert is bad for me. Please, ever offer me any.",
-                  "a": " (إجابة مقترحة) Please, never offer me any."
+                  "a": " Please, never offer me any."
                 }
               ]
             }
@@ -4167,7 +4167,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "What's the main idea of the text?",
-                  "a": " (إجابة مقترحة) Good design starts with understanding real people and their feelings."
+                  "a": " Good design starts with understanding real people and their feelings."
                 }
               ]
             },
@@ -4181,22 +4181,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What was Omar's challenge? a. To make the break time longer / b. To help new students feel welcome / c. To draw a school map / d. To ask new students questions",
-                  "a": " (إجابة مقترحة) b. To help new students feel welcome"
+                  "a": " b. To help new students feel welcome"
                 },
                 {
                   "t": "reveal",
                   "q": "2. What did Omar do first? a. He started designing solutions. / b. He spent time with a new student. / c. He asked the teacher. / c. He started talking to his friends. (the book prints \"c\" twice)",
-                  "a": " (إجابة مقترحة) b. He spent time with a new student."
+                  "a": " b. He spent time with a new student."
                 },
                 {
                   "t": "reveal",
                   "q": "3. How did Karim feel? a. Excited / b. Confident / c. Nervous and confused / d. Angry and curious",
-                  "a": " (إجابة مقترحة) c. Nervous and confused"
+                  "a": " c. Nervous and confused"
                 },
                 {
                   "t": "reveal",
                   "q": "4. What did Omar learn at the end? a. Design is hard for some people. / b. People don't want help. / c. Good design starts with real people. / d. We can't design solutions.",
-                  "a": " (إجابة مقترحة) c. Good design starts with real people."
+                  "a": " c. Good design starts with real people."
                 },
                 {
                   "t": "teach",
@@ -4205,7 +4205,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "5. What did Omar do to understand Karim better?",
-                  "a": " (إجابة مقترحة) He spent a day with Karim and watched him closely."
+                  "a": " He spent a day with Karim and watched him closely."
                 },
                 {
                   "t": "think",
@@ -4252,7 +4252,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "How was the garden project at the end?",
-                  "a": " (إجابة مقترحة) A great success: the garden was full of green plants, colors and life, and it had changed the students."
+                  "a": " A great success: the garden was full of green plants, colors and life, and it had changed the students."
                 },
                 {
                   "t": "img",
@@ -4272,22 +4272,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Farmers work in the field of ___ to grow food. a. agriculture / b. industry / c. trade / d. design",
-                  "a": " (إجابة مقترحة) a. agriculture"
+                  "a": " a. agriculture"
                 },
                 {
                   "t": "reveal",
                   "q": "2. After a long day's work, he decided to ___ the job and find another one. a. join / b. quit / c. enjoy / d. build",
-                  "a": " (إجابة مقترحة) b. quit"
+                  "a": " b. quit"
                 },
                 {
                   "t": "reveal",
                   "q": "3. She is ___ to her studies and does her homework on time. a. lazy / b. late / c. angry / d. dedicated",
-                  "a": " (إجابة مقترحة) d. dedicated"
+                  "a": " d. dedicated"
                 },
                 {
                   "t": "reveal",
                   "q": "4. I ___ my friends. I always ask them for advice. a. teach / b. trust / c. copy / d. blame",
-                  "a": " (إجابة مقترحة) b. trust"
+                  "a": " b. trust"
                 },
                 {
                   "t": "teach",
@@ -4296,27 +4296,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Zeina smiled because the garden was full of green plants and colors.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The biggest change happened only in the garden.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Students became more respectful to the environment.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Amal wasn't interested in the garden project.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "5. The garden project helped students grow not just as learners, but as people.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "teach",
@@ -4325,22 +4325,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What changes happened at the school because of the garden?",
-                  "a": " (إجابة مقترحة) Students were more careful, threw less trash, respected the environment, and added art around the school."
+                  "a": " Students were more careful, threw less trash, respected the environment, and added art around the school."
                 },
                 {
                   "t": "reveal",
                   "q": "2. How did the project affect Nancy and Amal?",
-                  "a": " (إجابة مقترحة) Nancy discovered a love for growing food and wanted to study agriculture; Amal became one of the most dedicated gardeners."
+                  "a": " Nancy discovered a love for growing food and wanted to study agriculture; Amal became one of the most dedicated gardeners."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What did Zeina realize about honesty and leadership?",
-                  "a": " (إجابة مقترحة) Being honest with others and yourself helps people trust you."
+                  "a": " Being honest with others and yourself helps people trust you."
                 },
                 {
                   "t": "reveal",
                   "q": "4. How did Zeina's limits help her become a better leader?",
-                  "a": " (إجابة مقترحة) She talked about her limits and didn't pretend to be perfect, so people trusted her."
+                  "a": " She talked about her limits and didn't pretend to be perfect, so people trusted her."
                 }
               ]
             },
@@ -4409,17 +4409,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the first step in the design thinking process?",
-                  "a": " (إجابة مقترحة) Understand the users and what they need."
+                  "a": " Understand the users and what they need."
                 },
                 {
                   "t": "reveal",
                   "q": "2. Summarize the main steps of design thinking in the conversation.",
-                  "a": " (إجابة مقترحة) First understand the users, then brainstorm many ideas, next make a simple prototype, test it and ask people, then keep improving it."
+                  "a": " First understand the users, then brainstorm many ideas, next make a simple prototype, test it and ask people, then keep improving it."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why do you think being practical is important when designing something?",
-                  "a": " (إجابة مقترحة) Because the design has to work in real life. Amir says you make a prototype, test it, ask people what they think, then fix it and keep it practical and useful. A design that only looks good but cannot be used helps nobody."
+                  "a": " Because the design has to work in real life. Amir says you make a prototype, test it, ask people what they think, then fix it and keep it practical and useful. A design that only looks good but cannot be used helps nobody."
                 }
               ]
             },
@@ -4452,7 +4452,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "A: 1. come up with 2. make sense 3. perfect 4. process<br>B: a series of steps or actions taken to achieve something / logically correct; easy to understand / to invent or think of an idea or plan / as good as possible; ideal",
-                  "a": " (إجابة مقترحة) 1 come up with → to invent or think of an idea or plan; 2 make sense → logically correct, easy to understand; 3 perfect → as good as possible, ideal; 4 process → a series of steps or actions taken to achieve something."
+                  "a": " 1 come up with → to invent or think of an idea or plan; 2 make sense → logically correct, easy to understand; 3 perfect → as good as possible, ideal; 4 process → a series of steps or actions taken to achieve something."
                 }
               ]
             }
@@ -4509,7 +4509,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": " (إجابة مقترحة) (1) First (2) Next (3) Then / After that (4) Finally."
+                  "a": " (1) First (2) Next (3) Then / After that (4) Finally."
                 },
                 {
                   "t": "think",
@@ -4532,17 +4532,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. In my point of ___, Egypt is the best.",
-                  "a": " (إجابة مقترحة) view"
+                  "a": " view"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Ali's solutions were ___. He could solve the problem.",
-                  "a": " (إجابة مقترحة) practical"
+                  "a": " practical"
                 },
                 {
                   "t": "reveal",
                   "q": "3. To ___ means to clearly state the problem you want to solve.",
-                  "a": " (إجابة مقترحة) define"
+                  "a": " define"
                 },
                 {
                   "t": "img",
@@ -4561,17 +4561,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. ___ hesitate. Trust your abilities. a. Aren't / b. Doesn't / c. Isn't / d. Don't",
-                  "a": " (إجابة مقترحة) d. Don't"
+                  "a": " d. Don't"
                 },
                 {
                   "t": "reveal",
                   "q": "2. ___ your time and effort. a. Saving / b. To save / c. Saves / d. Save",
-                  "a": " (إجابة مقترحة) d. Save"
+                  "a": " d. Save"
                 },
                 {
                   "t": "reveal",
                   "q": "3. My grandpa ___ aged 82. a. die / b. dies / c. dying / d. died",
-                  "a": " (إجابة مقترحة) d. died. The sentence reports a finished event in the past and the subject is singular, so the past simple fits."
+                  "a": " d. died. The sentence reports a finished event in the past and the subject is singular, so the past simple fits."
                 }
               ]
             },
@@ -4672,7 +4672,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "How do stories help our imagination?",
-                  "a": " (إجابة مقترحة) They spark our imagination and make learning more enjoyable; we enter the minds of characters and explore different situations."
+                  "a": " They spark our imagination and make learning more enjoyable; we enter the minds of characters and explore different situations."
                 }
               ]
             },
@@ -4682,17 +4682,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the benefit of reading stories?",
-                  "a": " (إجابة مقترحة) They improve how we think and understand the world, teach life skills, and help us grow mentally and emotionally."
+                  "a": " They improve how we think and understand the world, teach life skills, and help us grow mentally and emotionally."
                 },
                 {
                   "t": "reveal",
                   "q": "2. How do stories increase our awareness?",
-                  "a": " (إجابة مقترحة) They show us different points of view, cultures and lifestyles, and different solutions to problems."
+                  "a": " They show us different points of view, cultures and lifestyles, and different solutions to problems."
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why do many people enjoy reading stories?",
-                  "a": " (إجابة مقترحة) They entertain us, teach us important life skills and help us learn more enjoyably."
+                  "a": " They entertain us, teach us important life skills and help us learn more enjoyably."
                 },
                 {
                   "t": "think",
@@ -4701,7 +4701,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "5. How does reading stories help people become more understanding of others?",
-                  "a": " (إجابة مقترحة) By showing different points of view, stories help us develop empathy."
+                  "a": " By showing different points of view, stories help us develop empathy."
                 }
               ]
             },
@@ -4715,32 +4715,32 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Knowing or noticing something means being ___",
-                  "a": " (إجابة مقترحة) aware"
+                  "a": " aware"
                 },
                 {
                   "t": "reveal",
                   "q": "2. In a careful and thoughtful way; not just accepting things as they are",
-                  "a": " (إجابة مقترحة) critically"
+                  "a": " critically"
                 },
                 {
                   "t": "reveal",
                   "q": "3. To start or cause something to happen is to ___",
-                  "a": " (إجابة مقترحة) spark"
+                  "a": " spark"
                 },
                 {
                   "t": "reveal",
                   "q": "4. ___ is related to what is right or wrong in behavior.",
-                  "a": " (إجابة مقترحة) Moral"
+                  "a": " Moral"
                 },
                 {
                   "t": "reveal",
                   "q": "5. The ability to understand and share someone else's feelings is defined as ___",
-                  "a": " (إجابة مقترحة) empathy"
+                  "a": " empathy"
                 },
                 {
                   "t": "reveal",
                   "q": "6. Different kinds or types; many and not the same means ___",
-                  "a": " (إجابة مقترحة) various"
+                  "a": " various"
                 }
               ]
             },
@@ -4817,27 +4817,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Ali felt confident during the class debate from the beginning.",
-                  "a": " (إجابة مقترحة) F (he was nervous at first)"
+                  "a": " F (he was nervous at first)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Ali got angry when someone disagreed with him.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The story Ali read affected how he reacted.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "4. The story was about a man who shouted to win arguments.",
-                  "a": " (إجابة مقترحة) F (the character stayed calm and respectful)"
+                  "a": " F (the character stayed calm and respectful)"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Omar was interested in reading after the conversation.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "teach",
@@ -4846,12 +4846,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What helped Ali stay calm during the debate?<br>a. His teacher's advice. &nbsp; b. A story he read.<br>c. His friend's support. &nbsp; d. He practiced the speech at home.",
-                  "a": " (إجابة مقترحة) b. A story he read."
+                  "a": " b. A story he read."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What lesson did Ali learn from the story?<br>a. To ignore others. &nbsp; b. To avoid speaking.<br>c. To shout louder in arguments. &nbsp; d. To stay calm and respectful.",
-                  "a": " (إجابة مقترحة) d. To stay calm and respectful."
+                  "a": " d. To stay calm and respectful."
                 }
               ]
             },
@@ -4869,17 +4869,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Omar said that you ___ (look) really calm during the class debate today.",
-                  "a": " (إجابة مقترحة) looked"
+                  "a": " looked"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Ali told Omar that, during the debate, someone strongly disagreed with ___ (me).",
-                  "a": " (إجابة مقترحة) him"
+                  "a": " him"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Omar said he ___ (guess) he ___ (need) to read more.",
-                  "a": " (إجابة مقترحة) guessed / needed"
+                  "a": " guessed / needed"
                 },
                 {
                   "t": "teach",
@@ -4888,22 +4888,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Sara said, \"I will visit my grandmother tomorrow.\"",
-                  "a": " (إجابة مقترحة) Sara said that she would visit her grandmother the following day."
+                  "a": " Sara said that she would visit her grandmother the following day."
                 },
                 {
                   "t": "reveal",
                   "q": "2. \"I played football yesterday,\" said Omar.",
-                  "a": " (إجابة مقترحة) Omar said that he had played football the day before."
+                  "a": " Omar said that he had played football the day before."
                 },
                 {
                   "t": "reveal",
                   "q": "3. My friend said, \"We are going to the park today.\"",
-                  "a": " (إجابة مقترحة) My friend said that they were going to the park that day."
+                  "a": " My friend said that they were going to the park that day."
                 },
                 {
                   "t": "reveal",
                   "q": "4. Malak said, \"I can help you with your project.\"",
-                  "a": " (إجابة مقترحة) Malak said that she could help me with my project."
+                  "a": " Malak said that she could help me with my project."
                 },
                 {
                   "t": "teach",
@@ -4912,22 +4912,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Ayman said Rodayna she could go shopping.",
-                  "a": " (إجابة مقترحة) Ayman told Rodayna she could go shopping. (or: Ayman said that Rodayna could go shopping)"
+                  "a": " Ayman told Rodayna she could go shopping. (or: Ayman said that Rodayna could go shopping)"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Dr. Salwa said I lived in Sohag two years before.",
-                  "a": " (إجابة مقترحة) Dr. Salwa said she had lived in Sohag two years before."
+                  "a": " Dr. Salwa said she had lived in Sohag two years before."
                 },
                 {
                   "t": "reveal",
                   "q": "3. The students said they will go on a journey to Dahab in Sinai.",
-                  "a": " (إجابة مقترحة) The students said they would go on a journey to Dahab in Sinai."
+                  "a": " The students said they would go on a journey to Dahab in Sinai."
                 },
                 {
                   "t": "reveal",
                   "q": "4. Hana said that she is studying science then.",
-                  "a": " (إجابة مقترحة) Hana said that she was studying science then."
+                  "a": " Hana said that she was studying science then."
                 },
                 {
                   "t": "teach",
@@ -4936,17 +4936,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Sama ___ Rody helped her understand the lessons. a. said / b. told / c. says / d. asks",
-                  "a": " (إجابة مقترحة) b. told"
+                  "a": " b. told"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Abdulrahman said his father would buy a bike for ___. a. he / b. his / c. him / d. himself",
-                  "a": " (إجابة مقترحة) c. him"
+                  "a": " c. him"
                 },
                 {
                   "t": "reveal",
                   "q": "3. \"___ can help you, mom,\" said Ahmed. a. I / b. me / c. my / d. myself",
-                  "a": " (إجابة مقترحة) a. I"
+                  "a": " a. I"
                 }
               ]
             }
@@ -5004,7 +5004,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "How was the crow after she started to sing? Why?",
-                  "a": " (إجابة مقترحة) She was happy when she started to sing, but she lost her cheese because she opened her beak (the fox caught it)."
+                  "a": " She was happy when she started to sing, but she lost her cheese because she opened her beak (the fox caught it)."
                 },
                 {
                   "t": "img",
@@ -5027,22 +5027,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. setting",
-                  "a": " (إجابة مقترحة) \"Once upon a time in a far away forest\""
+                  "a": " \"Once upon a time in a far away forest\""
                 },
                 {
                   "t": "reveal",
                   "q": "2. characters",
-                  "a": " (إجابة مقترحة) The clever fox and the crow."
+                  "a": " The clever fox and the crow."
                 },
                 {
                   "t": "reveal",
                   "q": "3. conflict",
-                  "a": " (إجابة مقترحة) \"The fox wanted the cheese very much.\""
+                  "a": " \"The fox wanted the cheese very much.\""
                 },
                 {
                   "t": "reveal",
                   "q": "4. solution",
-                  "a": " (إجابة مقترحة) The fox praised the crow's voice, she sang, the cheese fell, and the fox caught it and ran away."
+                  "a": " The fox praised the crow's voice, she sang, the cheese fell, and the fox caught it and ran away."
                 }
               ]
             },
@@ -5102,7 +5102,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "When can small ideas lead to big changes?",
-                  "a": " (إجابة مقترحة) When people believe in them."
+                  "a": " When people believe in them."
                 },
                 {
                   "t": "img",
@@ -5122,7 +5122,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "A: 1. ambition &nbsp; 2. special &nbsp; 3. symbol &nbsp; 4. courage<br>B: a strong desire to achieve something big / bravery to do something new or scary / valuable in a different way / a sign of something",
-                  "a": " (إجابة مقترحة) 1 ambition → a strong desire to achieve something big; 2 special → valuable in a different way; 3 symbol → a sign of something; 4 courage → bravery to do something new or scary."
+                  "a": " 1 ambition → a strong desire to achieve something big; 2 special → valuable in a different way; 3 symbol → a sign of something; 4 courage → bravery to do something new or scary."
                 },
                 {
                   "t": "teach",
@@ -5131,22 +5131,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Zeina wanted to help students believe they could change their school.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The students added swings and toys to the garden.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Zeina learned that growth happens only in plants not in people.",
-                  "a": " (إجابة مقترحة) F"
+                  "a": " F"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Zeina was chosen student council president the next year.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "teach",
@@ -5155,27 +5155,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What new role did Zeina take on at school?",
-                  "a": " (إجابة مقترحة) She became president of the student council."
+                  "a": " She became president of the student council."
                 },
                 {
                   "t": "reveal",
                   "q": "2. How did Zeina describe \"real\" leadership?",
-                  "a": " (إجابة مقترحة) Not doing everything alone, but helping others and being honest when things were hard."
+                  "a": " Not doing everything alone, but helping others and being honest when things were hard."
                 },
                 {
                   "t": "reveal",
                   "q": "3. What was Zeina's new goal for the school?",
-                  "a": " (إجابة مقترحة) To help students believe they could change their school, and maybe the world."
+                  "a": " To help students believe they could change their school, and maybe the world."
                 },
                 {
                   "t": "reveal",
                   "q": "4. How did the garden continue to grow?",
-                  "a": " (إجابة مقترحة) Students added more plants, painted benches and created quiet spaces for reading."
+                  "a": " Students added more plants, painted benches and created quiet spaces for reading."
                 },
                 {
                   "t": "reveal",
                   "q": "5. What happens when a leader helps others feel strong and valuable?",
-                  "a": " (إجابة مقترحة) The others grow with the leader. When Zeina led by helping students believe they could change their school, more of them joined the garden project, added plants, painted benches and made quiet spaces. Helping people feel valuable turns them into helpers."
+                  "a": " The others grow with the leader. When Zeina led by helping students believe they could change their school, more of them joined the garden project, added plants, painted benches and made quiet spaces. Helping people feel valuable turns them into helpers."
                 }
               ]
             },
@@ -5232,7 +5232,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "What makes reading stories so powerful?",
-                  "a": " (إجابة مقترحة) They stay with us, help us see various points of view, teach morals and help us grow."
+                  "a": " They stay with us, help us see various points of view, teach morals and help us grow."
                 },
                 {
                   "t": "teach",
@@ -5241,7 +5241,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What did Sarah's teacher say about why we enjoy stories?",
-                  "a": " (إجابة مقترحة) That stories help us see the world from various points of view."
+                  "a": " That stories help us see the world from various points of view."
                 },
                 {
                   "t": "think",
@@ -5327,7 +5327,7 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": " (إجابة مقترحة) (1) bone (2) mouth (3) bridge (4) stream (5) greedy (6) barked"
+                  "a": " (1) bone (2) mouth (3) bridge (4) stream (5) greedy (6) barked"
                 },
                 {
                   "t": "think",
@@ -5360,22 +5360,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. The story ___ his interest in studying history.",
-                  "a": " (إجابة مقترحة) sparked"
+                  "a": " sparked"
                 },
                 {
                   "t": "reveal",
                   "q": "2. I called Salma, but she ___ nervously.",
-                  "a": " (إجابة مقترحة) responded"
+                  "a": " responded"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Young people should be ___ of how technology is important.",
-                  "a": " (إجابة مقترحة) aware"
+                  "a": " aware"
                 },
                 {
                   "t": "reveal",
                   "q": "4. My dad advised me to avoid ___ with my classmates.",
-                  "a": " (إجابة مقترحة) conflicts"
+                  "a": " conflicts"
                 }
               ]
             },
@@ -5389,17 +5389,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Once upon a time, there ___ (be) a brave knight.",
-                  "a": " (إجابة مقترحة) was"
+                  "a": " was"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Every night, he ___ (check) the castle walls.",
-                  "a": " (إجابة مقترحة) checked"
+                  "a": " checked"
                 },
                 {
                   "t": "reveal",
                   "q": "3. One day, he ___ (see) a dragon flying over the hills.",
-                  "a": " (إجابة مقترحة) saw"
+                  "a": " saw"
                 }
               ]
             },
@@ -5417,22 +5417,22 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": " (إجابة مقترحة) What benefits do stories have? A question is needed here, because Laila answers with \"First, they teach us important morals in life...\""
+                  "a": " What benefits do stories have? A question is needed here, because Laila answers with \"First, they teach us important morals in life...\""
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": " (إجابة مقترحة) That's true. (\"I agree\" also fits.) It comes before Omar adds \"And we can read stories about various places and people, right?\""
+                  "a": " That's true. (\"I agree\" also fits.) It comes before Omar adds \"And we can read stories about various places and people, right?\""
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": " (إجابة مقترحة) They help us learn new words and improve our language. Any suitable benefit is accepted; Laila then adds that stories show how to solve problems."
+                  "a": " They help us learn new words and improve our language. Any suitable benefit is accepted; Laila then adds that stories show how to solve problems."
                 },
                 {
                   "t": "reveal",
                   "q": "(4)",
-                  "a": " (إجابة مقترحة) Exactly! (\"I completely agree\" also fits.) The line closes the dialog after Omar's summary."
+                  "a": " Exactly! (\"I completely agree\" also fits.) The line closes the dialog after Omar's summary."
                 }
               ]
             },
@@ -5477,17 +5477,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Sarah spends ___ on her phone daily. a. 4 minutes / b. 6 hours / c. 60 minutes / d. 10 hours",
-                  "a": " (إجابة مقترحة) b. 6 hours"
+                  "a": " b. 6 hours"
                 },
                 {
                   "t": "reveal",
                   "q": "2. What does Sarah's teacher suggest? a. Using her phone only for one hour / b. Stopping using technology / c. Setting limits and balance activities / d. Playing more games",
-                  "a": " (إجابة مقترحة) c. Setting limits and balance activities"
+                  "a": " c. Setting limits and balance activities"
                 },
                 {
                   "t": "reveal",
                   "q": "3. What activities does Sarah plan to do? a. Only watch movies / b. Join the library and play basketball / c. Buy new games till feeling tired / d. Sleep more and eat less",
-                  "a": " (إجابة مقترحة) b. Join the library and play basketball"
+                  "a": " b. Join the library and play basketball"
                 },
                 {
                   "t": "teach",
@@ -5496,17 +5496,17 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "(1)",
-                  "a": " (إجابة مقترحة) Yes, that's right. We started working on it last week. The page prints this dialog with blank lines only, so any suitable confirmation is accepted."
+                  "a": " Yes, that's right. We started working on it last week. The page prints this dialog with blank lines only, so any suitable confirmation is accepted."
                 },
                 {
                   "t": "reveal",
                   "q": "(2)",
-                  "a": " (إجابة مقترحة) Not really. I only use the phone at fixed times. Any suitable answer to \"Isn't that a distraction?\" is accepted; it must fit Basma's next words, \"I've set a schedule.\""
+                  "a": " Not really. I only use the phone at fixed times. Any suitable answer to \"Isn't that a distraction?\" is accepted; it must fit Basma's next words, \"I've set a schedule.\""
                 },
                 {
                   "t": "reveal",
                   "q": "(3)",
-                  "a": " (إجابة مقترحة) Why did you make a schedule? A question is needed, because Basma answers \"Yes, it's important because it would help me stay more focused.\""
+                  "a": " Why did you make a schedule? A question is needed, because Basma answers \"Yes, it's important because it would help me stay more focused.\""
                 },
                 {
                   "t": "teach",
@@ -5525,12 +5525,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
-                  "a": " (إجابة مقترحة) b. Digital technology has both positive and negative effects on teenagers."
+                  "a": " b. Digital technology has both positive and negative effects on teenagers."
                 },
                 {
                   "t": "reveal",
                   "q": "2. According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
-                  "a": " (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
+                  "a": " b. It can negatively impact mental health and sleep routines."
                 },
                 {
                   "t": "teach",
@@ -5539,12 +5539,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "3. What opportunities does technology provide for students according to the passage?",
-                  "a": " (إجابة مقترحة) They can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills."
+                  "a": " They can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills."
                 },
                 {
                   "t": "reveal",
                   "q": "4. How might teenagers feel when they spend too much time on screens? Why?",
-                  "a": " (إجابة مقترحة) They may feel tired, stressed and cut off from real life. The passage says too much screen time can negatively affect mental health and sleep routines, and that teenagers forget to take part in the activities around them, which can cause health problems and lower their school results."
+                  "a": " They may feel tired, stressed and cut off from real life. The passage says too much screen time can negatively affect mental health and sleep routines, and that teenagers forget to take part in the activities around them, which can cause health problems and lower their school results."
                 },
                 {
                   "t": "think",
@@ -5573,27 +5573,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Ahmed wants to improve his study habits.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Ahmed plans to study math for three hours daily.",
-                  "a": " (إجابة مقترحة) F (two hours)"
+                  "a": " F (two hours)"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Ahmed believes good planning increases his stress.",
-                  "a": " (إجابة مقترحة) F (it reduces stress)"
+                  "a": " F (it reduces stress)"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Ahmed writes down his tasks and checks them off.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "reveal",
                   "q": "5. Ahmed feels proud and confident about his progress.",
-                  "a": " (إجابة مقترحة) T"
+                  "a": " T"
                 },
                 {
                   "t": "teach",
@@ -5602,27 +5602,27 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Students who show great ___ can overcome difficult challenges. a. dishonesty / b. determination / c. irresponsibility / d. greed",
-                  "a": " (إجابة مقترحة) b. determination"
+                  "a": " b. determination"
                 },
                 {
                   "t": "reveal",
                   "q": "2. The opposite of \"fair\" is \"___\". a. confident / b. unfair / c. honest / d. practical",
-                  "a": " (إجابة مقترحة) b. unfair"
+                  "a": " b. unfair"
                 },
                 {
                   "t": "reveal",
                   "q": "3. The suffix \"-ful\" in \"helpful\" means \"___\". a. without / b. full of / c. not / d. together",
-                  "a": " (إجابة مقترحة) b. full of"
+                  "a": " b. full of"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Many ___ believe that technology can improve education. a. experts / b. projects / c. notifications / d. perspectives",
-                  "a": " (إجابة مقترحة) a. experts"
+                  "a": " a. experts"
                 },
                 {
                   "t": "reveal",
                   "q": "5. You ___ turn off your phone during exams. a. must / b. can / c. shouldn't / d. mustn't",
-                  "a": " (إجابة مقترحة) a. must"
+                  "a": " a. must"
                 }
               ]
             },
@@ -5640,12 +5640,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. What happens when a leader makes people feel confident and important?",
-                  "a": " (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches."
+                  "a": " They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches."
                 },
                 {
                   "t": "reveal",
                   "q": "2. What did Zeina understand about being honest as a leader?",
-                  "a": " (إجابة مقترحة) Being honest with others and with yourself helps people trust you."
+                  "a": " Being honest with others and with yourself helps people trust you."
                 },
                 {
                   "t": "teach",
@@ -5654,12 +5654,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "reveal",
                   "q": "1. Nancy enjoyed ___. a. writing stories / b. drawing maps / c. growing food / d. painting walls",
-                  "a": " (إجابة مقترحة) c. growing food"
+                  "a": " c. growing food"
                 },
                 {
                   "t": "reveal",
                   "q": "2. Being ___ helped Zeina become a good leader. a. strong / b. perfect / c. strict / d. honest",
-                  "a": " (إجابة مقترحة) d. honest"
+                  "a": " d. honest"
                 },
                 {
                   "t": "teach",
