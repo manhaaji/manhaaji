@@ -44,3 +44,13 @@
 - **ترقيم فرعي تاني في الكتاب كله:** نمط `Na.N` و`a.N` (٢٩ سؤال في و١ و٢ و٣ و٧) اتعدّل لترقيم الكتاب.
 - **ملاحظات داخلية كانت ظاهرة:** «(printed order)» في تمارين المطابقة (٣ مواضع)، و«(letters follow the printed order of column B)» في الإجابات — اتحولت `_exp`.
 - **بلوك مكرر:** في L1 كان في بلوك «think» فيه نفس أسئلة التمرين ٣ الأربعة، وبعده أربع `reveal` بنفس الأسئلة — البلوك المكرر اتشال.
+
+## عيوب عرض — الوحدة ٢ (ص٢٧–٤٠)
+- **عناوين التمارين ناقصة** زي الوحدة ١: اتضافت عناوين `teach` بالرقم والتعليمات في L1 (١، ٢، ٣، ٤، ٥)، L2 (١، ٢، ٣، ٤، ٥، ٦، ٧، ٨، ٩)، L3 (١، ٢، ٣ + a/b)، L4 (١، ٢، ٣، ٤، ٥ + «6. Critical thinking»)، L5 (١، ٢، ٣، ٤)، Assessment Corner (١، ٢، ٣، ٤).
+- **L2 تمرين ٨:** الثلاث جمل كانت مكبوسة في بلوك واحد بصيغة «3. Complete: …» — اتفصلت ١/٢/٣ تحت عنوان «8. Complete the sentences.».
+- **L3 Vocabulary:** رقم التمرين في الكتاب «2» مش ٤، والتعليمات «Write the correct word in front of its definition.» — اتظبط.
+- **L5 Role-Play:** تعليمات التمرينين ٣ و٤ (وصندوق العبارات) كانت ناقصة — اتضافت.
+- **Assessment Corner:** تمرين A كان مقسوم غلط (تعليمات في بلوك و«Match» في بلوك تاني) — اتدمجوا في تمرين واحد بعنوانه وترقيمه.
+- **نصوص داخلية ظاهرة:** «Speech bubbles on the page:» في L1 Speaking، و«(open)» في ٣ مواضع — اتشالوا. و«Model paragraph» كان ملاحظة داخلية على نص L6 — اتحولت `_exp`.
+- **ملاحظات الكتاب على نصوص القراءة** (سؤال «قبل القراءة») كانت بتظهر جوه صندوق النص مكررة مع العنوان — اتحولت `_exp` في L1–L5.
+- **الكلمات البارزة:** L1 (communication · connection · misunderstood · respectful · supportive · bond · resolve)، L3 (silence · awkward · distractions · frustrated · meaningful gesture · reconnect)، L4 (researched · proposal · courage · deserves · determination · talents · shared) — اتقفلت `<b>`.

@@ -862,6 +862,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Think and discuss in pairs</b><br>1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. How do you usually communicate with your family and friends?<br>2. Which is better: a social media chat or face-to-face talk? Why?"
                 }
@@ -871,6 +875,10 @@ window.richLessonData = {
               "title": "Reading: Stay Connected",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. How can we create stronger relationships?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u2/01-reading-stay-connected.mp3",
                   "label": "🎧 Listen to the text"
@@ -878,8 +886,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "💬",
-                  "text": "Good communication is the key to strong relationships. Whether it's with your parents, siblings, or friends, the way you talk and listen affects your connection with others. Communication isn't only about words — it includes your tone of voice, facial expressions, and body language. Even a simple smile or a text message can show someone you care.\n\nIn today's fast world, many young people find it hard to make time for meaningful conversations. Social media and texting make it easy to stay in touch, but sometimes messages are misunderstood. Miscommunication can lead to conflict or distance between people.\n\nHaving open and respectful conversations helps to solve problems and build trust. If you're feeling stressed or upset, talking to a friend or a family member can help. It's important to listen carefully and try to understand the other person's point of view. Being honest and supportive also helps to strengthen the bond between people.\n\nSometimes, conflicts happen even in close relationships. The best way to resolve them is through calm, honest discussion. When people feel heard and respected, they are more likely to forgive and move forward. Communication is not just about speaking — it's about listening and caring, too.\n\nTo sum up, strong communication creates stronger relationships. Taking time to connect with others through kind words, active listening, and thoughtful messages helps you feel closer and more supported in your daily life.",
-                  "note": "Read the text. How can we create stronger relationships?"
+                  "text": "Good <b>communication</b> is the key to strong relationships. Whether it's with your parents, siblings, or friends, the way you talk and listen affects your <b>connection</b> with others. Communication isn't only about words — it includes your tone of voice, facial expressions, and body language. Even a simple smile or a text message can show someone you care.\n\nIn today's fast world, many young people find it hard to make time for meaningful conversations. Social media and texting make it easy to stay in touch, but sometimes messages are <b>misunderstood</b>. Miscommunication can lead to conflict or distance between people.\n\nHaving open and <b>respectful</b> conversations helps to solve problems and build trust. If you're feeling stressed or upset, talking to a friend or a family member can help. It's important to listen carefully and try to understand the other person's point of view. Being honest and <b>supportive</b> also helps to strengthen the <b>bond</b> between people.\n\nSometimes, conflicts happen even in close relationships. The best way to <b>resolve</b> them is through calm, honest discussion. When people feel heard and respected, they are more likely to forgive and move forward. Communication is not just about speaking — it's about listening and caring, too.\n\nTo sum up, strong communication creates stronger relationships. Taking time to connect with others through kind words, active listening, and thoughtful messages helps you feel closer and more supported in your daily life.",
+                  "_exp": "Read the text. How can we create stronger relationships?"
                 },
                 {
                   "t": "reveal",
@@ -891,6 +899,10 @@ window.richLessonData = {
             {
               "title": "Think about this",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think about this</b><br>3. Answer the following questions."
+                },
                 {
                   "t": "reveal",
                   "q": "1. Do you think good communication can solve problems? How?",
@@ -923,7 +935,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Complete with: communicate – misunderstanding – bond – supportive – resolve – siblings – respectful"
+                  "html": "<b>4. In pairs, complete the sentences with the words from the box.</b><br>communicate – Misunderstanding – bond – supportive – resolve – siblings – respectful"
                 },
                 {
                   "t": "reveal",
@@ -967,11 +979,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: Staying Connected</b><br>1. <b>Think:</b> What affects your communication?<br>2. <b>Pair:</b> Ask your partner: Why is it important to listen to others during a conversation? What can you do when you feel misunderstood?<br>3. <b>Share:</b> Tell your class one thing your partner told you."
+                  "html": "<b>5. Ask and answer about \"Staying Connected\".</b><br><b>Topic: Staying Connected</b><br>1. <b>Think:</b> What affects your communication?<br>2. <b>Pair:</b> Ask your partner: Why is it important to listen to others during a conversation? What can you do when you feel misunderstood?<br>3. <b>Share:</b> Tell your class one thing your partner told you."
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles on the page: \"How can you stay connected with others?\" — \"Through kind words, active listening and thoughtful messages.\""
+                  "html": "\"How can you stay connected with others?\" — \"Through kind words, active listening and thoughtful messages.\""
                 }
               ]
             }
@@ -984,6 +996,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Think and discuss in pairs</b><br>1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. Have you ever had a misunderstanding with someone? How did you solve it?<br>2. Why do some people prefer texting over talking about their feelings?"
                 }
@@ -992,6 +1008,10 @@ window.richLessonData = {
             {
               "title": "Listening: Mariam",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Listen to the audio. Then, guess the meaning of these words, and use them in sentences of your own.<br><i>misunderstanding – face-to-face – calm</i>"
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u2/02-listen-mariam.mp3",
@@ -1004,8 +1024,8 @@ window.richLessonData = {
                   "_exp": "Audio script, Lesson 2 page 30 Exercise 2 (book Audioscripts, printed p104)."
                 },
                 {
-                  "t": "think",
-                  "html": "Guess the meaning of these words and use them in sentences of your own. (open)"
+                  "t": "teach",
+                  "html": "<b>3. Listen again and choose the correct answer.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1018,23 +1038,27 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) c. Listening, being honest, and staying calm"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>4. Read the questions and write True (T) or False (F).</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Mariam prefers texting when she has serious problems with friends.",
+                  "q": "1. Mariam prefers texting when she has serious problems with friends.",
                   "a": " (إجابة مقترحة) F (she prefers to talk face-to-face)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. She talks to her parents mostly during dinner or car rides.",
+                  "q": "2. She talks to her parents mostly during dinner or car rides.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Mariam believes listening is not as important as talking.",
+                  "q": "3. Mariam believes listening is not as important as talking.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Mariam says respect is important in communication.",
+                  "q": "4. Mariam says respect is important in communication.",
                   "a": " (إجابة مقترحة) T"
                 }
               ]
@@ -1044,7 +1068,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: Solving Problems</b><br>1. <b>Think:</b> Are you good at solving problems?<br>2. <b>Pair:</b> Ask your partner: What problem did you face? How did you solve it? What did you learn?<br>3. <b>Share:</b> Tell your classmates about your discussion."
+                  "html": "<b>5. Ask and answer about \"Solving Problems\".</b><br><b>Topic: Solving Problems</b><br>1. <b>Think:</b> Are you good at solving problems?<br>2. <b>Pair:</b> Ask your partner: What problem did you face? How did you solve it? What did you learn?<br>3. <b>Share:</b> Tell your classmates about your discussion."
                 }
               ]
             },
@@ -1054,6 +1078,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Tip — The Third Conditional</b> is used to talk about unreal situations in the past.<br><b>Form:</b> If + past perfect (had + past participle) + would have + past participle.<br>It shows an imaginary situation and a different result that could have happened — but didn't.<br>Ex: If they had scored one more goal, they wouldn't have lost the match.<br>We use it to express <b>regret, missed chances</b>: If I had gone, I would have met her.<br>To express <b>excuses</b>: If he had told me, I would have helped."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Read and correct the mistake in each sentence.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1069,6 +1097,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. If we had brought the map, we won't have gotten lost.",
                   "a": " (إجابة مقترحة) If we had brought the map, we wouldn't have gotten lost."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>7. Complete the sentences with the correct form.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1091,8 +1123,16 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) wouldn't have gone"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>8. Complete the sentences.</b>"
+                },
+                {
                   "t": "think",
-                  "html": "3. Complete: If I had woken up earlier, I ...; If we had studied together, we ...; If she had listened to her parents, she ... (open)"
+                  "html": "1. If I had woken up earlier, I ...... .<br>2. If we had studied together, we ...... .<br>3. If she had listened to her parents, she ...... ."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>9. Choose the correct answer from a, b, c or d.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1120,6 +1160,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. Have you ever reconnected with someone after a disagreement? What helped?<br>2. Do you talk to your family every day? Why or why not?"
                 }
@@ -1129,6 +1173,10 @@ window.richLessonData = {
               "title": "Reading: The Silent Dinner",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. What can families do to stay connected?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u2/03-reading-silent-dinner.mp3",
                   "label": "🎧 Listen to the text"
@@ -1136,8 +1184,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🍽️",
-                  "text": "Omar sat at the dinner table, pushing his food around with a fork. His parents were sitting across from him, quietly eating. The room was filled with silence—that strange, heavy kind of silence that made everything feel awkward.\n\nIt wasn't always like this. A year ago, Omar and his parents used to laugh together at dinner. But lately, things had changed. Due to school stress, phone distractions, and arguments over small things, communication had almost disappeared. Everyone seemed frustrated, but no one said why.\n\nThat night, Omar decided to try something different. Instead of eating quietly, he spoke. \"I miss how we used to talk,\" he said, looking at his plate. \"I feel like we've all been strangers lately.\"\n\nHis words surprised his parents. His mother put down her fork. \"You're right,\" she said softly. \"We all have been too busy or tired to talk.\" His father nodded his head. \"Let's fix that.\"\n\nIt wasn't a long conversation, no big speeches, just a few honest words and a meaningful gesture. At that moment, the silence broke. It was the start of something better.\n\nThat small act of communication helped them reconnect—not through shouting or long messages, but by simply choosing to speak and listen. And from that night on, their dinners slowly became filled with laughter again.",
-                  "note": "What can families do to stay connected?"
+                  "text": "Omar sat at the dinner table, pushing his food around with a fork. His parents were sitting across from him, quietly eating. The room was filled with <b>silence</b>—that strange, heavy kind of silence that made everything feel <b>awkward</b>.\n\nIt wasn't always like this. A year ago, Omar and his parents used to laugh together at dinner. But lately, things had changed. Due to school stress, phone <b>distractions</b>, and arguments over small things, communication had almost disappeared. Everyone seemed <b>frustrated</b>, but no one said why.\n\nThat night, Omar decided to try something different. Instead of eating quietly, he spoke. \"I miss how we used to talk,\" he said, looking at his plate. \"I feel like we've all been strangers lately.\"\n\nHis words surprised his parents. His mother put down her fork. \"You're right,\" she said softly. \"We all have been too busy or tired to talk.\" His father nodded his head. \"Let's fix that.\"\n\nIt wasn't a long conversation, no big speeches, just a few honest words and a <b>meaningful gesture</b>. At that moment, the silence broke. It was the start of something better.\n\nThat small act of communication helped them <b>reconnect</b>—not through shouting or long messages, but by simply choosing to speak and listen. And from that night on, their dinners slowly became filled with laughter again.",
+                  "_exp": "What can families do to stay connected?"
                 },
                 {
                   "t": "reveal",
@@ -1149,6 +1197,14 @@ window.richLessonData = {
             {
               "title": "Tasks after reading",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. Read again. Then, in pairs, do the following tasks.</b>"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>a.</b> Choose the correct answer from a, b, c or d."
+                },
                 {
                   "t": "reveal",
                   "q": "1. What is the best title of the passage? a. Food traditions / b. Family discipline / c. Reconnecting / d. School stress",
@@ -1163,6 +1219,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. What helped Omar's family start talking again? a. A big family meeting / b. An honest and simple sentence / c. A written letter / d. A holiday trip",
                   "a": " (إجابة مقترحة) b. An honest and simple sentence"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>b.</b> Answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -1186,7 +1246,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Write the correct word: distraction – frustrated – gesture – meaningful – reconnect – silence"
+                  "html": "<b>2. Write the correct word in front of its definition.</b><br>distraction – frustrated – gesture – meaningful – reconnect – silence"
                 },
                 {
                   "t": "reveal",
@@ -1229,6 +1289,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. Have you ever tried to speak in front of others to share an idea?<br>2. How do you feel when people don't support your idea at first?"
                 }
@@ -1238,6 +1302,10 @@ window.richLessonData = {
               "title": "Reading: Chapter Two",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. Why is teamwork important in a school project?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u2/04-story-school-garden-ch2.mp3",
                   "label": "🎧 Listen to the story"
@@ -1245,8 +1313,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "Zeina decided to take responsibility for her idea. She researched school gardens online and wrote a simple proposal. She explained both the good and the difficult sides. The next week, she showed courage by speaking at the student council meeting. Her hands were shaking, but she believed in her plan.\n\n\"I want to create a garden behind our school. It would be a beautiful place to eat lunch, and we could grow vegetables for the cafeteria. But I need help.\"\n\nSome students laughed.\n\n\"You're just a new student,\" one said.\n\"Why should we listen to you?\" Zeina felt hurt, but she ignored the comment.\n\n\"This is my school too. Everyone deserves a nice place to learn and enjoy breaks.\"\n\nMs. Hoda, the biology teacher, liked Zeina's determination. She helped Zeina speak to different students. Zeina soon found that many students had special talents: Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized. Zeina helped everyone feel confident about their talents. The garden was no longer just her idea—it became their shared project.",
-                  "note": "Why is teamwork important in a school project?"
+                  "text": "Zeina decided to take responsibility for her idea. She <b>researched</b> school gardens online and wrote a simple <b>proposal</b>. She explained both the good and the difficult sides. The next week, she showed <b>courage</b> by speaking at the student council meeting. Her hands were shaking, but she believed in her plan.\n\n\"I want to create a garden behind our school. It would be a beautiful place to eat lunch, and we could grow vegetables for the cafeteria. But I need help.\"\n\nSome students laughed.\n\n\"You're just a new student,\" one said.\n\"Why should we listen to you?\" Zeina felt hurt, but she ignored the comment.\n\n\"This is my school too. Everyone <b>deserves</b> a nice place to learn and enjoy breaks.\"\n\nMs. Hoda, the biology teacher, liked Zeina's <b>determination</b>. She helped Zeina speak to different students. Zeina soon found that many students had special <b>talents</b>: Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized. Zeina helped everyone feel confident about their talents. The garden was no longer just her idea—it became their <b>shared</b> project.",
+                  "_exp": "Why is teamwork important in a school project?"
                 },
                 {
                   "t": "reveal",
@@ -1260,7 +1328,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Words: research – courage – talent – proposal – determination – shared – deserves"
+                  "html": "<b>3. Read and write the correct word from the box.</b><br>research – courage – talent – proposal – determination – shared – deserves"
                 },
                 {
                   "t": "reveal",
@@ -1298,24 +1366,32 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) talent"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>4. Read and put (T) True or (F) False.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Zeina wrote a simple proposal about her idea.",
+                  "q": "1. Zeina wrote a simple proposal about her idea.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. Zeina explained the good and difficult sides of her proposal.",
+                  "q": "2. Zeina explained the good and difficult sides of her proposal.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Zeina showed weakness when she spoke at the student council meeting.",
+                  "q": "3. Zeina showed weakness when she spoke at the student council meeting.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Ms. Hoda liked Zeina's determination.",
+                  "q": "4. Ms. Hoda liked Zeina's determination.",
                   "a": " (إجابة مقترحة) T"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Answer the following questions.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1345,7 +1421,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Critical thinking",
+              "title": "6. Critical thinking",
               "blocks": [
                 {
                   "t": "think",
@@ -1371,6 +1447,10 @@ window.richLessonData = {
               "title": "Conversation: Proper Communication Skills",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Now, read the conversation in pairs.</b> What do we need most to keep good relations?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u2/05-dialogue-proper-communication.mp3",
                   "label": "🎧 Listen to the conversation"
@@ -1379,7 +1459,7 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "🗣️",
                   "text": "Mona: Hi Naglaa, you seemed sad yesterday. Everything okay?\nNaglaa: Yes, I'm all right now. Just had a little misunderstanding with my cousin, Noha, last weekend.\nMona: Oh, that's tough. Did you solve the problem?\nNaglaa: We did. Honestly, if we had communicated better, we wouldn't have argued at all.\nMona: I totally agree. If I had been more honest with my sister last week, we wouldn't have ended up upset with each other either. Right?\nNaglaa: It's like one small thing turns into a big deal. But we talked yesterday, and it helped us solve everything.\nMona: That's good to hear. Once people talk openly, it's easier to rebuild the bond, you know?\nNaglaa: For sure. I feel like we've finally reconnected. It just took a real conversation.\nMona: So true. It's amazing how much better things go when we just say what we're feeling.\nNaglaa: Absolutely. Communication makes such a big difference.",
-                  "note": "What do we need most to keep good relations?"
+                  "_exp": "What do we need most to keep good relations?"
                 },
                 {
                   "t": "teach",
@@ -1389,6 +1469,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "What do we need most to keep good relations?",
                   "a": " (إجابة مقترحة) Communication (Naglaa: \"Communication makes such a big difference.\")"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. In pairs, ask and answer questions, then switch roles.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1407,13 +1491,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "4. Have you ever had to fix a problem with someone close to you? How did you do that? (open)"
+                  "html": "4. Have you ever had to fix a problem with someone close to you? How did you do that?"
                 }
               ]
             },
             {
               "title": "Role-Play",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. In pairs, read and find out what the following phrases mean and match them.</b>"
+                },
                 {
                   "t": "teach",
                   "html": "Match the phrases (A) with their meaning (B): 1. That's cool! 2. I totally get that 3. For sure 4. Honestly 5. Right? 6. Absolutely<br>B: a) yes, I agree b) that's nice c) don't you agree? d) no doubt e) to be real f) I completely understand"
@@ -1430,10 +1518,14 @@ window.richLessonData = {
                   "label": "🎧 Listen to the model"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>4. Work with a partner.</b> Use the chatty phrases below to practice a conversation about fixing a misunderstanding and staying close with family or friends. Try to use the words in bold from the text below, too.<br><i>That's cool! – I totally get that. – For sure. – Honestly… – Right? – Absolutely.</i><br>• Read and identify the following model."
+                },
+                {
                   "t": "story",
                   "emoji": "🎭",
                   "text": "Role A: Hey, I've been thinking about our fight. Honestly, if we had communicated better, it wouldn't have happened.\nRole B: I totally get that. Sometimes things just get mixed up. It's important to be honest with each other.\nRole A: For sure! I really want to resolve this and keep our bond strong.\nRole B: That's cool! I want that too. Let's work on it together.\nRole A: Great! I'm glad we can reconnect after all this.\nRole B: So true. Talking helps a lot, right?\nRole A: Right! Thanks for listening.",
-                  "note": "Use the chatty phrases to practice a conversation about fixing a misunderstanding and staying close with family or friends."
+                  "_exp": "Use the chatty phrases to practice a conversation about fixing a misunderstanding and staying close with family or friends."
                 },
                 {
                   "t": "teach",
@@ -1483,7 +1575,7 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "✍️",
                   "text": "Staying close to others needs good communication and a strong connection. If we had talked face to face, we could have avoided any misunderstanding because we would have been honest about our feelings. Sometimes people become distant, but if we had been more supportive, we could have resolved problems. It also takes courage to say sorry or to share true feelings. If we had stayed close to family and friends, life would have been more meaningful and happier.",
-                  "note": "Model paragraph"
+                  "_exp": "Model paragraph"
                 },
                 {
                   "t": "think",
@@ -1500,12 +1592,8 @@ window.richLessonData = {
               "title": "A. Vocabulary",
               "blocks": [
                 {
-                  "t": "teach",
-                  "html": "Match: 1. awkward 2. gesture 3. reconnect 4. frustrated 5. meaningful<br>B: a) a sign or action that shows feeling or intent b) feeling upset due to difficulty c) feeling uncomfortable or strange d) to build a relationship again e) full of importance or feeling"
-                },
-                {
                   "t": "reveal",
-                  "q": "Match",
+                  "q": "1. Match the words in column A with the suitable meanings in column B.<br>A: 1. awkward 2. gesture 3. reconnect 4. frustrated 5. meaningful<br>B: a) a sign or action that shows feeling or intent b) feeling upset due to difficulty c) feeling uncomfortable or strange d) to build a relationship again e) full of importance or feeling",
                   "a": " (إجابة مقترحة) 1 → c; 2 → a; 3 → d; 4 → b; 5 → e"
                 }
               ]
@@ -1513,6 +1601,10 @@ window.richLessonData = {
             {
               "title": "B. Language",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>2. Fill in the blanks using the correct form of the Third Conditional verbs in brackets.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. If I ___ (do) my homework, the teacher ___ (not be) angry.",
@@ -1534,8 +1626,12 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) had brought / wouldn't have gotten"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>3. Read and complete with the Third Conditional.</b>"
+                },
+                {
                   "t": "think",
-                  "html": "Complete with the Third Conditional: 1. If you had missed the school bus last week, you ... 2. If he had gone to the party, he ... 3. If I had studied harder, I ... 4. If she had forgotten her homework, her teachers ... 5. If it had rained during our school trip, ... (open)"
+                  "html": "1. If you had missed the school bus last week, you ...<br>2. If he had gone to the party, he ...<br>3. If I had studied harder, I ...<br>4. If she had forgotten her homework, her teachers ...<br>5. If it had rained during our school trip, ..."
                 }
               ]
             },
@@ -1544,7 +1640,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a paragraph of (110) words about communication. (open)"
+                  "html": "<b>4.</b> Write a paragraph of (110) words about communication."
                 }
               ]
             },
