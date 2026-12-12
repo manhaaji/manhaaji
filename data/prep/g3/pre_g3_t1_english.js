@@ -1,4 +1,4 @@
-window.richLessonData = window.richLessonData = window.richLessonData = {
+window.richLessonData = window.richLessonData = window.richLessonData = window.richLessonData = {
   "pageTitle": "الإعدادية | الصف الثالث | اللغة الإنجليزية | الترم الأول",
   "units": [
     {
@@ -903,6 +903,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> identify main ideas and specific details in texts about communication; recognize meanings of new words related to communication from the context.<br><b>Listening:</b> recognize key ideas about communication in dialogs; identify examples of respectful communication in conversations.<br><b>Speaking:</b> express opinions about communication with family and friends; discuss ways to solve problems using communication.<br><b>Writing:</b> write an opinion paragraph about a communication experience; use target vocabulary in writing about communication.<br><b>Language:</b> identify and form third conditional sentences."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p27.webp",
+                  "alt": "الوحدة ٢ — ص27 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -921,6 +927,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. How do you usually communicate with your family and friends?<br>2. Which is better: a social media chat or face-to-face talk? Why?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p28.webp",
+                  "alt": "الوحدة ٢ — ص28 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -1037,6 +1049,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "think",
                   "html": "\"How can you stay connected with others?\" — \"Through kind words, active listening and thoughtful messages.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p29.webp",
+                  "alt": "الوحدة ٢ — ص29 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -1055,6 +1073,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. Have you ever had a misunderstanding with someone? How did you solve it?<br>2. Why do some people prefer texting over talking about their feelings?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p30.webp",
+                  "alt": "الوحدة ٢ — ص30 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -1122,6 +1145,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>5. Ask and answer about \"Solving Problems\".</b><br><b>Topic: Solving Problems</b><br>1. <b>Think:</b> Are you good at solving problems?<br>2. <b>Pair:</b> Ask your partner: What problem did you face? How did you solve it? What did you learn?<br>3. <b>Share:</b> Tell your classmates about your discussion."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p32.webp",
+                  "alt": "الوحدة ٢ — ص32 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -1373,6 +1402,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                   "t": "reveal",
                   "q": "Why is teamwork important in a school project?",
                   "a": " (إجابة مقترحة) Because everyone has different talents, and together they can make the project succeed."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p34.webp",
+                  "alt": "الوحدة ٢ — ص34 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -1545,6 +1580,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "think",
                   "html": "4. Have you ever had to fix a problem with someone close to you? How did you do that?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p36.webp",
+                  "alt": "الوحدة ٢ — ص36 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -1614,6 +1654,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                     "meaningful",
                     "determination"
                   ]
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p38.webp",
+                  "alt": "الوحدة ٢ — ص38 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -1648,6 +1693,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                   "t": "reveal",
                   "q": "1. Match the words in column A with the suitable meanings in column B.<br>A: 1. awkward 2. gesture 3. reconnect 4. frustrated 5. meaningful<br>B: a) a sign or action that shows feeling or intent b) feeling upset due to difficulty c) feeling uncomfortable or strange d) to build a relationship again e) full of importance or feeling",
                   "a": " (إجابة مقترحة) 1 → c; 2 → a; 3 → d; 4 → b; 5 → e"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p39.webp",
+                  "alt": "الوحدة ٢ — ص39 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -1703,6 +1753,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> I can find the main idea and details in texts about communication. I can understand the meanings of new words related to communication from the context.<br><b>Listening:</b> I can identify key ideas about communication in conversations. I can find examples of respectful communication when listening.<br><b>Speaking:</b> I can express my opinions about communication with family and friends. I can discuss ways to solve problems using communication.<br><b>Writing:</b> I can write a paragraph about a communication experience using the Third Conditional. I can use target vocabulary when writing about communication.<br><b>Life Skills &amp; Values:</b> I can take initiative by sharing my ideas and helping in group work. I can work respectfully with others and value everyone's ideas in a team."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u2-p40.webp",
+                  "alt": "الوحدة ٢ — ص40 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
