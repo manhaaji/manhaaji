@@ -142,6 +142,20 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 
 .numline { margin:14px 0 6px; }
 .compare-box { display:flex; align-items:center; justify-content:center; gap:12px; margin:12px 0; flex-wrap:wrap; }
+.cmp-num { border:2px solid #9fb6d4; border-radius:10px; background:#fff; min-width:64px; padding:6px 10px; font-size:2rem; font-weight:900; color:#1f2d3d; text-align:center; }
+.bn-row { display:flex; align-items:center; justify-content:center; gap:14px; margin:10px 0; flex-wrap:wrap; }
+.bn-num { font-size:3rem; font-weight:900; color:#0056b3; line-height:1; min-width:52px; text-align:center; }
+.bn-word { font-weight:900; font-size:1.15rem; color:#0b3d91; }
+.bn-digits { display:flex; gap:8px; }
+.bn-digits span { border:1.5px solid #b9cbe0; border-radius:6px; background:#fff; min-width:34px; height:38px; padding:2px 6px; text-align:center; font-weight:900; color:#8fa3b8; display:flex; align-items:center; justify-content:center; }
+.bn-digits span.trace { color:#c3ced9; }
+.bn-dots { display:flex; gap:6px; }
+.bn-dot { width:20px; height:20px; border-radius:50%; border:1.5px solid #c9d6e4; background:#fff; }
+.bn-dot.on { background:#e8433f; border-color:#e8433f; }
+.bn-frame { display:flex; border:1.5px solid #9fb6d4; border-radius:6px; overflow:hidden; }
+.bn-cell { width:16px; height:22px; border-inline-start:1px solid #cbd8e6; background:#fff; }
+.bn-cell:first-child { border-inline-start:0; }
+.bn-cell.on { background:#e8433f; }
 .cmp-sym { font-size:2.2rem; font-weight:900; color:var(--accent); }
 .counter { text-align:center; background:#f0f7ff; border-radius:14px; padding:14px; margin:10px 0; }
 .counter .display { font-size:2.6rem; font-weight:900; color:var(--primary); }
@@ -326,7 +340,10 @@ function hideDeadAudio(scope){
 }
 function renderBlock(b){
   switch(b.t){
-    case 'bignum': return `<div class="bignum">${b.num}</div>` + (b.word?`<div class="numword">${b.word}</div>`:'');
+    case 'bignum': { const v=(function(x){const d='٠١٢٣٤٥٦٧٨٩';let n=0;for(const ch of String(x||'')){const k=d.indexOf(ch);if(k<0)return 0;n=n*10+k;}return n;})(b.num);
+      const dots=[...Array(5)].map((_,i)=>`<span class="bn-dot${i<v?' on':''}"></span>`).join('');
+      const frame=[...Array(10)].map((_,i)=>`<span class="bn-cell${i<v?' on':''}"></span>`).join('');
+      return `<div class="bn-row"><div class="bn-num">${b.num}</div><div class="bn-word">${b.word||''}</div><div class="bn-digits"><span class="trace">${b.num}</span><span class="trace">${b.num}</span><span></span><span></span><span></span></div><div class="bn-dots">${dots}</div><div class="bn-frame">${frame}</div></div>`; }
     case 'objs': { let h='<div class="obj-row">'; for(let i=0;i<b.n;i++) h+=`<div class="obj ${b.cls||'c1'}" style="animation-delay:${i*0.08}s">${b.emoji}</div>`; return h+'</div>'; }
     case 'teach': return `<div class="teach">${b.html}</div>`;
     case 'think': return `<div class="think">${b.html}</div>`;
@@ -349,10 +366,12 @@ function renderBlock(b){
       return `<div class="vsum-wrap"><div class="vsum${b.label?' has-label':''}" id="${id}">${b.label?`<span class="vs-label">${b.label}</span>`:''}<div class="vs-nums${cols?' vs-grid':''}">${cols?`<div class="vs-row vs-head">${head}${opSp}</div>`:''}${brow?`<div class="vs-row vs-carry">${brow}${opSp}</div>`:''}${Array.isArray(b.carry)?`<div class="vs-row vs-carry">${car}${opSp}</div>`:''}<div class="vs-row">${cells(top,1)}${opSp}</div><div class="vs-row">${cells(bot)}${opCell}</div><div class="vs-line"${cols?'':' style="width:calc(var(--cw) * '+w+')"'}></div><div class="vs-row vs-ansrow${isStatic?' vs-on':''}">${shown||cols?cells(shown):''}${opSp}</div></div></div>`+
         (shown&&!isStatic?`<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':'اعرض الإجابة'">اعرض الإجابة</button>`:'')+
         (b.arrow?`<div class="vs-arrow">↓</div>`:'')+`</div>`; }
-    case 'numline': { const marks=b.marks||[], X0=22, X1=318, Y=34; let dots='',labels='';
-      for(let i=0;i<=10;i++){ const x=X0+(X1-X0)*i/10, on=marks.includes(i);
-        dots+=`<circle cx="${x}" cy="${Y}" r="${on?8:4}" fill="${on?'#ff6b6b':'#00a8cc'}"/>`;
-        labels+=`<text x="${x}" y="${Y+22}" font-size="11" font-weight="800" fill="${on?'#ff6b6b':'#2c3e50'}" text-anchor="middle">${ad(i)}</text>`; }
+    case 'numline': { const marks=(b.marks||[]).slice(), n=marks.length, X0=22, X1=318, Y=34; if(!n) return '';
+      let dots='',labels='';
+      const ltr=b.dir==='ltr';   /* direction is read from each printed page, per block: no global direction rule */
+      for(let i=0;i<n;i++){ const x=ltr?X0+(X1-X0)*i/((n-1)||1):X1-(X1-X0)*i/((n-1)||1);
+        dots+=`<circle cx="${x}" cy="${Y}" r="8" fill="#ff6b6b"/>`;
+        labels+=`<text x="${x}" y="${Y+22}" font-size="${n>15?9:11}" font-weight="800" fill="#ff6b6b" text-anchor="middle">${ad(marks[i])}</text>`; }
       return `<div class="numline"><svg viewBox="0 0 340 62" style="width:100%"><line x1="14" y1="${Y}" x2="326" y2="${Y}" stroke="#0056b3" stroke-width="3" stroke-linecap="round"/>${dots}${labels}</svg></div>`; }
     case 'chips': return `<div class="chip-row">${b.items.map((c,i)=>`<span class="chip${b.alt&&b.alt.includes(i)?' alt':''}">${c}</span>`).join('')}</div>`;
     case 'story': return `<div class="story-card"><div class="s-emoji">${b.emoji||'📖'}</div><div class="s-text">${b.text}</div>${b.note?`<div class="s-note">💡 ${b.note}</div>`:''}</div>`;
@@ -362,7 +381,8 @@ function renderBlock(b){
       (b.note?`<div class="teach">${b.note}</div>`:'') +
       `<div class="word-cards">${b.words.map(w=>`<div class="word-card"><div class="wc-e">${w.e}</div><div class="wc-w">${w.w}</div></div>`).join('')}</div>` +
       (b.snds?`<div class="aud-row">${b.snds.map(s=>audBtnHtml(s[1],s[0],true)).join('')}</div>`:'');
-    case 'compare': return `<div class="compare-box">${b.left}<span class="cmp-sym">${b.sym}</span>${b.right}</div>`;
+    case 'compare': { const real=/^[<>=]$/.test(String(b.sym||''));  /* the book draws no sign for these: two boxes only */
+      return `<div class="compare-box"><span class="cmp-num">${b.left}</span>${real?`<span class="cmp-sym">${b.sym}</span>`:''}<span class="cmp-num">${b.right}</span></div>`; }
     case 'audio': return `<div class="aud-row">${audBtnHtml(b.src,b.label||'🎧 استمع')}${b.sub?`<span class="aud-sub">${b.sub}</span>`:''}</div>`;
     case 'img': return `<figure class="img-fig${b.tall?' tall':''}"><img src="${b.src}" alt="${b.alt||''}" loading="lazy" onerror="this.parentNode.remove()"><figcaption>${b.alt||''}</figcaption>${b.credit?`<div class="img-credit"><a href="${b.curl||'#'}" target="_blank" rel="noopener">📷 ${b.credit}</a></div>`:''}</figure>`;
     default: return '';
