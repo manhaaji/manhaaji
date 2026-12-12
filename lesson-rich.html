@@ -106,6 +106,11 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 .reveal-ans.show { display:block; }
 /* --- vertical arithmetic (chapter 8) --- */
 .vsum-wrap { margin:14px 0; }
+.duo { display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:start; margin:14px 0; }
+.duo > .duo-col { min-width:0; }
+.duo .duo-title { font-weight:800; font-size:15px; text-align:center; background:#fff4e0; border:1px solid #f3c98b; border-radius:10px; padding:4px 8px; margin-bottom:8px; }
+.duo .vsum-wrap { margin:8px 0; }
+@media(max-width:640px){ .duo { grid-template-columns:1fr; } }
 .vsum { display:flex; align-items:flex-start; justify-content:center; gap:12px; direction:rtl; background:#f7fbff; border:1.5px solid #d6e6f5; border-radius:14px; padding:12px 14px; position:relative; }
 .vsum .vs-nums { display:flex; flex-direction:column; align-items:flex-end; direction:ltr; font-family:'Cairo'; font-weight:800; font-size:1.45rem; color:#1c3d5a; }
 .vsum .vs-row { display:flex; align-items:center; justify-content:flex-end; line-height:1.25; }
@@ -124,6 +129,8 @@ header { background:var(--white); padding:12px 5%; box-shadow:0 4px 10px rgba(0,
 .vsum .vs-op { display:inline-block; width:1.6675rem; text-align:center; color:#e05252; }
 .vsum .vs-nums.vs-grid .vs-op { width:var(--cw); }
 .vsum .vs-nums.vs-grid .vs-carry .vs-d { box-shadow:none; background:none; }
+.vsum .vs-bw { font-size:.8rem; font-weight:800; color:#1c6fd0; }
+.vsum .vs-st { background-image:linear-gradient(to top right, transparent calc(50% - 1px), #1c3d5a calc(50% - 1px), #1c3d5a calc(50% + 1px), transparent calc(50% + 1px)); background-repeat:no-repeat; background-size:52% 62%; background-position:center; }
 .vsum .vs-ansrow .vs-d:empty { display:inline-block; }
 .vsum .vs-line { align-self:flex-end; height:0; border-bottom:2.5px solid #1c3d5a; margin:2px 0 0 0; }
 .vsum .vs-nums.vs-grid .vs-line { align-self:stretch; }
@@ -323,6 +330,7 @@ function renderBlock(b){
     case 'objs': { let h='<div class="obj-row">'; for(let i=0;i<b.n;i++) h+=`<div class="obj ${b.cls||'c1'}" style="animation-delay:${i*0.08}s">${b.emoji}</div>`; return h+'</div>'; }
     case 'teach': return `<div class="teach">${b.html}</div>`;
     case 'think': return `<div class="think">${b.html}</div>`;
+    case 'duo': { const items=b.items||[]; return `<div class="duo">`+items.map(it=>`<div class="duo-col">${it.title?`<div class="duo-title">${it.title}</div>`:''}${(it.blocks||[]).map(renderBlock).join('')}</div>`).join('')+`</div>`; }
     case 'bigex': return `<div class="bigex ${b.g||'g1'}">${b.html}${b.sub?`<div class="sub">${b.sub}</div>`:''}</div>`;
     case 'reveal': { const id='rv'+Math.random().toString(36).slice(2,8);
       return `<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':this.dataset.q" data-q="${cleanAnswer(b.q)}">${cleanAnswer(b.q)}</button><div class="reveal-ans" id="${id}">${cleanAnswer(b.a)}${/[✓✗]/.test(b.a) ? '<div style="font-size:11px;font-weight:800;opacity:.65;margin-top:6px">✓ = الإجابة الصحيحة</div>' : ''}</div>`; }
@@ -332,13 +340,13 @@ function renderBlock(b){
       const cols=Array.isArray(b.cols)?b.cols:null;
       const w=Math.max(top.length,bot.length,ans.length,part.length,cols?cols.length:0);
       const cls=col=>cols&&col<cols.length?' vs-cc'+col:'';
-      const cells=s=>s.padStart(w,' ').split('').map((c,ix)=>{const col=w-1-ix;return `<span class="vs-d${cls(col)}">${c===' '?(cols?'\u00a0':''):c}</span>`;}).join('');
+      const cells=(s,st)=>s.padStart(w,' ').split('').map((c,ix)=>{const col=w-1-ix;const sk=st&&Array.isArray(b.strike)&&b.strike.includes(col)?' vs-st':'';return `<span class="vs-d${cls(col)}${sk}">${c===' '?(cols?'\u00a0':''):c}</span>`;}).join('');
       const head=cols?[...Array(w)].map((_,ix)=>{const col=w-1-ix;return `<span class="vs-d vs-hd${cls(col)}">${cols[col]||''}</span>`;}).join(''):'';
       const brow=Array.isArray(b.borrow)?[...Array(w)].map((_,ix)=>{const col=w-1-ix;const m=b.borrow.find(x=>x&&x.c===col);return `<span class="vs-d vs-bw">${m?m.t:''}</span>`;}).join(''):'';
       const car=Array.isArray(b.carry)?[...Array(w)].map((_,ix)=>{const col=w-1-ix;return `<span class="vs-d vs-cy">${b.carry.includes(col)?'١':''}</span>`;}).join(''):'';
       const shown=part||ans, isStatic=b.reveal===false;
       const opSp='<span class="vs-op"></span>', opCell=`<span class="vs-op">${b.op||'+'}</span>`;
-      return `<div class="vsum-wrap"><div class="vsum${b.label?' has-label':''}" id="${id}">${b.label?`<span class="vs-label">${b.label}</span>`:''}<div class="vs-nums${cols?' vs-grid':''}">${cols?`<div class="vs-row vs-head">${head}${opSp}</div>`:''}${brow?`<div class="vs-row vs-carry">${brow}${opSp}</div>`:''}${Array.isArray(b.carry)?`<div class="vs-row vs-carry">${car}${opSp}</div>`:''}<div class="vs-row">${cells(top)}${opSp}</div><div class="vs-row">${cells(bot)}${opCell}</div><div class="vs-line"${cols?'':' style="width:calc(var(--cw) * '+w+')"'}></div><div class="vs-row vs-ansrow${isStatic?' vs-on':''}">${shown||cols?cells(shown):''}${opSp}</div></div></div>`+
+      return `<div class="vsum-wrap"><div class="vsum${b.label?' has-label':''}" id="${id}">${b.label?`<span class="vs-label">${b.label}</span>`:''}<div class="vs-nums${cols?' vs-grid':''}">${cols?`<div class="vs-row vs-head">${head}${opSp}</div>`:''}${brow?`<div class="vs-row vs-carry">${brow}${opSp}</div>`:''}${Array.isArray(b.carry)?`<div class="vs-row vs-carry">${car}${opSp}</div>`:''}<div class="vs-row">${cells(top,1)}${opSp}</div><div class="vs-row">${cells(bot)}${opCell}</div><div class="vs-line"${cols?'':' style="width:calc(var(--cw) * '+w+')"'}></div><div class="vs-row vs-ansrow${isStatic?' vs-on':''}">${shown||cols?cells(shown):''}${opSp}</div></div></div>`+
         (shown&&!isStatic?`<button class="reveal-btn" onclick="var a=document.getElementById('${id}');a.classList.toggle('show');this.textContent=a.classList.contains('show')?'إخفاء الإجابة':'اعرض الإجابة'">اعرض الإجابة</button>`:'')+
         (b.arrow?`<div class="vs-arrow">↓</div>`:'')+`</div>`; }
     case 'numline': { const marks=b.marks||[], X0=22, X1=318, Y=34; let dots='',labels='';
@@ -366,7 +374,8 @@ let iconI = 0; const ico = () => ICONS[(iconI++) % ICONS.length];
 const J = document.getElementById('journey');
 const steps = [];
 let step = 0;
-function banner(t){ const b=document.createElement('div'); b.className='sec-banner'; b.textContent=t; J.appendChild(b); b.dataset.forstep = step+1; }
+const stripB=(s)=>String(s).replace(/[\u202d\u202c]/g,'');
+function banner(t){ const b=document.createElement('div'); b.className='sec-banner'; b.textContent=stripB(t); J.appendChild(b); b.dataset.forstep = step+1; }
 function stepCard(title, blocksHtml){
   step++;
   const d = document.createElement('div'); d.className='step-card'; d.id='step-'+step;
@@ -381,7 +390,7 @@ function stepCard(title, blocksHtml){
 function build(){
   (unit.sections||[]).forEach(sec=>{
     banner(sec.title);
-    sec.steps.forEach(st=>stepCard(st.title, (st.blocks||[]).map(renderBlock).join('')));
+    sec.steps.forEach(st=>stepCard(stripB(st.title), stripB((st.blocks||[]).map(renderBlock).join(''))));
   });
   wireNav();
 }
