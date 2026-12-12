@@ -2012,7 +2012,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>مصطلحات الدرس:</b> Cellular Respiration التنفس الخلوي · Mitochondria ميتوكوندريا · Matrix الحشوة · Pyruvic البيروفيك · Krebs Cycle دورة كريس · Metabolism الأيض · Anabolism البناء · Catabolism الهدم"
+                  "html": "<b>مصطلحات الدرس:</b> Cellular Respiration التنفس الخلوي · Mitochondria ميتوكوندريا · Matrix الحشوة · Pyruvic البيروفيك · Krebs Cycle دورة كربس · Metabolism الأيض · Anabolism البناء · Catabolism الهدم"
                 },
                 {
                   "t": "think",
