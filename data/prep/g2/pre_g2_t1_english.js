@@ -2001,7 +2001,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "🔁 Review 1 (Units 1-3, book pages 55-57)",
+          "title": "🔁 Review 1 (Units 1-3)",
           "steps": [
             {
               "title": "Review 1, Lesson 1: listening and dialog",
@@ -4201,7 +4201,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "🔁 Review 2 (book pages 100-102)",
+          "title": "🔁 Review 2",
           "steps": [
             {
               "title": "Review 2: listening, language, reading",
