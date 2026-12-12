@@ -58,3 +58,11 @@
 ## عيوب عرض — الوحدة ٣ (ص٤١–٥٨ + Review 1) — جاري
 - **L1 (ص٤٢–٤٣):** عناوين ١/٢/٣/٤/٥ اتضافت (منها «2. Read the following text about Artificial Intelligence.» و«4. Read the text again, then in pairs write the words in bold…»)، والكلمات البارزة (robot · tasks · advanced · behavior · limits · emotions · humans) اتقفلت `<b>`، وبلوك Speaking اتعاد ترتيبه زي الكتاب (Think / Pair بـ٣ أسئلة مرقّمة / Share).
 - **تنظيف عام في الوحدة ٣:** «Speech bubbles on the page:» و«Speech bubbles:» و«(open)» اتشالوا من ٨ بلوكات.
+- **L2 (ص٤٤–٤٥):** عناوين ٢–٨ اتضافت (منها «2. Listen to a conversation between Adham and Lina and match words to their synonyms.» بجدول A/B، و«3. Listen again and put True [T] or False [F].»)، وبادئات «T/F » اتشالت، و«6/7/8» اتضافوا فوق تمارين Language in Use، والترقيم الداخلي `Sentence N` / `Mistake N` بقى `N.` زي الكتاب.
+- **L3 (ص٤٦–٤٧):** عناوين ١ و٢ و«a. Read again and choose the correct answer.» و«b. Answer the following questions.» و«3. Match the words in column A to their meanings in column B.» (بالعمودين) و«4.» Speaking اتضافوا، والكلمات البارزة (surprising · shiny · confused · customized · instantly · feedback · notice · connection) اتقفلت `<b>`.
+- **L4 (ص٤٨–٤٩):** عناوين ١–٦ اتضافت (مع «Read together again. Then, in pairs, do the following tasks» و«6. Critical thinking.»)، والكلمات البارزة (initiative · donations · honest · quit · disappointed · climate) اتقفلت.
+- **L5 (ص٥٠–٥١):** عناوين ١ و٢ و٣ اتضافت، وتعليمات Role-Play اتشالت من جوه بلوك النص وبقت عنوانها زي الكتاب، وعنوان الخطوة بقى «Before you read this conversation, ask a classmate».
+- **L6 (ص٥٢):** «Target Vocabulary» + «Try to include at least 6 of these words in your paragraph.» و«Writing · Read and complete using the Passive Future form.» و«Your task» اتضافوا.
+- **Assessment Corner (ص٥٣–٥٤):** عناوين ١ و٢ و٣ اتضافت، وSelf-Reflection مطابق للكتاب (٧ محاور).
+- **Review 1 (ص٥٥–٥٨):** عناوين «Lesson 1» و«Lesson 2» والتمارين ١–٥ اتضافت بترقيم الكتاب، و«Match» و«Blanks» اتحولوا لعناوين التمارين الحقيقية، والأرقام الغريبة `A1`/`A2`/`5B.1`/`5B.2` بقت `1`/`2` زي الكتاب، و«Rewrite 1–3» بقت `1–3`.
+- **باقي على الكتاب:** باس الصور (٧ وحدات بصفر بلوكات `img` لحد الآن) + حذف تكرار Review 1/2 من وحدة «General Review» (U7) + صف COVERAGE.
