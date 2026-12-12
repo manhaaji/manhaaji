@@ -3783,6 +3783,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> identify main ideas and details in texts about the innovation process; understand and explain the steps of design thinking in a reading passage.<br><b>Listening:</b> understand the main ideas and details in a design sprint blog; identify examples of problem-solving steps in spoken texts.<br><b>Speaking:</b> express ideas clearly when presenting a design solution; use design thinking vocabulary when discussing solutions and prototypes.<br><b>Writing:</b> write a review explaining the steps in a design process; use target vocabulary related to design thinking in context.<br><b>Language:</b> use sequence adverbs (first, then, next, finally) to show order in speaking and writing; use imperatives accurately to give instructions during design tasks."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p72.webp",
+                  "alt": "الوحدة 5 — ص72 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -3801,6 +3807,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. What do you think a \"designer\" mainly does?<br>2. Can you name some everyday objects that are well-designed?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p73a.webp",
+                  "alt": "الوحدة 5 — ص73 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -3826,6 +3838,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "Designer skills mentioned",
                   "a": " (إجابة مقترحة) Creativity, listening, and curiosity."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p73b.webp",
+                  "alt": "الوحدة 5 — ص73 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3931,6 +3948,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "\"What does design thinking mean?\" — \"It means caring about people and imagining better solutions.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p74.webp",
+                  "alt": "الوحدة 5 — ص74 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -3949,6 +3971,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. What do you think a \"design sprint\" is?<br>2. How long do you think it takes to solve a design problem?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p75.webp",
+                  "alt": "الوحدة 5 — ص75 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -4110,6 +4137,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. Have you ever tried to understand how someone else feels?<br>2. What can help a new student feel welcomed?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p77.webp",
+                  "alt": "الوحدة 5 — ص77 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -4220,6 +4253,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "How was the garden project at the end?",
                   "a": " (إجابة مقترحة) A great success: the garden was full of green plants, colors and life, and it had changed the students."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p78.webp",
+                  "alt": "الوحدة 5 — ص78 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -4333,6 +4372,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "• Have you ever solved a problem by trying different ideas and making changes? How did you do it?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p80.webp",
+                  "alt": "الوحدة 5 — ص80 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -4498,6 +4543,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "3. To ___ means to clearly state the problem you want to solve.",
                   "a": " (إجابة مقترحة) define"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p83.webp",
+                  "alt": "الوحدة 5 — ص83 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -4540,6 +4590,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> I can find the main ideas and details in texts about design thinking. I can explain the steps of design thinking after reading a text.<br><b>Listening:</b> I can understand the main ideas in a design sprint blog. I can find examples of problem-solving steps when I listen.<br><b>Speaking:</b> I can share my solution ideas clearly using design thinking words. I can explain my ideas confidently in class.<br><b>Writing:</b> I can write a paragraph explaining the steps in a design or solution. I can use design thinking words when I write.<br><b>Life Skills and Core Values:</b> I can use creativity to find new ideas and solutions. I can work well with others to solve problems together. I can take initiative by sharing my ideas with my team."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u5-p84.webp",
+                  "alt": "الوحدة 5 — ص84 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
