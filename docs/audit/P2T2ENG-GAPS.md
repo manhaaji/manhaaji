@@ -57,50 +57,10 @@
 | ٤ | (ص١ = ٥٩) | **٥٨** |
 | ٥ | ٧٨ | **٧٦** |
 
-## تكرار mcq↔text — اتنفذ (قرار الأب ٢:٤٨ م)
-اتشال **٢٨ عنصرًا** من تاب `text` (الأصل في `mcq` اتساب)، كلهم نفس الجملة حرفيًا جوه نفس الوحدة. الدليل: قائمة السطور قبل الحذف + الفرق `git diff` = ٢٨ سطرًا محذوفًا بس.
+## تداخل mcq وtext — مقبول (قرار الأب ٢:٥٠ م)
+الجملة نفسها تظهر في تاب `mcq` وتاب `text` جوه نفس الوحدة (**٢٨ جملة**). ده **مش خطأ**: التلميذ بيفتح تاب واحد في المرة، والجملة في التابين بتمثل تمرينين مختلفين (اختيار / إكمال)، فالتداخل مقبول في بنك مراجعة.
 
-| الوحدة | text قبل | text بعد |
-|---|---:|---:|
-| ١ | ٢٠ | **٧** |
-| ٢ | ٢٠ | **١٧** |
-| ٣ | ٢٠ | **١٦** |
-| ٤ | ٢٠ | ٢٠ |
-| ٥ | ٢٠ | **١٢** |
-
-الجمل المشالة (٢٨): وحدة ١ — «Let's not ..... the flowers» · «The park is .....» · «There is a ..... on the flower» · «Bees make .....» · «I play a .....» · «The ..... is tasty» · «The man opens the .....» · «I draw a straight .....» · «I can fly a .....» · «We can count up to .....» · «We must keep it .....» · «If you see rubbish, ..... it up» · «Let them ..... for everyone». وحدة ٢ — «I want a bag and some ......» · «That will be seventy ......» · «There aren't ..... pencil cases on the table». وحدة ٣ — «I'm playing ..... with my friends» · «The ball is over the ..... in volleyball» · «After tennis, let's go .....» · «We kick the ball into the .....». وحدة ٥ — «We walk in the .....» · «They ride .....» · «It has the body of a .....» · «The Sphinx is very tall and .....» · «The boy ..... his food» · «She ..... her juice» · «My brother ..... with a ball» · «We ..... the day».
-
-**أثر لازم قرار:** تاب `text` بقى رفيع (٧ و١٢ في وحدتين). محتاج بنود بديلة من الكتاب نفسه — مسجّل مع الـ٢٢ الناقصة، متنفذش.
-
-## تدقيق الإجابات — الوحدة ٣ (٦٠/٦٠)
-نفس النتيجة: **٦٠/٦٠ صح**. الثلاثة اللي شكيت فيهم («goal» في mcq ٥ وtf ٥، و«We hit the ball into the net» في mcq ٦) اتأكدوا من الدرس ٤ «At the club»: «We kick the ball into the goal. We play basketball. We hit the ball into the net.» — يعني من الكتاب. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
-
-## تدقيق الإجابات — الوحدة ٤ (٦٠/٦٠)
-**٦٠/٦٠ صح.** اللي اتأكد من الكتاب: أسئلة الفهم من نص «Means of Transportation» ومن حوار «Fun City Trip» (النيل · السيرك · المهرّجين · مدينة الملاهي · المول)، وتصنيف person/place/thing من صندوق Language in Use، وأسئلة long vowels وfinal blends من دروس الفونكس. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
-
-## إزاحة الصفحات (مقيسة صفحة صفحة من فوتر الـPDF)
-| الوحدة | فوتـر PDF ص٢ | مطبوع = PDF + |
-|---|---:|---:|
-| ١ | ٦ | **٤** |
-| ٢ | ٢٢ | **٢٠** |
-| ٣ | ٣٨ | **٣٦** |
-| ٤ | (ص١ = ٥٩) | **٥٨** |
-| ٥ | ٧٨ | **٧٦** |
-
-## تكرار mcq↔text — اتنفذ (قرار الأب ٢:٤٨ م)
-اتشال **٢٨ عنصرًا** من تاب `text` (الأصل في `mcq` اتساب)، كلهم نفس الجملة حرفيًا جوه نفس الوحدة. الدليل: قائمة السطور قبل الحذف + الفرق `git diff` = ٢٨ سطرًا محذوفًا بس.
-
-| الوحدة | text قبل | text بعد |
-|---|---:|---:|
-| ١ | ٢٠ | **٧** |
-| ٢ | ٢٠ | **١٧** |
-| ٣ | ٢٠ | **١٦** |
-| ٤ | ٢٠ | ٢٠ |
-| ٥ | ٢٠ | **١٢** |
-
-الجمل المشالة (٢٨): وحدة ١ — «Let's not ..... the flowers» · «The park is .....» · «There is a ..... on the flower» · «Bees make .....» · «I play a .....» · «The ..... is tasty» · «The man opens the .....» · «I draw a straight .....» · «I can fly a .....» · «We can count up to .....» · «We must keep it .....» · «If you see rubbish, ..... it up» · «Let them ..... for everyone». وحدة ٢ — «I want a bag and some ......» · «That will be seventy ......» · «There aren't ..... pencil cases on the table». وحدة ٣ — «I'm playing ..... with my friends» · «The ball is over the ..... in volleyball» · «After tennis, let's go .....» · «We kick the ball into the .....». وحدة ٥ — «We walk in the .....» · «They ride .....» · «It has the body of a .....» · «The Sphinx is very tall and .....» · «The boy ..... his food» · «She ..... her juice» · «My brother ..... with a ball» · «We ..... the day».
-
-**أثر لازم قرار:** تاب `text` بقى رفيع (٧ و١٢ في وحدتين). محتاج بنود بديلة من الكتاب نفسه — مسجّل مع الـ٢٢ الناقصة، متنفذش.
+اتجرب شيلهم من `text` واترجعوا فورًا بقرار الأب: تاب `text` كان نزل من ٢٠ لـ٧ في الوحدة ١ = تقليل مادة للتلميذ. **البنك رجع ٤٧٧ عنصرًا زي ما كان** (الفرق في `git log` = revert للحذف بس). البند مقفول.
 
 ## التابات النصية (نص التلميذ بيقراه)
 ٣ تابات لكل وحدة، وكلها **مكتوبة من دماغنا مش منقولة من الكتاب** — فقاعدة «الكتاب حرفيًا» بتنطبق عليها بالحرف (قرار الأب ٢:٤٥ م، بند ٥):
