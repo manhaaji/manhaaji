@@ -4333,6 +4333,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. Is reading stories just for fun? Why or why not?<br>2. Describe a situation when a story helped you see a problem in a new way."
                 }
@@ -4342,6 +4346,10 @@ window.richLessonData = {
               "title": "Reading: Stories shape our Thinking",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. How do stories help our imagination?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/01-reading-the-power-of-stories.mp3",
                   "label": "🎧 Listen to the text"
@@ -4349,7 +4357,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "📚",
-                  "text": "Reading stories can greatly improve the way we think and understand the world around us. Through stories, we enter the minds of different characters, face their challenges, and see how they respond to difficult situations. This allows us to explore various types of problems—emotional, social, or even moral—without having to go through them ourselves.\n\nStories also introduce us to different points of view, cultures, and lifestyles. As we read, we begin to develop empathy and learn that problems can have more than one solution. Seeing how characters solve conflicts or make decisions helps us think about our own lives and think critically about our choices.\n\nMoreover, stories spark our imagination and make learning more enjoyable. We often remember lessons better when they are part of a story. That's why many of us love reading stories—they entertain us, teach us important life skills, and help us grow mentally and emotionally. In the end, reading stories is not just fun; it's also a powerful way to become wiser and more aware of the world.",
+                  "text": "Reading stories can greatly improve the way we think and understand the world around us. Through stories, we enter the minds of different characters, face their challenges, and see how they respond to difficult situations. This allows us to explore <b>various</b> types of problems—emotional, social, or even <b>moral</b>—without having to go through them ourselves.\n\nStories also introduce us to different <b>points of view</b>, cultures, and lifestyles. As we read, we begin to develop <b>empathy</b> and learn that problems can have more than one solution. Seeing how characters solve <b>conflicts</b> or make decisions helps us think about our own lives and think <b>critically</b> about our choices.\n\nMoreover, stories <b>spark</b> our imagination and make learning more enjoyable. We often remember lessons better when they are part of a story. That's why many of us love reading stories—they entertain us, teach us important life skills, and help us grow <b>mentally</b> and emotionally. In the end, reading stories is not just fun; it's also a powerful way to become wiser and more <b>aware</b> of the world.",
                   "note": "How do stories help our imagination?"
                 },
                 {
@@ -4379,7 +4387,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "4. In your opinion, what is the most valuable lesson a person can learn from reading stories? (open)"
+                  "html": "4. In your opinion, what is the most valuable lesson a person can learn from reading stories?"
                 },
                 {
                   "t": "reveal",
@@ -4393,7 +4401,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Word box: various – Moral – empathy – aware – spark – critically"
+                  "html": "4. Fill in the blanks with words from the word box.<br><i>various – Moral – empathy – aware – spark – critically</i>"
                 },
                 {
                   "t": "reveal",
@@ -4432,11 +4440,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: The importance of Reading Stories</b><br>1. <b>Think:</b> Is reading stories useful?<br>2. <b>Pair:</b> Ask your partner: Why is reading stories important? How is reading stories important in learning, developing imagination and personality?<br>3. <b>Share:</b> Your ideas with the class."
-                },
-                {
-                  "t": "think",
-                  "html": "Speech bubbles on the page: \"What do you enjoy most about stories?\" — \"I enjoy learning from characters' mistakes and discovering new ideas.\""
+                  "html": "5. Ask and answer about \"The importance of Reading Stories\"<br>• <b>Topic:</b> The importance of Reading Stories.<br>1. <b>Think:</b> Is reading stories useful?<br>2. <b>Pair:</b> Ask your partner:<br>– Why is reading stories important?<br>– How is reading stories important in learning, developing imagination and personality?<br>3. <b>Share:</b> Your ideas with the class."
                 }
               ]
             }
@@ -4449,6 +4453,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. Do you remember a story you read? What was it about?<br>2. What moral have you learned from it?"
                 }
@@ -4457,6 +4465,10 @@ window.richLessonData = {
             {
               "title": "Listening: Ali and Omar",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Listen to a conversation between Ali and Omar, then check the meaning of the following words and phrases with a partner."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/02-listen-ali-omar.mp3",
@@ -4479,38 +4491,46 @@ window.richLessonData = {
                   ]
                 },
                 {
+                  "t": "teach",
+                  "html": "3. Listen again. Then, do the following tasks.<br><b>a</b> Put (T) True or (F) False."
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Ali felt confident during the class debate from the beginning.",
+                  "q": "1. Ali felt confident during the class debate from the beginning.",
                   "a": " (إجابة مقترحة) F (he was nervous at first)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. Ali got angry when someone disagreed with him.",
+                  "q": "2. Ali got angry when someone disagreed with him.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. The story Ali read affected how he reacted.",
+                  "q": "3. The story Ali read affected how he reacted.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. The story was about a man who shouted to win arguments.",
+                  "q": "4. The story was about a man who shouted to win arguments.",
                   "a": " (إجابة مقترحة) F (the character stayed calm and respectful)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 5. Omar was interested in reading after the conversation.",
+                  "q": "5. Omar was interested in reading after the conversation.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>b</b> Choose the correct answer from a, b, c or d."
+                },
+                {
                   "t": "reveal",
-                  "q": "1. What helped Ali stay calm during the debate?",
+                  "q": "1. What helped Ali stay calm during the debate?<br>a. His teacher's advice. &nbsp; b. A story he read.<br>c. His friend's support. &nbsp; d. He practiced the speech at home.",
                   "a": " (إجابة مقترحة) b. A story he read."
                 },
                 {
                   "t": "reveal",
-                  "q": "2. What lesson did Ali learn from the story?",
+                  "q": "2. What lesson did Ali learn from the story?<br>a. To ignore others. &nbsp; b. To avoid speaking.<br>c. To shout louder in arguments. &nbsp; d. To stay calm and respectful.",
                   "a": " (إجابة مقترحة) d. To stay calm and respectful."
                 }
               ]
@@ -4521,6 +4541,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Tip — Reported statements:</b> when we report what someone said without quoting their exact words, we use reported speech. Pronouns change depending on who is speaking and to whom (Nour said that she was happy). Present sentences change into past (\"I play tennis\" → He said that he played tennis). Time expressions change: today → that day; yesterday → the day before / the previous day; tomorrow → the following day / the day after; now → then; here → there.<br>Direct: She said, \"I love reading stories.\" Reported: She said that she loved reading stories."
+                },
+                {
+                  "t": "teach",
+                  "html": "5. Read and correct the verb in brackets."
                 },
                 {
                   "t": "reveal",
@@ -4538,44 +4562,56 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) guessed / needed"
                 },
                 {
+                  "t": "teach",
+                  "html": "6. Read the following and change into reported speech."
+                },
+                {
                   "t": "reveal",
-                  "q": "Report 1. Sara said, \"I will visit my grandmother tomorrow.\"",
+                  "q": "1. Sara said, \"I will visit my grandmother tomorrow.\"",
                   "a": " (إجابة مقترحة) Sara said that she would visit her grandmother the following day."
                 },
                 {
                   "t": "reveal",
-                  "q": "Report 2. \"I played football yesterday,\" said Omar.",
+                  "q": "2. \"I played football yesterday,\" said Omar.",
                   "a": " (إجابة مقترحة) Omar said that he had played football the day before."
                 },
                 {
                   "t": "reveal",
-                  "q": "Report 3. My friend said, \"We are going to the park today.\"",
+                  "q": "3. My friend said, \"We are going to the park today.\"",
                   "a": " (إجابة مقترحة) My friend said that they were going to the park that day."
                 },
                 {
                   "t": "reveal",
-                  "q": "Report 4. Malak said, \"I can help you with your project.\"",
+                  "q": "4. Malak said, \"I can help you with your project.\"",
                   "a": " (إجابة مقترحة) Malak said that she could help me with my project."
                 },
                 {
+                  "t": "teach",
+                  "html": "7. Find the mistake and correct it."
+                },
+                {
                   "t": "reveal",
-                  "q": "Mistake 1. Ayman said Rodayna she could go shopping.",
+                  "q": "1. Ayman said Rodayna she could go shopping.",
                   "a": " (إجابة مقترحة) Ayman told Rodayna she could go shopping. (or: Ayman said that Rodayna could go shopping)"
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 2. Dr. Salwa said I lived in Sohag two years before.",
+                  "q": "2. Dr. Salwa said I lived in Sohag two years before.",
                   "a": " (إجابة مقترحة) Dr. Salwa said she had lived in Sohag two years before."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 3. The students said they will go on a journey to Dahab in Sinai.",
+                  "q": "3. The students said they will go on a journey to Dahab in Sinai.",
                   "a": " (إجابة مقترحة) The students said they would go on a journey to Dahab in Sinai."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 4. Hana said that she is studying science then.",
+                  "q": "4. Hana said that she is studying science then.",
                   "a": " (إجابة مقترحة) Hana said that she was studying science then."
+                },
+                {
+                  "t": "teach",
+                  "html": "8. Choose the correct answer from a, b, c or d."
                 },
                 {
                   "t": "reveal",
@@ -4603,18 +4639,26 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
-                  "t": "think",
-                  "html": "1. Which kind of story do you like?<br>2. Which kind of story talks about challenges?"
+                  "t": "teach",
+                  "html": "1. Answer the following questions."
                 },
                 {
-                  "t": "teach",
-                  "html": "<b>Tip 1 — Types of stories:</b> <b>Fiction:</b> stories made up with imaginary characters. <b>Non-fiction:</b> true stories based on real events and characters. <b>Folk stories:</b> traditional stories with lessons. <b>Adventure stories:</b> exciting journeys by brave characters. <b>Comic stories:</b> funny stories full of humor. <b>Historical stories:</b> based on real events from the past. <b>Fables:</b> short tales that teach a moral, often with talking animals."
+                  "t": "think",
+                  "html": "1. Which kind of story do you like?<br>2. Which kind of story talks about challenges?"
                 }
               ]
             },
             {
               "title": "Reading: The Clever Fox",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Read this story. How was the crow after she started to sing? Why?"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Tip 1 — Types of stories:</b> <b>Fiction:</b> stories made up with imaginary characters. <b>Non-fiction:</b> true stories based on real events and characters. <b>Folk stories:</b> traditional stories with lessons. <b>Adventure stories:</b> exciting journeys by brave characters. <b>Comic stories:</b> funny stories full of humor. <b>Historical stories:</b> based on real events from the past. <b>Fables:</b> short tales that teach a moral, often with talking animals."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/03-reading-the-clever-fox.mp3",
@@ -4636,6 +4680,10 @@ window.richLessonData = {
             {
               "title": "Story elements",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "3. Read the story again. Then, in pairs write the sentence from the story that shows each of the following."
+                },
                 {
                   "t": "teach",
                   "html": "<b>Tip 2 — Story Elements:</b> 1. Setting: where and when the story happens. 2. Characters: people or animals in a story. 3. Conflict: the problem in the story. 4. Solution: how the problem ends."
@@ -4667,11 +4715,15 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "In groups, choose a well-known story (e.g., Jack and the Beanstalk, Cinderella). Read it together. Then, take turns retelling the story using sequence words like: First,... Next,... Then,... After that,... Finally,...<br>In small groups, create a simple story map using a graphic organizer. Add details like: Who? Where? What happened? How did it end? Tell your group's story to the class and write it down."
+                  "html": "4. In groups, choose a well-known story (e.g., Jack and the Beanstalk, Cinderella ...). Read it together. Then, take turns retelling the story using 'sequence words' like.<br>– First,... &nbsp; – Next,... &nbsp; – Then,... &nbsp; – After that,... &nbsp; – Finally,..."
+                },
+                {
+                  "t": "teach",
+                  "html": "5. In small groups, create a simple story map using this graphic organizer."
                 },
                 {
                   "t": "think",
-                  "html": "Story map on the page (ex.5): a graphic organizer with three columns, Beginning / Middle / End. Add details like: Who? Where? What happened? How did it end? Then take turns and tell the story your group made up to the class, and write it down."
+                  "html": "Beginning / Middle / End<br>Add details like:<br>• Who? &nbsp; • Where? &nbsp; • What happened? &nbsp; • How did it end?<br>– Take turns and tell the story your group made up to the class. Write down your story."
                 }
               ]
             }
@@ -4684,6 +4736,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. What makes someone a good leader at school?<br>2. Do you think students can make big changes in their communities? Why or why not?<br>3. What change would you like to see in your school next year?"
                 }
@@ -4693,6 +4749,10 @@ window.richLessonData = {
               "title": "Reading: Chapter Six",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. When can small ideas lead to big changes?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/04-story-school-garden-ch6.mp3",
                   "label": "🎧 Listen to the story"
@@ -4700,7 +4760,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "The next year, Zeina was chosen president of the student council. She learned a lot from the garden project, especially about being a real leader. It didn't mean doing everything alone. It meant helping others and being honest when things were hard.\n\nNow, her ambition was bigger than just a garden. She wanted to help students believe they could change their school—and maybe the world.\n\n\"Everyone has something special to offer,\" she told new students. \"When we work together with respect and determination, we can solve any problem.\"\n\nThe garden continued to grow. Students added more plants, painted benches, and created quiet spaces for reading. It became a symbol of what students could do together.\n\nZeina had learned that growth doesn't happen only in plants. It also happens in people—especially when they show courage to try something new and strength when things go wrong. She knew she still had more to learn. But she also knew something very important: Small ideas can lead to big changes—when people believe in them.",
+                  "text": "The next year, Zeina was chosen president of the student council. She learned a lot from the garden project, especially about being a real leader. It didn't mean doing everything alone. It meant <b>helping</b> others and being <b>honest</b> when things were hard.\n\nNow, her <b>ambition</b> was bigger than just a garden. She wanted to help students believe they could change their school—and maybe the world.\n\n\"Everyone has something <b>special</b> to offer,\" she told new students. \"When we work together with respect and <b>determination</b>, we can solve any problem.\"\n\nThe garden continued to grow. Students added more plants, painted benches, and created quiet spaces for reading. It became a <b>symbol</b> of what students could do together.\n\nZeina had learned that growth doesn't happen only in plants. It also happens in people—especially when they show <b>courage</b> to try something new and <b>strength</b> when things go wrong. She knew she still had more to learn. But she also knew something very important: Small ideas can lead to big changes—when people believe in them.",
                   "note": "When can small ideas lead to big changes?"
                 },
                 {
@@ -4711,32 +4771,44 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Read together again",
+              "title": "Read together again. Then, in pairs do the following tasks",
               "blocks": [
                 {
-                  "t": "reveal",
-                  "q": "Match: 1. ambition 2. special 3. symbol 4. courage",
-                  "a": " (إجابة مقترحة) ambition → a strong desire to achieve something big; special → valuable in a different way; symbol → a sign of something; courage → bravery to do something new or scary."
+                  "t": "teach",
+                  "html": "3. Match the words in A with their meanings in B."
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 1. Zeina wanted to help students believe they could change their school.",
+                  "q": "A: 1. ambition &nbsp; 2. special &nbsp; 3. symbol &nbsp; 4. courage<br>B: a strong desire to achieve something big / bravery to do something new or scary / valuable in a different way / a sign of something",
+                  "a": " (إجابة مقترحة) 1 ambition → a strong desire to achieve something big; 2 special → valuable in a different way; 3 symbol → a sign of something; 4 courage → bravery to do something new or scary."
+                },
+                {
+                  "t": "teach",
+                  "html": "4. Read and write (T) True or (F) False."
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Zeina wanted to help students believe they could change their school.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. The students added swings and toys to the garden.",
+                  "q": "2. The students added swings and toys to the garden.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Zeina learned that growth happens only in plants not in people.",
+                  "q": "3. Zeina learned that growth happens only in plants not in people.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Zeina was chosen student council president the next year.",
+                  "q": "4. Zeina was chosen student council president the next year.",
                   "a": " (إجابة مقترحة) T"
+                },
+                {
+                  "t": "teach",
+                  "html": "5. Answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -4769,8 +4841,12 @@ window.richLessonData = {
               "title": "Critical thinking",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "6. Critical thinking.<br>– Answer the following questions."
+                },
+                {
                   "t": "think",
-                  "html": "1. Why do you think Zeina's leadership helped other students?<br>2. What does the garden symbolize in the story, and how can that idea apply to real life?<br>3. Do you think small ideas really can lead to big changes? (open)"
+                  "html": "1. Why do you think Zeina's leadership helped other students?<br>2. What does the garden symbolize in the story, and how can that idea apply to real life?<br>3. Do you think small ideas really can lead to big changes?"
                 }
               ]
             }
@@ -4780,7 +4856,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk - The Power of Stories",
           "steps": [
             {
-              "title": "Before you read",
+              "title": "Before you read this conversation, ask a classmate",
               "blocks": [
                 {
                   "t": "think",
@@ -4791,6 +4867,10 @@ window.richLessonData = {
             {
               "title": "Conversation: The Power of Stories",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "1. Read the conversation in Pairs. What makes reading stories so powerful?"
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/05-dialogue-power-of-stories.mp3",
@@ -4808,17 +4888,21 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) They stay with us, help us see various points of view, teach morals and help us grow."
                 },
                 {
+                  "t": "teach",
+                  "html": "2. In pairs, ask and answer questions, then switch roles."
+                },
+                {
                   "t": "reveal",
                   "q": "1. What did Sarah's teacher say about why we enjoy stories?",
                   "a": " (إجابة مقترحة) That stories help us see the world from various points of view."
                 },
                 {
                   "t": "think",
-                  "html": "2. In your opinion, how can stories help us understand different points of view?<br>3. Do you think that conflicts and solutions are important in a story? Why or why not? (open)"
+                  "html": "2. In your opinion, how can stories help us understand different points of view?<br>3. Do you think that conflicts and solutions are important in a story? Why or why not?"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Conversation Tip:</b> When discussing stories or ideas, try sharing personal experiences or examples. It helps make the conversation more exciting.<br><b>Real Talk Tip:</b> When someone shares a story, listen carefully to understand their points of view. That's how real connections are made."
+                  "html": "<b>Conversation Tip:</b> When discussing stories or ideas, try sharing personal experiences or examples. It helps make the conversation more exciting."
                 }
               ]
             },
@@ -4827,7 +4911,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "How to play: The teacher asks a question related to the story of \"The Clever Fox\" (Example: Retell the story using two other animals). Every student takes a turn to answer. The student passes the turn to another student, who answers the same question orally."
+                  "html": "<b>3. How to play:</b><br>- The teacher asks a question related to the story of \"The Clever Fox\".<br>&nbsp;&nbsp;Example: Retell the story using two other animals.<br>- Every student takes a turn to answer.<br>- The student passes the turn to another student, who answers the same question orally."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Real Talk Tip:</b> When someone shares a story, listen carefully to understand their points of view. That's how real connections are made."
                 }
               ]
             }
@@ -4842,6 +4930,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Target language:</b> Omar said it was an interesting story. Ali told Omar that stories could teach him more than he expected."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target vocabulary</b><br>Try to include at least 6 of these words in your writing."
                 },
                 {
                   "t": "chips",
@@ -4866,7 +4958,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Read and complete the following story with words from the box: bridge – bone – greedy – mouth – barked – stream"
+                  "html": "<b>Writing</b><br>- Read and complete the following story with words from the box.<br><i>bridge – bone – greedy – mouth – barked – stream</i>"
                 },
                 {
                   "t": "story",
@@ -4881,7 +4973,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "<b>Your task:</b> Write your story of about (110 words). Follow the story writing tips. You can use: Once upon a time, there was ... One day, something strange happened ... Finally, everything changed ..."
+                  "html": "<b>Your task:</b> Write your story of about (110 words). Make sure you follow the story writing tips.<br>You can use:<br>- Once upon a time, there was .........<br>- One day, something strange happened .........<br>- Finally, everything changed ........."
                 }
               ]
             }
@@ -4895,7 +4987,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Words: conflicts – sparked – aware – responded"
+                  "html": "1. Fill in the sentences with the correct word from the box.<br><i>conflicts – sparked – aware – responded</i>"
                 },
                 {
                   "t": "reveal",
@@ -4923,6 +5015,10 @@ window.richLessonData = {
               "title": "B. Language",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Complete the sentences with the correct past simple verb form."
+                },
+                {
                   "t": "reveal",
                   "q": "1. Once upon a time, there ___ (be) a brave knight.",
                   "a": " (إجابة مقترحة) was"
@@ -4942,6 +5038,10 @@ window.richLessonData = {
             {
               "title": "C. Speaking: dialog between Omar and Laila",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "3. Read and complete the dialog between Omar and Laila about the benefits of reading stories."
+                },
                 {
                   "t": "teach",
                   "html": "Omar: Hi Laila! Do you like reading stories?<br>Laila: Yes, I love it! Stories are fun and they have many benefits.<br>Omar: (1) ___<br>Laila: First, they teach us important morals in life, like honesty and courage.<br>Omar: (2) ___. And we can read stories about various places and people, right?<br>Laila: Exactly! We also learn how characters deal with conflict and difficult situations. Can you tell me a benefit for reading stories?<br>Omar: (3) ___<br>Laila: Yes, and they show us how to solve problems in smart ways.<br>Omar: So reading stories can help us develop our mind and become better people.<br>Laila: (4) ___!"
@@ -4980,7 +5080,7 @@ window.richLessonData = {
           ]
         },
         {
-          "title": "🔁 Review 2 (Units 4-6)",
+          "title": "🔁 Review 2",
           "steps": [
             {
               "title": "Lesson 1: Listening and dialog",
@@ -4995,6 +5095,10 @@ window.richLessonData = {
                   "emoji": "🎙️",
                   "text": "Sarah spends six hours daily on her phone watching videos and playing games. Her grades have dropped, and she feels tired often. Her teacher suggests setting limits and balancing screen time with reading and sports. Sarah decides to use her phone only for one hour on weekdays and two hours on weekends. She plans to join the school library and play basketball after school.",
                   "_exp": "Audio script, Review 2, Lesson 1 page 100 Exercise 1 (book appendix p108)."
+                },
+                {
+                  "t": "teach",
+                  "html": "1. Listen and choose the correct answer from a, b, c or d."
                 },
                 {
                   "t": "reveal",
@@ -5013,7 +5117,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Finish the dialog.</b> Two friends, Sandy and Basma, are discussing their school's new technology project.<br>Sandy: Hi Basma, I heard you're working on a technology project with your group.<br>Basma: (1) ___.<br>Sandy: That sounds interesting! What exactly are you creating?<br>Basma: We're designing eco-friendly fertilizers for modern agriculture.<br>Sandy: Wow, that's really practical! But I noticed you're always on your phone. Isn't that a distraction?<br>Basma: (2) ___. I've set a schedule.<br>Sandy: A schedule? (3) ___?<br>Basma: Yes, it's important because it would help me stay more focused."
+                  "html": "2. Finish the following dialog.<br><i>Two friends, Sandy and Basma, are discussing their school's new technology project.</i>"
                 },
                 {
                   "t": "reveal",
@@ -5031,10 +5135,18 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) Why did you make a schedule? A question is needed, because Basma answers \"Yes, it's important because it would help me stay more focused.\""
                 },
                 {
+                  "t": "teach",
+                  "html": "3. Read the following text, then answer the questions."
+                },
+                {
                   "t": "story",
                   "emoji": "📄",
                   "text": "Today's teenagers are growing up in a world controlled by screens and digital technology. While this modern technology offers many benefits, it also presents significant challenges. Students spend hours scrolling through social media, often losing focus on their studies and physical activities.\n\nExperts warn that too much screen time can negatively impact mental health and sleep routines. Many teenagers spend so much time on their phones or computers that they forget to take part in real-life activities around them. This can cause health problems and lower their school results.\n\nHowever, technology also provides opportunities for learning and creativity. Students can access huge amounts of information instantly, collaborate with students around the world, and develop valuable digital skills. The key is learning to control technology rather than letting it control you.",
                   "note": "Read the text, then answer the questions."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>a.</b> Choose the correct answer from a,b,c or d."
                 },
                 {
                   "t": "reveal",
@@ -5045,6 +5157,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "2. According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
                   "a": " (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>b.</b> Answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -5058,13 +5174,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "5. What do you think will happen if students don't learn to control their technology use? (open)"
+                  "html": "5. What do you think will happen if students don't learn to control their technology use?"
                 }
               ]
             },
             {
               "title": "Lesson 2: Listening and language",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "1. Listen to the audio, then put (T) True or (F) False."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u6/07-review-listen-ahmed.mp3",
@@ -5078,28 +5198,32 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 1. Ahmed wants to improve his study habits.",
+                  "q": "1. Ahmed wants to improve his study habits.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. Ahmed plans to study math for three hours daily.",
+                  "q": "2. Ahmed plans to study math for three hours daily.",
                   "a": " (إجابة مقترحة) F (two hours)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Ahmed believes good planning increases his stress.",
+                  "q": "3. Ahmed believes good planning increases his stress.",
                   "a": " (إجابة مقترحة) F (it reduces stress)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Ahmed writes down his tasks and checks them off.",
+                  "q": "4. Ahmed writes down his tasks and checks them off.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 5. Ahmed feels proud and confident about his progress.",
+                  "q": "5. Ahmed feels proud and confident about his progress.",
                   "a": " (إجابة مقترحة) T"
+                },
+                {
+                  "t": "teach",
+                  "html": "2. Choose the correct answer from a, b, c or d."
                 },
                 {
                   "t": "reveal",
@@ -5129,31 +5253,43 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "The Story and writing",
+              "title": "The Story",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "3."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>A. Answer the following questions.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "A1. What happens when a leader makes people feel confident and important?",
+                  "q": "1. What happens when a leader makes people feel confident and important?",
                   "a": " (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches."
                 },
                 {
                   "t": "reveal",
-                  "q": "A2. What did Zeina understand about being honest as a leader?",
+                  "q": "2. What did Zeina understand about being honest as a leader?",
                   "a": " (إجابة مقترحة) Being honest with others and with yourself helps people trust you."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>B. Choose the correct answer from a, b, c or d.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "B1. Nancy enjoyed ___. a. writing stories / b. drawing maps / c. growing food / d. painting walls",
+                  "q": "1. Nancy enjoyed ___. a. writing stories / b. drawing maps / c. growing food / d. painting walls",
                   "a": " (إجابة مقترحة) c. growing food"
                 },
                 {
                   "t": "reveal",
-                  "q": "B2. Being ___ helped Zeina become a good leader. a. strong / b. perfect / c. strict / d. honest",
+                  "q": "2. Being ___ helped Zeina become a good leader. a. strong / b. perfect / c. strict / d. honest",
                   "a": " (إجابة مقترحة) d. honest"
                 },
                 {
-                  "t": "think",
-                  "html": "Write from 100 to 110 words: \"A Short Story: The Day I Learned to Balance Technology and Life\". (open)"
+                  "t": "teach",
+                  "html": "4. Write from ONE HUNDRED (100) to ONE HUNDRED and TEN (110) words on the following.<br>\"A Short Story: The Day I Learned to Balance Technology and Life\""
                 }
               ]
             }
