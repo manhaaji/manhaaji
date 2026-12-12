@@ -375,6 +375,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, repeat, and practice</b><br>• I am funny. I make my friends laugh.<br>• He is friendly. He says hello to everyone.<br>• She is helpful when someone needs help.<br>• My teacher is tall. She can reach the top shelf.<br>• She has long hair. It looks nice.<br>• I have brown eyes and curly hair."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l3-describing.webp",
+                  "alt": "أربع صور لتلاميذ: ولد وبنت بيقارنوا الطول، ولد بيشاور، بنت شعرها كيرلي، ولد بيساعد زميله في الملعب — المصدر: كتاب الطالب، ص ١٣"
                 }
               ]
             },
