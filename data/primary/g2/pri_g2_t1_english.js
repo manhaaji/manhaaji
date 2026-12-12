@@ -4095,6 +4095,46 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>My Home</b><br>• <b>kitchen</b> = مطبخ<br>• <b>living room</b> = غرفة المعيشة<br>• <b>bedroom</b> = غرفة النوم<br>• <b>bathroom</b> = حمّام<br>• <b>dining room</b> = غرفة الطعام<br>• <b>garden</b> = حديقة<br>• <b>hall</b> = ردهة / صالة<br>• <b>balcony</b> = شرفة"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p83-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٣"
                 }
               ]
             },
@@ -4160,6 +4200,51 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Look and number (3) — صورة الشرفة",
                   "a": "7 (balcony) ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p84-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٤"
                 }
               ]
             },
@@ -4208,6 +4293,46 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Listen and match — العائلة تطبخ",
                   "a": "kitchen ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p86-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٦"
                 }
               ]
             },
@@ -4393,6 +4518,56 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Match the word to the picture — طبق السمك مع السلطة",
                   "a": "lunch ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p89-10.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٨٩"
                 }
               ]
             }
@@ -4432,6 +4607,31 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Look and write — الصورة الخامسة (غرفة نوم بها سرير ومكتب)",
                   "a": "bedroom ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p90-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p90-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p90-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p90-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p90-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٠"
                 }
               ]
             },
@@ -4461,6 +4661,51 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "d. We ____ in the ____. (العائلة تأكل)",
                   "a": "We eat in the dining room. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p91-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩١"
                 }
               ]
             },
@@ -4488,6 +4733,91 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Let's Review Units 4, 5, and 6</b><br><b>Family members:</b> father, mother, sister, brother, grandmother, grandfather<br><b>Daily routine:</b> cook, clean, eat, sleep, watch, read, wash, sit, help<br><b>Rooms in the house:</b> bathroom, kitchen, living room, bedroom, dining room, garden, hall, balcony<br><br><b>Grammar focus: there is / there are</b><br>\"There is a bed in the bedroom.\" \"There are four chairs at the table.\"<br><b>Daily routine</b><br>\"I wake up at 7 o'clock.\" \"My father cooks in the kitchen.\"<br><b>Classroom phrases</b><br>\"Where do you eat?\" \"Who washes the dishes?\" \"There is a lamp on the table.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-10.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-11.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-12.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-13.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-14.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-15.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-16.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p93-17.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٣"
                 }
               ]
             },
@@ -4532,6 +4862,36 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Match — 6. This is my grandmother.",
                   "a": "الجدة ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p94-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p94-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p94-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p94-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p94-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p94-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٤"
                 }
               ]
             },
@@ -4592,6 +4952,71 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Choose the correct answer — ولد يقرأ كتابًا في سريره",
                   "a": "b) I read a book. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p95-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p95-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p95-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p95-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p95-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p96-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٦"
                 }
               ]
             },
@@ -4777,6 +5202,96 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "21 h/i/n/c (ذقن)",
                   "a": "chin ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-10.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-11.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p98-12.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p99-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p99-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p99-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p99-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p99-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u6-p99-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٩٩"
                 }
               ]
             },
