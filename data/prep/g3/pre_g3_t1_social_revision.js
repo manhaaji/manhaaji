@@ -4473,7 +4473,7 @@ window.revisionData = {
             "d": "1",
             "e": "2"
           },
-          "exp": "إجابة مقترحة من الوحدات."
+          "exp": "الوحدات."
         },
         {
           "type": "matching",
@@ -4529,7 +4529,7 @@ window.revisionData = {
             "d": "4",
             "e": "5"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         },
         {
           "type": "matching",
@@ -4585,7 +4585,7 @@ window.revisionData = {
             "d": "4",
             "e": "3"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         },
         {
           "type": "matching",
@@ -4641,7 +4641,7 @@ window.revisionData = {
             "d": "3",
             "e": "1"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         },
         {
           "type": "matching",
@@ -4697,7 +4697,7 @@ window.revisionData = {
             "d": "4",
             "e": "5"
           },
-          "exp": "إجابة مقترحة (ربط تقريبي)."
+          "exp": "(ربط تقريبي)."
         }
       ]
     }

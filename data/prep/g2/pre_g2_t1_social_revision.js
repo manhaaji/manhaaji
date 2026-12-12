@@ -4292,7 +4292,7 @@ window.revisionData = {
             "d": "1",
             "e": "5"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         },
         {
           "type": "matching",
@@ -4348,7 +4348,7 @@ window.revisionData = {
             "d": "4",
             "e": "5"
           },
-          "exp": "إجابة مقترحة (ربط تقريبي للحميريين والسبئيين)."
+          "exp": "(ربط تقريبي للحميريين والسبئيين)."
         },
         {
           "type": "matching",
@@ -4404,7 +4404,7 @@ window.revisionData = {
             "d": "4",
             "e": "5"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         },
         {
           "type": "matching",
@@ -4460,7 +4460,7 @@ window.revisionData = {
             "d": "4",
             "e": "5"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         },
         {
           "type": "matching",
@@ -4516,7 +4516,7 @@ window.revisionData = {
             "d": "4",
             "e": "5"
           },
-          "exp": "إجابة مقترحة."
+          "exp": ""
         }
       ]
     }
