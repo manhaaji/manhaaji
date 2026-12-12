@@ -2908,7 +2908,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Too much ___ time makes you lose energy and focus.",
-                  "a": " (إجابة مقترحة) screen (the script says \"If we spend too much time scrolling or gaming\"; the word is not printed)"
+                  "a": " screen"
                 },
                 {
                   "t": "reveal",
@@ -3553,6 +3553,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What do you think a \"designer\" mainly does?<br>2. Can you name some everyday objects that are well-designed?"
                 }
@@ -3562,6 +3566,10 @@ window.richLessonData = {
               "title": "Reading: Think Like a Designer",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read this text and underline the designer skills mentioned in the passage."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u5/01-reading-think-like-a-designer.mp3",
                   "label": "🎧 Listen to the text"
@@ -3569,7 +3577,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🎨",
-                  "text": "Designers are everyday problem-solvers. They create things that are useful, easy to understand, and fun to use. Whether it's a building, a phone app, or a daily schedule, a designer asks important questions like: \"Who will use it?\" \"What do they need?\" \"How can I make it better?\"\n\nGreat designers don't just draw pictures or make stylish objects, they explore ideas from different points of view and test simple models called prototypes. Creativity, listening, and curiosity are important skills in design. Designers think about the function of things and how people interact with them.\n\nFor example, designing a school backpack is not just about style. It's about comfort, weight, space, and safety. In the same way, a designer for life might help people organize their time or solve their problems.\n\nDesign thinking means caring about people and imagining better solutions. Anyone can be a designer — all you need is a creative mind and a need to improve the world around you.",
+                  "text": "Designers are everyday <b>problem-solvers</b>. They create things that are useful, easy to understand, and fun to use. Whether it's a building, a phone app, or a daily <b>schedule</b>, a designer asks important questions like: \"Who will use it?\" \"What do they need?\" \"How can I make it better?\"\n\nGreat designers don't just draw pictures or make <b>stylish</b> objects, they explore ideas from different <b>points of view</b> and test simple models called <b>prototypes</b>. <b>Creativity</b>, listening, and curiosity are important skills in design. Designers think about the function of things and how people interact with them.\n\nFor example, designing a school backpack is not just about style. It's about comfort, weight, space, and safety. In the same way, a designer for life might help people organize their time or solve their problems.\n\nDesign thinking means caring about people and imagining better solutions. Anyone can be a designer — all you need is a creative mind and a need to improve the world around you.",
                   "note": "Read this text and underline the designer skills mentioned in the passage."
                 },
                 {
@@ -3582,6 +3590,10 @@ window.richLessonData = {
             {
               "title": "Think about this",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. Answer the following questions.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. What can designers create?",
@@ -3607,6 +3619,10 @@ window.richLessonData = {
             {
               "title": "Vocabulary",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>4. Read again and write the correct word in front of its definition.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. Attractive in a fashionable way",
@@ -3639,7 +3655,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "Complete with: stylish – comfort – relationship – schedule"
+                  "html": "<b>5. Complete the following sentences with words from the box.</b><br><i>stylish – comfort – relationship – schedule</i>"
                 },
                 {
                   "t": "reveal",
@@ -3668,11 +3684,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Model: What does design thinking mean? — It means caring about people and imagining better solutions.<br><b>Topic: Think like a Designer</b><br>1. <b>Think:</b> What does it mean to think like a designer?<br>2. <b>Pair:</b> Why did you choose these words? How can thinking like a designer help people?<br>3. <b>Share:</b> Your opinions with your class."
+                  "html": "<b>6. Ask an answer about \"Think like a designer\"</b><br>Model: What does design thinking mean? — It means caring about people and imagining better solutions.<br><b>Topic: Think like a Designer</b><br>1. <b>Think:</b> What does it mean to think like a designer?<br>2. <b>Pair:</b><br>- Why did you choose these words?<br>- How can thinking like a designer help people?<br>3. <b>Share:</b> Your opinions with your class."
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles on the page: \"What does design thinking mean?\" — \"It means caring about people and imagining better solutions.\""
+                  "html": "\"What does design thinking mean?\" — \"It means caring about people and imagining better solutions.\""
                 }
               ]
             }
@@ -3685,6 +3701,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What do you think a \"design sprint\" is?<br>2. How long do you think it takes to solve a design problem?"
                 }
@@ -3693,6 +3713,10 @@ window.richLessonData = {
             {
               "title": "Listening: Sarah's blog",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Listen to Sara's blog. Then match the words in column A to their meanings in column B."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u5/02-listen-sarah-design-sprint.mp3",
@@ -3706,8 +3730,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: 1. practical 2. sprint 3. crazy 4. ideation",
+                  "q": "A: 1. practical 2. sprint 3. crazy 4. ideation<br>B: brainstorming or coming up with ideas / very unusual / effective or suitable / a process of solving complex problems",
                   "a": " (إجابة مقترحة) practical → effective or suitable; sprint → a process of solving complex problems; crazy → very unusual; ideation → brainstorming or coming up with ideas."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Listen again. Then, do the following tasks.</b><br><b>a</b> Answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -3725,18 +3753,22 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) A robot chef."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>b</b> Put (T) True or (F) False:"
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Students brainstormed over 50 ideas.",
+                  "q": "1. Students brainstormed over 50 ideas.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. They didn't test the idea.",
+                  "q": "2. They didn't test the idea.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Solving a real problem is impossible in design thinking.",
+                  "q": "3. Solving a real problem is impossible in design thinking.",
                   "a": " (إجابة مقترحة) F"
                 }
               ]
@@ -3746,7 +3778,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: Design Sprint</b><br>1. <b>Think:</b> Have you ever worked on a project when you had to solve a problem quickly?<br>2. <b>Pair:</b> Do you prefer working in a team or individually when solving problems? What do you think is the hardest part of a Design Sprint?<br>3. <b>Share:</b> Your ideas with the class."
+                  "html": "<b>4. Ask and answer about \"Design Sprint.\"</b><br><b>Topic: \"Design Sprint\" to solve problems</b><br>1. <b>Think:</b> Have you ever worked on a project when you had to solve a problem quickly?<br>2. <b>Pair:</b><br>- Do you prefer working in a team or individually when solving problems?<br>- What do you think is the hardest part of a Design Sprint?<br>3. <b>Share:</b> Your ideas with your class."
                 }
               ]
             },
@@ -3758,9 +3790,17 @@ window.richLessonData = {
                   "html": "<b>Tip 1 — Sequence adverbs</b> help us organize the steps in a process: To begin with: First, / Firstly, ... Following this: Next, / Then, / After that, ... To end: Finally / Lastly / In conclusion.<br><b>Tip 2 — Imperatives</b> are commands we give to others. <b>Positive:</b> tell someone to do something (Brainstorm as many ideas as possible). <b>Negative:</b> tell someone not to do something (Don't judge ideas during brainstorming). We use \"Never\" instead of \"Don't\" for a powerful prohibition (Never waste your time)."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>6. Put these design thinking steps in order using sequence adverbs.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "6. Put the steps in order: 1. First, identify the problem by talking to users. 2. ___ brainstorm many different solutions. 3. ___ define the problem clearly. 4. ___ build a simple prototype to test. 5. ___ test the prototype with real users.",
-                  "a": " (إجابة مقترحة) 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users. (The printed lines are jumbled, order derived from the design thinking process.)"
+                  "q": "1. First, identify the problem by talking to users.<br>2. ___ brainstorm many different solutions.<br>3. ___ define the problem clearly.<br>4. ___ build a simple prototype to test.<br>5. ___ test the prototype with real users.",
+                  "a": " (إجابة مقترحة) 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>7. Choose the correct answer from a, b, c or d.</b>"
                 },
                 {
                   "t": "reveal",
@@ -3778,33 +3818,37 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) d. be"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>8. Find the mistakes in the following and correct them.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Mistake 1. Then, brainstorm the ideas. Next, test the phototypes.",
+                  "q": "1. Then, brainstorm the ideas. Next, test the phototypes.",
                   "a": " (إجابة مقترحة) Then, brainstorm the ideas. Next, test the prototypes."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 2. Please, to modify your phototypes.",
+                  "q": "2. Please, to modify your phototypes.",
                   "a": " (إجابة مقترحة) Please, modify your prototypes."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 3. Didn't explore ideas from only one person or point of view.",
+                  "q": "3. Didn't explore ideas from only one person or point of view.",
                   "a": " (إجابة مقترحة) Don't explore ideas from only one person or point of view."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 4. In end, hard work leads to true success.",
+                  "q": "4. In end, hard work leads to true success.",
                   "a": " (إجابة مقترحة) In the end (or: In conclusion), hard work leads to true success."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 5. Eman, listens carefully to what I say.",
+                  "q": "5. Eman, listens carefully to what I say.",
                   "a": " (إجابة مقترحة) Eman, listen carefully to what I say."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 6. Dessert is bad for me. Please, ever offer me any.",
+                  "q": "6. Dessert is bad for me. Please, ever offer me any.",
                   "a": " (إجابة مقترحة) Please, never offer me any."
                 }
               ]
@@ -3818,6 +3862,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. Have you ever tried to understand how someone else feels?<br>2. What can help a new student feel welcomed?"
                 }
@@ -3826,6 +3874,10 @@ window.richLessonData = {
             {
               "title": "Reading: See Through Their Eyes",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Read the following text."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u5/03-reading-see-through-their-eyes.mp3",
@@ -3848,6 +3900,10 @@ window.richLessonData = {
               "title": "Read again",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>a</b> Read again and choose the correct answer from a, b, c or d."
+                },
+                {
                   "t": "reveal",
                   "q": "1. What was Omar's challenge? a. To make the break time longer / b. To help new students feel welcome / c. To draw a school map / d. To ask new students questions",
                   "a": " (إجابة مقترحة) b. To help new students feel welcome"
@@ -3866,6 +3922,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "4. What did Omar learn at the end? a. Design is hard for some people. / b. People don't want help. / c. Good design starts with real people. / d. We can't design solutions.",
                   "a": " (إجابة مقترحة) c. Good design starts with real people."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>b</b> Read again and answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -3887,6 +3947,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What kind of growth do you think this chapter talks about: plants, people, or both?<br>2. What kind of impact can a school garden project have on a school or a person?"
                 }
@@ -3896,6 +3960,10 @@ window.richLessonData = {
               "title": "Reading: Chapter Five",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u5/04-story-school-garden-ch5.mp3",
                   "label": "🎧 Listen to the story"
@@ -3903,7 +3971,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "At the end of the school year, Zeina looked around the garden and smiled. It started with just an idea. Now it was a real space—full of green plants, colors, and life. But the biggest change wasn't in the garden. It was in the students.\n\nStudents were now more careful with the school. They threw less trash on the ground and showed more respect for the environment. Nancy discovered a love for growing food and wanted to study agriculture. Noha's signs and drawings made the garden beautiful and inspired others to add art around the school.\n\nAmal, who had almost quit, became one of the most dedicated gardeners. She even came early to water the plants.\n\nZeina realized something important: being honest with others—and with yourself—helps people trust you. She had always talked about her limits and didn't pretend to be perfect. That made her a better leader.\n\nThe garden project had changed the way people treated their school and each other. It had helped students grow—not just as learners, but as people.",
+                  "text": "At the end of the school year, Zeina looked around the garden and smiled. It started with just an idea. Now it was a real space—full of green plants, colors, and life. But the biggest change wasn't in the garden. It was in the students.\n\nStudents were now more careful with the school. They threw less trash on the ground and showed more respect for the environment. Nancy discovered a love for growing food and wanted to study <b>agriculture</b>. Noha's signs and drawings made the garden beautiful and inspired others to add art around the school.\n\nAmal, who had almost <b>quit</b>, became one of the most <b>dedicated</b> gardeners. She even came early to water the plants.\n\nZeina realized something important: being honest with others—and with yourself—helps people <b>trust</b> you. She had always talked about her limits and didn't pretend to be perfect. That made her a better leader.\n\nThe garden project had changed the way people treated their school and each other. It had helped students grow—not just as learners, but as people.",
                   "note": "How was the garden project at the end?"
                 },
                 {
@@ -3914,8 +3982,12 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Read together again",
+              "title": "Read together again. Then, in pairs do the following tasks",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. Choose the correct answer from a, b, c or d.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. Farmers work in the field of ___ to grow food. a. agriculture / b. industry / c. trade / d. design",
@@ -3937,29 +4009,37 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) b. trust"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>4. Read and write (T) True or (F) False:</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Zeina smiled because the garden was full of green plants and colors.",
+                  "q": "1. Zeina smiled because the garden was full of green plants and colors.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. The biggest change happened only in the garden.",
+                  "q": "2. The biggest change happened only in the garden.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Students became more respectful to the environment.",
+                  "q": "3. Students became more respectful to the environment.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Amal wasn't interested in the garden project.",
+                  "q": "4. Amal wasn't interested in the garden project.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 5. The garden project helped students grow not just as learners, but as people.",
+                  "q": "5. The garden project helped students grow not just as learners, but as people.",
                   "a": " (إجابة مقترحة) T"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Answer the following questions.</b>"
                 },
                 {
                   "t": "reveal",
@@ -3987,8 +4067,12 @@ window.richLessonData = {
               "title": "Critical thinking, Life Skill and Value",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>6. Critical thinking.</b><br>Answer the following questions."
+                },
+                {
                   "t": "think",
-                  "html": "1. Why was this chapter called \"The Impact of Growth\"?<br>2. Why do you think people respect the honest?<br>3. Mention two things you think teamwork can teach students. (open)"
+                  "html": "1. Why was this chapter called \"The Impact of Growth\"?<br>2. Why do you think people respect the honest?<br>3. Mention two things you think teamwork can teach students."
                 },
                 {
                   "t": "teach",
@@ -4002,17 +4086,21 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk - Learning About Design Thinking",
           "steps": [
             {
-              "title": "Before you read",
+              "title": "Before you read this conversation, ask a classmate",
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Ask a classmate: Have you ever solved a problem by trying different ideas and making changes? How did you do it?"
+                  "html": "• Have you ever solved a problem by trying different ideas and making changes? How did you do it?"
                 }
               ]
             },
             {
               "title": "Conversation: Learning About Design Thinking",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. In pairs, read the following dialog.</b>"
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u5/05-dialogue-design-thinking.mp3",
@@ -4026,6 +4114,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Conversation Tip:</b> Ask questions to keep the conversation clear and active. When you're learning something new, like design thinking, it's helpful to ask questions like \"What's next?\" or \"Is it okay if...?\" This shows you're interested and helps you understand better. It also keeps the talk flowing naturally."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. In pairs, ask and answer questions, then switch roles.</b>"
                 },
                 {
                   "t": "reveal",
@@ -4048,6 +4140,10 @@ window.richLessonData = {
               "title": "Role-Play",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>3. Work with a partner. Read the short conversation below, then switch roles.</b>"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u5/06-roleplay-layla-omar.mp3",
                   "label": "🎧 Listen to the conversation"
@@ -4064,11 +4160,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "Vocabulary: match 1. come up with 2. make sense 3. perfect 4. process with: a series of steps or actions taken to achieve something; logically correct, easy to understand; to invent or think of an idea or plan; as good as possible, ideal."
+                  "html": "<b>4. Match the words from column A with their meanings from column B.</b>"
                 },
                 {
                   "t": "reveal",
-                  "q": "Match",
+                  "q": "A: 1. come up with 2. make sense 3. perfect 4. process<br>B: a series of steps or actions taken to achieve something / logically correct; easy to understand / to invent or think of an idea or plan / as good as possible; ideal",
                   "a": " (إجابة مقترحة) 1 come up with → to invent or think of an idea or plan; 2 make sense → logically correct, easy to understand; 3 perfect → as good as possible, ideal; 4 process → a series of steps or actions taken to achieve something."
                 }
               ]
@@ -4084,6 +4180,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Target language:</b> First, I tried to solve the problem, but it was difficult. Next, I asked my friend for help. Finally, I improved my skills and felt more confident."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Target vocabulary</b><br>Try to include at least 6 of these words in your review."
                 },
                 {
                   "t": "chips",
@@ -4111,6 +4211,10 @@ window.richLessonData = {
               "title": "Writing: Complete with sequence adverbs",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Writing</b><br>• Read and complete with sequence adverbs."
+                },
+                {
                   "t": "story",
                   "emoji": "📝",
                   "text": "Helping Students Remember Homework\n(1) ___, our group wants to solve the problem of students forgetting their homework. Our idea is to make a colorful homework reminder chart that students can keep in their desks.\n(2) ___, we will test it by giving the chart to a group of students and ask them to use it for one week. (3) ___, we will ask for feedback from the students and teachers. If students like it, we will print more charts.\n(4) ___, if they don't, we can change the design or add space for parents' notes."
@@ -4118,11 +4222,11 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Blanks",
-                  "a": " (إجابة مقترحة) (1) First (2) Next (3) Then / After that (4) Finally. The book gives no key; (4) is the least certain."
+                  "a": " (إجابة مقترحة) (1) First (2) Next (3) Then / After that (4) Finally."
                 },
                 {
                   "t": "think",
-                  "html": "<b>Your task:</b> Write a review of about (110) words describing your group's design project."
+                  "html": "<b>Your task</b><br>• Write a review of about (110) words describing your group's design project."
                 }
               ]
             }
@@ -4135,8 +4239,12 @@ window.richLessonData = {
               "title": "A. Vocabulary",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Read and complete using words from the box:</b><br><i>define - practical - view</i>"
+                },
+                {
                   "t": "reveal",
-                  "q": "1. (box: define - practical - view) In my point of ___, Egypt is the best.",
+                  "q": "1. In my point of ___, Egypt is the best.",
                   "a": " (إجابة مقترحة) view"
                 },
                 {
@@ -4155,6 +4263,10 @@ window.richLessonData = {
               "title": "B. Language",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>2. Choose the correct answer from a, b, c or d:</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "1. ___ hesitate. Trust your abilities. a. Aren't / b. Doesn't / c. Isn't / d. Don't",
                   "a": " (إجابة مقترحة) d. Don't"
@@ -4167,7 +4279,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. My grandpa ___ aged 82. a. die / b. dies / c. dying / d. died",
-                  "a": " (إجابة مقترحة) d. died. The sentence reports a finished event in the past and the subject is singular, so the past simple fits. The book prints no answer key, and \"dies\" would only fit a story told in the present tense."
+                  "a": " (إجابة مقترحة) d. died. The sentence reports a finished event in the past and the subject is singular, so the past simple fits."
                 }
               ]
             },
@@ -4176,7 +4288,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a paragraph of about (110) words about using the design thinking process to solve a problem. Use sequence adverbs. (open)"
+                  "html": "<b>3.</b> Write a paragraph of about (110) words about using the design thinking process to solve a problem. Using sequence adverbs."
                 }
               ]
             },
@@ -5022,7 +5134,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A1. What happens when a leader makes people feel confident and important?",
-                  "a": " (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches. The book prints no answer key, so this answer is built from the chapter itself."
+                  "a": " (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches."
                 },
                 {
                   "t": "reveal",
@@ -5458,7 +5570,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A1. What happens when a leader makes people feel confident and important?",
-                  "a": " (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches. The book prints no answer key, so this answer is built from the chapter itself."
+                  "a": " (إجابة مقترحة) They feel strong enough to act themselves. In the story, once Zeina helped students believe they could change their school, more of them joined the garden project, added plants and painted benches."
                 },
                 {
                   "t": "reveal",
