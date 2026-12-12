@@ -1,4 +1,4 @@
-window.richLessonData = window.richLessonData = {
+window.richLessonData = window.richLessonData = window.richLessonData = {
   "pageTitle": "الإعدادية | الصف الثالث | اللغة الإنجليزية | الترم الأول",
   "units": [
     {
@@ -4362,7 +4362,6 @@ window.richLessonData = window.richLessonData = {
       "id": 6,
       "title": "الوحدة السادسة: Why Do We Like Stories? (مع Review 2)",
       "description": "في هذه الوحدة: نص «The Power of Stories»، واستماع علي وعمر «The Story That Helped Me»، وقصة «The Clever Fox» وعناصر القصة، وقصة «The School Garden Project» (الفصل السادس)، وحوار «The Power of Stories»، والكلام المنقول (Reported Speech)، وكتابة قصة «My Own Story»، وركن التقييم، وReview 2 (الوحدات 4-6).",
-      "vid": "https://www.youtube.com/watch?v=jbCVoxTqV7o",
       "pdf": "https://drive.google.com/uc?id=1KguSfQGx2JLYkuHc_shFD7hDw8Q4pp7z&export=download",
       "sections": [
         {
