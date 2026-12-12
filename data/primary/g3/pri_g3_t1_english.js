@@ -3835,6 +3835,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 6: Dare to Dream</b><br><br><b>Speaking</b><br>• Talk about goals, dreams, and how to achieve them.<br>• Retell events from short stories.<br>• Pronounce words with three consonant clusters correctly.<br><br><b>Listening</b><br>• Identify vocabulary related to goal setting.<br>• Recall events from the short stories.<br><br><b>Reading</b><br>• Read short stories that include goal setting expressions.<br>• Recognize sentences in the present continuous tense, and words with three consonant clusters.<br><br><b>Writing</b><br>• Write simple sentences about goals and success.<br>• Write simple sentences using the present continuous tense and correct punctuation."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p99.webp",
+                  "alt": "صفحة غلاف الوحدة: ولد بزي بطل خارق «Dare to Dream» — المصدر: كتاب الطالب، ص ٩٩",
+                  "tall": true
                 }
               ]
             }
@@ -3854,6 +3860,18 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, repeat, and say</b><br>1. goal<br>2. try<br>3. step<br>4. plan<br>5. practice<br>6. celebrate<br>7. success<br>8. reach"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p100.webp",
+                  "alt": "أربع صور: goal · try · step · plan — المصدر: كتاب الطالب، ص ١٠٠",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p101.webp",
+                  "alt": "أربع صور: practice · celebrate · success · reach — المصدر: كتاب الطالب، ص ١٠١",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -3898,6 +3916,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read the story</b><br><b>Samer’s Goal</b><br>Samer is trying to get better at football. He is training every day. He is kicking the ball and splashing in the mud. Now, he is playing a match with his friends. He is scoring a goal and is feeling very proud."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p102.webp",
+                  "alt": "ست لوحات مصورة لقصة Samer’s Goal — المصدر: كتاب الطالب، ص ١٠٢",
+                  "tall": true
                 }
               ]
             },
@@ -3931,6 +3955,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read the story</b><br>It is spring, and Laila is playing outside. She is spraying water and laughing as it makes a big splash. She runs in the garden, playing with her toy car. The car spins fast and bumps into a rock, but it doesn’t split—just bounces back! Laila smiles, sits down, and watches a funny cartoon on the screen."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p104.webp",
+                  "alt": "رسمة لالة بتلعب في الجنينة لقصة A Day To Remember — المصدر: كتاب الطالب، ص ١٠٤"
                 },
                 {
                   "t": "teach",
@@ -4108,6 +4137,11 @@ window.richLessonData = {
                   "html": "<b>1. Read the story</b><br>Tamer studied hard every day for his math exam. On the exam day, he felt nervous. Then, he answered all the questions. Later, the teacher told him that he got full marks. Tamer felt very proud and happy. He celebrated with his family at home. They clapped, smiled, and said, “Well done!” It was a great day."
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p108.webp",
+                  "alt": "رسمة تامر في الفصل لقصة I Did It! — المصدر: كتاب الطالب، ص ١٠٨"
+                },
+                {
                   "t": "teach",
                   "html": "<b>2. Read the story again and answer</b><br>a. What did Tamer study for?<br>b. How did Tamer feel after he passed?<br>c. Who did Tamer celebrate with?"
                 },
@@ -4149,6 +4183,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read the story</b><br>Yara is a fast runner. She practices every day at the school field. One day, her friend needed help getting ready for a race. Yara showed her how to run and practice. They ran together every day. On race day, her friend ran well and smiled. Yara felt happy. They both celebrated their success with big cheers."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u6-p110.webp",
+                  "alt": "رسمة يارا بتجري في الملعب لقصة Helping Others Succeed — المصدر: كتاب الطالب، ص ١١٠"
                 },
                 {
                   "t": "teach",
