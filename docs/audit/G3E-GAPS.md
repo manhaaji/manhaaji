@@ -55,7 +55,7 @@
 - **ملاحظات الكتاب على نصوص القراءة** (سؤال «قبل القراءة») كانت بتظهر جوه صندوق النص مكررة مع العنوان — اتحولت `_exp` في L1–L5.
 - **الكلمات البارزة:** L1 (communication · connection · misunderstood · respectful · supportive · bond · resolve)، L3 (silence · awkward · distractions · frustrated · meaningful gesture · reconnect)، L4 (researched · proposal · courage · deserves · determination · talents · shared) — اتقفلت `<b>`.
 
-## عيوب عرض — الوحدة ٣ (ص٤١–٥٨ + Review 1) — جاري
+## عيوب عرض — الوحدة ٣ (ص٤١–٥٨ + Review 1)
 - **L1 (ص٤٢–٤٣):** عناوين ١/٢/٣/٤/٥ اتضافت (منها «2. Read the following text about Artificial Intelligence.» و«4. Read the text again, then in pairs write the words in bold…»)، والكلمات البارزة (robot · tasks · advanced · behavior · limits · emotions · humans) اتقفلت `<b>`، وبلوك Speaking اتعاد ترتيبه زي الكتاب (Think / Pair بـ٣ أسئلة مرقّمة / Share).
 - **تنظيف عام في الوحدة ٣:** «Speech bubbles on the page:» و«Speech bubbles:» و«(open)» اتشالوا من ٨ بلوكات.
 - **L2 (ص٤٤–٤٥):** عناوين ٢–٨ اتضافت (منها «2. Listen to a conversation between Adham and Lina and match words to their synonyms.» بجدول A/B، و«3. Listen again and put True [T] or False [F].»)، وبادئات «T/F » اتشالت، و«6/7/8» اتضافوا فوق تمارين Language in Use، والترقيم الداخلي `Sentence N` / `Mistake N` بقى `N.` زي الكتاب.
@@ -65,4 +65,40 @@
 - **L6 (ص٥٢):** «Target Vocabulary» + «Try to include at least 6 of these words in your paragraph.» و«Writing · Read and complete using the Passive Future form.» و«Your task» اتضافوا.
 - **Assessment Corner (ص٥٣–٥٤):** عناوين ١ و٢ و٣ اتضافت، وSelf-Reflection مطابق للكتاب (٧ محاور).
 - **Review 1 (ص٥٥–٥٨):** عناوين «Lesson 1» و«Lesson 2» والتمارين ١–٥ اتضافت بترقيم الكتاب، و«Match» و«Blanks» اتحولوا لعناوين التمارين الحقيقية، والأرقام الغريبة `A1`/`A2`/`5B.1`/`5B.2` بقت `1`/`2` زي الكتاب، و«Rewrite 1–3» بقت `1–3`.
-- **باقي على الكتاب:** باس الصور (٧ وحدات بصفر بلوكات `img` لحد الآن) + حذف تكرار Review 1/2 من وحدة «General Review» (U7) + صف COVERAGE.
+
+
+## عيوب عرض — الوحدة ٤ (ص٥٩–٧١)
+- **عناوين التمارين ناقصة** زي الوحدات السابقة: اتضافت عناوين `teach` بالرقم والتعليمات في L1 (١–٦)، L2 (١–٨ + a/b)، L3 (١، ٢ + a/b)، L4 (١–٧)، L5 (١–٥)، L6 («Target vocabulary» و«Writing» و«Your task»)، Assessment Corner (١–٤).
+- **L1 Vocabulary:** عنوان التمرين وتعليماته كانوا ناقصين — اتضافوا.
+- **L2 Match:** التمرين كان سطر واحد («Match: …») — اتبنى بجدول A/B زي الكتاب.
+- **L2 Language in Use ٥–٨:** عناوين ٥/٦/٧/٨ اتضافت، وبادئات «Sentence» و«Connector» و«Write» اتشالت وبقت `1. 2. 3.` زي الكتاب.
+- **L3:** عنوانا «a» و«b» اتضافوا، و«(open)» اتشال.
+- **L4:** عناوين ١–٧ اتضافت + Match بجدول A/B + الكلمات البارزة اتقفلت `<b>`.
+- **L5:** عناوين ١–٥ اتضافت، وتمرينا ٤ و٥ كانوا مكبوسين في بلوك واحد — اتفصلوا بلوكات مرقّمة بإجابة لكل بند.
+- **L6:** «Target vocabulary» و«Writing · Read and complete with sequence adverbs.» و«Your task» اتضافوا.
+- **Assessment Corner:** عناوين ١–٤ اتضافت، وكلمات الصندوق اتشالت من جوه البند الأول وبقت في سطر العنوان، وSelf-Reflection مطابق للكتاب.
+
+## عيوب عرض — الوحدة ٥ (ص٧٢–٨٤)
+- **عناوين التمارين ناقصة** في L1 (١–٦، منها «2. Read this text and underline the designer skills mentioned in the passage.» و«4. Read again and write the correct word in front of its definition.» و«5. Complete the following sentences with words from the box.»)، وL2 (١–٤ + «3. Listen again. Then, do the following tasks.» + a/b)، وL3 (١، ٢ + a/b)، وL4 (١–٦ + عنوان الخطوة «Read together again. Then, in pairs do the following tasks»)، وL5 (١–٤ + عنوان الخطوة «Before you read this conversation, ask a classmate»)، وL6 («Target vocabulary» و«Writing · Read and complete with sequence adverbs.» و«Your task»)، وAssessment Corner (١–٣).
+- **Match بجدول A/B:** L2 (practical / sprint / crazy / ideation) وL5 (come up with / make sense / perfect / process) — كانوا سطر واحد، اتبنوا بالعمودين.
+- **الكلمات البارزة اتقفلت `<b>`:** L1 (problem-solvers · schedule · stylish · points of view · prototypes · Creativity) وL4 (agriculture · quit · dedicated · trust).
+- **بادئات داخلية اتشالت:** «T/F » في L2 وL4، و«Mistake N.» بقت `N.` في Language in Use، و«Speech bubbles on the page:» في L1 Speaking، و«(open)» في ٣ مواضع.
+- **بلوك مكسور:** مفتاح `html` زايد في بلوك `reveal` في L6 اتشال.
+- **ملاحظات داخلية كانت بتظهر للتلميذ:** ٦ إجابات `reveal` كانت بتقول «الكتاب مطبوع من غير مفتاح إجابات» أو بتنقل سكربت الاستماع — اتشالت.
+
+## عيوب عرض — الوحدة ٦ (ص٨٥–١٠٢)
+- **عناوين التمارين ناقصة** في L1 (١، ٢، ٤، ٥)، وL2 (١، ٢، ٣ + a/b، واللغة ٥–٨)، وL3 (١، ٢، ٣، ٤، ٥)، وL4 (١–٦)، وL5 (١، ٢، ٣)، وL6 («Target vocabulary» و«Writing»)، وAssessment Corner (١–٣)، وReview 2 (١، ٢، ٣ + a/b، و«The Story» ٣ A/B، و٤ «Write from ONE HUNDRED (100)…»).
+- **MCQ ناقصة الخيارات:** L2 تمرين b (سؤال ١ و٢) كانت الإجابة بتشاور على «b» و«d» والخيارات نفسها مش موجودة — اتضافت خيارات الكتاب الأربعة.
+- **Match بجدول A/B:** L4 (ambition / special / symbol / courage).
+- **الكلمات البارزة اتقفلت `<b>`:** L1 (various · moral · points of view · empathy · conflicts · critically · spark · mentally · aware) وL4 (helping · honest · ambition · special · determination · symbol · courage · strength).
+- **Tip 1 (Types of stories)** كان جوه خطوة «Before you read» — اتنقل لخطوة القراءة زي الكتاب.
+- **عنوان مكرر:** «A. Answer the following questions.» كان مكرر مرتين في «The Story» بتاع Review 2 — اتشال.
+- **بادئات داخلية اتشالت:** «T/F » في L2 وL4 وReview 2، و«Report N.» و«Mistake N.» و«A1/A2/B1/B2» بقت `1. 2.` زي الكتاب، و«(open)» في ٣ مواضع.
+- **Self-Reflection** مطابق للكتاب (٥ محاور).
+
+## حالة الكتاب — مقفول (١٢ ديسمبر ٢٠٢٦)
+- **وحدات الكتاب = وحدات الداتا:** ٦ وحدات مرقّمة + Review 1 (ص٥٥–٥٨) + Review 2 (ص١٠٠–١٠٢). آخر صفحة مطبوعة اتراجعت: **١٠٢**.
+- **قرارات محتوى (متسجلة، مش متنفذة):**
+  1. **وحدة «General Review - Term 1» (U7) في الداتا مكرّرة:** نفس Review 1 وReview 2 اللي موجودين جوه الوحدة ٣ والوحدة ٦ بالظبط. الكتاب مافيهوش قسم «General Review» — الصفحات ٥٥–٥٨ و١٠٠–١٠٢ مطبوعة مرة واحدة بعد الوحدة ٣ والوحدة ٦. الحذف مش متنفذ لأنه بيغيّر عدد وحدات الكتاب في الكتالوج (`app/catalog.js` فيه ٧ وحدات و١٧٨ خطوة و٥٤٧ سؤال للمادة) — محتاج قرار مازن: نشيل الوحدة السابعة ونظبط أرقام الكتالوج، ولا نسيبها؟
+  2. **الصور:** صفر بلوك `img` في الوحدات السبعة. ده حال أغلب كتب المنصة (٦٠ كتاب تقريبًا كلهم صفر) — مش عيب خاص بالكتاب، بس لو مازن عايز صور الدروس تتضاف، ده باس منفصل.
+
