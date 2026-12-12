@@ -7,7 +7,8 @@
 4. الوحدة ٧ عنوانها «General Review — Term 1 (Review 1 + Review 2)» ومحتواها = الوحدتين المكررتين بالظبط.
 
 ## عيوب عرض
-(لسه — المراجعة صفحة صفحة ما بدأتش)
+### الوحدة ١ · Lesson 1 (ص١٤)
+- **الكلمات المطلوب تخمين معناها مش بارزة:** الكتاب بيقول «Guess the meanings of the words in bold» والكلمات البارزة في النص (identity · background · values · beliefs · strengths · stressed · self-discovery · unique · strength · self-respect) كانت في الداتا نص عادي من غير أي تمييز. اتصلح: اتعملها `<b>` في نص «Who I Am Beyond My Looks». (كوميت مع الدفعة الجاية)
 
 ## قرارات محتوى
 (لسه)

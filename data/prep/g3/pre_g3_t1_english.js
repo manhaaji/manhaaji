@@ -45,7 +45,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🪞",
-                  "text": "At school, many students think they must look or act a certain way to fit in. But I've learned that my identity isn't about what others see — it's about who I really am inside.\n\nI'm Ahmed, 15 years old, and I live in Giza. My background is simple: I come from a family that values hard work and kindness. These beliefs shape my character and help me know what's right. I may not be the loudest person in class, but I believe listening is one of my strengths.\n\nSometimes, I feel stressed from social media to change how I act or dress. But I remind myself that being real is more important than being popular.\n\nThrough self-discovery, I've found more confidence. I now know that being unique doesn't mean being strange — it means being real. And with strength and self-respect, I can grow into the person I want to be.",
+                  "text": "At school, many students think they must look or act a certain way to fit in. But I've learned that my <b>identity</b> isn't about what others see — it's about who I really am inside.\n\nI'm Ahmed, 15 years old, and I live in Giza. My <b>background</b> is simple: I come from a family that <b>values</b> hard work and kindness. These <b>beliefs</b> shape my character and help me know what's right. I may not be the loudest person in class, but I believe listening is one of my <b>strengths</b>.\n\nSometimes, I feel <b>stressed</b> from social media to change how I act or dress. But I remind myself that being real is more important than being popular.\n\nThrough <b>self-discovery</b>, I've found more confidence. I now know that being <b>unique</b> doesn't mean being strange — it means being real. And with <b>strength</b> and <b>self-respect</b>, I can grow into the person I want to be.",
                   "note": "Read the text. Guess the meanings of the words in bold."
                 },
                 {
@@ -5017,4 +5017,4 @@ window.richLessonData = {
       ]
     }
   ]
-}
+};
