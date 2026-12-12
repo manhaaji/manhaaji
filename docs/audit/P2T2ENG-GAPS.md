@@ -45,6 +45,9 @@
 ## تدقيق الإجابات — الوحدة ٢ (٦٠/٦٠)
 راجعت الستين على نص الكتاب (My School Supplies · Long Vowel Sounds · The Stationery Shop · Shopping): **٢٠ mcq + ٢٠ tf + ٢٠ fill كلهم صح**، وكل جملة ليها أصل في الكتاب (منها «That will be seventy pounds» = رقم الحوار، و«Add -s for plurals» من صندوق Remember، و«The shop owner sells school supplies» من تمرين Read and check). **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
 
+## تدقيق الإجابات — الوحدة ٥ (٦٠/٦٠)
+**٦٠/٦٠ صح.** اتأكد من الكتاب: أسئلة نص «A fun day at the Pyramids» (school bus · guide · desert · tourists · camels · horse · camera)، ودرس «The Sphinx» (statue · body of a lion · head of a man · Giza · tall and strong · tells us about old Egypt)، والمضارع البسيط (tells · plays · drinks · eats · enjoy · sleeps)، والأعداد ٥٠–١٠٠، والـblends -nd/-sk. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
+
 ## تدقيق الإجابات — الوحدة ٤ (٦٠/٦٠)
 **٦٠/٦٠ صح.** اللي اتأكد من الكتاب: أسئلة الفهم من نص «Means of Transportation» ومن حوار «Fun City Trip» (النيل · السيرك · المهرّجين · مدينة الملاهي · المول)، وتصنيف person/place/thing من صندوق Language in Use، وأسئلة long vowels وfinal blends من دروس الفونكس. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
 
@@ -79,6 +82,12 @@
 - تاب Grammar فيه قواعد وأمثلة؛ بعضها مطابق لصندوق «Language in Use» في الكتاب وبعضها مضاف.
 
 مسجّل كبند شغل جاي: مراجعة الـ١٥ تاب سطرًا بسطر على الكتاب، وأي سطر مش في الكتاب يتشال أو يتصاغ من الكتاب نفسه، وكل تعديل بدليله.
+
+## matching وReorder (١٧٧ عنصرًا)
+- **Reorder ٩٣/٩٣**: كل جواب جملة صحيحة ومبنية على جملة في الكتاب (اتراجعت كلها بالعين).
+- **matching ٨٤/٨٤**: فحص آلي لـ١١٧ زوجًا (كل زوج = الكلمة مقابل معناها حسب `answers`) ومقارنته بحقل `exp` بتاع العنصر نفسه.
+- **❗إجابة غلط اتصلحت (بدليلها):** الوحدة ٢ · matching العنصر ٨ — `Cube` كان متوصل بـ«لحن» و`Tune` بـ«مكعب»، والـ`exp` بتاع العنصر نفسه بيقول «Cube تعني مكعب، ب. Tune تعني لحن الموسيقى». اتصلحت لـ`{"أ":"1","ب":"2"}` (سطر واحد، `git diff` = ١ تغيير). نفس الزوج في الوحدة ٤ (Stone/Cube) كان صح أصلًا.
+- ملاحظة مقبولة: الوحدة ٢ فيها `Reorder` جملتين متقاربتين (R9 «The shop sells school supplies» وR10 «The shop owner sells school supplies») — الاتنين في الكتاب، مش خطأ.
 
 ## اللي لسه
 - الوحدات ٢–٥: تدقيق الإجابات على الكتاب + أوفست كل وحدة + matching/Reorder للوحدة ١.
