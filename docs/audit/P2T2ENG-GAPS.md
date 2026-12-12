@@ -10,8 +10,8 @@
 | ١ | Unit 1 Our Environment (Lesson 1 At the Park · 2 Long Vowel Sounds · 3 A Walk in the Park · 4 Keep it Clean) | ١٦ | مطبوع = PDF + ٤ (ص٥–٢٠) |
 | ٢ | Unit 2 At the Store (My School Supplies · Long Vowel Sounds · The Stationery Shop · Shopping) | ١٦ | مطبوع = PDF + ٢٠ (ص٢١–٣٦) |
 | ٣ | Unit 3 Sports (Sports I Play · Final Blends · Let's Play Together · At the club) | ٢٢ | مطبوع = PDF + ٣٦ (ص٣٧–٥٨) |
-| ٤ | Unit 4 Transportation | ١٨ | لسه |
-| ٥ | Unit 5 The Pyramids | ٣٥ | لسه |
+| ٤ | Unit 4 Transportation (Means of Transportation · Phonics · Life in the City · Fun City Trip) | ١٨ | مطبوع = PDF + ٥٨ (ص٥٩–٧٦) |
+| ٥ | Unit 5 The Pyramids | ٣٥ | مطبوع = PDF + ٧٦ (ص٧٧–١١١) |
 
 ## بنية البنك وعدّه
 ٥ وحدات × ٥ تابات (`mcq` · `tf` · `text` · `Reorder` · `matching`)، كل تاب المفروض ٢٠ عنصر:
@@ -45,8 +45,62 @@
 ## تدقيق الإجابات — الوحدة ٢ (٦٠/٦٠)
 راجعت الستين على نص الكتاب (My School Supplies · Long Vowel Sounds · The Stationery Shop · Shopping): **٢٠ mcq + ٢٠ tf + ٢٠ fill كلهم صح**، وكل جملة ليها أصل في الكتاب (منها «That will be seventy pounds» = رقم الحوار، و«Add -s for plurals» من صندوق Remember، و«The shop owner sells school supplies» من تمرين Read and check). **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
 
+## تدقيق الإجابات — الوحدة ٤ (٦٠/٦٠)
+**٦٠/٦٠ صح.** اللي اتأكد من الكتاب: أسئلة الفهم من نص «Means of Transportation» ومن حوار «Fun City Trip» (النيل · السيرك · المهرّجين · مدينة الملاهي · المول)، وتصنيف person/place/thing من صندوق Language in Use، وأسئلة long vowels وfinal blends من دروس الفونكس. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
+
+## إزاحة الصفحات (مقيسة صفحة صفحة من فوتر الـPDF)
+| الوحدة | فوتـر PDF ص٢ | مطبوع = PDF + |
+|---|---:|---:|
+| ١ | ٦ | **٤** |
+| ٢ | ٢٢ | **٢٠** |
+| ٣ | ٣٨ | **٣٦** |
+| ٤ | (ص١ = ٥٩) | **٥٨** |
+| ٥ | ٧٨ | **٧٦** |
+
+## تكرار mcq↔text — اتنفذ (قرار الأب ٢:٤٨ م)
+اتشال **٢٨ عنصرًا** من تاب `text` (الأصل في `mcq` اتساب)، كلهم نفس الجملة حرفيًا جوه نفس الوحدة. الدليل: قائمة السطور قبل الحذف + الفرق `git diff` = ٢٨ سطرًا محذوفًا بس.
+
+| الوحدة | text قبل | text بعد |
+|---|---:|---:|
+| ١ | ٢٠ | **٧** |
+| ٢ | ٢٠ | **١٧** |
+| ٣ | ٢٠ | **١٦** |
+| ٤ | ٢٠ | ٢٠ |
+| ٥ | ٢٠ | **١٢** |
+
+الجمل المشالة (٢٨): وحدة ١ — «Let's not ..... the flowers» · «The park is .....» · «There is a ..... on the flower» · «Bees make .....» · «I play a .....» · «The ..... is tasty» · «The man opens the .....» · «I draw a straight .....» · «I can fly a .....» · «We can count up to .....» · «We must keep it .....» · «If you see rubbish, ..... it up» · «Let them ..... for everyone». وحدة ٢ — «I want a bag and some ......» · «That will be seventy ......» · «There aren't ..... pencil cases on the table». وحدة ٣ — «I'm playing ..... with my friends» · «The ball is over the ..... in volleyball» · «After tennis, let's go .....» · «We kick the ball into the .....». وحدة ٥ — «We walk in the .....» · «They ride .....» · «It has the body of a .....» · «The Sphinx is very tall and .....» · «The boy ..... his food» · «She ..... her juice» · «My brother ..... with a ball» · «We ..... the day».
+
+**أثر لازم قرار:** تاب `text` بقى رفيع (٧ و١٢ في وحدتين). محتاج بنود بديلة من الكتاب نفسه — مسجّل مع الـ٢٢ الناقصة، متنفذش.
+
 ## تدقيق الإجابات — الوحدة ٣ (٦٠/٦٠)
 نفس النتيجة: **٦٠/٦٠ صح**. الثلاثة اللي شكيت فيهم («goal» في mcq ٥ وtf ٥، و«We hit the ball into the net» في mcq ٦) اتأكدوا من الدرس ٤ «At the club»: «We kick the ball into the goal. We play basketball. We hit the ball into the net.» — يعني من الكتاب. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
+
+## تدقيق الإجابات — الوحدة ٤ (٦٠/٦٠)
+**٦٠/٦٠ صح.** اللي اتأكد من الكتاب: أسئلة الفهم من نص «Means of Transportation» ومن حوار «Fun City Trip» (النيل · السيرك · المهرّجين · مدينة الملاهي · المول)، وتصنيف person/place/thing من صندوق Language in Use، وأسئلة long vowels وfinal blends من دروس الفونكس. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
+
+## إزاحة الصفحات (مقيسة صفحة صفحة من فوتر الـPDF)
+| الوحدة | فوتـر PDF ص٢ | مطبوع = PDF + |
+|---|---:|---:|
+| ١ | ٦ | **٤** |
+| ٢ | ٢٢ | **٢٠** |
+| ٣ | ٣٨ | **٣٦** |
+| ٤ | (ص١ = ٥٩) | **٥٨** |
+| ٥ | ٧٨ | **٧٦** |
+
+## تكرار mcq↔text — اتنفذ (قرار الأب ٢:٤٨ م)
+اتشال **٢٨ عنصرًا** من تاب `text` (الأصل في `mcq` اتساب)، كلهم نفس الجملة حرفيًا جوه نفس الوحدة. الدليل: قائمة السطور قبل الحذف + الفرق `git diff` = ٢٨ سطرًا محذوفًا بس.
+
+| الوحدة | text قبل | text بعد |
+|---|---:|---:|
+| ١ | ٢٠ | **٧** |
+| ٢ | ٢٠ | **١٧** |
+| ٣ | ٢٠ | **١٦** |
+| ٤ | ٢٠ | ٢٠ |
+| ٥ | ٢٠ | **١٢** |
+
+الجمل المشالة (٢٨): وحدة ١ — «Let's not ..... the flowers» · «The park is .....» · «There is a ..... on the flower» · «Bees make .....» · «I play a .....» · «The ..... is tasty» · «The man opens the .....» · «I draw a straight .....» · «I can fly a .....» · «We can count up to .....» · «We must keep it .....» · «If you see rubbish, ..... it up» · «Let them ..... for everyone». وحدة ٢ — «I want a bag and some ......» · «That will be seventy ......» · «There aren't ..... pencil cases on the table». وحدة ٣ — «I'm playing ..... with my friends» · «The ball is over the ..... in volleyball» · «After tennis, let's go .....» · «We kick the ball into the .....». وحدة ٥ — «We walk in the .....» · «They ride .....» · «It has the body of a .....» · «The Sphinx is very tall and .....» · «The boy ..... his food» · «She ..... her juice» · «My brother ..... with a ball» · «We ..... the day».
+
+**أثر لازم قرار:** تاب `text` بقى رفيع (٧ و١٢ في وحدتين). محتاج بنود بديلة من الكتاب نفسه — مسجّل مع الـ٢٢ الناقصة، متنفذش.
 
 ## التابات النصية (نص التلميذ بيقراه)
 ٣ تابات لكل وحدة، وكلها **مكتوبة من دماغنا مش منقولة من الكتاب** — فقاعدة «الكتاب حرفيًا» بتنطبق عليها بالحرف (قرار الأب ٢:٤٥ م، بند ٥):
