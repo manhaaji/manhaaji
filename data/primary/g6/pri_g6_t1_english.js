@@ -1000,12 +1000,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Why are some students doing their homework outdoors?",
-                  "a": "Because the weather in Cairo is warm and sunny. (derived from the text)"
+                  "a": "Because the weather in Cairo is warm and sunny.",
+                  "_exp": "ملاحظة داخلية: derived from the text"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Why do farmers water plants early in the morning?",
-                  "a": "Because in Aswan it is hot and the sun is very strong. (derived from the text)"
+                  "a": "Because in Aswan it is hot and the sun is very strong.",
+                  "_exp": "ملاحظة داخلية: derived from the text"
                 },
                 {
                   "t": "teach",
@@ -1061,7 +1063,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Yes, we're playing tennis at the club with our friends.",
-                  "a": "Are you playing tennis at the club with your friends? (derived; the sentence is a statement starting with Yes)"
+                  "a": "Are you playing tennis at the club with your friends?",
+                  "_exp": "ملاحظة داخلية: derived; the sentence is a statement starting with Yes"
                 }
               ]
             }
@@ -1211,17 +1214,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. window / shelf / clever",
-                  "a": "window (derived)"
+                  "a": "window",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "2. red / bed / milk",
-                  "a": "milk (derived)"
+                  "a": "milk",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. fence / village / desk",
-                  "a": "village (derived)"
+                  "a": "village",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -1230,22 +1236,26 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. swim",
-                  "a": "/ɪ/ (derived)"
+                  "a": "/ɪ/",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "2. insects",
-                  "a": "/ɪ/ (derived)"
+                  "a": "/ɪ/",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. mint",
-                  "a": "/ɪ/ (derived)"
+                  "a": "/ɪ/",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "4. fence",
-                  "a": "/e/ (derived)"
+                  "a": "/e/",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             }
@@ -1295,7 +1305,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. What animals did the students see near the lake?",
-                  "a": "الكتاب لا يحدد. النص يذكر الجمال في الطريق وهياكل الحيتان في وادي الحيتان ✓"
+                  "a": "The text doesn't say exactly. The students saw camels walking in the distance on the way, and whale skeletons at Wadi El-Hitan.",
+                  "_exp": "ملاحظة داخلية: الكتاب لا يحدد. النص يذكر الجمال في الطريق وهياكل الحيتان في وادي الحيتان ✓"
                 },
                 {
                   "t": "teach",
@@ -1336,32 +1347,38 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Picture 1 (hands holding soil)",
-                  "a": "natural fertilizer (derived from p.21)"
+                  "a": "natural fertilizer",
+                  "_exp": "ملاحظة داخلية: derived from p.21"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 2 (dried flowers in a spoon)",
-                  "a": "hibiscus (derived from p.21)"
+                  "a": "hibiscus",
+                  "_exp": "ملاحظة داخلية: derived from p.21"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 3 (grass growing in a crack)",
-                  "a": "weeds (derived from p.21)"
+                  "a": "weeds",
+                  "_exp": "ملاحظة داخلية: derived from p.21"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 4 (a green plant in a pot)",
-                  "a": "basil (derived from p.21)"
+                  "a": "basil",
+                  "_exp": "ملاحظة داخلية: derived from p.21"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 5 (a hand in the grass)",
-                  "a": "pull out weeds (derived from p.21)"
+                  "a": "pull out weeds",
+                  "_exp": "ملاحظة داخلية: derived from p.21"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 6 (hands planting a small plant)",
-                  "a": "plant (derived from p.21)"
+                  "a": "plant",
+                  "_exp": "ملاحظة داخلية: derived from p.21"
                 },
                 {
                   "t": "teach",
@@ -1369,23 +1386,24 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "(1)",
+                  "q": "Last Thursday, our class went on a school (1) ____ to Wadi El Rayan in Fayoum.",
                   "a": "trip ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(2)",
+                  "q": "We saw lakes, (2) ____ , and desert animal.",
                   "a": "waterfalls ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(3)",
+                  "q": "Later, we visited Wadi El-Hitan and saw (3) ____ whale skeletons in the sand.",
                   "a": "ancient ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(4)",
-                  "a": "history (derived; the book gives no key, celebrate does not fit)"
+                  "q": "The trip was full of learning and fun, and (4) ____ .",
+                  "a": "history",
+                  "_exp": "ملاحظة داخلية: derived; the book gives no key, celebrate does not fit"
                 },
                 {
                   "t": "teach",
@@ -1521,7 +1539,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Why do all the students think these jobs are important?",
-                  "a": "Because they help the community and the people in it (derived from the conversation)."
+                  "a": "Because they help the community and the people in it",
+                  "_exp": "ملاحظة داخلية: derived from the conversation"
                 },
                 {
                   "t": "reveal",
@@ -1541,10 +1560,6 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Choose the correct answer.</b><br>1. What is Omar doing at the beginning of the conversation? a) Writing a story b) Reading a book c) Doing research about jobs that help the community d) Watching a movie<br>2. What kind of job does Youssef want to do? a) Doctor b) Engineer c) Mechanic d) Teacher<br>3. Why does Youssef want to be a mechanic? a) He likes helping people in emergencies b) He wants to work in an office c) He enjoys fixing things d) He likes wearing uniforms<br>4. What job does Omar want to do? a) Traffic officer b) Water resources engineer c) Tailor d) Delivery person<br>5. What do water resources engineers do? a) Fix cars b) Make clothes c) Provide clean water d) Control traffic<br>6. What job does Salma say she wants to do? a) Paramedic b) Mechanic c) Police officer d) Carpenter<br>7. Why is the job of a paramedic important? a) They clean the streets b) They help people in emergencies c) They fix clothes d) They drive buses"
-                },
-                {
-                  "t": "teach",
-                  "html": "<b>Listen again and choose.</b><br>1. What is Omar doing? (c) Doing research about jobs that help the community<br>2. What job does Youssef want to have? (c) Mechanic<br>3. Why does Youssef want that job? (c) He enjoys fixing things<br>4. What job does Omar want? (b) Water resources engineer<br>5. What do water resources engineers do? (c) Provide clean water<br>6. What job does Salma want? (a) Paramedic<br>7. How do paramedics help people? (b) They help people in emergencies"
                 },
                 {
                   "t": "reveal",
@@ -1695,32 +1710,28 @@ window.richLessonData = {
                   "html": "<b>Listen to the conversation, then choose the correct answer.</b><br>1. The traffic near the school is ____ and dangerous. a) calm b) great c) noisy d) helpful<br>2. Let's ask our teacher to let us make ____ to hang around the park. a) posters b) movies c) food d) books<br>3. When we all ____, things get better. a) play b) help c) dance d) jump<br>4. I think we should make signs that say \"Drive ____!\" a) fast b) hard c) great d) slowly<br>5. We should walk or ____ bikes. a) ride b) fly c) drive d) hang"
                 },
                 {
-                  "t": "teach",
-                  "html": "<b>Answers (Exercise 2):</b> 1. noisy  2. posters  3. help  4. slowly  5. ride"
-                },
-                {
                   "t": "reveal",
-                  "q": "Answer 1",
+                  "q": "1. The traffic near the school is ____ and dangerous.",
                   "a": "noisy (c) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "Answer 2",
+                  "q": "2. Let's ask our teacher to let us make ____ to hang around the park.",
                   "a": "posters (a) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "Answer 3",
+                  "q": "3. When we all ____, things get better.",
                   "a": "help (b) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "Answer 4",
+                  "q": "4. I think we should make signs that say \"Drive ____!\"",
                   "a": "slowly (d) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "Answer 5",
+                  "q": "5. We should walk or ____ bikes.",
                   "a": "ride (a) ✓"
                 },
                 {
@@ -1747,22 +1758,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. play / I / outside / can / football.",
                   "a": "I can play football outside. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. speak / well / She's / English / able to / very.",
                   "a": "She's able to speak English very well. ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. clean / room / Can / the / today / they ?",
                   "a": "Can they clean the room today? ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. able to / They / sing / are / beautifully.",
                   "a": "They are able to sing beautifully. ✓"
                 },
                 {
@@ -1805,30 +1816,30 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Which picture goes with: peck?",
-                  "a": "The bird / woodpecker picture (derived from the pictures)"
+                  "a": "The bird / woodpecker picture",
+                  "_exp": "ملاحظة داخلية: derived from the pictures"
                 },
                 {
                   "t": "reveal",
                   "q": "Which picture goes with: thorns?",
-                  "a": "The cactus thorns picture (derived from the pictures)"
+                  "a": "The cactus thorns picture",
+                  "_exp": "ملاحظة داخلية: derived from the pictures"
                 },
                 {
                   "t": "reveal",
                   "q": "Which picture goes with: unpleasant?",
-                  "a": "The garbage bin picture (derived from the pictures)"
+                  "a": "The garbage bin picture",
+                  "_exp": "ملاحظة داخلية: derived from the pictures"
                 },
                 {
                   "t": "reveal",
                   "q": "Which picture goes with: petals?",
-                  "a": "The yellow flower picture (derived from the pictures)"
+                  "a": "The yellow flower picture",
+                  "_exp": "ملاحظة داخلية: derived from the pictures"
                 },
                 {
                   "t": "teach",
                   "html": "<b>Choose the correct answer from a, b, c or d.</b><br>1. The cactus grows in the ____ . a) desert b) sky c) tree d) water<br>2. The thorns are very ____ . I can't touch them. a) soft b) nice c) sharp d) great"
-                },
-                {
-                  "t": "teach",
-                  "html": "<b>Complete.</b><br>1. The cactus grows in the ____ .<br>2. The thorns are very ____ . I can't touch them."
                 },
                 {
                   "t": "reveal",
@@ -1922,37 +1933,37 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "(1)",
+                  "q": "In a (1) ____ desert, there lived a rose with soft red petals.",
                   "a": "dry ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(2)",
+                  "q": "In a (1) ____ desert, there lived a (2) ____ with soft red petals.",
                   "a": "rose ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(3)",
+                  "q": "In a dry desert, there lived a rose with (3) ____ red petals.",
                   "a": "soft ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(4)",
+                  "q": "She was very (4) ____ and often made fun of the rough cactus.",
                   "a": "proud ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(5)",
+                  "q": "She often made fun of the rough (5) ____ covered in sharp thorns.",
                   "a": "cactus ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(6)",
+                  "q": "One day, she saw a bird drink (6) ____ from inside the cactus.",
                   "a": "water ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(7)",
+                  "q": "Feeling sorry, she (7) ____ , and the kind cactus shared his water with her.",
                   "a": "said sorry ✓"
                 },
                 {
@@ -1980,12 +1991,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "two syllables",
-                  "a": "tailor, traffic (derived by counting syllables; the book gives no key)"
+                  "a": "tailor, traffic",
+                  "_exp": "ملاحظة داخلية: derived by counting syllables; the book gives no key"
                 },
                 {
                   "t": "reveal",
                   "q": "three syllables",
-                  "a": "mechanic, vehicle, architect, officer (derived by counting syllables; the book gives no key)"
+                  "a": "mechanic, vehicle, architect, officer",
+                  "_exp": "ملاحظة داخلية: derived by counting syllables; the book gives no key"
                 },
                 {
                   "t": "teach",
@@ -2004,17 +2017,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "<span dir=\"ltr\" style=\"display:inline-block\">3. architect</span>",
-                  "a": "first syllable (AR-chi-tect), derived from standard English stress; the book gives no key"
+                  "a": "first syllable (AR-chi-tect)",
+                  "_exp": "ملاحظة داخلية: the book gives no key · ملاحظة داخلية: derived from standard English stress"
                 },
                 {
                   "t": "reveal",
                   "q": "<span dir=\"ltr\" style=\"display:inline-block\">4. officer</span>",
-                  "a": "first syllable (OF-fi-cer), derived from standard English stress; the book gives no key"
+                  "a": "first syllable (OF-fi-cer)",
+                  "_exp": "ملاحظة داخلية: the book gives no key · ملاحظة داخلية: derived from standard English stress"
                 },
                 {
                   "t": "reveal",
                   "q": "<span dir=\"ltr\" style=\"display:inline-block\">5. vehicle</span>",
-                  "a": "first syllable (VE-hi-cle), derived from standard English stress; the book gives no key"
+                  "a": "first syllable (VE-hi-cle)",
+                  "_exp": "ملاحظة داخلية: the book gives no key · ملاحظة داخلية: derived from standard English stress"
                 },
                 {
                   "t": "teach",
@@ -2088,7 +2104,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Correct order",
-                  "a": "B 1, D 2, A 3, C 4 (derived from the text order)"
+                  "a": "B 1, D 2, A 3, C 4",
+                  "_exp": "ملاحظة داخلية: derived from the text order"
                 },
                 {
                   "t": "teach",
@@ -2119,47 +2136,56 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>1. Label the pictures</b> (the 8 jobs): paramedic, architect, water resources engineer, mechanic, tailor, delivery person, street cleaner, traffic officer."
+                  "html": "<b>Look and write</b>",
+                  "_exp": "ملاحظة داخلية: الكتاب مافيهوش صندوق كلمات — الوظائف الثمانية في الصور: paramedic, architect, water resources engineer, mechanic, tailor, delivery person, street cleaner, traffic officer."
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 1",
-                  "a": "paramedic (same pictures as p.37; derived)"
+                  "a": "paramedic",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 2",
-                  "a": "architect (same pictures as p.37; derived)"
+                  "a": "architect",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 3",
-                  "a": "water resources engineer (same pictures as p.37; derived)"
+                  "a": "water resources engineer",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 4",
-                  "a": "mechanic (same pictures as p.37; derived)"
+                  "a": "mechanic",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 5",
-                  "a": "tailor (same pictures as p.37; derived)"
+                  "a": "tailor",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 6",
-                  "a": "delivery person (same pictures as p.37; derived)"
+                  "a": "delivery person",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 7",
-                  "a": "street cleaner (same pictures as p.37; derived)"
+                  "a": "street cleaner",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 8",
-                  "a": "traffic officer (same pictures as p.37; derived)"
+                  "a": "traffic officer",
+                  "_exp": "ملاحظة داخلية: same pictures as p.37; derived"
                 },
                 {
                   "t": "teach",
@@ -2168,46 +2194,59 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. ____ a delivery person ride motorcycles?",
-                  "a": "Can (derived from the sentence)"
+                  "a": "Can",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "2. My brother is ____ fix my computer.",
-                  "a": "able to (derived from the sentence)"
+                  "a": "able to",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Ali ____ run fast. He hurt his leg.",
-                  "a": "can't (derived from the sentence)"
+                  "a": "can't",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "4. She is ____ answer all the questions of the test.",
-                  "a": "able to (derived from the sentence)"
+                  "a": "able to",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "5. My little brother ____ write yet, but he's learning.",
-                  "a": "can't (derived from the sentence)"
+                  "a": "can't",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "6. Laila and Hana are ____ finish their homework before dinner.",
-                  "a": "able to (derived from the sentence)"
+                  "a": "able to",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "7. ____ you speak French? Yes, I can.",
-                  "a": "Can (derived from the sentence)"
+                  "a": "Can",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
                   "q": "8. I ____ go to the park today. I have a lot of work to do.",
-                  "a": "can't (derived from the sentence)"
+                  "a": "can't",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "teach",
                   "html": "<b>3. Read and answer.</b><br>Mostafa El-Sayed is a famous Egyptian scientist born in 1933 who became an expert in chemistry and nanoscience. After studying in Cairo, he continued his research in the United States. He is known for “El-Sayed's Rule” and his work with gold nanoparticles to help detect and treat cancer. His discoveries have earned him many important awards, and he is a great source of pride for Egypt.<br>1. Where was Mostafa El-Sayed born and where did he continue his research?<br>2. What scientific field is Dr. El-Sayed an expert in?<br>3. How were gold nanoparticles used in his research?"
+                },
+                {
+                  "t": "reveal",
+                  "q": "1. Where was Mostafa El-Sayed born and where did he continue his research?",
+                  "a": "He was born in Egypt and continued his research in the United States. ✓"
                 },
                 {
                   "t": "reveal",
@@ -2218,11 +2257,6 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. How were gold nanoparticles used in his research?",
                   "a": "To help detect and treat cancer. ✓"
-                },
-                {
-                  "t": "reveal",
-                  "q": "1. ...where did he continue his research?",
-                  "a": "He was born in Egypt (the biography on p.46) and continued his research in the United States. ✓"
                 }
               ]
             }
@@ -2353,7 +2387,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. She ... swim, so she wears a life jacket in the pool.",
-                  "a": "can't (derived from the sentence)"
+                  "a": "can't",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
@@ -2368,7 +2403,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. My little brother ... tie his shoes yet",
-                  "a": "can't (derived from the sentence)"
+                  "a": "can't",
+                  "_exp": "ملاحظة داخلية: derived from the sentence"
                 },
                 {
                   "t": "reveal",
@@ -2433,22 +2469,26 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "There is a lot of trash and plastic on the streets.",
-                  "a": "b. Start a community cleanup day and put more trash bins. (derived)"
+                  "a": "b. Start a community cleanup day and put more trash bins.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Many children don't have a safe place to play outside.",
-                  "a": "d. Build a new community center or a safe playground. (derived)"
+                  "a": "d. Build a new community center or a safe playground.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "People don't know their neighbors very well.",
-                  "a": "a. Organize a “Meet Your Neighbors” day with games and food. (derived)"
+                  "a": "a. Organize a “Meet Your Neighbors” day with games and food.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "The local park has broken swings and dirty benches.",
-                  "a": "c. Ask the city to fix the equipment and clean the park regularly. (derived)"
+                  "a": "c. Ask the city to fix the equipment and clean the park regularly.",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             }
@@ -2575,7 +2615,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Why did the Ancient Egyptians use linen in hot weather?",
-                  "a": "Because linen is soft and cool (derived from the conversation; the book gives no key)."
+                  "a": "Because linen is soft and cool",
+                  "_exp": "ملاحظة داخلية: derived from the conversation; the book gives no key"
                 },
                 {
                   "t": "teach",
@@ -2589,12 +2630,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. Which material did the Ancient Egyptians use for writing?",
-                  "a": "b) Papyrus (derived from the script and p.57)"
+                  "a": "b) Papyrus",
+                  "_exp": "ملاحظة داخلية: derived from the script and p.57"
                 },
                 {
                   "t": "reveal",
                   "q": "6. What is papyrus described as?",
-                  "a": "c) A writing material that lasts long (derived)"
+                  "a": "c) A writing material that lasts long",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
@@ -2708,7 +2751,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Caring for something so you don't make mistakes or cause harm",
-                  "a": "protect (derived from the bold words of the text)"
+                  "a": "protect",
+                  "_exp": "ملاحظة داخلية: derived from the bold words of the text"
                 },
                 {
                   "t": "reveal",
@@ -2751,7 +2795,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. Why should we turn off lights and fans when we don't need them?",
-                  "a": "To save energy, because energy is not endless (derived from the text)."
+                  "a": "To save energy, because energy is not endless",
+                  "_exp": "ملاحظة داخلية: derived from the text"
                 },
                 {
                   "t": "reveal",
@@ -2803,22 +2848,26 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. You ____ cross the street when the light is red.",
-                  "a": "mustn't (derived from the meaning)"
+                  "a": "mustn't",
+                  "_exp": "ملاحظة داخلية: derived from the meaning"
                 },
                 {
                   "t": "reveal",
                   "q": "2. We ____ wear a uniform at school.",
-                  "a": "must (derived)"
+                  "a": "must",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. You ____ touch electrical wires.",
-                  "a": "mustn't (derived)"
+                  "a": "mustn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "4. You ____ listen to the teacher carefully.",
-                  "a": "must (derived)"
+                  "a": "must",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -2883,7 +2932,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "5. Natural resources helps plants grow better.",
-                  "a": "T (derived: minerals in the soil help plants grow)"
+                  "a": "T",
+                  "_exp": "ملاحظة داخلية: derived: minerals in the soil help plants grow"
                 },
                 {
                   "t": "reveal",
@@ -2921,7 +2971,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Oil",
-                  "a": "e. making cars go (derived)"
+                  "a": "e. making cars go",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
@@ -2972,7 +3023,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Short oo /ʊ/",
-                  "a": "good, foot, book, look (derived from the examples on p.64)"
+                  "a": "good, foot, book, look",
+                  "_exp": "ملاحظة داخلية: derived from the examples on p.64"
                 },
                 {
                   "t": "teach",
@@ -2981,32 +3033,38 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Picture 1",
-                  "a": "spoon (derived from the picture; the book gives no key)"
+                  "a": "spoon",
+                  "_exp": "ملاحظة داخلية: derived from the picture; the book gives no key"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 2",
-                  "a": "moon (derived from the picture; the book gives no key)"
+                  "a": "moon",
+                  "_exp": "ملاحظة داخلية: derived from the picture; the book gives no key"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 3",
-                  "a": "food (a plate of pasta; derived from the picture, the book gives no key)"
+                  "a": "food",
+                  "_exp": "ملاحظة داخلية: a plate of pasta; derived from the picture, the book gives no key"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 4",
-                  "a": "wood (derived from the picture; the book gives no key)"
+                  "a": "wood",
+                  "_exp": "ملاحظة داخلية: derived from the picture; the book gives no key"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 5",
-                  "a": "book (derived from the picture; the book gives no key)"
+                  "a": "book",
+                  "_exp": "ملاحظة داخلية: derived from the picture; the book gives no key"
                 },
                 {
                   "t": "reveal",
                   "q": "Picture 6",
-                  "a": "foot (derived from the picture; the book gives no key)"
+                  "a": "foot",
+                  "_exp": "ملاحظة داخلية: derived from the picture; the book gives no key"
                 },
                 {
                   "t": "teach",
@@ -3015,32 +3073,38 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "/ʊ/ 1. zoo / good / boot",
-                  "a": "good (derived)"
+                  "a": "good",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/ʊ/ 2. wood / group / moon",
-                  "a": "wood (derived)"
+                  "a": "wood",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/ʊ/ 3. moon / tooth / foot",
-                  "a": "foot (derived)"
+                  "a": "foot",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/uː/ 1. foot / food / good",
-                  "a": "food (derived)"
+                  "a": "food",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/uː/ 2. good / spoon / look",
-                  "a": "spoon (derived)"
+                  "a": "spoon",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/uː/ 3. hook / school / book",
-                  "a": "school (derived)"
+                  "a": "school",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             }
@@ -3105,12 +3169,14 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Steps to tick",
-                  "a": "Ask simple questions; Check spelling mistakes; Add pictures or drawings; Write in your own words; Organize your ideas; Choose your topic (derived from the Tip)."
+                  "a": "Ask simple questions; Check spelling mistakes; Add pictures or drawings; Write in your own words; Organize your ideas; Choose your topic",
+                  "_exp": "ملاحظة داخلية: derived from the Tip"
                 },
                 {
                   "t": "reveal",
                   "q": "Steps NOT to tick",
-                  "a": "Copy notes from internet; Use only one resource; Write long notes; Use unfriendly style (derived from the Tip)."
+                  "a": "Copy notes from internet; Use only one resource; Write long notes; Use unfriendly style",
+                  "_exp": "ملاحظة داخلية: derived from the Tip"
                 }
               ]
             }
@@ -3195,43 +3261,51 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1",
-                  "a": "must (derived)"
+                  "q": "1. You ____ turn off the lights when you leave the room.",
+                  "a": "must",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2",
-                  "a": "mustn't (derived)"
+                  "q": "2. We ____ waste water when brushing our teeth.",
+                  "a": "mustn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "3",
-                  "a": "should (derived)"
+                  "q": "3. People ____ recycle plastic bottles to protect the environment.",
+                  "a": "should",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "4",
-                  "a": "mustn't (derived)"
+                  "q": "4. You ____ throw rubbish in the street.",
+                  "a": "mustn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "5",
-                  "a": "should (derived)"
+                  "q": "5. Students ____ study for their exams.",
+                  "a": "should",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "6",
-                  "a": "must (derived)"
+                  "q": "6. We ____ be quiet in the library.",
+                  "a": "must",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "7",
-                  "a": "shouldn't (derived)"
+                  "q": "7. You ____ eat too much junk food.",
+                  "a": "shouldn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "8",
-                  "a": "should (derived; must also fits)"
+                  "q": "8. We ____ help keep our school clean.",
+                  "a": "should",
+                  "_exp": "ملاحظة داخلية: derived; must also fits"
                 }
               ]
             }
@@ -3300,22 +3374,26 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Hello! I'd like to ____ a hotel room, please.",
-                  "a": "book (derived from the meaning)"
+                  "a": "book",
+                  "_exp": "ملاحظة داخلية: derived from the meaning"
                 },
                 {
                   "t": "reveal",
                   "q": "2. They will ____ to Aswan next year.",
-                  "a": "fly (derived)"
+                  "a": "fly",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. Do you have the ticket to ____ the plane?",
-                  "a": "board (derived)"
+                  "a": "board",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Let's ____ our clothes in these suitcases.",
-                  "a": "pack (derived)"
+                  "a": "pack",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             },
@@ -3347,7 +3425,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. Why do tourists visit Egypt?",
-                  "a": "To explore the wonders of this unusual land (derived from the script)."
+                  "a": "To explore the wonders of this unusual land",
+                  "_exp": "ملاحظة داخلية: derived from the script"
                 },
                 {
                   "t": "reveal",
@@ -3370,18 +3449,21 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
-                  "a": "b) You must have a passport to enter a different country. (derived)"
+                  "q": "1. a) You must have a passport to enter a museum. b) You must have a passport to enter a different country.",
+                  "a": "b) You must have a passport to enter a different country.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
-                  "a": "a) A brochure tells you about the museum. (derived)"
+                  "q": "2. a) A brochure tells you about the museum. b) A brochure is something you eat on a trip.",
+                  "a": "a) A brochure tells you about the museum.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
-                  "a": "a) An exhibition shows old and special items. (derived)"
+                  "q": "3. a) An exhibition shows old and special items. b) An exhibition is a place where people sleep.",
+                  "a": "a) An exhibition shows old and special items.",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             },
@@ -3395,17 +3477,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. p........",
-                  "a": "passport (derived from the vocabulary list)"
+                  "a": "passport",
+                  "_exp": "ملاحظة داخلية: derived from the vocabulary list"
                 },
                 {
                   "t": "reveal",
                   "q": "2. b........",
-                  "a": "brochure (derived)"
+                  "a": "brochure",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. g...... t........",
-                  "a": "guided tour (derived)"
+                  "a": "guided tour",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -3413,23 +3498,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
-                  "a": "c) souvenir (derived)"
+                  "q": "1. I bought a small pyramid as a ____ from the gift shop. a) painting b) color c) souvenir d) sport",
+                  "a": "c) souvenir",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
-                  "a": "b) exhibition (derived)"
+                  "q": "2. We saw a mummy in the new ____ at the museum. a) class b) exhibition c) playground d) hospital",
+                  "a": "b) exhibition",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
-                  "a": "a) travel plan (derived)"
+                  "q": "3. Our teacher gave us a ____ with times and places for the trip. a) travel plan b) test paper c) storybook d) math sheet",
+                  "a": "a) travel plan",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
-                  "a": "b) information desk (derived)"
+                  "q": "4. I went to the ____ when I didn't know where to go. a) toy shop b) information desk c) swimming pool d) bedroom",
+                  "a": "b) information desk",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -3470,22 +3559,26 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. What students study at Galala University",
-                  "a": "Paragraph 2 (derived)"
+                  "a": "Paragraph 2",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "2. When the city was built",
-                  "a": "Paragraph 1 (derived)"
+                  "a": "Paragraph 1",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "3. How the place looked in the past",
-                  "a": "Paragraph 3 (derived)"
+                  "a": "Paragraph 3",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "4. Government's plan",
-                  "a": "Paragraph 4 (derived)"
+                  "a": "Paragraph 4",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -3493,22 +3586,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. Al Galala City is located on the Mediterranean Sea.",
                   "a": "F (it is near the Red Sea, as the next exercise says) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. The cable car is one of the main attractions in Al Galala City.",
                   "a": "T ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. Al Galala Plateau was an empty place in the past.",
                   "a": "T ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. Only Egyptians are allowed to study in Galala University.",
                   "a": "F (Galala University welcomes students from Egypt and abroad) ✓"
                 },
                 {
@@ -3517,23 +3610,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "(1)",
-                  "a": "overcrowded (derived)"
+                  "q": "Al Galala is a new city near the Red Sea. It helps people move away from big and (1) ____ cities.",
+                  "a": "overcrowded",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "(2)",
-                  "a": "center (derived)"
+                  "q": "From the (2) ____ , people can see a great view of the sea and mountains.",
+                  "a": "center",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "(3)",
-                  "a": "moving (derived)"
+                  "q": "Many families are (3) ____ to Al Galala to enjoy a better life.",
+                  "a": "moving",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "(4)",
-                  "a": "sustainable (derived)"
+                  "q": "It is part of Egypt's plan to build (4) ____ cities for the future.",
+                  "a": "sustainable",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -3542,7 +3639,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1. When did the Egyptian government start building Al Galala City?",
-                  "a": "It was part of a national plan devised in 2015 (derived: the book does not give the start of building)."
+                  "a": "It was part of a national plan devised in 2015",
+                  "_exp": "ملاحظة داخلية: derived: the book does not give the start of building"
                 },
                 {
                   "t": "reveal",
@@ -3593,28 +3691,33 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
-                  "a": "cleaned (derived)"
+                  "q": "1. He ____ (clean) his new shoes last morning.",
+                  "a": "cleaned",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
-                  "a": "wasn't (derived)"
+                  "q": "2. The teacher ____ (not be) at the library yesterday.",
+                  "a": "wasn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
-                  "a": "had (derived)"
+                  "q": "3. They ____ (have) dinner an hour ago.",
+                  "a": "had",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
-                  "a": "Did (derived)"
+                  "q": "4. ____ (Do) you enjoy the trip last week?",
+                  "a": "Did",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.",
-                  "a": "finish (derived)"
+                  "q": "5. Did you ____ (finished) the report yesterday?",
+                  "a": "finish",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             }
@@ -3718,7 +3821,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Why does the old man use the bundle?",
-                  "a": "To teach his sons unity: together they are strong, but alone they can be broken easily. (derived from the story)"
+                  "a": "To teach his sons unity: together they are strong, but alone they can be broken easily.",
+                  "_exp": "ملاحظة داخلية: derived from the story"
                 },
                 {
                   "t": "teach",
@@ -3726,22 +3830,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. The father was a farmer / fisherman / fighter.",
                   "a": "farmer ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. The old man was very happy / worried / excited about his sons.",
                   "a": "worried ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. The bundle of sticks was easy / hard / soft to break.",
                   "a": "hard (the sons could not break it) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. The moral of the story is to work together / fight / work alone.",
                   "a": "work together ✓"
                 },
                 {
@@ -3751,7 +3855,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Order of the events",
-                  "a": "1 The father asked his sons to stop fighting and work together. 2 The old man showed his sons a bundle of sticks. 3 The sons could not break the bundle of sticks. 4 The father gave them single sticks, and they broke them easily. 5 The sons understood the lesson and started working together. (derived from the story)"
+                  "a": "1 The father asked his sons to stop fighting and work together. 2 The old man showed his sons a bundle of sticks. 3 The sons could not break the bundle of sticks. 4 The father gave them single sticks, and they broke them easily. 5 The sons understood the lesson and started working together.",
+                  "_exp": "ملاحظة داخلية: derived from the story"
                 },
                 {
                   "t": "teach",
@@ -3770,7 +3875,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "3. Do you think the father was wise? Why?",
-                  "a": "Open answer (opinion). Teach-only. ✓"
+                  "a": "Open answer (opinion). ✓"
                 },
                 {
                   "t": "teach",
@@ -3779,27 +3884,32 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Beginning",
-                  "a": "The sons always argued and didn't work together. (derived)"
+                  "a": "The sons always argued and didn't work together.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Middle",
-                  "a": "The father gave his three sons a bundle of sticks to teach them unity. (derived)"
+                  "a": "The father gave his three sons a bundle of sticks to teach them unity.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "End",
-                  "a": "The sons learned the lesson and worked together. (derived)"
+                  "a": "The sons learned the lesson and worked together.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Characters",
-                  "a": "The old man (father) and his three sons. (derived)"
+                  "a": "The old man (father) and his three sons.",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "Setting",
-                  "a": "A small village near the Nile, a long time ago. (derived)"
+                  "a": "A small village near the Nile, a long time ago.",
+                  "_exp": "ملاحظة داخلية: derived"
                 }
               ]
             }
@@ -3827,17 +3937,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "/t/",
-                  "a": "cooked, washed, jumped, watched (derived from the Tip)"
+                  "a": "cooked, washed, jumped, watched",
+                  "_exp": "ملاحظة داخلية: derived from the Tip"
                 },
                 {
                   "t": "reveal",
                   "q": "/d/",
-                  "a": "loved, played (derived)"
+                  "a": "loved, played",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/ɪd/",
-                  "a": "visited, painted, needed (derived)"
+                  "a": "visited, painted, needed",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -3880,17 +3993,20 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "/t/",
-                  "a": "watched, laughed, cooked (derived)"
+                  "a": "watched, laughed, cooked",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/d/",
-                  "a": "played, cleaned (derived)"
+                  "a": "played, cleaned",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "/ɪd/",
-                  "a": "visited, wanted (derived)"
+                  "a": "visited, wanted",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -3960,27 +4076,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. Solar energy comes from the (wind - water - sun).",
                   "a": "sun ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. Benban Solar Park is located near (Aswan - Luxor - Cairo).",
                   "a": "Aswan ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. The park has over (3 - 6 - 9) million solar panels.",
                   "a": "6 ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. The project created thousands of (machines - robots - jobs).",
                   "a": "jobs ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.",
+                  "q": "5. The writer feels (bored - proud - tired) of the project.",
                   "a": "proud ✓"
                 },
                 {
@@ -3993,22 +4109,24 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
-                  "a": "F (derived)"
+                  "q": "1. The park opened in November 2019.",
+                  "a": "F",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. I think Benban Solar Park is a very important and smart project for Egypt.",
                   "a": "O ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
-                  "a": "F (derived)"
+                  "q": "3. Benban Solar Park helps reduce pollution.",
+                  "a": "F",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. I believe Benban Solar Park is a great idea for Egypt and the world.",
                   "a": "O ✓"
                 },
                 {
@@ -4018,32 +4136,38 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "sequence words",
-                  "a": "5 (derived)"
+                  "a": "5",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "strong adjectives",
-                  "a": "4 (derived)"
+                  "a": "4",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "opinion starter",
-                  "a": "1 (derived)"
+                  "a": "1",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "supporting reasons",
-                  "a": "2 (derived)"
+                  "a": "2",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "use of examples",
-                  "a": "3 (derived)"
+                  "a": "3",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "writer's voice using 1st person pronouns",
-                  "a": "6 (derived)"
+                  "a": "6",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -4075,7 +4199,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Number the steps",
-                  "a": "1 Write the title. 2 Add a picture. 3 Write a short paragraph. (derived: the book prints no key; the order follows the Lotus Chalice board, title, picture, paragraph)"
+                  "a": "1 Write the title. 2 Add a picture. 3 Write a short paragraph.",
+                  "_exp": "ملاحظة داخلية: derived: the book prints no key; the order follows the Lotus Chalice board, title, picture, paragraph"
                 },
                 {
                   "t": "teach",
@@ -4097,22 +4222,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. We saw a special ____ at the museum. a) street b) exhibition c) playground d) hospital",
                   "a": "b) exhibition ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. People use a ____ to remember their trips. a) recipe b) souvenir c) magazine d) bicycle",
                   "a": "b) souvenir ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. I ____ a travel brochure to learn about Al Galala City. a) wrote b) cooked c) read d) watched",
                   "a": "c) read ✓"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Match the sentences to express opinions</b><br>1. I think Al Galala City is amazing<br>2. In my opinion, museums are<br>3. I believe we should visit<br><br>a) great places to learn about history.<br>b) a new city like Al Galala.<br>c) because it has clean beaches and smart services."
+                  "html": "<b>Match the sentences to express opinions</b><br>1. I think Al Galala City is amazing<br>2. In my opinion, museums are<br>3. I believe we should visit<br>a) great places to learn about history.<br>b) a new city like Al Galala.<br>c) because it has clean beaches and smart services."
                 },
                 {
                   "t": "reveal",
@@ -4135,42 +4260,42 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "(1)",
+                  "q": "Last weekend, Omar and his friend (1) ____ (are) at the new science museum.",
                   "a": "were ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(2)",
+                  "q": "They (2) ____ (watch) a show about space.",
                   "a": "watched ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(3)",
+                  "q": "Omar (3) ____ (not understand) some parts of it.",
                   "a": "didn't understand ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(4)",
+                  "q": "His friend (4) ____ (explain) everything to him.",
                   "a": "explained ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(5)",
+                  "q": "They (5) ____ (take) photos of the rockets and stars.",
                   "a": "took ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(6)",
+                  "q": "At the end, the guide (6) ____ (ask) Omar if he enjoyed the show.",
                   "a": "asked ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(7)",
+                  "q": "At the end, the guide asked Omar if he (7) ____ (enjoy) the show.",
                   "a": "enjoyed ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "(8)",
+                  "q": "Omar (8) ____ (smile) and said, “Yes, it was amazing!”",
                   "a": "smiled ✓"
                 },
                 {
@@ -4275,6 +4400,36 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "leaky",
                   "a": "letting water (or air) escape through a hole or crack ✓"
+                },
+                {
+                  "t": "reveal",
+                  "q": "overflow",
+                  "a": "to go over the edge (e.g., when a sink is too full)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "puddles",
+                  "a": "small pools of water on the ground"
+                },
+                {
+                  "t": "reveal",
+                  "q": "cheerful",
+                  "a": "happy, positive, bright and friendly"
+                },
+                {
+                  "t": "reveal",
+                  "q": "fix",
+                  "a": "to repair something broken"
+                },
+                {
+                  "t": "reveal",
+                  "q": "spread",
+                  "a": "to move to more people or places (like news or ideas)"
+                },
+                {
+                  "t": "reveal",
+                  "q": "mini-challenges",
+                  "a": "small, fun competitions to see who can do something best"
                 }
               ]
             }
@@ -4306,27 +4461,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. “We waste too much water.”",
                   "a": "Noor ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. “We need to take better care of our resources.”",
                   "a": "Ahmed ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. “Let's do something about it! We can be Water Savers!”",
                   "a": "Farida ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. “That's a wonderful idea. Go for it - and let me know how I can help.”",
                   "a": "Their teacher ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.",
+                  "q": "5. “I'd love your help.”",
                   "a": "Mr. Youssef ✓"
                 }
               ]
@@ -4359,23 +4514,26 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
-                  "a": "b. wanted to save water (derived)"
+                  "q": "1. Noor, Ahmed, and Farida were worried about the water because they ____ . a. wanted to play in the puddles b. wanted to save water c. disliked the school garden d. wanted to skip class",
+                  "a": "b. wanted to save water",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. Farida used ____ to make posters. a. tablets b. colored markers c. notebooks d. cameras",
                   "a": "b. colored markers ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
-                  "a": "b. Even small amounts of water matter (derived)"
+                  "q": "3. “Every drop counts!” means “____”. a. Water is only for drinking b. Even small amounts of water matter c. Rain is coming soon d. Drops are fun to count",
+                  "a": "b. Even small amounts of water matter",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
-                  "a": "b. he cared about saving water (derived)"
+                  "q": "4. Mr. Youssef supported the students because ____ too. a. he wanted a break b. he cared about saving water c. the teacher asked him d. he liked their posters",
+                  "a": "b. he cared about saving water",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -4383,32 +4541,33 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. Farida's posters had messages like “Every drop counts.”",
                   "a": "T ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. The teacher did not support the students' plan.",
                   "a": "F (the teacher said “That's a wonderful idea”) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. The school skipped the students' posters and didn't use them.",
                   "a": "F (the school hung the posters) ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
-                  "a": "F (derived: the students watched him fix the sink; he explained the drip)"
+                  "q": "4. Mr. Youssef helped the students fix a leaking sink.",
+                  "a": "F",
+                  "_exp": "ملاحظة داخلية: derived: the students watched him fix the sink; he explained the drip"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.",
+                  "q": "5. Noor said, “Water is life” when a classmate bullied her.",
                   "a": "T ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.",
+                  "q": "6. Some classes had mini-challenges to save water.",
                   "a": "T ✓"
                 }
               ]
@@ -4423,7 +4582,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Order of the events",
-                  "a": "1 The friends see water leaking in the bathroom. 2 The teacher was excited about the project. 3 The students make posters and take photos. 4 Noor, Ahmed and Farida talk to Mr. Youssef, the cleaner. 5 A classmate bullies the Water Savers group. 6 The school starts water-saving challenges. (derived from the story)"
+                  "a": "1 The friends see water leaking in the bathroom. 2 The teacher was excited about the project. 3 The students make posters and take photos. 4 Noor, Ahmed and Farida talk to Mr. Youssef, the cleaner. 5 A classmate bullies the Water Savers group. 6 The school starts water-saving challenges.",
+                  "_exp": "ملاحظة داخلية: derived from the story"
                 },
                 {
                   "t": "teach",
@@ -4431,23 +4591,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "(1)",
-                  "a": "wasted (derived)"
+                  "q": "1. The teacher was excited about the project.",
+                  "a": "wasted",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "(2)",
-                  "a": "precious (derived)"
+                  "q": "2. The friends see water leaking in the bathroom.",
+                  "a": "precious",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "(3)",
-                  "a": "spread (derived)"
+                  "q": "3. The students make posters and take photos.",
+                  "a": "spread",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "(4)",
-                  "a": "teamwork (derived); the word “document” is not used"
+                  "q": "4. A classmate bullies the Water Savers group.",
+                  "a": "teamwork",
+                  "_exp": "ملاحظة داخلية: the word “document” is not used · ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -4473,37 +4637,44 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Match the word to its picture</b><br>souvenir • pyramid • cable car • statue • travel plan • museum<br>(Pictures: souvenirs, a woman with a map, a pyramid, a bust, a cable car, the Grand Egyptian Museum.)"
+                  "html": "<b>Match the word to its picture</b><br>souvenir • pyramid • cable car • statue • travel plan • museum",
+                  "_exp": "(Pictures: souvenirs, a woman with a map, a pyramid, a bust, a cable car, the Grand Egyptian Museum.)"
                 },
                 {
                   "t": "reveal",
                   "q": "souvenir",
-                  "a": "the picture of souvenirs (derived from the pictures)"
+                  "a": "the picture of souvenirs",
+                  "_exp": "ملاحظة داخلية: derived from the pictures"
                 },
                 {
                   "t": "reveal",
                   "q": "travel plan",
-                  "a": "the woman holding a map (derived)"
+                  "a": "the woman holding a map",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "pyramid",
-                  "a": "the pyramid (derived)"
+                  "a": "the pyramid",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "statue",
-                  "a": "the bust (derived)"
+                  "a": "the bust",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "cable car",
-                  "a": "the cable car (derived)"
+                  "a": "the cable car",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
                   "q": "museum",
-                  "a": "the Grand Egyptian Museum building (derived)"
+                  "a": "the Grand Egyptian Museum building",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -4511,23 +4682,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
-                  "a": "mustn't (derived)"
+                  "q": "1. We should / mustn't throw rubbish on the beach.",
+                  "a": "mustn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
-                  "a": "must (derived)"
+                  "q": "2. You must / shouldn't drink plenty of water when you hike.",
+                  "a": "must",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
-                  "a": "should or must (both are possible; derived)"
+                  "q": "3. We must / should protect historical places.",
+                  "a": "should or must",
+                  "_exp": "ملاحظة داخلية: both are possible; derived"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
-                  "a": "mustn't (derived)"
+                  "q": "4. You mustn't / should touch statues in the museum.",
+                  "a": "mustn't",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "teach",
@@ -4535,22 +4710,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. We ____ (visit) Al Galala City last year.",
                   "a": "visited ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. She ____ (see) the beautiful gardens.",
                   "a": "saw ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. My friend ____ (not go) to the museum.",
                   "a": "didn't go ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. I ____ (enjoy) the trip a lot.",
                   "a": "enjoyed ✓"
                 },
                 {
@@ -4559,22 +4734,22 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "1.",
+                  "q": "1. The ____ Egyptians built pyramids thousands of years ago.",
                   "a": "Ancient ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.",
+                  "q": "2. My little sister ____ her gift in shiny paper.",
                   "a": "wrapped ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.",
+                  "q": "3. Let's ____ the classroom with balloons for the party!",
                   "a": "decorate ✓"
                 },
                 {
                   "t": "reveal",
-                  "q": "4.",
+                  "q": "4. We went hiking in the ____ during our trip.",
                   "a": "mountains ✓"
                 }
               ]
@@ -4594,7 +4769,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "2. How can the teacher help?",
-                  "a": "The children can let the teacher know how she can help (derived)."
+                  "a": "The children can let the teacher know how she can help",
+                  "_exp": "ملاحظة داخلية: derived"
                 },
                 {
                   "t": "reveal",
