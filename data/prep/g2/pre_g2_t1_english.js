@@ -3019,7 +3019,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Listening Ex. 2. Circle the words you hear: the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask. (the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask)",
+                  "q": "Listening Ex. 2. Circle the words you hear: the Sphinx, bazaar, center, mysterious, treasures, souvenirs, hospital, Seven Wonders, mask.",
                   "a": "All of them except \"hospital\". (إجابة مقترحة)"
                 },
                 {
@@ -3285,7 +3285,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 4. 2. What did Hany discover on the island?",
-                  "a": "The page gives Hany no discovery of his own. On printed p. 79 the friends together found strange plants, colourful birds and mysterious caves, then \"they discovered beautiful shells, shiny stones, and even a waterfall\"; the hidden cave is Sami's discovery and the maps are Malik's. Hany only suggested splitting into pairs. So the answer is that Hany shared in the group's discoveries of the shells, the stones and the waterfall, and the printed item itself has no separate answer for him. (إجابة مقترحة)"
+                  "a": "The text does not say that Hany discovered anything himself. Together the friends found beautiful shells, shiny stones and a waterfall; the hidden cave was Sami's discovery and the maps were Malik's. Hany suggested splitting into pairs and staying close and safe. (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -3489,7 +3489,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "A.Ex. 1 (T or F) 2 Most people travel only to places they know.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -3712,7 +3712,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3 (T or F). T/F 1. Zewail's most famous discovery was in astronomy.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -3722,7 +3722,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3 (T or F). T/F 3. Zewail was the second Arab scientist to receive the Nobel Prize in Chemistry.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -4329,17 +4329,17 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Lesson 2 Ex. 2 (complete the dialog; two friends talking about a recent visit to an art gallery) Dialog (1) The ____ was truly amazing.",
-                  "a": "exhibition The printed dialog on p. 101 has no word box, so other suitable words are also accepted, for example gallery or museum. (إجابة مقترحة)"
+                  "a": "exhibition (other suitable words are accepted, for example gallery or museum) (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (2) What was the most ____ piece you saw?",
-                  "a": "impressive No word box is printed for this dialog, so other suitable adjectives are also accepted, for example amazing or beautiful. (إجابة مقترحة)"
+                  "a": "impressive (other suitable adjectives are accepted, for example amazing or beautiful) (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
                   "q": "Dialog (3) a sculpture by a famous ____.",
-                  "a": "artist (or sculptor) No word box is printed for this dialog, and the sentence itself asks for the person who made the sculpture. (إجابة مقترحة)"
+                  "a": "artist (or sculptor) (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
