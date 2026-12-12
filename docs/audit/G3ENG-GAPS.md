@@ -90,3 +90,20 @@ PDF ١٢٠ صفحة · أوفست ٠ · آخر صفحة مطبوعة اتراج�
 | ٤١ | `u2-p41.webp` | Lesson 4 · Practice (Look, read, and match + Listen, write, and say) |
 
 صفحة ٤٢ فيها جدول Self-Assessment ورسمة بومة صغيرة بس — من غير صور.
+
+## باس الصور — الوحدة ٣ (ص٤٣–٦٦)
+
+| الصفحة | الملف | الموضع |
+|---|---|---|
+| ٤٣ (غلاف الوحدة) | `u3-p43.webp` | أهداف الوحدة |
+| ٤٤ | `u3-p44.webp` | Lesson 1 · Vocabulary (Listen, repeat, and practice) |
+| ٤٥ | `u3-p45.webp` | Lesson 1 · Vocabulary (Look, listen, and number the picture) |
+| ٤٦ | `u3-p46.webp` | Lesson 1 · Vocabulary (Look, read, and write) |
+| ٤٧ | `u3-p47.webp` | Lesson 1 · Youssef's Busy Day |
+| ٥٠ | `u3-p50.webp` | Lesson 2 · Listening and Speaking |
+| ٥١ | `u3-p51.webp` | Lesson 2 · Laila's Holiday Adventure |
+| ٥٥ | `u3-p55.webp` | Lesson 3 · Prepositions of Place |
+| ٥٦ | `u3-p56.webp` | Lesson 3 · Samy and the Toy Car |
+| ٥٨ | `u3-p58.webp` | Lesson 4 · Reading (A School Trip to the Zoo) |
+
+**صفحات الوحدة ٣ اللي مافيهاش رسومات:** ٤٨ · ٤٩ · ٥٢ · ٥٣ · ٥٤ · ٥٧ — أسئلة وفونكس وترقيم وصندوقين فاضيين للتلميذ يرسم فيهم.

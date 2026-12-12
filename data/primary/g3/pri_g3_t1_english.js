@@ -1541,6 +1541,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 3: New Adventures</b><br><br><b>Speaking</b><br>• Name and describe places and landmarks.<br>• Describe places of items using prepositions of place.<br>• Pronounce correctly double consonant endings.<br>• Pronounce the digraph ‘ck’ in common English words correctly.<br><br><b>Listening</b><br>• Identify places and landmarks in Egypt.<br>• Recognize prepositions of place.<br>• Recognize double consonant endings.<br><br><b>Reading</b><br>• Read short paragraphs about local places and landmarks.<br>• Read short paragraphs that includes past tense and prepositions.<br>• Read words with double consonant endings and /k/ sound.<br><br><b>Writing</b><br>• Label places and landmarks.<br>• Write simple sentences using the past tense and correct punctuation."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p43.webp",
+                  "alt": "صفحة غلاف الوحدة: ولد بيبص على آفاق جديدة «New Adventures» — المصدر: كتاب الطالب، ص ٤٣",
+                  "tall": true
                 }
               ]
             }
@@ -1560,6 +1566,23 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, repeat, and practice</b><br>1. house<br>2. library<br>3. supermarket<br>4. park<br>5. train station<br>6. museum"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p44.webp",
+                  "alt": "أربع صور لأماكن: house · library · supermarket · park — المصدر: كتاب الطالب، ص ٤٤",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p45.webp",
+                  "alt": "صورتا train station و museum + ست صور دائرية لتمرين Look, listen, and number — المصدر: كتاب الطالب، ص ٤٥",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p46.webp",
+                  "alt": "ست صور (A–F) لأماكن للمطابقة والكتابة — المصدر: كتاب الطالب، ص ٤٦"
                 },
                 {
                   "t": "teach",
@@ -1603,6 +1626,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Youssef’s Busy Day</b><br>Youssef left his <b>house</b> early in the morning. First, he went to the <b>library</b> to read a book. Then, he and his mom went shopping at the <b>supermarket</b>. They passed the <b>train station</b> and saw a big train. After lunch, they visited the <b>museum</b>. In the afternoon, they played at the <b>park</b>. What a fun and busy day!"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p47.webp",
+                  "alt": "أربع لوحات مصورة لقصة Youssef’s Busy Day — المصدر: كتاب الطالب، ص ٤٧",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -1726,6 +1755,11 @@ window.richLessonData = {
                   "html": "<b>Listen, repeat, and practice</b><br>Cairo Tower<br>Alexandria Library<br>The Pyramids of Giza"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p50.webp",
+                  "alt": "صور Cairo Tower و Alexandria Library و The Pyramids of Giza — المصدر: كتاب الطالب، ص ٥٠"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Reorder and write the words to make sentences</b><br>1. the / visited / We / Pyramids of Giza.<br>2. books / read / Alexandria / at / Library. / the / I<br>3. Cairo / visited / the / They / Tower / yesterday."
                 },
@@ -1757,6 +1791,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Laila’s Holiday Adventure</b><br>Laila visited the Cairo Tower with her family. They took pictures and saw the whole city. Next, they explored the great Pyramids of Giza. Laila loved the camels! Then, they traveled to Alexandria. At the Alexandria Library, she read fun books. It was the best holiday she ever had!."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p51.webp",
+                  "alt": "صورة القاهرة والأهرامات لقصة Laila’s Holiday Adventure — المصدر: كتاب الطالب، ص ٥١",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -1964,6 +2004,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Prepositions of Place</b><br>They are words that tell you where something is found.<br>A. on the box<br>B. under the box<br>C. behind the box<br>D. between the boxes<br>E. in front of the box<br>F. in the box"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p55.webp",
+                  "alt": "ست صور للقط داخل/تحت/خلف/بين الصناديق لشرح حروف الجر — المصدر: كتاب الطالب، ص ٥٥",
+                  "tall": true
                 }
               ]
             },
@@ -1978,6 +2024,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Samy and the Toy Car</b><br>One day, Samy was playing in his room when his toy car rolled under the couch. He looked for it behind the curtain and in front of the TV, but it was gone. Then, he <b>checked</b> between the two chairs. Samy found the car but it was <b>stuck</b>. His sister came to help. She used a <b>stick</b> to pull it out from under the couch. Samy was so happy! He put the toy car on the table and smiled."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p56.webp",
+                  "alt": "رسمة سامي وهو بيدوّر على عربيته تحت الكنبة — المصدر: كتاب الطالب، ص ٥٦"
                 },
                 {
                   "t": "teach",
@@ -2011,6 +2062,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>A School Trip to the Zoo</b><br>Last Monday, Grade Three students went on a trip to the zoo. They went by bus. At the zoo, they saw lions, monkeys, and elephants. The ticket was 20 pounds. For lunch, they ate sandwiches and chips. They drank juice and water. Everyone had a good day!"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u3-p58.webp",
+                  "alt": "رسمة رحلة المدرسة إلى حديقة الحيوان — المصدر: كتاب الطالب، ص ٥٨",
+                  "tall": true
                 },
                 {
                   "t": "teach",
