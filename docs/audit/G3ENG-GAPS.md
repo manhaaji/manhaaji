@@ -42,3 +42,28 @@ PDF ١٢٠ صفحة · أوفست ٠ · آخر صفحة مطبوعة اتراج�
 | ٤ | U5 L4 ص٩٥ | آخر سطر في حوار «Fill in» («Student B: ______») رد حر مش خانة بإجابة ثابتة |
 | ٥ | U6 L4 ص١١٢ نشاط ٥ | رسم + إكمال جملة = نشاط مفتوح، مفيش إجابة مطبوعة |
 | ٦ | كل إجابات reveal في الكتاب | مفيش مفتاح إجابة مطبوع في كتاب الوزارة — كل الإجابات مستنتجة (منها ١٢ كانت معلّمة «from the text») ومحتاجة تأكيد إنها مقبولة كنموذج إجابة |
+
+## باس الصور — الوحدة ١ (ص٥–٢٦)
+
+الرسومات اتقصّت من الـPDF (`/downloads/pri3_eng.pdf`، ١٥٠dpi، أوفست ٠) واتحطت في `media/primary/g3/pri_g3_t1_english/`، وكل صورة بلوك `img` في الخطوة اللي بتخصها ومعاها `alt` فيه رقم الصفحة.
+
+| الصفحة | الملف | الموضع |
+|---|---|---|
+| ٥ (غلاف الوحدة) | `u1-cover.webp` | أهداف الوحدة · Learning Outcomes |
+| ٦ | `u1-l1-greetings.webp` | Lesson 1 · Vocabulary |
+| ٧ | `u1-l1-meeting.webp` | Lesson 1 · Meeting a New Friend |
+| ٨ | `u1-l1-ownwords.webp` | Lesson 1 · Complete the dialog (تمرين «Complete the sentences using your own words») |
+| ٩ | `u1-l1-dialogs.webp` | Lesson 1 · Choose the correct response |
+| ١٠ | `u1-l2-classroom.webp` | Lesson 2 · Classroom Phrases |
+| ١٣ | `u1-l3-describing.webp` + `u1-l3-people-small.webp` | Lesson 3 · Vocabulary (شبكة ٤ صور + صور Listening and Speaking) |
+| ١٨ | `u1-l3-mona.webp` | Lesson 3 · Reading for Understanding (تمرين Choose the correct answer) |
+| ١٩ | `u1-l4-match.webp` | Lesson 4 · Vocabulary (Match the words to the pictures) |
+| ٢٠ | `u1-l4-routines.webp` | Lesson 4 · Vocabulary (Look, read, and say) |
+| ٢١ | `u1-l4-order.webp` | Lesson 4 · Vocabulary (Look, read, and order) |
+| ٢٢ | `u1-l4-amri.webp` | Lesson 4 · Reading and Writing |
+| ٢٤ | `u1-l4-girl.webp` | Lesson 4 · Practice (Read and complete with the words below) |
+| ٢٥ | `u1-l4-kids.webp` | Lesson 4 · Practice (Ask and answer) |
+
+**صفحات الوحدة ١ اللي مافيهاش رسومات (نصوص وجداول بس):** ١١ · ١٢ · ١٤ · ١٥ · ١٦ · ١٧ · ٢٣ · ٢٦. صفحة ١٤ فيها صندوق فاضي للتلميذ يرسم فيه، وصفحة ١٥ فيها شبكة كلمات متقاطعة — دول تمارين مش رسومات، فمفيش صور ليهم.
+
+**ملاحظة عرض:** الصور الطويلة (بطاقات الحوار ص٩، عمود الصور الصغيرة ص١٣، شبكات ص١٩–٢١) متعلمة `tall: true` عشان تبان أكبر من غير ما تتقص.

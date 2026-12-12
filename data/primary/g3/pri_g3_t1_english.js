@@ -145,6 +145,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Complete the sentences using your own words</b><br>a. My name is ______.<br>b. I’m ______ years old.<br>c. I’m from ______."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l1-ownwords.webp",
+                  "alt": "صورة تلميذين بيتكلموا قدام باب الفصل — المصدر: كتاب الطالب، ص ٨"
                 }
               ]
             },
@@ -154,6 +159,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen to the dialog and choose the correct response</b><br>A. “Hello, Sami. How are you?” — 1. See you later! 2. How are you? 3. I’m fine, thank you.<br>B. “Good morning, Rana!” — 1. Good night! 2. Good morning! 3. How do you do?<br>C. “Nice to meet you, Nada!” — 1. Good night! 2. Nice to meet you, too. 3. I’m fine, thank you.<br>D. “See you later!” — 1. Goodbye! 2. Good morning! 3. I’m fine, thank you."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l1-dialogs.webp",
+                  "alt": "أربع بطاقات حوار (A–D) فيها أطفال بيسلّموا ويسألوا «How are you?» — المصدر: كتاب الطالب، ص ٩",
+                  "tall": true
                 },
                 {
                   "t": "reveal",
@@ -375,6 +386,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, repeat, and practice</b><br>• I am funny. I make my friends laugh.<br>• He is friendly. He says hello to everyone.<br>• She is helpful when someone needs help.<br>• My teacher is tall. She can reach the top shelf.<br>• She has long hair. It looks nice.<br>• I have brown eyes and curly hair."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l3-people-small.webp",
+                  "alt": "صور صغيرة لتلامذة ومعلّمة بيتكلموا عن الشكل والشخصية — المصدر: كتاب الطالب، ص ١٣",
+                  "tall": true
                 },
                 {
                   "t": "img",
@@ -609,6 +626,11 @@ window.richLessonData = {
                   "html": "<b>Choose the correct answer</b><br>1. Mona has: a. short brown hair and blue eyes. b. long black hair and brown eyes. c. curly red hair and green eyes.<br>2. People like Mona because she is ______. a. tall b. pretty c. kind<br>3. It is good to ______ your friends when in need. a. tell jokes b. help c. play"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l3-mona.webp",
+                  "alt": "صورة بنت مبتسمة وفي إيديها زهور توليب — المصدر: كتاب الطالب، ص ١٨"
+                },
+                {
                   "t": "reveal",
                   "q": "1.",
                   "a": "b. long black hair and brown eyes"
@@ -677,6 +699,24 @@ window.richLessonData = {
                   "_exp": "(Picture matching; teach-only. In the book the picture of a girl sleeping is matched with “sleep” as the example.)"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l4-match.webp",
+                  "alt": "ثمان صور لأنشطة يومية جانب كلماتها: sleep · play · read · go to school · wake up · write · eat · watch TV — المصدر: كتاب الطالب، ص ١٩",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l4-routines.webp",
+                  "alt": "ست صور لأنشطة يومية: I brush my teeth · I go to school at 8 a.m. · I do my homework · I have breakfast · I make my bed · I wake up at 7 a.m. — المصدر: كتاب الطالب، ص ٢٠",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l4-order.webp",
+                  "alt": "ثمان صور لأنشطة يومية مع كلماتها للمطابقة والترتيب — المصدر: كتاب الطالب، ص ٢١",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>Look, read, and say</b><br>• I brush my teeth.<br>• I go to school at 8 a.m.<br>• I do my homework.<br>• I have breakfast.<br>• I make my bed.<br>• I wake up at 7 a.m."
                 },
@@ -698,6 +738,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Read about a student’s daily routine. Then, answer the questions below</b><br>Hello, I am Amir. Every day, I wake up at 6 a.m. I brush my teeth and get dressed. After I have breakfast, I go to school. I learn and play with my friends. After school, I go home and do my homework.<br><br>a. What time does Amir wake up?<br>b. What does Amir do after breakfast?<br>c. Where does Amir go after school?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l4-amri.webp",
+                  "alt": "صورة ولد بيدرس في الفصل — المصدر: كتاب الطالب، ص ٢٢"
                 },
                 {
                   "t": "reveal",
@@ -736,6 +781,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Read and complete with the words below</b><br>bed • brush • school • wake • homework<br>a. I ______ up in the morning.<br>b. I go to ______ every day.<br>c. I ______ my teeth when I wake up.<br>d. I do my ______ after school.<br>e. I make my ______ to keep it tidy."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l4-girl.webp",
+                  "alt": "صورة بنت بتكتب بالقلم في كراستها — المصدر: كتاب الطالب، ص ٢٤"
                 },
                 {
                   "t": "reveal",
@@ -838,6 +888,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "e.",
                   "a": "watch (derived)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l4-kids.webp",
+                  "alt": "رسمة لتلميذ قاعد على مكتبه بكتاب وزجاجة مياه — المصدر: كتاب الطالب، ص ٢٥"
                 },
                 {
                   "t": "teach",
