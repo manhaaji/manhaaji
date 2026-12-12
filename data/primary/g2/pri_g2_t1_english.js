@@ -2480,6 +2480,21 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Look, listen, and repeat</b> (ص50): Who is she? — <b>This is my mother.</b>"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p50-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p50-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p50-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٠"
                 }
               ]
             },
@@ -2540,6 +2555,41 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Label pictures of family members with the correct words</b> — سمِّ أفراد العائلة في الصورة (mother, father, sister, brother)."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p52-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٢"
                 }
               ]
             }
@@ -2590,6 +2640,21 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Reorder the words: father. / This / your / is",
                   "a": "This is your father. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p53-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p53-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p53-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٣"
                 }
               ]
             },
@@ -2613,6 +2678,16 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Trace the words:</b> mother – father – sister – brother – grandmother – grandfather."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p54-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p54-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٤"
                 }
               ]
             },
@@ -2671,6 +2746,26 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Write the missing letter: gl_e",
                   "a": "glue ✓ (u)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p55-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p55-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p55-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p55-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٥"
                 }
               ]
             },
@@ -2704,6 +2799,16 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Draw and label a family tree</b> (grandfather - grandmother - father - mother - brother - sister)."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p56-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p56-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٦"
                 }
               ]
             }
@@ -2723,6 +2828,66 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>My Life at Home</b><br>• <b>wake up</b> = أستيقظ<br>• <b>eat</b> = آكل<br>• <b>play</b> = ألعب<br>• <b>sleep</b> = أنام<br>• <b>brush</b> = أفرّش<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>walk</b> = أمشي<br><br>What do you do in the morning?<br>I <b>brush</b> my teeth.<br>I <b>play</b>."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-10.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-11.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-12.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p57-13.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٧"
                 }
               ]
             },
@@ -2752,6 +2917,26 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Write each sentence under the correct picture — (بنت تفرّش أسنانها)",
                   "a": "I brush my teeth at night. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p58-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p58-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p58-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p58-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٨"
                 }
               ]
             },
@@ -2797,6 +2982,26 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Choose the correct answer — (ولد يغسل وجهه) a) He reads a story. b) He washes his face. c) He eats a sandwich.",
                   "a": "b) He washes his face. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p59-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p59-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p59-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p59-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٥٩"
                 }
               ]
             }
@@ -2927,6 +3132,56 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Trace the words:</b> teeth – math – thumb."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-10.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u4-p61-11.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦١"
                 }
               ]
             },
@@ -2978,6 +3233,46 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Inside My Home</b><br>• <b>table</b> = طاولة<br>• <b>chair</b> = كرسي<br>• <b>bed</b> = سرير<br>• <b>door</b> = باب<br>• <b>window</b> = نافذة<br>• <b>lamp</b> = مصباح<br>• <b>cup</b> = كوب<br>• <b>plate</b> = طبق<br><br><b>Look around your classroom and talk with your friend</b><br>Where is the window?<br>The ball is under the table.<br>I see a pencil on the table."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p65-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٥"
                 }
               ]
             },
@@ -3007,6 +3302,36 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Where is the bed?",
                   "a": "The bed is in the bedroom. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p66-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p66-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p66-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p66-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p66-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٦"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p66-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٦"
                 }
               ]
             },
@@ -3046,6 +3371,31 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Read and complete — 3. The cat is ____ the house. (القطة بجانب البيت)",
                   "a": "next to ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p67-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p67-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p67-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p67-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٧"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p67-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٧"
                 }
               ]
             },
@@ -3090,6 +3440,36 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Look and answer — Where are the flowers? (صورة الحديقة)",
                   "a": "They are in the garden. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p68-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p68-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p68-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p68-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p68-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٨"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p68-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٨"
                 }
               ]
             }
@@ -3114,6 +3494,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Reorder the words: are / garden. / There / flowers / in / the",
                   "a": "There are flowers in the garden. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p69-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٦٩"
                 }
               ]
             },
@@ -3133,6 +3518,16 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Trace the words:</b> table – chair – bed – living room – window – lamp – cup – plate – kitchen – bathroom – bedroom – door."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p70-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٠"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p70-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٠"
                 }
               ]
             }
@@ -3160,6 +3555,31 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Write 1 sentence about your favorite room. Then, draw it.</b><br>استخدم الكلمات: lamp, desk, chair, bed, table, window, in, on, next to, bedroom."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p72-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p72-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p72-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p72-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p72-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٢"
                 }
               ]
             },
@@ -3233,6 +3653,31 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Draw and label 3 things you use every day at home</b> (e.g., window, cup, table)."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p73-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p73-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p73-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p73-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p73-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٣"
                 }
               ]
             }
@@ -3252,6 +3697,56 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Actions At Home</b><br>• <b>cook</b> = أطبخ<br>• <b>clean</b> = أنظّف<br>• <b>eat</b> = آكل<br>• <b>sleep</b> = أنام<br>• <b>watch</b> = أشاهد<br>• <b>read</b> = أقرأ<br>• <b>wash</b> = أغسل<br>• <b>sit</b> = أجلس<br>• <b>help</b> = أساعد<br><br><b>Pair up and ask each other questions</b><br>What do you do at home?<br>I clean my room.<br>My father watches TV.<br>I help my mother cook."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-9.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-10.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p74-11.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٤"
                 }
               ]
             },
@@ -3276,6 +3771,21 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Write the correct sentence under the picture — العائلة تطبخ",
                   "a": "My mother cooks dinner. ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p75-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p75-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٥"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p75-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٥"
                 }
               ]
             },
@@ -3436,6 +3946,46 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Match the word to the picture — فرشاة الأسنان",
                   "a": "brush ✓"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-1.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-2.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-3.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-4.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-5.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-6.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-7.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u5-p79-8.webp",
+                  "alt": "صورة من تمرين الكتاب — المصدر: كتاب الطالب، ص ٧٩"
                 }
               ]
             },
