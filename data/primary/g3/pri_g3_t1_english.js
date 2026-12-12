@@ -185,7 +185,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Match the pictures to the correct classroom rule</b><br>Be kind. • Listen carefully. • Sit down. • Raise your hand. • Keep your classroom clean. • Don’t shout.<br>(Picture matching; look at the photos in the book page.)"
+                  "html": "<b>Match the pictures to the correct classroom rule</b><br>Be kind. • Listen carefully. • Sit down. • Raise your hand. • Keep your classroom clean. • Don’t shout.",
+                  "_exp": "(Picture matching; look at the photos in the book page.)"
                 }
               ]
             },
@@ -467,7 +468,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Let’s practice and play!</b><br>Find and circle the words in the crossword puzzle below. Remember: straight lines only!<br>Words to Find: happy • kind • funny • sad • shy<br>(Word search; teach-only, see the grid in the book. HAPPY is circled as the example.)"
+                  "html": "<b>Let’s practice and play!</b><br>Find and circle the words in the crossword puzzle below. Remember: straight lines only!<br>Words to Find: happy • kind • funny • sad • shy",
+                  "_exp": "(Word search; teach-only, see the grid in the book. HAPPY is circled as the example.)"
                 }
               ]
             },
@@ -560,22 +562,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Black (from the text) ✓"
+                  "a": "Black"
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "She is very friendly, kind, and funny. (from the text) ✓"
+                  "a": "She is very friendly, kind, and funny."
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "Everyone (from the text) ✓"
+                  "a": "Everyone"
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "She always tells jokes and helps her friends. (from the text) ✓"
+                  "a": "She always tells jokes and helps her friends."
                 },
                 {
                   "t": "teach",
@@ -584,7 +586,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "b. long black hair and brown eyes (from the text) ✓"
+                  "a": "b. long black hair and brown eyes"
                 },
                 {
                   "t": "reveal",
@@ -646,7 +648,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Match the words to the pictures</b><br>sleep • play • read • go to school • wake up • write • eat • watch TV<br>(Picture matching; teach-only. In the book the picture of a girl sleeping is matched with “sleep” as the example.)"
+                  "html": "<b>Match the words to the pictures</b><br>sleep • play • read • go to school • wake up • write • eat • watch TV",
+                  "_exp": "(Picture matching; teach-only. In the book the picture of a girl sleeping is matched with “sleep” as the example.)"
                 },
                 {
                   "t": "teach",
@@ -654,7 +657,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Look, read, and order</b><br>Daily Routines: wake up • eat breakfast • do homework • watch TV • sleep • go to school • read • play<br>(Number the pictures in order; teach-only.)"
+                  "html": "<b>Look, read, and order</b><br>Daily Routines: wake up • eat breakfast • do homework • watch TV • sleep • go to school • read • play",
+                  "_exp": "(Number the pictures in order; teach-only.)"
                 }
               ]
             },
@@ -673,21 +677,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "At 6 a.m. (from the text) ✓"
+                  "a": "At 6 a.m."
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "He goes to school. (from the text) ✓"
+                  "a": "He goes to school."
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "He goes home. (from the text) ✓"
+                  "a": "He goes home."
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Write 3-4 sentences using the words below</b><br>every day – wake up – eat breakfast – study – play<br>(Open writing; teach-only.)"
+                  "html": "<b>Write 3-4 sentences using the words below</b><br>every day – wake up – eat breakfast – study – play",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             },
@@ -830,26 +835,27 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "1.",
-                  "a": "Her name is Sara. (from the text) ✓"
+                  "a": "Her name is Sara."
                 },
                 {
                   "t": "reveal",
                   "q": "2.",
-                  "a": "She goes to school. (from the text) ✓"
+                  "a": "She goes to school."
                 },
                 {
                   "t": "reveal",
                   "q": "3.",
-                  "a": "She is tall. (from the text) ✓"
+                  "a": "She is tall."
                 },
                 {
                   "t": "reveal",
                   "q": "4.",
-                  "a": "Yes, she does. (from the text) ✓"
+                  "a": "Yes, she does."
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Write your daily routine (4-5 sentences) using the present simple</b><br>(Open writing; teach-only.)"
+                  "html": "<b>Write your daily routine (4-5 sentences) using the present simple</b>",
+                  "_exp": "(Open writing; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -899,11 +905,13 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.2 Match each word to the picture</b><br>grandmother • sister • father • mother • grandfather<br>(Picture exercise; teach-only, see the pictures in the book.)"
+                  "html": "<b>Match each word with its correct picture</b><br>grandmother • sister • father • mother • grandfather",
+                  "_exp": "(Picture exercise; teach-only, see the pictures in the book.)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.3 Write the correct word</b><br>sister • father • grandmother<br>(Look at the 3 pictures and write the word under each. The book does not print an answer key: الكتاب لا يحدد.)"
+                  "html": "<b>Write the correct word</b><br>sister • father • grandmother",
+                  "_exp": "(Look at the 3 pictures and write the word under each. The book does not print an answer key: الكتاب لا يحدد.)"
                 }
               ]
             },
@@ -921,7 +929,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.4 Complete with My / His / Her</b><br>a. Amira has a kite. ___ kite is flying high.<br>b. I have a balloon. ___ balloon is yellow.<br>c. Nader has a book. ___ book is new.<br>d. I have a pet. ___ pet is a rabbit."
+                  "html": "<b>Fill in the blanks</b><br>My • His • Her<br>a. Amira has a kite. ___ kite is flying high.<br>b. I have a balloon. ___ balloon is yellow.<br>c. Nader has a book. ___ book is new.<br>d. I have a pet. ___ pet is a rabbit."
                 },
                 {
                   "t": "reveal",
@@ -945,7 +953,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.5 Complete with his / her / my</b><br>a. This is ___ bag. I take it to school.<br>b. That is Adam. ___ book is blue.<br>c. Sara loves drawing. ___ pictures are nice.<br>d. Dina has a cat. ___ cat is cute.<br>e. This is Laila. ___ dress is pink."
+                  "html": "<b>Fill in the blanks</b><br>his • her • my<br>a. This is ___ bag. I take it to school.<br>b. That is Adam. ___ book is blue.<br>c. Sara loves drawing. ___ pictures are nice.<br>d. Dina has a cat. ___ cat is cute.<br>e. This is Laila. ___ dress is pink."
                 },
                 {
                   "t": "reveal",
@@ -974,7 +982,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.6 Reorder the words</b><br>a. name - Ahmed - His - is<br>b. is - sister - kind - My<br>c. uncle - is - My - a - police officer<br>d. car - His - black - is<br>e. cousin - tall - is - Her"
+                  "html": "<b>Reorder the words to form sentences</b><br>a. name - Ahmed - His - is<br>b. is - sister - kind - My<br>c. uncle - is - My - a - police officer<br>d. car - His - black - is<br>e. cousin - tall - is - Her"
                 },
                 {
                   "t": "reveal",
@@ -1003,7 +1011,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.7 Fill in: father - grandfather - cousin - mother</b><br>a. My ___ is old.<br>b. My ___ and ___ cook dinner.<br>c. I love to play with my ___."
+                  "html": "<b>Fill in the blanks</b><br>father • grandfather • cousin • mother<br>a. My ___ is old.<br>b. My ___ and ___ cook dinner.<br>c. I love to play with my ___."
                 },
                 {
                   "t": "reveal",
@@ -1037,7 +1045,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Talk about your favorite celebration</b><br>Eid Al-Fitr • Sham El-Nessim • Mother’s Day • 6th of October"
+                  "html": "<b>Discuss your favorite celebration with your teacher</b><br>Eid Al-Fitr • Sham El-Nessim • Mother’s Day • 6th of October"
                 },
                 {
                   "t": "teach",
@@ -1045,15 +1053,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.3 Draw your favorite celebration</b><br>(Drawing activity; teach-only.)"
+                  "html": "<b>Draw your favorite celebration</b>",
+                  "_exp": "(Drawing activity; teach-only.)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.4 Look at the pictures and write the celebrations</b><br>(Pictures of Eid Al-Fitr and Mother’s Day; write the name of each celebration. The book does not print an answer key: الكتاب لا يحدد.)"
+                  "html": "<b>Look at the pictures and write the celebrations</b>",
+                  "_exp": "(Pictures of Eid Al-Fitr and Mother’s Day; write the name of each celebration. The book does not print an answer key: الكتاب لا يحدد.)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.5 Write the correct answer</b><br>Look at the 4 pictures: Eid Al-Fitr • Mother’s Day • 6th of October • Sham El-Nessim"
+                  "html": "<b>Write the correct answer</b><br>Sham El-Nessim • Mother’s Day • Eid Al-Fitr • 6th of October"
                 },
                 {
                   "t": "reveal",
@@ -1077,7 +1087,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.6 Write 3-4 sentences about your favorite celebration, then present them.</b> (Open writing; teach-only.)"
+                  "html": "<b>Write 3-4 sentences about your favorite celebration.</b>",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             },
@@ -1124,7 +1135,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.5 Read the sentences and circle the words with the sound /gz/</b><br>1. I have an exam today.<br>2. I see the exit sign.<br>3. She ran to the exit.<br>4. The exam was easy."
+                  "html": "<b>Let’s play and learn! Riddles</b><br>“I start with E and have an X, I’m where you leave - take a guess! What am I?”<br>“I ask you questions, big and small. You have to answer them all! What am I?”",
+                  "_exp": "(Riddles from the book. Answers: exit, exam.)"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Read the sentences and circle the words with the sound /gz/</b><br>1. I have an exam today.<br>2. I see the exit sign.<br>3. She ran to the exit.<br>4. The exam was easy."
                 },
                 {
                   "t": "reveal",
@@ -1205,7 +1221,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Write 3-4 sentences about how your family helps you, then present to your classmates.</b> (Open writing; teach-only.)"
+                  "html": "<b>Write 3-4 sentences about how your family helps you</b><br>Present what you have written to your classmates.",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             },
@@ -1277,7 +1294,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Riddles</b><br>“You press a button, I make a sound, A memory saved, forever found. What am I?”<br>“I help you call your friend today, Even if they’re far away. What am I?” (Answers are not printed; teach-only.)"
+                  "html": "<b>Riddles</b><br>“You press a button, I make a sound, A memory saved, forever found. What am I?”<br>“I help you call your friend today, Even if they’re far away. What am I?”",
+                  "_exp": "(Answers are not printed; teach-only.)"
                 }
               ]
             }
@@ -1304,7 +1322,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Write 3-4 sentences about what you want to be when you grow up, then present them.</b> (Open writing; teach-only.)"
+                  "html": "<b>Write 3-4 sentences about what you want to be when you grow up</b><br>Present what you have written to your classmates.",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             },
@@ -1313,11 +1332,13 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Look, read, and match</b> doctor • teacher • baker • farmer • pilot to the pictures. <b>Listen, write, and say</b> I am a ___ / She is a ___ / He is a ___ under each picture. (Picture exercises; teach-only.)"
+                  "html": "<b>Look, read, and match</b> doctor • teacher • baker • farmer • pilot to the pictures. <b>Listen, write, and say</b> I am a ___ / She is a ___ / He is a ___ under each picture.",
+                  "_exp": "(Picture exercises; teach-only.)"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Complete the sentences</b><br>a. My mother is a ______.<br>b. My father is a ______.<br>c. My uncle is a ______.<br>d. My aunt is a ______.<br>(Answers depend on your family; teach-only.)"
+                  "html": "<b>Complete the sentences</b><br>a. My mother is a ______.<br>b. My father is a ______.<br>c. My uncle is a ______.<br>d. My aunt is a ______.",
+                  "_exp": "(Answers depend on your family; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -1391,7 +1412,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.2 Look, listen, and number the picture</b><br>(Picture exercise: write numbers 1-6 on the pictures of the library, supermarket, museum, park, train station and house. Example given in the book: library = 2. The order depends on the audio, which is not printed: الكتاب لا يحدد.)"
+                  "html": "<b>Look, listen, and number the picture</b>",
+                  "_exp": "(Picture exercise: write numbers 1-6 on the pictures of the library, supermarket, museum, park, train station and house. Example given in the book: library = 2. The order depends on the audio, which is not printed: الكتاب لا يحدد.)"
                 },
                 {
                   "t": "teach",
@@ -1429,7 +1451,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Youssef’s Busy Day</b><br>Youssef left his house early in the morning. First, he went to the library to read a book. Then, he and his mom went shopping at the supermarket. They passed the train station and saw a big train. After lunch, they visited the museum. In the afternoon, they played at the park. What a fun and busy day!"
+                  "html": "<b>Youssef’s Busy Day</b><br>Youssef left his <b>house</b> early in the morning. First, he went to the <b>library</b> to read a book. Then, he and his mom went shopping at the <b>supermarket</b>. They passed the <b>train station</b> and saw a big train. After lunch, they visited the <b>museum</b>. In the afternoon, they played at the <b>park</b>. What a fun and busy day!"
                 },
                 {
                   "t": "teach",
@@ -1684,7 +1706,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Ex.6 Circle the words that have the /k/ sound</b><br>a. rain – duck – pen<br>b. dog – broke – stick<br>c. man – sing – pack<br>d. line – log – lock"
+                  "html": "<b>Circle the words that have the /k/ sound</b><br>a. rain – duck – pen<br>b. dog – broke – stick<br>c. man – sing – pack<br>d. line – log – lock"
                 },
                 {
                   "t": "reveal",
@@ -1717,7 +1739,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Add a period or question mark</b><br>a. Do you like going to the amusement park<br>b. We went to the supermarket yesterday<br>c. Where is the nearest hospital<br>d. I saw the Pyramids with my family<br>e. Did you visit the Cairo Tower last year"
+                  "html": "<b>Add a \"period\" or \"question mark\" to the sentences below</b><br>a. Do you like going to the amusement park<br>b. We went to the supermarket yesterday<br>c. Where is the nearest hospital<br>d. I saw the Pyramids with my family<br>e. Did you visit the Cairo Tower last year"
                 },
                 {
                   "t": "reveal",
@@ -1804,7 +1826,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Samy and the Toy Car</b><br>One day, Samy was playing in his room when his toy car rolled under the couch. He looked for it behind the curtain and in front of the TV, but it was gone. Then, he checked between the two chairs. Samy found the car but it was stuck. His sister came to help. She used a stick to pull it out from under the couch. Samy was so happy! He put the toy car on the table and smiled."
+                  "html": "<b>Samy and the Toy Car</b><br>One day, Samy was playing in his room when his toy car rolled under the couch. He looked for it behind the curtain and in front of the TV, but it was gone. Then, he <b>checked</b> between the two chairs. Samy found the car but it was <b>stuck</b>. His sister came to help. She used a <b>stick</b> to pull it out from under the couch. Samy was so happy! He put the toy car on the table and smiled."
                 },
                 {
                   "t": "teach",
@@ -1817,7 +1839,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Draw a picture of a ball under a table and another picture of a ball on the table.</b> (Drawing exercise; teach-only.)"
+                  "html": "<b>Draw a picture of a ball under a table and another picture of a ball on the table.</b>",
+                  "_exp": "(Drawing exercise; teach-only.)"
                 }
               ]
             }
@@ -1883,7 +1906,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Write one sentence using a past tense action.</b> Example: I helped my friend. (Open writing; teach-only.)"
+                  "html": "<b>Write one sentence using a past tense action.</b> Example: I helped my friend.",
+                  "_exp": "(Open writing; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -2187,7 +2211,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>9. Write 3-4 sentences about a landmark you visited in Egypt.</b> (Open writing; teach-only.)"
+                  "html": "<b>9. Write 3-4 sentences about a landmark you visited in Egypt.</b>",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             },
@@ -2196,7 +2221,8 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>10. Let’s practice sentences</b><br>a. Write a sentence using the present tense.<br>b. Write a sentence using the past tense.<br>c. Write a sentence using an adjective. (Open writing; teach-only.)"
+                  "html": "<b>10. Let’s practice sentences</b><br>a. Write a sentence using the present tense.<br>b. Write a sentence using the past tense.<br>c. Write a sentence using an adjective.",
+                  "_exp": "(Open writing; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -2422,7 +2448,8 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>1. Read the story again and answer the questions</b><br>a. Where did Adam and Omar go?<br>b. What was the problem?<br>c. How did they solve it? (Written answers; teach-only.)"
+                  "html": "<b>1. Read the story again and answer the questions</b><br>a. Where did Adam and Omar go?<br>b. What was the problem?<br>c. How did they solve it?",
+                  "_exp": "(Written answers; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -2708,7 +2735,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>5. Read and answer</b><br>a. What did Sara feel when she fell?<br>b. How did Sara feel after her friend helped her? (Written answers; teach-only.)"
+                  "html": "<b>5. Read and answer</b><br>a. What did Sara feel when she fell?<br>b. How did Sara feel after her friend helped her?",
+                  "_exp": "(Written answers; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -2735,7 +2763,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Read again and write the past tense verbs in the story</b> (Written answer; teach-only.)<br><b>3. Write one sentence to express your feelings</b><br>Example: “I felt happy when I received a gift” (Open writing; teach-only.)"
+                  "html": "<b>2. Read again and write the past tense verbs in the story</b>",
+                  "_exp": "(Open writing; teach-only.)"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>3. Write one sentence to express your feelings</b><br>Example: “I felt happy when I received a gift”"
                 }
               ]
             },
@@ -2845,7 +2878,8 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>My Feelings</b><br>Draw a small picture of yourself feeling happy, sad, scared, angry, or tired then write a sentence about your feelings. For example: I felt excited.<br>Now write a sentence using the past tense. Example: I felt happy when I saw my friend. (Drawing and open writing; teach-only.)"
+                  "html": "<b>My Feelings</b><br>Draw a small picture of yourself feeling happy, sad, scared, angry, or tired then write a sentence about your feelings. For example: I felt excited.<br>Now write a sentence using the past tense. Example: I felt happy when I saw my friend.",
+                  "_exp": "(Drawing and open writing; teach-only.)"
                 }
               ]
             }
@@ -2905,7 +2939,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Read and number the sentences</b> (8 is given)<br>• Ahmed donates clothes. (8)<br>• The boys win the football match.<br>• Lina hugs her friend because she cares.<br>• The boys cheer for Omar in his football match.<br>• Sara shares food with her sister.<br>• You should tidy up your bed."
+                  "html": "<b>2. Read and number the sentences</b><br>• Ahmed donates clothes. (8)<br>• The boys win the football match.<br>• Lina hugs her friend because she cares.<br>• The boys cheer for Omar in his football match.<br>• Sara shares food with her sister.<br>• You should tidy up your bed."
                 },
                 {
                   "t": "reveal",
@@ -2977,7 +3011,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Write a sentence about helping at home</b><br>Example: I wash the dishes. (Open writing; teach-only.)"
+                  "html": "<b>2. Write a sentence about helping at home</b><br>Example: I wash the dishes.",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             }
@@ -3009,7 +3044,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>1. Listen and fill in the missing letter</b> 1. _ u m • 2. d o _ • 3. _ o o d • 4. _ r e e n • 5. b i _<br><b>2. Rearrange the letters to make a word</b> 1. m g u • 2. g d o • 3. o g o d • 4. g n e e r • 5. g i b"
+                  "html": "<b>1. Listen and fill in the missing letter</b> 1. _ u m • 2. d o _ • 3. _ o o d • 4. _ r e e n • 5. b i _"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>2. Rearrange the letters to make a word</b> 1. m g u • 2. g d o • 3. o g o d • 4. g n e e r • 5. g i b"
                 },
                 {
                   "t": "reveal",
@@ -3038,27 +3077,27 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2.1 m g u",
+                  "q": "1. m g u",
                   "a": "gum (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.2 g d o",
+                  "q": "2. g d o",
                   "a": "dog (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.3 o g o d",
+                  "q": "3. o g o d",
                   "a": "good (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.4 g n e e r",
+                  "q": "4. g n e e r",
                   "a": "green (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.5 g i b",
+                  "q": "5. g i b",
                   "a": "big (derived)"
                 }
               ]
@@ -3115,7 +3154,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>3. Write a sentence using an action verb</b> Example: I help my mother with chores at home.<br><b>4. Write one sentence about how Salma and Youssef worked together</b> Example: Salma and Youssef worked together and shared ideas. (Open writing; teach-only.)"
+                  "html": "<b>3. Write a sentence using an action verb</b> Example: I help my mother with chores at home.<br><b>4. Write one sentence about how Salma and Youssef worked together</b> Example: Salma and Youssef worked together and shared ideas.",
+                  "_exp": "(Open writing; teach-only.)"
                 },
                 {
                   "t": "teach",
@@ -3247,71 +3287,79 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>1. Listen and fill in the missing letter</b> 1. _ iraffe • 2. E _ ypt • 3. pa _ e • 4. hu _ e<br><b>2. Rearrange the letters to make a word</b> 1. f f a g i r e • 2. t p y e g • 3. g e p a • 4. g e u h<br><b>3. Choose the correct word that has the soft “g” sound</b><br>1. game - giraffe - goat<br>2. garden - Egypt - good<br>3. page - gate - pen<br>4. hug - huge - house<br>5. make - magic - map"
+                  "html": "<b>1. Listen and fill in the missing letter</b> 1. _ iraffe • 2. E _ ypt • 3. pa _ e • 4. hu _ e"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>2. Rearrange the letters to make a word</b> 1. f f a g i r e • 2. t p y e g • 3. g e p a • 4. g e u h"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>3. Choose the correct word that has the soft “g” sound</b><br>1. game - giraffe - goat<br>2. garden - Egypt - good<br>3. page - gate - pen<br>4. hug - huge - house<br>5. make - magic - map"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.1",
+                  "q": "1.",
                   "a": "g: giraffe (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.2",
+                  "q": "2.",
                   "a": "g: Egypt (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.3",
+                  "q": "3.",
                   "a": "g: page (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "1.4",
+                  "q": "4.",
                   "a": "g: huge (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.1",
+                  "q": "1.",
                   "a": "giraffe (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.2",
+                  "q": "2.",
                   "a": "Egypt (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.3",
+                  "q": "3.",
                   "a": "page (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "2.4",
+                  "q": "4.",
                   "a": "huge (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.1",
+                  "q": "1.",
                   "a": "giraffe (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.2",
+                  "q": "2.",
                   "a": "Egypt (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.3",
+                  "q": "3.",
                   "a": "page (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.4",
+                  "q": "4.",
                   "a": "huge (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "3.5",
+                  "q": "5.",
                   "a": "magic (derived)"
                 }
               ]
@@ -3339,7 +3387,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Complete the following dialog, and practice with a friend</b><br><b>Student A:</b> Hello! Who do you help at school?<br><b>Student B:</b> I help my friends at school.<br><b>Student A:</b> What does she do to help her community?<br><b>Student B:</b> She donates old books to the library.<br><b>Student A:</b> What do you do in the garden?<br><b>Student B:</b> We ______ in the garden.<br><b>Student A:</b> What do they do ______?<br><b>Student B:</b> They clean the classroom every day.<br><b>Students A:</b> What do you do to help your community?<br><b>Students B:</b> ______ (Open answers; teach-only.)"
+                  "html": "<b>2. Complete the following dialog, and practice with a friend</b><br><b>Student A:</b> Hello! Who do you help at school?<br><b>Student B:</b> I help my friends at school.<br><b>Student A:</b> What does she do to help her community?<br><b>Student B:</b> She donates old books to the library.<br><b>Student A:</b> What do you do in the garden?<br><b>Student B:</b> We ______ in the garden.<br><b>Student A:</b> What do they do ______?<br><b>Student B:</b> They clean the classroom every day.<br><b>Students A:</b> What do you do to help your community?<br><b>Students B:</b> ______",
+                  "_exp": "(Open answers; teach-only.)"
                 }
               ]
             },
@@ -3448,7 +3497,8 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>5. Draw a picture of yourself and a friend as a team helping out in the community, and write a sentence about it</b><br>Example: We clean the streets. (Drawing and open writing; teach-only.)"
+                  "html": "<b>5. Draw a picture of yourself and a friend as a team helping out in the community, and write a sentence about it</b><br>Example: We clean the streets.",
+                  "_exp": "(Drawing and open writing; teach-only.)"
                 }
               ]
             }
@@ -3508,7 +3558,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Read and number</b> (5 is given)<br>• Samer practices football. (5)<br>• Laila has a plan for the future.<br>• Karim has a goal to be a doctor.<br>• Mariam celebrates passing the exam.<br>• You should take a step to be a better student.<br>• Nour tries hard to be a great swimmer."
+                  "html": "<b>2. Read and number</b><br>• Samer practices football. (5)<br>• Laila has a plan for the future.<br>• Karim has a goal to be a doctor.<br>• Mariam celebrates passing the exam.<br>• You should take a step to be a better student.<br>• Nour tries hard to be a great swimmer.",
+                  "_exp": "(5 is given)"
                 },
                 {
                   "t": "reveal",
@@ -3560,7 +3611,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Write one sentence using the present continuous</b> Example: I am trying to be a better student. (Open writing; teach-only.)"
+                  "html": "<b>2. Write one sentence using the present continuous</b> Example: I am trying to be a better student.",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             }
@@ -3602,7 +3654,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "She is spraying water everywhere. (derived; the book prints “every where” as two words)"
+                  "a": "She is spraying water everywhere.",
+                  "_exp": "(derived; the book prints “every where” as two words)"
                 },
                 {
                   "t": "reveal",
@@ -3629,46 +3682,50 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>5. Write the correct three-letter cluster (spr, spl, str, scr)</b><br>1. __ing • 2. __ash • 3. __eet • 4. __een<br><b>6. Rearrange the letters</b> 1. gsnirp • 2. srteet • 3. hsalps • 4. erscen"
+                  "html": "<b>5. Write the correct three-letter cluster (spr, spl, str, scr)</b><br>1. __ing • 2. __ash • 3. __eet • 4. __een"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>6. Rearrange the letters</b> 1. gsnirp • 2. srteet • 3. hsalps • 4. erscen"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.1",
+                  "q": "1.",
                   "a": "spr (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.2",
+                  "q": "2.",
                   "a": "spl (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.3",
+                  "q": "3.",
                   "a": "str (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "5.4",
+                  "q": "4.",
                   "a": "scr (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.1",
+                  "q": "1.",
                   "a": "spring (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.2",
+                  "q": "2.",
                   "a": "street (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.3",
+                  "q": "3.",
                   "a": "splash (derived)"
                 },
                 {
                   "t": "reveal",
-                  "q": "6.4",
+                  "q": "4.",
                   "a": "screen (derived)"
                 }
               ]
@@ -3687,7 +3744,16 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Circle verbs in the present continuous, and write Mona’s goal</b> (Open answer; teach-only.)<br><b>3. Write one sentence about what Mona is doing to reach her goal</b> Example: Mona is practicing every day.<br><b>4. Write one sentence about something you are practicing</b> (Open writing; teach-only.)"
+                  "html": "<b>2. Circle verbs in the present continuous, and write Mona’s goal</b>",
+                  "_exp": "(Open writing; teach-only.)"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>3. Write one sentence about what Mona is doing to reach her goal</b> Example: Mona is practicing every day."
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>4. Write one sentence about something you are practicing</b>"
                 },
                 {
                   "t": "teach",
@@ -3763,7 +3829,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>3. Write a story about achieving a goal and share it with the class</b><br>Use this story frame: First, I wanted to ____. Then, I ____. After that, I ____. Finally, I felt ____. (Open writing; teach-only.)"
+                  "html": "<b>3. Write a story about achieving a goal and share it with the class</b><br>Use this story frame: First, I wanted to ____. Then, I ____. After that, I ____. Finally, I felt ____.",
+                  "_exp": "(Open writing; teach-only.)"
                 }
               ]
             }
@@ -3786,7 +3853,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>2. Write one sentence about what Yara did to reach her goal</b> Example: Yara practiced every day.<br><b>3. Write the action verbs in the story</b> (Open answer; teach-only.)"
+                  "html": "<b>2. Write one sentence about what Yara did to reach her goal</b> Example: Yara practiced every day.",
+                  "_exp": "(Open answer; teach-only.)"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>3. Write the action verbs in the story</b>"
                 },
                 {
                   "t": "teach",
@@ -3814,7 +3886,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>5. Draw a picture of yourself practicing. Then, complete the sentence.</b><br>I practiced ____ and felt proud. (Drawing and open writing; teach-only.)"
+                  "html": "<b>5. Draw a picture of yourself practicing. Then, complete the sentence.</b><br>I practiced ____ and felt proud.",
+                  "_exp": "(Drawing and open writing; teach-only.)"
                 }
               ]
             }
@@ -3895,7 +3968,11 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>3. Fill in the missing letters</b> (good - giraffe - screen - city - cake - split)<br>a. c _ _ e • b. _ _ t y • c. g _ _ d • d. _ _ r a f f e • e. s _ _ e e n • f. _ _ l i t<br><b>4. Rearrange the letters</b> (cake - screen - splash - city - face - street)<br>a. s r t t e e • b. e r s c e n • c. c e a k • d. c a f e • e. t i y c • f. p l s a h s"
+                  "html": "<b>3. Fill in the missing letters</b> (good - giraffe - screen - city - cake - split)<br>a. c _ _ e • b. _ _ t y • c. g _ _ d • d. _ _ r a f f e • e. s _ _ e e n • f. _ _ l i t"
+                },
+                {
+                  "type": "teach",
+                  "html": "<b>4. Rearrange the letters</b> (cake - screen - splash - city - face - street)<br>a. s r t t e e • b. e r s c e n • c. c e a k • d. c a f e • e. t i y c • f. p l s a h s"
                 },
                 {
                   "t": "reveal",
@@ -4018,22 +4095,22 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "a.",
-                  "a": "are building ✓"
+                  "a": "are building"
                 },
                 {
                   "t": "reveal",
                   "q": "b.",
-                  "a": "is touching ✓"
+                  "a": "is touching"
                 },
                 {
                   "t": "reveal",
                   "q": "c.",
-                  "a": "is practicing ✓"
+                  "a": "is practicing"
                 },
                 {
                   "t": "reveal",
                   "q": "d.",
-                  "a": "is playing ✓"
+                  "a": "is playing"
                 },
                 {
                   "t": "teach",
@@ -4132,123 +4209,125 @@ window.richLessonData = {
           ]
         }
       ]
-    }
-  ,
-{
- "title": "مسرد المصطلحات (Glossary) — ص١١٨–١١٩",
- "sections": [
-  {
-   "title": "Action Words",
-   "steps": [
+    },
     {
-     "title": "Action Words",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>play</b> — To do fun activities<br><b>read</b> — To look at and understand words in a book<br><b>eat</b> — To put food in the mouth and swallow it<br><b>sleep</b> — To rest the body by closing eyes and being inactive<br><b>write</b> — To form letters or words on a surface<br><b>help</b> — To do something for someone else<br><b>fix</b> — To repair or make something work<br><b>share</b> — To give part of something to someone else<br><b>clean</b> — To remove dirt from something<br><b>donate</b> — To give something to help others<br><b>plan</b> — To think about and arrange something ahead of time<br><b>agree</b> — To have the same opinion<br><b>pass</b> — To move something to another person<br><b>score</b> — To get a point or goal in a game<br><b>win</b> — To be the best or come first in something<br><b>cheer</b> — To shout in happiness or support<br><b>plant</b> — To put a seed or plant into the ground<br><b>draw</b> — To make a picture using a pen or pencil<br><b>smile</b> — To show happiness with your mouth<br><b>climb</b> — To go up something using feet and hands<br><b>jump</b> — To push yourself into the air using your legs<br><b>carry</b> — To hold and move something<br><b>shout</b> — To speak very loudly"
-      }
-     ]
+      "id": 7,
+      "title": "مسرد المصطلحات (Glossary) — ص١١٨–١١٩",
+      "description": "مسرد كلمات وعبارات الكتاب كله مقسّم بتصنيفات الوزارة: أفعال، كلمات الفصل، أصوات الحروف، حروف الجر، الروتين اليومي، التحيات، وصف الناس، وأفراد الأسرة. الكلمات وتعريفاتها منقولة حرفيًا من كتاب الوزارة (الصف الثالث الابتدائي، الترم الأول 2026/2027).",
+      "sections": [
+        {
+          "title": "Action Words",
+          "steps": [
+            {
+              "title": "Action Words",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>play</b> — To do fun activities<br><b>read</b> — To look at and understand words in a book<br><b>eat</b> — To put food in the mouth and swallow it<br><b>sleep</b> — To rest the body by closing eyes and being inactive<br><b>write</b> — To form letters or words on a surface<br><b>help</b> — To do something for someone else<br><b>fix</b> — To repair or make something work<br><b>share</b> — To give part of something to someone else<br><b>clean</b> — To remove dirt from something<br><b>donate</b> — To give something to help others<br><b>plan</b> — To think about and arrange something ahead of time<br><b>agree</b> — To have the same opinion<br><b>pass</b> — To move something to another person<br><b>score</b> — To get a point or goal in a game<br><b>win</b> — To be the best or come first in something<br><b>cheer</b> — To shout in happiness or support<br><b>plant</b> — To put a seed or plant into the ground<br><b>draw</b> — To make a picture using a pen or pencil<br><b>smile</b> — To show happiness with your mouth<br><b>climb</b> — To go up something using feet and hands<br><b>jump</b> — To push yourself into the air using your legs<br><b>carry</b> — To hold and move something<br><b>shout</b> — To speak very loudly"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Classroom Words",
+          "steps": [
+            {
+              "title": "Classroom Words",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Raise your hand</b> — To lift your hand to ask or answer a question<br><b>Sit down</b> — To take a seat<br><b>Listen carefully</b> — To pay attention with your ears<br><b>Keep your classroom clean</b> — To make sure the classroom is tidy<br><b>Don’t shout</b> — To avoid speaking loudly<br><b>Open your book</b> — To start reading or looking in a book<br><b>May I go to the bathroom?</b> — Asking for permission to leave for the toilet<br><b>class</b> — A group of students learning together<br><b>school</b> — A place where children go to learn<br><b>teacher</b> — A person who helps students learn<br><b>student</b> — A person who is learning in a school"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Phonics",
+          "steps": [
+            {
+              "title": "Phonics",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>what</b> — A question word, begins with the sound /wh/<br><b>phone</b> — A device used to call someone<br><b>exam</b> — A test<br><b>buzz</b> — A sound made by bees<br><b>duck</b> — A water bird that quacks<br><b>cat</b> — A small domestic animal<br><b>city</b> — A large town<br><b>go</b> — To move or travel to a place<br><b>giraffe</b> — A tall African animal with a long neck"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prepositions",
+          "steps": [
+            {
+              "title": "Prepositions",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>on</b> — On top of something<br><b>in</b> — Inside something<br><b>under</b> — Beneath something<br><b>next to</b> — Beside<br><b>between</b> — In the middle of two things<br><b>behind</b> — At the back of something<br><b>in front of</b> — Before or ahead of something"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Daily Routines",
+          "steps": [
+            {
+              "title": "Daily Routines",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>wake up</b> — To stop sleeping<br><b>brush my teeth</b> — To clean teeth using a brush<br><b>get dressed</b> — To put on clothes<br><b>make my bed</b> — To arrange the sheets and blanket on a bed<br><b>go to school</b> — To travel to school to learn<br><b>have breakfast</b> — To eat the morning meal<br><b>do my homework</b> — To complete schoolwork at home"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Greetings",
+          "steps": [
+            {
+              "title": "Greetings",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Hello</b> — A way to greet someone<br><b>Good morning</b> — A greeting in the morning<br><b>How are you?</b> — A question to ask how someone feels<br><b>I am fine</b> — To say you feel good<br><b>Thank you</b> — Words to show you are thankful<br><b>Nice to meet you</b> — A polite thing to say when meeting someone new<br><b>Goodbye</b> — A polite way to say farewell<br><b>See you later</b> — A way to say you will meet again soon"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Describing People",
+          "steps": [
+            {
+              "title": "Describing People",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Tall</b> — A person who is high in height<br><b>Short</b> — A person who is not tall<br><b>Curly hair</b> — Hair that has curls<br><b>Straight hair</b> — Hair that is not curly<br><b>Long hair</b> — Hair that is not short<br><b>Short hair</b> — Hair that is not long<br><b>Kind</b> — Someone who is nice and caring<br><b>Funny</b> — Someone who makes you laugh<br><b>Friendly</b> — Someone who likes to talk and smile<br><b>Shy</b> — Someone who is quiet and doesn’t talk a lot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Family Members",
+          "steps": [
+            {
+              "title": "Family Members",
+              "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Aunt</b> — Your mom’s or dad’s sister<br><b>Uncle</b> — Your mom’s or dad’s brother<br><b>Cousin</b> — A child of your aunt or uncle"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Classroom Words",
-   "steps": [
-    {
-     "title": "Classroom Words",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>Raise your hand</b> — To lift your hand to ask or answer a question<br><b>Sit down</b> — To take a seat<br><b>Listen carefully</b> — To pay attention with your ears<br><b>Keep your classroom clean</b> — To make sure the classroom is tidy<br><b>Don’t shout</b> — To avoid speaking loudly<br><b>Open your book</b> — To start reading or looking in a book<br><b>May I go to the bathroom?</b> — Asking for permission to leave for the toilet<br><b>class</b> — A group of students learning together<br><b>school</b> — A place where children go to learn<br><b>teacher</b> — A person who helps students learn<br><b>student</b> — A person who is learning in a school"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Phonics",
-   "steps": [
-    {
-     "title": "Phonics",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>what</b> — A question word, begins with the sound /wh/<br><b>phone</b> — A device used to call someone<br><b>exam</b> — A test<br><b>buzz</b> — A sound made by bees<br><b>duck</b> — A water bird that quacks<br><b>cat</b> — A small domestic animal<br><b>city</b> — A large town<br><b>go</b> — To move or travel to a place<br><b>giraffe</b> — A tall African animal with a long neck"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Prepositions",
-   "steps": [
-    {
-     "title": "Prepositions",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>on</b> — On top of something<br><b>in</b> — Inside something<br><b>under</b> — Beneath something<br><b>next to</b> — Beside<br><b>between</b> — In the middle of two things<br><b>behind</b> — At the back of something<br><b>in front of</b> — Before or ahead of something"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Daily Routines",
-   "steps": [
-    {
-     "title": "Daily Routines",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>wake up</b> — To stop sleeping<br><b>brush my teeth</b> — To clean teeth using a brush<br><b>get dressed</b> — To put on clothes<br><b>make my bed</b> — To arrange the sheets and blanket on a bed<br><b>go to school</b> — To travel to school to learn<br><b>have breakfast</b> — To eat the morning meal<br><b>do my homework</b> — To complete schoolwork at home"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Greetings",
-   "steps": [
-    {
-     "title": "Greetings",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>Hello</b> — A way to greet someone<br><b>Good morning</b> — A greeting in the morning<br><b>How are you?</b> — A question to ask how someone feels<br><b>I am fine</b> — To say you feel good<br><b>Thank you</b> — Words to show you are thankful<br><b>Nice to meet you</b> — A polite thing to say when meeting someone new<br><b>Goodbye</b> — A polite way to say farewell<br><b>See you later</b> — A way to say you will meet again soon"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Describing People",
-   "steps": [
-    {
-     "title": "Describing People",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>Tall</b> — A person who is high in height<br><b>Short</b> — A person who is not tall<br><b>Curly hair</b> — Hair that has curls<br><b>Straight hair</b> — Hair that is not curly<br><b>Long hair</b> — Hair that is not short<br><b>Short hair</b> — Hair that is not long<br><b>Kind</b> — Someone who is nice and caring<br><b>Funny</b> — Someone who makes you laugh<br><b>Friendly</b> — Someone who likes to talk and smile<br><b>Shy</b> — Someone who is quiet and doesn’t talk a lot"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Family Members",
-   "steps": [
-    {
-     "title": "Family Members",
-     "blocks": [
-      {
-       "t": "teach",
-       "html": "<b>Aunt</b> — Your mom’s or dad’s sister<br><b>Uncle</b> — Your mom’s or dad’s brother<br><b>Cousin</b> — A child of your aunt or uncle"
-      }
-     ]
-    }
-   ]
-  }
- ]
-}]
+  ]
 };
