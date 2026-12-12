@@ -2541,6 +2541,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 4: Let’s Tell Stories!</b><br><br><b>Speaking</b><br>• Express emotions and respond to questions using complete sentences.<br>• Retell key events from short stories in correct sequence.<br>• Pronounce hard and soft “c” sounds correctly.<br><br><b>Listening</b><br>• Identify different emotions in listening tasks.<br>• Recall events from the short stories.<br><br><b>Reading</b><br>• Understand simple sentences expressing emotions.<br><br><b>Writing</b><br>• Write simple sentences expressing emotions.<br>• Write simple sentences using the past tense and correct punctuation."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p67.webp",
+                  "alt": "صفحة غلاف الوحدة: ماما بتقرا حكاية لأطفال «Let’s Tell Stories!» — المصدر: كتاب الطالب، ص ٦٧",
+                  "tall": true
                 }
               ]
             }
@@ -2562,6 +2568,18 @@ window.richLessonData = {
                   "html": "<b>Our Emotions</b><br>1. happy<br>2. sad<br>3. excited<br>4. angry<br>5. shy<br>6. tired<br>7. bored<br>8. scared"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p68.webp",
+                  "alt": "أربع صور للمشاعر: happy · sad · excited · angry — المصدر: كتاب الطالب، ص ٦٨",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p69.webp",
+                  "alt": "أربع صور: shy · tired · bored · scared + صورة تمرين Ask and answer in pairs — المصدر: كتاب الطالب، ص ٦٩",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>Ask and answer in pairs</b><br>• How do you feel?<br>• I feel so happy!<br>• How do you feel when you play with your friends?"
                 }
@@ -2578,6 +2596,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Read the story and find linking words</b><br>Adam and Omar were playing in the garden when they heard a cat cry. Then, they quickly followed the sound, and soon they saw the cat stuck in a fence. Because the hole was small, Adam held the fence while Omar carefully pulled the cat out. Finally, the cat jumped free and licked their hands. Since they worked as a team, they saved the cat. They felt happy and proud."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p70.webp",
+                  "alt": "صورة آدم وعمر في الجنينة لقصة Adam and Omar in the Garden — المصدر: كتاب الطالب، ص ٧٠"
                 },
                 {
                   "t": "teach",
@@ -2770,6 +2793,11 @@ window.richLessonData = {
                   "html": "<b>1. Read the following story</b><br>One sunny day, Sara went to the park because she was bored. She drew a picture with her pencil. She was happy and smiled at her friend. Then she fell and hurt her knee. Sara felt sad and scared. Her friend helped her stand up. Sara said, “Thank you”, and smiled again. Now she was tired, but she felt better."
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p74.webp",
+                  "alt": "رسمة البنتين على الكنبة لقصة Sara and the Park — المصدر: كتاب الطالب، ص ٧٤"
+                },
+                {
                   "t": "teach",
                   "html": "<b>Past Simple Tense</b><br>Sara went to the park.<br>She drew a picture.<br>She fell and hurt her knee.<br>Her friend helped her.<br><b>Remember:</b> go → went • draw → drew • fall → fell • help → helped"
                 }
@@ -2949,6 +2977,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>6. Ask and answer in pairs</b><br>• I was excited when I went to the zoo.<br>• I felt scared when I watched a scary movie."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p77.webp",
+                  "alt": "صورتان لتمرين Ask and answer in pairs عن المشاعر — المصدر: كتاب الطالب، ص ٧٧"
                 }
               ]
             }
@@ -2968,6 +3001,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read and underline the emotions in the story</b><br>Omar was nervous before his first football match. When the match started, he was worried about making mistakes. But after he scored a goal, Omar felt proud of himself. He was happy when his team won the game."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u4-p78.webp",
+                  "alt": "رسمة مباراة كرة القدم لقصة A Big Win — المصدر: كتاب الطالب، ص ٧٨"
                 },
                 {
                   "t": "teach",

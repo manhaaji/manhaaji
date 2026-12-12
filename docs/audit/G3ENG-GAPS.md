@@ -107,3 +107,17 @@ PDF ١٢٠ صفحة · أوفست ٠ · آخر صفحة مطبوعة اتراج�
 | ٥٨ | `u3-p58.webp` | Lesson 4 · Reading (A School Trip to the Zoo) |
 
 **صفحات الوحدة ٣ اللي مافيهاش رسومات:** ٤٨ · ٤٩ · ٥٢ · ٥٣ · ٥٤ · ٥٧ · ٦٣ · ٦٤ · ٦٥ · ٦٦ — أسئلة وفونكس وترقيم وصندوقين فاضيين للتلميذ يرسم فيهم، ومراجعة Review 1 (ص٦٣–٦٦) كلها تمارين كتابة بدون رسومات (ص٦٥ فيها صندوق إجابة مسطّر فاضي، مش صورة).
+
+## باس الصور — الوحدة ٤ (ص٦٧–٨١)
+
+| الصفحة | الملف | الموضع |
+|---|---|---|
+| ٦٧ (غلاف الوحدة) | `u4-p67.webp` | أهداف الوحدة |
+| ٦٨ | `u4-p68.webp` | Lesson 1 · Our Emotions (happy/sad/excited/angry) |
+| ٦٩ | `u4-p69.webp` | Lesson 1 · Our Emotions (shy/tired/bored/scared + Ask and answer) |
+| ٧٠ | `u4-p70.webp` | Lesson 1 · Adam and Omar in the Garden |
+| ٧٤ | `u4-p74.webp` | Lesson 2 · Read the following story (Sara) |
+| ٧٧ | `u4-p77.webp` | Lesson 2 · Ask and answer in pairs |
+| ٧٨ | `u4-p78.webp` | Lesson 3 · A Big Win |
+
+**صفحات الوحدة ٤ اللي مافيهاش رسومات:** ٧١ · ٧٢ · ٧٣ · ٧٥ · ٧٦ · ٧٩ · ٨٠ · ٨١ — جداول زمن الفعل الماضي وفونكس وتمارين، وص٨٠ فيها صندوق رسم فاضي للتلميذ وصندوق إجابة مسطّر.
