@@ -8,8 +8,8 @@
 | الوحدة | عنوان الوحدة في الـPDF | صفحات PDF | أوفست مطبوع |
 |---|---|---:|---|
 | ١ | Unit 1 Our Environment (Lesson 1 At the Park · 2 Long Vowel Sounds · 3 A Walk in the Park · 4 Keep it Clean) | ١٦ | مطبوع = PDF + ٤ (ص٥–٢٠) |
-| ٢ | Unit 2 At the Store | ١٦ | لسه |
-| ٣ | Unit 3 Sports | ٢٢ | لسه |
+| ٢ | Unit 2 At the Store (My School Supplies · Long Vowel Sounds · The Stationery Shop · Shopping) | ١٦ | مطبوع = PDF + ٢٠ (ص٢١–٣٦) |
+| ٣ | Unit 3 Sports (Sports I Play · Final Blends · Let's Play Together · At the club) | ٢٢ | مطبوع = PDF + ٣٦ (ص٣٧–٥٨) |
 | ٤ | Unit 4 Transportation | ١٨ | لسه |
 | ٥ | Unit 5 The Pyramids | ٣٥ | لسه |
 
@@ -41,6 +41,12 @@
 - **text ٢٠/٢٠ صح**، وكل الكلمات موجودة حرفيًا في نص الكتاب.
 - **٠ إجابة غلط · ٠ سؤال مش في الكتاب** في الوحدة ١.
 - matching/Reorder الوحدة ١ لسه (يتراجعوا مع بقية الوحدات).
+
+## تدقيق الإجابات — الوحدة ٢ (٦٠/٦٠)
+راجعت الستين على نص الكتاب (My School Supplies · Long Vowel Sounds · The Stationery Shop · Shopping): **٢٠ mcq + ٢٠ tf + ٢٠ fill كلهم صح**، وكل جملة ليها أصل في الكتاب (منها «That will be seventy pounds» = رقم الحوار، و«Add -s for plurals» من صندوق Remember، و«The shop owner sells school supplies» من تمرين Read and check). **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
+
+## تدقيق الإجابات — الوحدة ٣ (٦٠/٦٠)
+نفس النتيجة: **٦٠/٦٠ صح**. الثلاثة اللي شكيت فيهم («goal» في mcq ٥ وtf ٥، و«We hit the ball into the net» في mcq ٦) اتأكدوا من الدرس ٤ «At the club»: «We kick the ball into the goal. We play basketball. We hit the ball into the net.» — يعني من الكتاب. **٠ إجابة غلط · ٠ سؤال مش في الكتاب.**
 
 ## التابات النصية (نص التلميذ بيقراه)
 ٣ تابات لكل وحدة، وكلها **مكتوبة من دماغنا مش منقولة من الكتاب** — فقاعدة «الكتاب حرفيًا» بتنطبق عليها بالحرف (قرار الأب ٢:٤٥ م، بند ٥):
