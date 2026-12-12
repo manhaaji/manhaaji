@@ -12,7 +12,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Meet Gen Alpha",
           "steps": [
             {
-              "title": "Before you start + Reading: Gen Alpha: The Young Digital Natives (book pp. 14-15)",
+              "title": "Before you start + Reading: Gen Alpha: The Young Digital Natives",
               "blocks": [
                 {
                   "t": "audio",
@@ -65,7 +65,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary + Speaking (book p. 15)",
+              "title": "Vocabulary + Speaking",
               "blocks": [
                 {
                   "t": "teach",
@@ -113,7 +113,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Gen Alpha's Digital Life",
           "steps": [
             {
-              "title": "Listening: Gen Alpha's Digital Life (book p. 16; audioscript book p. 103, Lesson 2 page 16 Ex. 2)",
+              "title": "Listening: Gen Alpha's Digital Life",
               "blocks": [
                 {
                   "t": "audio",
@@ -181,7 +181,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Language in Use: present continuous (book p. 17)",
+              "title": "Language in Use: present continuous",
               "blocks": [
                 {
                   "t": "teach",
@@ -265,7 +265,7 @@ window.richLessonData = {
           "title": "🌉 Lesson 3: The Digital Bridge",
           "steps": [
             {
-              "title": "Reading: The Gen Z-Alpha Bridge (book pp. 18-19)",
+              "title": "Reading: The Gen Z-Alpha Bridge",
               "blocks": [
                 {
                   "t": "audio",
@@ -333,7 +333,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Little Inventor (Chapter One: The Creative Fair)",
           "steps": [
             {
-              "title": "Reading: The Little Inventor (book pp. 20-21)",
+              "title": "Reading: The Little Inventor",
               "blocks": [
                 {
                   "t": "audio",
@@ -452,7 +452,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Reading a dialog: Finding Balance - An Interview About Digital Habits (book p. 22)",
+              "title": "Reading a dialog: Finding Balance - An Interview About Digital Habits",
               "blocks": [
                 {
                   "t": "audio",
@@ -495,7 +495,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary (book p. 23)",
+              "title": "Role-Play + Target Vocabulary",
               "blocks": [
                 {
                   "t": "teach",
@@ -513,7 +513,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Gap (1) Zeinab: ___ don't you think that's too much use of your (2) ___ ?",
-                  "a": "(1) I understand, but ... (2) smartphone (low confidence on the (1) phrase) (إجابة مقترحة)"
+                  "a": "(1) I understand, but ... (2) smartphone (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -548,7 +548,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: Expressing Identity Online (Writing)",
           "steps": [
             {
-              "title": "Writing: a blog (book p. 24)",
+              "title": "Writing: a blog",
               "blocks": [
                 {
                   "t": "teach",
@@ -616,7 +616,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language (book p. 25; Self-Reflection p. 26)",
+              "title": "A. Reading B. Vocabulary C. Language",
               "blocks": [
                 {
                   "t": "story",
@@ -685,7 +685,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (book p. 26):</b><br><b>Reading</b> - I can identify the main idea in a text about Gen Alpha's digital habits. / I can find specific details in a text to answer questions about Gen Alpha and Gen Z.<br><b>Vocabulary</b> - I can use key vocabulary words like generation, digital native, trend, emoji, meme, screen time. / I can identify the meanings of new words.<br><b>Listening</b> - I can understand the main topic of a podcast about Gen Alpha. / I can find and understand details from a podcast to decide if statements are true or false.<br><b>Speaking</b> - I can share my opinions about digital habits and online trends. / I can ask and answer questions about my digital life and my friends' digital lives.<br><b>Language</b> - I can use the present continuous tense correctly. / I can use the present continuous tense to express the arranged future.<br><b>Writing</b> - I can write a blog about \"A Day in the Life of a Gen Alpha Teen\". / I can use new words and correct grammar in my writing.<br><b>Life Skills & Values</b> - I can explain why it is important to be safe and responsible online. / I can think about how online influencers and trends can affect who I am. / I can use these new words in sentences about my digital life. / I can choose the correct word combinations (like \"screen time\" and \"online activities\") when talking about technology."
+                  "html": "<b>My Self-Reflection:</b><br><b>Reading</b> - I can identify the main idea in a text about Gen Alpha's digital habits. / I can find specific details in a text to answer questions about Gen Alpha and Gen Z.<br><b>Vocabulary</b> - I can use key vocabulary words like generation, digital native, trend, emoji, meme, screen time. / I can identify the meanings of new words.<br><b>Listening</b> - I can understand the main topic of a podcast about Gen Alpha. / I can find and understand details from a podcast to decide if statements are true or false.<br><b>Speaking</b> - I can share my opinions about digital habits and online trends. / I can ask and answer questions about my digital life and my friends' digital lives.<br><b>Language</b> - I can use the present continuous tense correctly. / I can use the present continuous tense to express the arranged future.<br><b>Writing</b> - I can write a blog about \"A Day in the Life of a Gen Alpha Teen\". / I can use new words and correct grammar in my writing.<br><b>Life Skills & Values</b> - I can explain why it is important to be safe and responsible online. / I can think about how online influencers and trends can affect who I am. / I can use these new words in sentences about my digital life. / I can choose the correct word combinations (like \"screen time\" and \"online activities\") when talking about technology."
                 }
               ]
             }
@@ -704,7 +704,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Protecting Your Privacy in the Digital Age",
           "steps": [
             {
-              "title": "Reading: Protecting Your Privacy in the Digital Age (book pp. 28-29)",
+              "title": "Reading: Protecting Your Privacy in the Digital Age",
               "blocks": [
                 {
                   "t": "audio",
@@ -752,7 +752,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary + Speaking (book p. 29)",
+              "title": "Vocabulary + Speaking",
               "blocks": [
                 {
                   "t": "reveal",
@@ -801,7 +801,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Staying Safe Online",
           "steps": [
             {
-              "title": "Listening: podcast \"Web Guardians\" (Lesson 2 page 30 Exercise 2) (book p. 30; audioscript book pp. 103-104)",
+              "title": "Listening: podcast \"Web Guardians\"",
               "blocks": [
                 {
                   "t": "audio",
@@ -893,7 +893,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Language in Use: the passive (book p. 31)",
+              "title": "Language in Use: the passive",
               "blocks": [
                 {
                   "t": "teach",
@@ -952,7 +952,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: Managing Your Online Data",
           "steps": [
             {
-              "title": "Reading: Social Media and Your Digital Footprint (book pp. 32-33)",
+              "title": "Reading: Social Media and Your Digital Footprint",
               "blocks": [
                 {
                   "t": "audio",
@@ -1001,7 +1001,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary (book p. 33)",
+              "title": "Vocabulary",
               "blocks": [
                 {
                   "t": "reveal",
@@ -1065,7 +1065,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Little Inventor, part 2: Never Stop Trying",
           "steps": [
             {
-              "title": "Reading: Never Stop Trying (book pp. 34-35)",
+              "title": "Reading: Never Stop Trying",
               "blocks": [
                 {
                   "t": "audio",
@@ -1134,7 +1134,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: Staying Safe Online - A Conversation About Digital Habits (book p. 36)",
+              "title": "Dialog: Staying Safe Online - A Conversation About Digital Habits",
               "blocks": [
                 {
                   "t": "audio",
@@ -1172,7 +1172,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary (book p. 37)",
+              "title": "Role-Play + Target Vocabulary",
               "blocks": [
                 {
                   "t": "teach",
@@ -1235,7 +1235,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: Digital Detectives (Writing)",
           "steps": [
             {
-              "title": "Writing: tips to stay safe online (book p. 38)",
+              "title": "Writing: tips to stay safe online",
               "blocks": [
                 {
                   "t": "teach",
@@ -1262,7 +1262,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing (book p. 39; Self-Reflection p. 40)",
+              "title": "A. Reading B. Vocabulary C. Language D. Writing",
               "blocks": [
                 {
                   "t": "story",
@@ -1346,7 +1346,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (book p. 40):</b><br><b>Reading</b> - I can find key details and main ideas in a reading text. / I can recognize synonyms, antonyms, and prefixes in context. / I can answer questions to show my understanding of online safety texts.<br><b>Vocabulary</b> - I can use key online safety words like privacy, password, and digital footprint. / I can identify words with prefixes and their meanings. / I can find and explain synonyms and antonyms.<br><b>Listening</b> - I can understand the main idea of a podcast or audio about online safety. / I can answer questions and join discussions based on what I heard.<br><b>Speaking</b> - I can talk with a partner or group about online safety. / I can take part in role-plays about real online situations. / I can present tips clearly using good vocabulary and tone.<br><b>Language</b> - I can recognize the present simple passive voice in a sentence. / I can write sentences using the passive voice correctly. / I can use modal passive correctly.<br><b>Writing</b> - I can write clear tips to help others stay safe online. / I can check my writing for spelling, grammar, and vocabulary mistakes. / I can improve my writing using feedback from a classmate.<br><b>Life Skills & Values</b> - I can think carefully about what I do online. / I can work well with others and share ideas respectfully. / I can act with honesty and show digital responsibility. / I can make safe and smart choices when I use the internet."
+                  "html": "<b>My Self-Reflection:</b><br><b>Reading</b> - I can find key details and main ideas in a reading text. / I can recognize synonyms, antonyms, and prefixes in context. / I can answer questions to show my understanding of online safety texts.<br><b>Vocabulary</b> - I can use key online safety words like privacy, password, and digital footprint. / I can identify words with prefixes and their meanings. / I can find and explain synonyms and antonyms.<br><b>Listening</b> - I can understand the main idea of a podcast or audio about online safety. / I can answer questions and join discussions based on what I heard.<br><b>Speaking</b> - I can talk with a partner or group about online safety. / I can take part in role-plays about real online situations. / I can present tips clearly using good vocabulary and tone.<br><b>Language</b> - I can recognize the present simple passive voice in a sentence. / I can write sentences using the passive voice correctly. / I can use modal passive correctly.<br><b>Writing</b> - I can write clear tips to help others stay safe online. / I can check my writing for spelling, grammar, and vocabulary mistakes. / I can improve my writing using feedback from a classmate.<br><b>Life Skills & Values</b> - I can think carefully about what I do online. / I can work well with others and share ideas respectfully. / I can act with honesty and show digital responsibility. / I can make safe and smart choices when I use the internet."
                 }
               ]
             }
@@ -1365,7 +1365,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Overcoming Challenges",
           "steps": [
             {
-              "title": "Reading: Soha's challenge (book pp. 42-43)",
+              "title": "Reading: Soha's challenge",
               "blocks": [
                 {
                   "t": "audio",
@@ -1447,7 +1447,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Advice for Facing Challenges",
           "steps": [
             {
-              "title": "Listening: Laila's story (Audioscripts, Lesson 2 page 44 Exercise 2) (book p. 44; audioscript book p. 104)",
+              "title": "Listening: Laila's story",
               "blocks": [
                 {
                   "t": "audio",
@@ -1515,7 +1515,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Language in Use: past simple and past continuous (book p. 45)",
+              "title": "Language in Use: past simple and past continuous",
               "blocks": [
                 {
                   "t": "teach",
@@ -1593,7 +1593,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: Facing Traffic Challenges",
           "steps": [
             {
-              "title": "Reading: Traffic Problems in Cairo and Their Solutions (book pp. 46-47)",
+              "title": "Reading: Traffic Problems in Cairo and Their Solutions",
               "blocks": [
                 {
                   "t": "audio",
@@ -1707,7 +1707,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Little Inventor, Chapter Three: Inspiring Success",
           "steps": [
             {
-              "title": "Reading: Inspiring Success (book pp. 48-49)",
+              "title": "Reading: Inspiring Success",
               "blocks": [
                 {
                   "t": "audio",
@@ -1806,7 +1806,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: When Things Get Hard (book p. 50)",
+              "title": "Dialog: When Things Get Hard",
               "blocks": [
                 {
                   "t": "audio",
@@ -1849,7 +1849,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary (book p. 51)",
+              "title": "Role-Play + Target Vocabulary",
               "blocks": [
                 {
                   "t": "teach",
@@ -1892,7 +1892,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: The Power of Facing Challenges (Writing)",
           "steps": [
             {
-              "title": "Writing: a paragraph (book p. 52)",
+              "title": "Writing: a paragraph",
               "blocks": [
                 {
                   "t": "teach",
@@ -1935,7 +1935,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language (book pp. 53-54)",
+              "title": "A. Reading B. Vocabulary C. Language",
               "blocks": [
                 {
                   "t": "story",
@@ -1994,7 +1994,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (book p. 54):</b><br><b>Reading</b> - I can find the main idea and important details in a text about challenges. / I can understand new words using context clues and time expressions.<br><b>Vocabulary</b> - I can use new vocabulary words to talk about personal challenges and how to overcome them. / I can write sentences and short texts using target words correctly.<br><b>Listening</b> - I can understand the main idea and details in a spoken story about facing challenges. / I can describe the feelings and choices of speakers.<br><b>Speaking</b> - I can talk about my own challenges and how I overcome them. / I can give advice using the correct vocabulary and expressions.<br><b>Language</b> - I can use the Past Simple and Past Continuous to describe events. / I can connect ideas using because, so, and although. / I can use time expressions to show the order of events.<br><b>Writing</b> - I can write a paragraph containing a topic sentence, 2 or 3 supporting details, and a concluding sentence. / I can write a paragraph about a personal challenge using correct tenses and target vocabulary. / I can organize my ideas clearly using connectors and time expressions.<br><b>Life Skills & Values</b> - I can understand why it is important to have a positive mindset when facing challenges. / I can explain why courage and determination help me overcome problems. / I can respect other people's challenges and show empathy. / I can learn from my failures and see them as a chance to grow."
+                  "html": "<b>My Self-Reflection:</b><br><b>Reading</b> - I can find the main idea and important details in a text about challenges. / I can understand new words using context clues and time expressions.<br><b>Vocabulary</b> - I can use new vocabulary words to talk about personal challenges and how to overcome them. / I can write sentences and short texts using target words correctly.<br><b>Listening</b> - I can understand the main idea and details in a spoken story about facing challenges. / I can describe the feelings and choices of speakers.<br><b>Speaking</b> - I can talk about my own challenges and how I overcome them. / I can give advice using the correct vocabulary and expressions.<br><b>Language</b> - I can use the Past Simple and Past Continuous to describe events. / I can connect ideas using because, so, and although. / I can use time expressions to show the order of events.<br><b>Writing</b> - I can write a paragraph containing a topic sentence, 2 or 3 supporting details, and a concluding sentence. / I can write a paragraph about a personal challenge using correct tenses and target vocabulary. / I can organize my ideas clearly using connectors and time expressions.<br><b>Life Skills & Values</b> - I can understand why it is important to have a positive mindset when facing challenges. / I can explain why courage and determination help me overcome problems. / I can respect other people's challenges and show empathy. / I can learn from my failures and see them as a chance to grow."
                 }
               ]
             }
@@ -2004,7 +2004,7 @@ window.richLessonData = {
           "title": "🔁 Review 1 (Units 1-3, book pages 55-57)",
           "steps": [
             {
-              "title": "Review 1, Lesson 1: listening and dialog (book p. 55; audioscript book p. 105)",
+              "title": "Review 1, Lesson 1: listening and dialog",
               "blocks": [
                 {
                   "t": "audio",
@@ -2070,7 +2070,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Review 1: vocabulary, grammar, the story (book pp. 56-57)",
+              "title": "Review 1: vocabulary, grammar, the story",
               "blocks": [
                 {
                   "t": "reveal",
@@ -2193,7 +2193,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: A Journey Through Art!",
           "steps": [
             {
-              "title": "Reading: A World of Imagination! (book pp. 59-60)",
+              "title": "Reading: A World of Imagination!",
               "blocks": [
                 {
                   "t": "audio",
@@ -2241,7 +2241,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary + Speaking (book p. 60)",
+              "title": "Vocabulary + Speaking",
               "blocks": [
                 {
                   "t": "reveal",
@@ -2300,7 +2300,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Exploring Art - Listen up!",
           "steps": [
             {
-              "title": "Listening: interview with Youssef the artist (Audioscripts, Lesson 2 page 61 Exercise 1) (book p. 61; audioscript book p. 105)",
+              "title": "Listening: interview with Youssef the artist",
               "blocks": [
                 {
                   "t": "audio",
@@ -2387,7 +2387,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Language in Use: connectors (book p. 62)",
+              "title": "Language in Use: connectors",
               "blocks": [
                 {
                   "t": "teach",
@@ -2466,7 +2466,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: An article about an Artist",
           "steps": [
             {
-              "title": "Reading: Mahmoud Mokhtar (book pp. 63-64)",
+              "title": "Reading: Mahmoud Mokhtar",
               "blocks": [
                 {
                   "t": "audio",
@@ -2550,7 +2550,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter One: Different, but connected)",
           "steps": [
             {
-              "title": "Reading: Different, but connected (book pp. 65-67)",
+              "title": "Reading: Different, but connected",
               "blocks": [
                 {
                   "t": "audio",
@@ -2634,7 +2634,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog at the museum (book p. 67)",
+              "title": "Dialog at the museum",
               "blocks": [
                 {
                   "t": "audio",
@@ -2677,11 +2677,11 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary (book pp. 68-69)",
+              "title": "Role-Play + Target Vocabulary",
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Role-Play, Ex. 3:</b> Take turns being the Art teacher and the student. Switch roles, and create your own using the bold words (the bold words are in the dialog on book p. 67)."
+                  "html": "<b>Role-Play, Ex. 3:</b> Take turns being the Art teacher and the student. Switch roles, and create your own using the bold words."
                 },
                 {
                   "t": "teach",
@@ -2725,7 +2725,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: My Performance Review (Writing an email)",
           "steps": [
             {
-              "title": "Writing: an email (book p. 69)",
+              "title": "Writing: an email",
               "blocks": [
                 {
                   "t": "teach",
@@ -2783,7 +2783,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Vocabulary  B. Language  C. Writing (book pp. 70-71)",
+              "title": "A. Vocabulary B. Language C. Writing",
               "blocks": [
                 {
                   "t": "reveal",
@@ -2851,7 +2851,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (book p. 71):</b><br><b>Reading</b> - I can identify what an artwork is according to the text. / I can find the main idea of a reading about art. / I can name different kinds of artwork mentioned in a text. / I can understand descriptive adjectives.<br><b>Vocabulary</b> - I can define and use new words like artwork, creativity, express, imagination, performance, gallery, sculpture, emotion, and message.<br><b>Listening</b> - I can understand the main idea from an interview with an artist. / I can find specific details when I listen to a text.<br><b>Speaking</b> - I can talk about why art is important. / I can talk about my favorite type of artwork and where to see art. / I can describe a favorite artwork using descriptive adjectives.<br><b>Language</b> - I can use cause, result, and contrast connectors to join sentences. / I can use descriptive adjectives to describe sentences.<br><b>Writing</b> - I can write an email about art.<br><b>Life Skills & Values</b> - I can appreciate art and creativity. / I can understand how art helps me know myself better."
+                  "html": "<b>My Self-Reflection:</b><br><b>Reading</b> - I can identify what an artwork is according to the text. / I can find the main idea of a reading about art. / I can name different kinds of artwork mentioned in a text. / I can understand descriptive adjectives.<br><b>Vocabulary</b> - I can define and use new words like artwork, creativity, express, imagination, performance, gallery, sculpture, emotion, and message.<br><b>Listening</b> - I can understand the main idea from an interview with an artist. / I can find specific details when I listen to a text.<br><b>Speaking</b> - I can talk about why art is important. / I can talk about my favorite type of artwork and where to see art. / I can describe a favorite artwork using descriptive adjectives.<br><b>Language</b> - I can use cause, result, and contrast connectors to join sentences. / I can use descriptive adjectives to describe sentences.<br><b>Writing</b> - I can write an email about art.<br><b>Life Skills & Values</b> - I can appreciate art and creativity. / I can understand how art helps me know myself better."
                 }
               ]
             }
@@ -2870,7 +2870,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Have You Ever Explored the World?",
           "steps": [
             {
-              "title": "Reading: A Blogger's Journey (Japan and Morocco) (book pp. 73-74)",
+              "title": "Reading: A Blogger's Journey (Japan and Morocco)",
               "blocks": [
                 {
                   "t": "audio",
@@ -2933,7 +2933,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary + Speaking (book p. 74)",
+              "title": "Vocabulary + Speaking",
               "blocks": [
                 {
                   "t": "reveal",
@@ -2997,7 +2997,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: A Tour around Cairo",
           "steps": [
             {
-              "title": "Listening: A Tour around Cairo (Audioscripts, Lesson 2 page 75 Exercise 2) (book pp. 75-76; audioscript: back matter)",
+              "title": "Listening: A Tour around Cairo",
               "blocks": [
                 {
                   "t": "audio",
@@ -3084,7 +3084,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Language in Use: comparatives and superlatives (book p. 76)",
+              "title": "Language in Use: comparatives and superlatives",
               "blocks": [
                 {
                   "t": "teach",
@@ -3148,7 +3148,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: Around the World in Four Amazing Places",
           "steps": [
             {
-              "title": "Reading: WonderWander Tours (book pp. 77-78)",
+              "title": "Reading: WonderWander Tours",
               "blocks": [
                 {
                   "t": "audio",
@@ -3241,7 +3241,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter Two: Freedom and Friendship)",
           "steps": [
             {
-              "title": "Reading: Freedom and Friendship (book pp. 79-80)",
+              "title": "Reading: Freedom and Friendship",
               "blocks": [
                 {
                   "t": "audio",
@@ -3315,7 +3315,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: Around the World (book pp. 81-82)",
+              "title": "Dialog: Around the World",
               "blocks": [
                 {
                   "t": "audio",
@@ -3358,7 +3358,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary (book p. 82)",
+              "title": "Role-Play + Target Vocabulary",
               "blocks": [
                 {
                   "t": "teach",
@@ -3421,7 +3421,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: Come Explore with Us! (Writing a social media post)",
           "steps": [
             {
-              "title": "Writing: a social media post (book pp. 83-84)",
+              "title": "Writing: a social media post",
               "blocks": [
                 {
                   "t": "teach",
@@ -3474,7 +3474,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Reading  B. Vocabulary  C. Language  D. Writing (book pp. 85-86)",
+              "title": "A. Reading B. Vocabulary C. Language D. Writing",
               "blocks": [
                 {
                   "t": "story",
@@ -3562,7 +3562,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (book p. 86):</b><br><b>Reading</b> - I can find the main idea and key details in travel and culture texts. / I can understand texts about countries, landmarks, and traditions. / I can answer questions that show my understanding of a travel blog or article.<br><b>Vocabulary</b> - I can use new words like continent, capital, culture, and population correctly. / I can match words to definitions about travel and geography. / I can use comparatives and superlatives with travel and country words.<br><b>Listening</b> - I can understand a guided tour or travel podcast. / I can answer questions after listening to descriptions of places.<br><b>Speaking</b> - I can compare two countries or cultures in a short talk. / I can ask and answer questions about places around the world. / I can join discussions and give my opinions about travel and traditions.<br><b>Language</b> - I can use comparatives (e.g., bigger, more modern) in my sentences. / I can use superlatives (e.g., the most beautiful, the largest) correctly. / I can use the present perfect (e.g., I have never traveled abroad).<br><b>Writing</b> - I can write a social media post about a place or country. / I can use correct grammar and vocabulary when I write.<br><b>Life Skills & Values</b> - I show curiosity and respect when learning about other cultures. / I explore new ideas and express interest in different countries."
+                  "html": "<b>My Self-Reflection:</b><br><b>Reading</b> - I can find the main idea and key details in travel and culture texts. / I can understand texts about countries, landmarks, and traditions. / I can answer questions that show my understanding of a travel blog or article.<br><b>Vocabulary</b> - I can use new words like continent, capital, culture, and population correctly. / I can match words to definitions about travel and geography. / I can use comparatives and superlatives with travel and country words.<br><b>Listening</b> - I can understand a guided tour or travel podcast. / I can answer questions after listening to descriptions of places.<br><b>Speaking</b> - I can compare two countries or cultures in a short talk. / I can ask and answer questions about places around the world. / I can join discussions and give my opinions about travel and traditions.<br><b>Language</b> - I can use comparatives (e.g., bigger, more modern) in my sentences. / I can use superlatives (e.g., the most beautiful, the largest) correctly. / I can use the present perfect (e.g., I have never traveled abroad).<br><b>Writing</b> - I can write a social media post about a place or country. / I can use correct grammar and vocabulary when I write.<br><b>Life Skills & Values</b> - I show curiosity and respect when learning about other cultures. / I explore new ideas and express interest in different countries."
                 }
               ]
             }
@@ -3581,7 +3581,7 @@ window.richLessonData = {
           "title": "📖 Lesson 1: Making Your Ideas Happen",
           "steps": [
             {
-              "title": "Reading: Making your Ideas Happen (book pp. 88-89)",
+              "title": "Reading: Making your Ideas Happen",
               "blocks": [
                 {
                   "t": "audio",
@@ -3630,7 +3630,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Vocabulary + Speaking (book p. 89)",
+              "title": "Vocabulary + Speaking",
               "blocks": [
                 {
                   "t": "reveal",
@@ -3673,7 +3673,7 @@ window.richLessonData = {
           "title": "🎧 Lesson 2: Inspiring Innovators",
           "steps": [
             {
-              "title": "Listening: Ahmed Zewail (Audioscripts, Lesson 2 page 90 Exercise 2) (book p. 90-91; audioscript: back matter)",
+              "title": "Listening: Ahmed Zewail",
               "blocks": [
                 {
                   "t": "audio",
@@ -3766,7 +3766,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Language in Use: first and second conditionals (book p. 91)",
+              "title": "Language in Use: first and second conditionals",
               "blocks": [
                 {
                   "t": "teach",
@@ -3835,7 +3835,7 @@ window.richLessonData = {
           "title": "📕 Lesson 3: A Man of Impact",
           "steps": [
             {
-              "title": "Reading: Hany Azer (book p. 92)",
+              "title": "Reading: Hany Azer",
               "blocks": [
                 {
                   "t": "audio",
@@ -3908,7 +3908,7 @@ window.richLessonData = {
           "title": "📕 Lesson 4: Story Time - The Adventure of the Hidden Island (Chapter Three: Teamwork)",
           "steps": [
             {
-              "title": "Reading: Teamwork (book pp. 93-94)",
+              "title": "Reading: Teamwork",
               "blocks": [
                 {
                   "t": "audio",
@@ -3987,7 +3987,7 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk",
           "steps": [
             {
-              "title": "Dialog: Young Innovators (book p. 95)",
+              "title": "Dialog: Young Innovators",
               "blocks": [
                 {
                   "t": "audio",
@@ -4030,7 +4030,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Role-Play + Target Vocabulary (book p. 96)",
+              "title": "Role-Play + Target Vocabulary",
               "blocks": [
                 {
                   "t": "teach",
@@ -4083,7 +4083,7 @@ window.richLessonData = {
           "title": "✍️ Lesson 6: A biography about Ahmed Idris (Writing)",
           "steps": [
             {
-              "title": "Writing: a biography (book p. 97)",
+              "title": "Writing: a biography",
               "blocks": [
                 {
                   "t": "teach",
@@ -4141,7 +4141,7 @@ window.richLessonData = {
           "title": "✅ Assessment Corner + My Self-Reflection",
           "steps": [
             {
-              "title": "A. Vocabulary  B. Language  C. Writing (book pp. 98-99)",
+              "title": "A. Vocabulary B. Language C. Writing",
               "blocks": [
                 {
                   "t": "reveal",
@@ -4194,7 +4194,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>My Self-Reflection (book p. 99):</b><br><b>Reading</b> - I can infer the writer's attitude toward innovation. / I can find specific details in a text to answer different types of questions. / I can identify the main idea in the profile of an Egyptian inventor.<br><b>Vocabulary</b> - I can use key vocabulary words like 'innovation, impact, prototype, challenge, invention, and brainstorm.<br><b>Listening</b> - I can infer a young inventor's tone in a listening text. / I can find and understand specific information in a listening text to answer different types of questions.<br><b>Speaking</b> - I can share my opinions about innovations and young inventors. / I can ask and answer questions about innovations and inventors, and problems and solutions.<br><b>Language</b> - I can use first and second conditional \"If\" correctly.<br><b>Writing</b> - I can write a biography about \"A famous Inventor\". / I can use new words and correct grammar in my writing.<br><b>Life Skills & Values</b> - I can explain why it is important to think of problems around us and try to find creative solutions. / I can think of the importance of making a prototype as an important step in making an idea real. / I can identify my social responsibility by thinking of the problems around me and trying to find useful solutions."
+                  "html": "<b>My Self-Reflection:</b><br><b>Reading</b> - I can infer the writer's attitude toward innovation. / I can find specific details in a text to answer different types of questions. / I can identify the main idea in the profile of an Egyptian inventor.<br><b>Vocabulary</b> - I can use key vocabulary words like 'innovation, impact, prototype, challenge, invention, and brainstorm.<br><b>Listening</b> - I can infer a young inventor's tone in a listening text. / I can find and understand specific information in a listening text to answer different types of questions.<br><b>Speaking</b> - I can share my opinions about innovations and young inventors. / I can ask and answer questions about innovations and inventors, and problems and solutions.<br><b>Language</b> - I can use first and second conditional \"If\" correctly.<br><b>Writing</b> - I can write a biography about \"A famous Inventor\". / I can use new words and correct grammar in my writing.<br><b>Life Skills & Values</b> - I can explain why it is important to think of problems around us and try to find creative solutions. / I can think of the importance of making a prototype as an important step in making an idea real. / I can identify my social responsibility by thinking of the problems around me and trying to find useful solutions."
                 }
               ]
             }
@@ -4204,7 +4204,7 @@ window.richLessonData = {
           "title": "🔁 Review 2 (book pages 100-102)",
           "steps": [
             {
-              "title": "Review 2: listening, language, reading (Review 2, book pp. 100-102; Dina audioscript: back matter)",
+              "title": "Review 2: listening, language, reading",
               "blocks": [
                 {
                   "t": "audio",
@@ -4314,7 +4314,7 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Review 2: vocabulary, dialog, rewriting, story (Review 2, book pp. 101-102)",
+              "title": "Review 2: vocabulary, dialog, rewriting, story",
               "blocks": [
                 {
                   "t": "reveal",
