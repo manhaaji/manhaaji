@@ -1481,6 +1481,12 @@ window.richLessonData = {
                   "_exp": "(Picture exercises; teach-only.)"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p41.webp",
+                  "alt": "خمس صور للمهن للمطابقة + خمس صور دائرية لتمارين Listen, write, and say — المصدر: كتاب الطالب، ص ٤١",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>Complete the sentences</b><br>a. My mother is a ______.<br>b. My father is a ______.<br>c. My uncle is a ______.<br>d. My aunt is a ______.",
                   "_exp": "(Answers depend on your family; teach-only.)"
