@@ -31,4 +31,4 @@
 - الكتب التانية اللي فيها نفس النمط: **إنجليزي ابتدائي ٣ ت١** (`data/primary/g3/pri_g3_t1_english.js` — ٢٦ سؤال)، وهو على فرع `audit/g3eng-pending` المستني قرار مازن → يتعمل مع دمج الفرع في باس واحد. مفيش كتاب تاني في الريبو فيه النمط ده.
 
 ## عيوب عرض — إنجليزي إعدادي ٣ (باقي الوحدات)
-- **ملاحظات سكربت الصوت كانت ظاهرة للتلميذ:** ٨ بلوكات `story` كان فيها note زي «Audio script, Lesson 2 page 16 Exercise 2 (book Audioscripts, printed pp103-104)» — اتحولت لـ`_exp` مخفي.
+- **ملاحظات سكربت الصوت كانت ظاهرة للتلميذ:** ١٤ بلوك `story` كان فيها note زي «Audio script, Lesson 2 page 16 Exercise 2 (book Audioscripts, printed pp103-104)» — اتحولت لـ`_exp` مخفي.
