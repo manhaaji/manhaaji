@@ -92,6 +92,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Fill in, draw, and act with a friend</b><br>1. Fill in the blanks with your own information.<br>• Hello! My name is ______.<br>• I am ______ years old.<br>• I am in Primary ______.<br>• Nice to meet you!<br>2. Draw a picture of yourself and a friend.<br>3. Practice with a friend. Take turns."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l1-meeting.webp",
+                  "alt": "ولدان بحقائب المدرسة بيتكلموا مع بعض في الفصل — المصدر: كتاب الطالب، ص ٧"
                 }
               ]
             },
@@ -197,6 +202,11 @@ window.richLessonData = {
                   "t": "teach",
                   "html": "<b>Match the pictures to the correct classroom rule</b><br>Be kind. • Listen carefully. • Sit down. • Raise your hand. • Keep your classroom clean. • Don’t shout.",
                   "_exp": "(Picture matching; look at the photos in the book page.)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u1-l2-classroom.webp",
+                  "alt": "معلّمة وثلاثة تلاميذ قاعدين في الفصل وبيرفعوا إيديهم — المصدر: كتاب الطالب، ص ١٠"
                 }
               ]
             },
