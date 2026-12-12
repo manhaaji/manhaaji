@@ -29,6 +29,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Think and discuss in pairs</b><br>1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. What do you think is more important: how you look or what is inside you? Why?<br>2. What things make you different from others?"
                 }
@@ -38,6 +42,10 @@ window.richLessonData = {
               "title": "Reading: Who I Am Beyond My Looks",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. Guess the meanings of the words in <b>bold</b>."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u1/01-reading-ahmed.mp3",
                   "label": "🎧 Listen to the text"
@@ -46,30 +54,30 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "🪞",
                   "text": "At school, many students think they must look or act a certain way to fit in. But I've learned that my <b>identity</b> isn't about what others see — it's about who I really am inside.\n\nI'm Ahmed, 15 years old, and I live in Giza. My <b>background</b> is simple: I come from a family that <b>values</b> hard work and kindness. These <b>beliefs</b> shape my character and help me know what's right. I may not be the loudest person in class, but I believe listening is one of my <b>strengths</b>.\n\nSometimes, I feel <b>stressed</b> from social media to change how I act or dress. But I remind myself that being real is more important than being popular.\n\nThrough <b>self-discovery</b>, I've found more confidence. I now know that being <b>unique</b> doesn't mean being strange — it means being real. And with <b>strength</b> and <b>self-respect</b>, I can grow into the person I want to be.",
-                  "note": "Read the text. Guess the meanings of the words in bold."
+                  "_exp": "Read the text. Guess the meanings of the words in bold."
                 },
                 {
-                  "t": "think",
-                  "html": "1. How does Ahmed feel about social media?<br>2. What helps him stay confident?<br>3. What values does Ahmed mention?<br>4. What message is Ahmed trying to give from this text?"
+                  "t": "teach",
+                  "html": "<b>Think about this</b><br>3. Answer the following questions."
                 },
                 {
                   "t": "reveal",
-                  "q": "How does Ahmed feel about social media?",
+                  "q": "1. How does Ahmed feel about social media?",
                   "a": " (إجابة مقترحة) Sometimes he feels stressed by social media, which pushes him to change how he acts or dresses."
                 },
                 {
                   "t": "reveal",
-                  "q": "What helps him stay confident?",
+                  "q": "2. What helps him stay confident?",
                   "a": " (إجابة مقترحة) Reminding himself that being real is more important than being popular; through self-discovery he found more confidence."
                 },
                 {
                   "t": "reveal",
-                  "q": "What values does Ahmed mention?",
+                  "q": "3. What values does Ahmed mention?",
                   "a": " (إجابة مقترحة) Hard work and kindness."
                 },
                 {
                   "t": "reveal",
-                  "q": "What message is Ahmed trying to give from this text?",
+                  "q": "4. What message is Ahmed trying to give from this text?",
                   "a": " (إجابة مقترحة) That identity is not what others see but who you really are inside, and that being real is more important than being popular. Ahmed accepts his simple background and his quiet strength as a listener, and he grows through self-discovery instead of changing himself to fit in."
                 }
               ]
@@ -110,7 +118,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: My identity</b><br>1. <b>Think:</b> Who you really are inside.<br>2. <b>Pair:</b> Ask your partner:<br>- How does other people's opinion affect you?<br>- How do you feel when you hear negative opinions?<br>3. <b>Share:</b> Your ideas with your classmates."
+                  "html": "<b>6. Ask and answer about your identity.</b><br><b>Topic: My identity</b><br>1. <b>Think:</b> Who you really are inside.<br>2. <b>Pair:</b> Ask your partner:<br>- How does other people's opinion affect you?<br>- How do you feel when you hear negative opinions?<br>3. <b>Share:</b> Your ideas with your classmates."
                 },
                 {
                   "t": "think",
@@ -126,6 +134,10 @@ window.richLessonData = {
             {
               "title": "Before you start",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Think and discuss in pairs</b><br>1. Answer the following questions."
+                },
                 {
                   "t": "think",
                   "html": "1. Do you think experiences help shape characters? Why?<br>2. What should you do when someone gives you his/her opinion?"
@@ -151,6 +163,10 @@ window.richLessonData = {
                   "html": "2. Listen to the audio. Then, in pairs, guess the meanings of the words in the box: <b>support – growth – individuality – confidence</b>"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>3. Listen again and answer the following questions.</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "1. What challenges do you think Leila faced?",
                   "a": " (إجابة مقترحة) Two challenges come from her own words: when she was younger she thought being quiet was a weakness and she had to learn to see it as a strength, and she had to keep her own interests (reading, problem solving, volunteering) while growing up in a big family that values traditions. She also needed the confidence to believe her voice matters."
@@ -159,6 +175,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "2. According to Leila, what does identity mean?",
                   "a": " (إجابة مقترحة) It is not just your name or where you are from; it is your personality, values and dreams."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Listen to the audio again. Then, choose the correct answer from a, b, c or d.</b>"
                 },
                 {
                   "t": "reveal",
@@ -187,6 +207,10 @@ window.richLessonData = {
                   "_exp": "Audio script, Lesson 2 page 16 Exercise 5 (book Audioscripts, printed pp103-104)."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>5. Listen to the text about Dr. Magdi Yacoub. Then, answer the following questions.</b>"
+                },
+                {
                   "t": "reveal",
                   "q": "1. What did Dr. Magdi Yacoub enjoy reading about when he was young?",
                   "a": " (إجابة مقترحة) Science and medicine."
@@ -203,7 +227,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: My personality</b><br>1. <b>Think:</b> What qualities and values make you a good person?<br>2. <b>Pair:</b> Ask your partner: What three words describe your personality best? Why?<br>3. <b>Share:</b> Volunteer and tell the class something your partner told you."
+                  "html": "<b>5. Ask and answer questions about your personality.</b><br><b>Topic: My personality</b><br>1. <b>Think:</b> What qualities and values make you a good person?<br>2. <b>Pair:</b> Ask your partner: What three words describe your personality best? Why?<br>3. <b>Share:</b> Volunteer and tell the class something your partner told you."
                 }
               ]
             },
@@ -213,6 +237,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Active:</b> have / has + past participle (p.p.) to talk about actions or experiences at an unspecified time in the past; actions that started in the past and continue up till now; recently completed actions.<br>Ex: I have already done my homework. She has finished her work.<br><b>Passive:</b> have / has + been + past participle.<br>Ex: The homework has been done. The Pyramids have been visited.<br><b>Tip:</b> <b>since</b> + point of time (I've spoken English since 1992). <b>for</b> + period of time (I've spoken English for 20 years)."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Choose the correct form.</b>"
                 },
                 {
                   "t": "reveal",
@@ -238,6 +266,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "5. They (have never been / were never) to Alexandria.",
                   "a": " (إجابة مقترحة) have never been"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>7. Use the correct form of the present perfect.</b>"
                 },
                 {
                   "t": "reveal",
@@ -274,6 +306,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "7. The window has ___ (broken).",
                   "a": " (إجابة مقترحة) broken"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>8. Find the mistakes in the following sentences and correct them.</b>"
                 },
                 {
                   "t": "reveal",
@@ -316,6 +352,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What does the word \"identity\" mean to you?<br>2. Do you think it's more important to fit in or stand out? Why?<br>3. What makes someone real or fake?"
                 }
@@ -325,6 +365,10 @@ window.richLessonData = {
               "title": "Reading: The Mirror Moment",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. What does Leila think about Nour's portraits?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u1/04-reading-mirror-moment.mp3",
                   "label": "🎧 Listen to the text"
@@ -333,7 +377,7 @@ window.richLessonData = {
                   "t": "story",
                   "emoji": "🎨",
                   "text": "On the first day of Grade 9, Nour stood in front of the mirror, <b>adjusting</b> her blazer for the fifth time. Her curls didn't sit right, and her glasses felt too big. \"Why can't I just fit in?\" she thought.\n\nAt school, Nour stayed quiet, blending into the background. Unlike the <b>confident</b>, outgoing students around her, she kept to herself, finding comfort only in her sketchbook. She loved drawing faces—not perfect ones, but real ones. She saw beauty where others didn't.\n\nThen one day, Ms. Hanan introduced a project: \"Create your Identity Map. Show us who you are — your dreams, <b>values</b>, and challenges.\"\n\nNour panicked. \"Who am I?\"\n\nThat night, going through her old sketches, something clicked. She began drawing again - this time, herself. The following week, while others shared colorful posters, Nour stood before the class with a board of hand-drawn portraits. At the center: her own face, glasses and curls included. Around it, she wrote: <b>Strong</b>. <b>Creative</b>. <b>Curious</b>.\n\nWhen she finished, the class clapped. Even Leila, the girl in the front row, gave her a thumbs-up.\n\nAfter class, Ms. Hanan said, \"You didn't just share who you are — you showed us that being different is your <b>strength</b>.\" And Nour believed her.",
-                  "note": "Question before reading: What does Leila think about Nour's portraits?"
+                  "_exp": "Question before reading: What does Leila think about Nour's portraits?"
                 },
                 {
                   "t": "reveal",
@@ -426,6 +470,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What do you usually see in your school playground?<br>2. Would you like to change it? Why?<br>3. What are the benefits of having a school garden?"
                 }
@@ -435,6 +483,10 @@ window.richLessonData = {
               "title": "Reading: Chapter One",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text. Why wouldn't Zeina's idea be easy?"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u1/05-story-school-garden-ch1.mp3",
                   "label": "🎧 Listen to the story"
@@ -442,7 +494,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "Zeina was a new student at a preparatory school. She was always curious and liked to notice everything around her. On her first day, she looked around the school playground. It was large but empty and gray. The ground was all concrete, and there were just a few old benches. Students threw their trash on the ground, and no one seemed to care.\n\n\"This place could be so much better,\" Zeina thought. She had an idea, but she didn't know if anyone would listen to a new student. At lunch, she sat with her new friend Nancy, who was kind and always honest about how she felt.\n\n\"I don't like this area,\" Nancy said.\n\"It's a little depressing.\"\n\n\"What if we changed it?\" Zeina asked.\n\"What if we planted a garden?\"\n\nNancy looked surprised.\n\n\"A garden? Do you know how to grow plants?\"\n\n\"Not really,\" Zeina said, showing honesty.\n\"But I want to learn. We could learn together.\"\n\nThe idea stayed in Zeina's mind all day. She imagined students eating lunch among flowers, plants, and maybe even vegetables. She imagined students being proud of the place. She knew the idea wasn't easy. It would need time, hard work, help, and even money maybe. But something inside her said it was worth it. Maybe, just maybe, this garden could be more than just a place. It could be a way to bring the school together.",
+                  "text": "Zeina was a new student at a preparatory school. She was always curious and liked to notice everything around her. On her first day, she looked around the school playground. It was large but empty and gray. The ground was all concrete, and there were just a few old benches. Students threw their trash on the ground, and no one seemed to care.\n\n\"This place could be so much better,\" Zeina thought. She had an idea, but she didn't know if anyone would listen to a new student. At lunch, she sat with her new friend Nancy, who was kind and always <b>honest</b> about how she felt.\n\n\"I don't like this area,\" Nancy said.\n\"It's a little <b>depressing</b>.\"\n\n\"What if we changed it?\" Zeina asked.\n\"What if we planted a garden?\"\n\nNancy looked surprised.\n\n\"A garden? Do you know how to grow plants?\"\n\n\"Not really,\" Zeina said, showing <b>honesty</b>.\n\"But I want to learn. We could learn together.\"\n\nThe idea stayed in Zeina's mind all day. She imagined students eating lunch among flowers, plants, and maybe even vegetables. She imagined students being <b>proud</b> of the place. She knew the idea wasn't easy. It would need time, hard work, help, and even money maybe. But something inside her said it was <b>worth</b> it. Maybe, just maybe, this garden could be more than just a place. It could be a way to bring the school together.",
                   "note": "Question before reading: Why wouldn't Zeina's idea be easy?"
                 },
                 {
@@ -459,6 +511,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. Read and match the words to their meaning. A: 1. worth 2. proud 3. depressing 4. honest. B: a. always telling the truth / b. good enough to deserve the time, effort, or money / c. something that makes you feel sad / d. feeling good about success",
                   "a": " (إجابة مقترحة) 1 → b (good enough to deserve the time, effort, or money); 2 → d (feeling good about success); 3 → c (something that makes you feel sad); 4 → a (always telling the truth)."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Answer the following questions.</b>"
                 },
                 {
                   "t": "reveal",
@@ -491,29 +547,33 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) Small actions like Zeina's: notice what is wrong with the place, suggest one clear idea to a teacher or the student council, say honestly what you do not know yet and offer to learn it, ask classmates to join, and keep caring for what you started, for example watering the plants and keeping the garden clean."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>5. Read and put (T) True or (F) False.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Zeina felt that the school playground was full of life.",
+                  "q": "1. Zeina felt that the school playground was full of life.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. Zeina wanted to plant a garden although she didn't know much about planting.",
+                  "q": "2. Zeina wanted to plant a garden although she didn't know much about planting.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. Nancy was a dishonest person.",
+                  "q": "3. Nancy was a dishonest person.",
                   "a": " (إجابة مقترحة) F"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 4. Zeina believed that the garden could bring the school community together.",
+                  "q": "4. Zeina believed that the garden could bring the school community together.",
                   "a": " (إجابة مقترحة) T"
                 }
               ]
             },
             {
-              "title": "Critical thinking",
+              "title": "6. Critical thinking",
               "blocks": [
                 {
                   "t": "think",
@@ -529,6 +589,10 @@ window.richLessonData = {
             {
               "title": "Before you start",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. In pairs, answer the following questions.</b>"
+                },
                 {
                   "t": "think",
                   "html": "1. What value should we follow when we disagree with someone?<br>2. In your opinion, is it important to face challenges positively? Why?"
@@ -546,7 +610,11 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🗣️",
-                  "text": "Hala: Hi Omar! Have you ever learned about personal identity?\nOmar: Yes, I have. I've learned that everyone is different and special in their own way.\nHala: That's right! I've gone through a lot of self-discovery this year. It has helped me feel more confident.\nOmar: That's great! I've also started to feel more confident. I think my self-respect has improved because I've learned to accept myself.\nHala: Me too. And I've noticed that people who have faced challenges in a positive way have shown a lot of strength.\nOmar: Yes, and many students have been helped by teachers who support them. A lot of good changes have been made in our school.\nHala: I agree. I've also seen how important it is to act with honesty. When someone has stayed true to who they are, people respect them.\nOmar: That's true. Respecting personal identity means understanding that we all have different experiences.\nHala: Exactly! When people feel accepted, their confidence grows. That's why it's important to always be kind and supportive."
+                  "text": "Hala: Hi Omar! Have you ever learned about personal identity?\nOmar: Yes, I have. I've learned that everyone is different and special in their own way.\nHala: That's right! I've gone through a lot of self-discovery this year. It has helped me feel more <b>confident</b>.\nOmar: That's great! I've also started to feel more confident. I think my <b>self-respect</b> has improved because I've learned to accept myself.\nHala: Me too. And I've <b>noticed</b> that people who have faced challenges in a positive way have shown a lot of <b>strength</b>.\nOmar: Yes, and many students have been helped by teachers who support them. A lot of good changes have been made in our school.\nHala: I agree. I've also seen how important it is to act with <b>honesty</b>. When someone has stayed true to who they are, people respect them.\nOmar: That's true. Respecting personal identity means understanding that we all have different experiences.\nHala: Exactly! When people feel accepted, their confidence grows. That's why it's important to always be kind and <b>supportive</b>."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. In pairs, answer and ask questions, then switch roles.</b>"
                 },
                 {
                   "t": "teach",
@@ -564,13 +632,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "3. Can you give an example of how someone showed respect for your identity? (open answer)<br>4. How can schools help students build self-respect and feel more accepted? (open answer)"
+                  "html": "3. Can you give an example of how someone showed respect for your identity?<br>4. How can schools help students build self-respect and feel more accepted?"
                 }
               ]
             },
             {
               "title": "Role-Play",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>3. Work with a partner.</b> Read the short conversation below. Then, switch roles and try creating your own using the bold words or words you have learned in the unit."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u1/07-roleplay.mp3",
@@ -579,8 +651,8 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🎭",
-                  "text": "Student A: Hi! You look happy today.\nStudent B: Yes! I've learned something new about myself.\nStudent A: That's cool! What did you learn?\nStudent B: I've learned that I know how to be different and strong.\nStudent A: That's great. You've shown a lot of strength.\nStudent B: Thank you! I feel more confident now.\nStudent A: I can see that. You always have good self-respect.\nStudent B: And I always try to act with honesty.\nStudent A: That's really important. I'm super happy for you!",
-                  "note": "Work with a partner. Read, then switch roles and create your own using the bold words or words you have learned."
+                  "text": "Student A: Hi! You look happy today.\nStudent B: Yes! I've learned something new about myself.\nStudent A: That's cool! What did you learn?\nStudent B: I've learned that I know how to be different and strong.\nStudent A: That's great. You've shown a lot of <b>strength</b>.\nStudent B: Thank you! I feel more <b>confident</b> now.\nStudent A: I can see that. You always have good <b>self-respect</b>.\nStudent B: And I always try to act with <b>honesty</b>.\nStudent A: That's really important. I'm super happy for you!",
+                  "_exp": "Work with a partner. Read, then switch roles and create your own using the bold words or words you have learned."
                 },
                 {
                   "t": "teach",
@@ -591,6 +663,10 @@ window.richLessonData = {
             {
               "title": "Complete the dialog (Mariam and Salma)",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>4.</b> Read and complete the dialog between Mariam and Salma."
+                },
                 {
                   "t": "teach",
                   "html": "Mariam: Hi Salma! You look really happy today.<br>Salma: Hi! Yes, I had a great talk with my teacher yesterday.<br>Mariam: Oh wow! What did you talk about?<br>Salma: ______<br>Mariam: Personal identity! That sounds interesting. ______?<br>Salma: I learned that it's okay to be different. Everyone is different in their own way.<br>Mariam: True. ______.<br>Salma: Exactly! Being yourself is more important than trying to copy others.<br>Mariam: ______?<br>Salma: Yes. She said I should focus on my strengths and accept my weaknesses.<br>Mariam: That's good advice. I think I need to work on my self-respect too."
@@ -659,7 +735,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "✍️",
-                  "text": "Topic Sentence: I stand for kindness, honesty, and responsibility, and these values have shaped my personal identity.\n\nExplanation: I believe that showing respect and being caring have helped me build trust with others. These actions have also shown that I value fairness in my daily choices.\n\nEvidence / Example: For example, I have helped my classmates with their work, and I have shared my notes with friends who have been absent. I have been trusted by my teachers because I have always completed my tasks honestly. Many experiences have taught me that being brave and kind can make a difference in people's lives.\n\nEnding Sentence: These actions and choices have been important in my life, and they have shown that kindness and honesty are strong parts of my identity.",
+                  "text": "<b>Topic Sentence:</b> I stand for kindness, honesty, and responsibility, and these values have shaped my personal identity.\n\n<b>Explanation:</b> I believe that showing respect and being caring have helped me build trust with others. These actions have also shown that I value fairness in my daily choices.\n\n<b>Evidence / Example:</b> For example, I have helped my classmates with their work, and I have shared my notes with friends who have been absent. I have been trusted by my teachers because I have always completed my tasks honestly. Many experiences have taught me that being brave and kind can make a difference in people's lives.\n\n<b>Ending Sentence:</b> These actions and choices have been important in my life, and they have shown that kindness and honesty are strong parts of my identity.",
                   "note": "What I Stand For (model paragraph)"
                 },
                 {
@@ -677,18 +753,22 @@ window.richLessonData = {
               "title": "A. Vocabulary",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Choose the correct answer from a, b, c or d.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "A.1 A journalist needs to be ...... to look for new news. a. indifferent / b. kind / c. curious / d. lazy",
+                  "q": "1. A journalist needs to be ...... to look for new news. a. indifferent / b. kind / c. curious / d. lazy",
                   "a": " (إجابة مقترحة) c. curious"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.2 Sama's ...... helps her overcome different situations. a. weakness / b. curiosity / c. strength / d. popularity",
+                  "q": "2. Sama's ...... helps her overcome different situations. a. weakness / b. curiosity / c. strength / d. popularity",
                   "a": " (إجابة مقترحة) c. strength"
                 },
                 {
                   "t": "reveal",
-                  "q": "A.3 Being a talented programmer, Rodina soon became ...... in the world of digital technology. a. self-respect / b. unpopular / c. unknown / d. popular",
+                  "q": "3. Being a talented programmer, Rodina soon became ...... in the world of digital technology. a. self-respect / b. unpopular / c. unknown / d. popular",
                   "a": " (إجابة مقترحة) d. popular"
                 }
               ]
@@ -696,6 +776,10 @@ window.richLessonData = {
             {
               "title": "B. Language",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>2. Use the correct form of the verb in the present perfect tense.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. They ___ (just finish) the science project.",
@@ -733,7 +817,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a descriptive paragraph of (110) words about the values you stand for."
+                  "html": "<b>3.</b> Write a descriptive paragraph of (110) words about the values you stand for."
                 }
               ]
             },

@@ -32,3 +32,15 @@
 
 ## عيوب عرض — إنجليزي إعدادي ٣ (باقي الوحدات)
 - **ملاحظات سكربت الصوت كانت ظاهرة للتلميذ:** ١٤ بلوك `story` كان فيها note زي «Audio script, Lesson 2 page 16 Exercise 2 (book Audioscripts, printed pp103-104)» — اتحولت لـ`_exp` مخفي.
+
+## عيوب عرض — الوحدة ١ (مراجعة صفحة بصفحة، ص١٤–٢٦)
+- **عناوين التمارين كانت ناقصة من الداتا كلها:** الكتاب بيحط رقم التمرين + تعليماته في سطر بارز (١ Answer the following questions · ٢ Read the following text… · ٣ Listen again and answer… إلخ) والداتا كانت بتنزل الأسئلة على طول. اتضافت عناوين `teach` بالرقم والتعليمات زي الكتاب في: L1 (١، ٢، ٣)، L2 (١، ٣، ٤، ٥، ٦، ٧، ٨)، L3 (١، ٢)، L4 (١، ٢، ٤، ٥)، L5 (١، ٢، ٣، ٤)، Assessment Corner (١، ٢، ٣).
+- **L1 Speaking:** اتضاف «6. Ask and answer about your identity.» قبل بلوك Topic. **L2 Speaking:** «5. Ask and answer questions about your personality.».
+- **L4:** عنوان الخطوة الرابعة بقى «6. Critical thinking» زي الكتاب، وبادئات «T/F » اتشالت من أسئلة التمرين ٥.
+- **L3:** تمرين «Tasks after reading» مقسوم في الكتاب a و b — اتضاف عنوانين a./b.، والترقيم الداخلي `3a.1`/`3b.1` بقى `1.` زي الكتاب، وسؤال b الرابع (Have you ever felt unsure…) بقى «4.».
+- **L5:** سؤال ٣ كان فيه لاحقة «(open answer)» ظاهرة — اتشالت. تعليمات Role-Play اتضافت كعنوان، والملاحظة المكررة جوه بلوك النص اتحولت `_exp`.
+- **Assessment Corner:** الترقيم كان `A.1 · A.2 · A.3` والكتاب «1 · 2 · 3» — اتعدّل. الإجابات اتأكدت من الكتاب: ١ → c. curious، ٢ → c. strength، ٣ → d. popular. ✔
+- **الكلمات البارزة:** L3 (adjusting · confident · values · Strong · Creative · Curious · strength)، L4 (honest · depressing · honesty · proud · worth)، L5 المحادثة والـRole-Play (noticed · honesty · supportive · strength · confident · self-respect)، L6 (عناوين أجزاء الفقرة: Topic Sentence · Explanation · Evidence / Example · Ending Sentence) — كلها اتقفلت `<b>` زي الكتاب.
+- **ترقيم فرعي تاني في الكتاب كله:** نمط `Na.N` و`a.N` (٢٩ سؤال في و١ و٢ و٣ و٧) اتعدّل لترقيم الكتاب.
+- **ملاحظات داخلية كانت ظاهرة:** «(printed order)» في تمارين المطابقة (٣ مواضع)، و«(letters follow the printed order of column B)» في الإجابات — اتحولت `_exp`.
+- **بلوك مكرر:** في L1 كان في بلوك «think» فيه نفس أسئلة التمرين ٣ الأربعة، وبعده أربع `reveal` بنفس الأسئلة — البلوك المكرر اتشال.
