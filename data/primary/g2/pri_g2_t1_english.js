@@ -1564,6 +1564,46 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Classroom Actions</b><br>• <b>read</b> = أقرأ<br>• <b>write</b> = أكتب<br>• <b>clean</b> = أنظّف<br>• <b>draw</b> = أرسم<br>• <b>sit</b> = أجلس<br>• <b>stand</b> = أقف<br>• <b>play</b> = ألعب<br>• <b>color</b> = ألوّن"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-read.webp",
+                  "alt": "صورة فتاة تقرأ كتابًا ومكتوب تحتها read — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-write.webp",
+                  "alt": "صورة ولد يكتب بالقلم في كراسته ومكتوب تحتها write — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-clean.webp",
+                  "alt": "صورة ولد ينظّف السبورة بمنديل ومكتوب تحتها clean — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-draw.webp",
+                  "alt": "صورة ولد يرسم بالقلم الملوّن ومكتوب تحتها draw — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-sit.webp",
+                  "alt": "صورة فتاة جالسة على كرسيها ومكتوب تحتها sit — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-stand.webp",
+                  "alt": "صورة ولد واقف حاملًا كتبه ومكتوب تحتها stand — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-play.webp",
+                  "alt": "صورة بنت تلعب بالمكعبات ومكتوب تحتها play — المصدر: كتاب الطالب، ص ٣٢"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g2/pri_g2_t1_english/u3-l1-color.webp",
+                  "alt": "صورة بنت تلوّن بألوان الماء ومكتوب تحتها color — المصدر: كتاب الطالب، ص ٣٢"
                 }
               ]
             },
