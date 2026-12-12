@@ -1793,6 +1793,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Think and discuss in pairs</b><br>1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. What are some good things and bad things about using AI?<br>2. Will you ever use AI to help you write a story? Why?"
                 }
@@ -1801,6 +1805,10 @@ window.richLessonData = {
             {
               "title": "Listening: Adham and Lina",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "2. Listen to a conversation between Adham and Lina and match words to their synonyms."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/02-listen-ai-technology.mp3",
@@ -1814,22 +1822,26 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: 1. innovation 2. compose 3. creative",
+                  "q": "<b>Match the words in column A to their synonyms in column B.</b><br>A: 1. innovation 2. compose 3. creative<br>B: create or produce / producing or using unusual ideas / invention and improvement",
                   "a": " (إجابة مقترحة) innovation → invention and improvement; compose → create or produce; creative → producing or using unusual ideas."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>3. Listen again and put True [T] or False [F].</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "T/F 1. Lina read about how to make an advertisement.",
+                  "q": "1. Lina read about how to make an advertisement.",
                   "a": " (إجابة مقترحة) F (she read that AI can make art and music)"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 2. AI can actually create pictures, songs, and even stories.",
+                  "q": "2. AI can actually create pictures, songs, and even stories.",
                   "a": " (إجابة مقترحة) T"
                 },
                 {
                   "t": "reveal",
-                  "q": "T/F 3. AI is just a tool, not a replacement.",
+                  "q": "3. AI is just a tool, not a replacement.",
                   "a": " (إجابة مقترحة) T"
                 }
               ]
@@ -1837,6 +1849,10 @@ window.richLessonData = {
             {
               "title": "Listening: The future of technology",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "4. Listen to an audio about the future of technology and answer the following."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/03-listen-future-of-technology.mp3",
@@ -1865,7 +1881,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: AI Technology</b><br>1. <b>Think:</b> What fields can you use AI in?<br>2. <b>Pair:</b> Ask your partner: What do you know about Artificial Intelligence (AI)? How do you think AI helps in education? Do you think AI will become smarter than humans one day?<br>3. <b>Share:</b> Tell the class one thing your partner has told you."
+                  "html": "<b>5. Ask and answer about \"AI Technology\".</b><br><b>Topic: AI Technology</b><br>1. <b>Think:</b> What fields can you use AI in?<br>2. <b>Pair:</b> Ask your partner: What do you know about Artificial Intelligence (AI)? How do you think AI helps in education? Do you think AI will become smarter than humans one day?<br>3. <b>Share:</b> Tell the class one thing your partner has told you."
                 }
               ]
             },
@@ -1875,6 +1891,10 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Tip — The Future Simple Passive</b> is used to describe actions that will be done in the future.<br><b>Active:</b> We will finish this project next Friday.<br><b>Passive:</b> This project will be finished next Friday.<br>Form: will + be + past participle."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>6. Complete the sentences with the correct form of the words between brackets.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1902,38 +1922,46 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) will fix"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>7. Use the following to form sentences in the future simple passive.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Sentence 1: problem / will / solved / the engineer",
+                  "q": "1. problem / will / solved / the engineer",
                   "a": " (إجابة مقترحة) The problem will be solved by the engineer."
                 },
                 {
                   "t": "reveal",
-                  "q": "Sentence 2: all students / invite / to / the event",
+                  "q": "2. all students / invite / to / the event",
                   "a": " (إجابة مقترحة) All students will be invited to the event."
                 },
                 {
                   "t": "reveal",
-                  "q": "Sentence 3: room / be cleaned / my sister",
+                  "q": "3. room / be cleaned / my sister",
                   "a": " (إجابة مقترحة) The room will be cleaned by my sister."
                 },
                 {
                   "t": "reveal",
-                  "q": "Sentence 4: lunch / serve / at 1 p.m",
+                  "q": "4. lunch / serve / at 1 p.m",
                   "a": " (إجابة مقترحة) Lunch will be served at 1 p.m."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>8. Find and correct the mistakes in the following.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Mistake 1. The test will corrected by the teacher.",
+                  "q": "1. The test will corrected by the teacher.",
                   "a": " (إجابة مقترحة) The test will be corrected by the teacher."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 2. The letter will be send next week.",
+                  "q": "2. The letter will be send next week.",
                   "a": " (إجابة مقترحة) The letter will be sent next week."
                 },
                 {
                   "t": "reveal",
-                  "q": "Mistake 3. The report will be preparing by the manager.",
+                  "q": "3. The report will be preparing by the manager.",
                   "a": " (إجابة مقترحة) The report will be prepared by the manager."
                 }
               ]
@@ -1947,6 +1975,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. How do you use technology at school?<br>2. Have you ever used an AI app, or a learning website to help you study?"
                 }
@@ -1956,6 +1988,10 @@ window.richLessonData = {
               "title": "Reading: A Robot Teacher",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text and guess the meanings of the words in bold."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/04-reading-robot-teacher.mp3",
                   "label": "🎧 Listen to the text"
@@ -1963,7 +1999,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🤖",
-                  "text": "One rainy morning, Sara walked into her classroom and saw something surprising. Her teacher wasn't there. Instead, a shiny robot stood at the front of the room.\n\n\"Good morning, students,\" it said. \"I am a robot teacher. I will be your AI teacher this week.\"\n\nThe students were confused. The robot teacher explained, \"I will help each of you learn in a special way. At the end of the week, your lessons will be customized just for you.\"\n\nThe robot teacher knew what each student needed. It gave Sara extra grammar practice. Nader was given fun math games. All homework was checked instantly, and no one had to wait long for feedback.\n\n\"You will be taught so much by Friday,\" the robot teacher said.\n\nBut after a few days, Sara missed her real teacher. The robot teacher was helpful, but it didn't smile or notice when students felt tired or sad.\n\nBy the time their human teacher returned, everyone had improved. But they had also learned something important: technology can help, but it cannot replace the care and connection of a real teacher. In the future, AI will be used in many classrooms—but it will not replace real teachers completely.",
+                  "text": "One rainy morning, Sara walked into her classroom and saw something <b>surprising</b>. Her teacher wasn't there. Instead, a <b>shiny</b> robot stood at the front of the room.\n\n\"Good morning, students,\" it said. \"I am a robot teacher. I will be your AI teacher this week.\"\n\nThe students were <b>confused</b>. The robot teacher explained, \"I will help each of you learn in a special way. At the end of the week, your lessons will be <b>customized</b> just for you.\"\n\nThe robot teacher knew what each student needed. It gave Sara extra grammar practice. Nader was given fun math games. All homework was checked <b>instantly</b>, and no one had to wait long for <b>feedback</b>.\n\n\"You will be taught so much by Friday,\" the robot teacher said.\n\nBut after a few days, Sara missed her real teacher. The robot teacher was helpful, but it didn't smile or <b>notice</b> when students felt tired or sad.\n\nBy the time their human teacher returned, everyone had improved. But they had also learned something important: technology can help, but it cannot replace the care and <b>connection</b> of a real teacher. In the future, AI will be used in many classrooms—but it will not replace real teachers completely.",
                   "note": "Read the text and guess the meanings of the words in bold."
                 }
               ]
@@ -1971,6 +2007,10 @@ window.richLessonData = {
             {
               "title": "Read again",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>a.</b> Read again and choose the correct answer."
+                },
                 {
                   "t": "reveal",
                   "q": "1. Sara saw something ___ in the classroom. a. ordinary / b. surprising / c. dangerous / d. normal",
@@ -1985,6 +2025,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. We understand from the story that AI can't ___ humans. a. benefit / b. help / c. replace / d. wait",
                   "a": " (إجابة مقترحة) c. replace"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>b.</b> Answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -2008,7 +2052,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Match: 1. customize 2. connection 3. instantly 4. confused 5. notice",
+                  "q": "<b>3. Match the words in column A to their meanings in column B.</b><br>A: 1. customize 2. connection 3. instantly 4. confused 5. notice<br>B: to see or become aware of something / feeling unsure or puzzled / without any delay / a link between people, things or ideas / to change something to make it the way you want.",
                   "a": " (إجابة مقترحة) customize → to change something to make it the way you want; connection → a link between people, things or ideas; instantly → without any delay; confused → feeling unsure or puzzled; notice → to see or become aware of something."
                 }
               ]
@@ -2018,7 +2062,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Do you think AI will change jobs in the future? Why or why not? Discuss in pairs, then share each other's opinions."
+                  "html": "<b>4.</b> Do you think AI will change jobs in the future? Why or why not?<br>• Discuss in pairs, then share each other's opinions."
                 },
                 {
                   "t": "think",
@@ -2035,6 +2079,10 @@ window.richLessonData = {
               "title": "Before you read",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>1. Answer the following questions.</b>"
+                },
+                {
                   "t": "think",
                   "html": "1. What problems do you think a school garden project might face?<br>2. How do you feel when your plans don't work out?"
                 }
@@ -2044,6 +2092,10 @@ window.richLessonData = {
               "title": "Reading: Chapter Three",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/05-story-school-garden-ch3.mp3",
                   "label": "🎧 Listen to the story"
@@ -2051,7 +2103,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🌱",
-                  "text": "The project started, but it wasn't easy. First, they needed money to buy seeds, tools, and soil. Zeina showed initiative by asking local community for donations. She was always honest about how the money would be used. Then, it rained for two weeks, and some of their first plants died. Amal was upset.\n\n\"This is too hard,\" she said. \"Maybe we should just quit.\"\n\nZeina felt disappointed, too. But instead of giving up, she showed determination.\n\n\"I understand you're frustrated,\" she said kindly. \"But we're doing something good for the school. We can't stop now.\"\n\nThe team worked together to solve the problems. They decided to change their plan. They researched which plants grow best in their climate and how to protect them from too much rain. They also built a better watering system and learned how to care for different kinds of plants. Slowly, the garden started to look better again. The team felt proud because they had solved the problems together.",
+                  "text": "The project started, but it wasn't easy. First, they needed money to buy seeds, tools, and soil. Zeina showed <b>initiative</b> by asking local community for <b>donations</b>. She was always <b>honest</b> about how the money would be used. Then, it rained for two weeks, and some of their first plants died. Amal was upset.\n\n\"This is too hard,\" she said. \"Maybe we should just <b>quit</b>.\"\n\nZeina felt <b>disappointed</b>, too. But instead of giving up, she showed determination.\n\n\"I understand you're frustrated,\" she said kindly. \"But we're doing something good for the school. We can't stop now.\"\n\nThe team worked together to solve the problems. They decided to change their plan. They researched which plants grow best in their <b>climate</b> and how to protect them from too much rain. They also built a better watering system and learned how to care for different kinds of plants. Slowly, the garden started to look better again. The team felt proud because they had solved the problems together.",
                   "note": "Could the team solve the problem they faced?"
                 },
                 {
@@ -2062,12 +2114,16 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "Read together again",
+              "title": "Read together again. Then, in pairs, do the following tasks",
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: 1. initiative 2. donations 3. quit 4. climate 5. disappointed",
+                  "q": "<b>3. Match the words in column A with their meanings in column B.</b><br>A: 1. initiative 2. donations 3. quit 4. climate 5. disappointed<br>B: money or gifts given to help a project / taking action without waiting for others / to stop doing something because it's too hard / feeling sad when something doesn't work out / the usual weather in a place",
                   "a": " (إجابة مقترحة) initiative → taking action without waiting for others; donations → money or gifts given to help a project; quit → to stop doing something because it's too hard; climate → the usual weather in a place; disappointed → feeling sad when something doesn't work out."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>4. Choose the correct answer from a, b, c or d.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2083,6 +2139,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. The students considered which plants suit their ___ best. a. behavior / b. emotion / c. limit / d. climate",
                   "a": " (إجابة مقترحة) d. climate"
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>5. Answer the following questions.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2115,6 +2175,10 @@ window.richLessonData = {
               "title": "Critical thinking",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>6. Critical thinking.</b><br>– Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. How can failure help you learn something new?<br>2. If you were in Zeina's place, would you do the same thing? Why?<br>3. What do you think helped Zeina stay motivated when things were hard?"
                 }
@@ -2126,17 +2190,21 @@ window.richLessonData = {
           "title": "💬 Lesson 5: Let's Talk - Talking About AI",
           "steps": [
             {
-              "title": "Before you read",
+              "title": "Before you read this conversation, ask a classmate",
               "blocks": [
                 {
                   "t": "think",
-                  "html": "How do you imagine AI will help people in the future?"
+                  "html": "• How do you imagine AI will help people in the future?"
                 }
               ]
             },
             {
               "title": "Conversation: Talking About AI",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Read the following conversation.</b> What do Eman and Ali agree about?"
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/06-dialogue-talking-about-ai.mp3",
@@ -2156,6 +2224,10 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "What do Eman and Ali agree about?",
                   "a": " (إجابة مقترحة) That AI will be very useful in the future but has limits and must be controlled by humans."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>2. In pairs, ask and answer questions, then switch roles.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2182,13 +2254,17 @@ window.richLessonData = {
               "title": "Role-Play: AI and the Future",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>3. Work with a partner. Take turns reading the lines below. Fill in the blanks with the correct future simple form of the verbs in brackets.</b>"
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/07-roleplay-ai-future.mp3",
                   "label": "🎧 Listen to the role-play"
                 },
                 {
                   "t": "teach",
-                  "html": "<b>AI and the Future</b> (Role-Play, work with a partner, take turns reading; fill in the blanks with the correct future simple form of the verbs in brackets.)<br>Student A: Have you thought about how AI ___ (change) our lives in the future?<br>Student B: Yes! I think smart robots ___ (customize) to help in homes and schools.<br>Student A: That's cool! AI ___ (be) more advanced soon and do many jobs.<br>Student B: Do you think AI ___ (learn) to understand feelings like people?<br>Student A: I don't know. AI still has some limits, but because of new ideas, it ___ (improve) a lot.<br>Student B: Yes. Also, AI ___ (control) by people to keep us safe and helpful.<br>Student A: I think people and technology ___ (grow) closer with AI.<br>Student B: Me too! AI ___ (create) many new chances for everyone."
+                  "html": "<b>AI and the Future</b><br>Student A: Have you thought about how AI ___ (change) our lives in the future?<br>Student B: Yes! I think smart robots ___ (customize) to help in homes and schools.<br>Student A: That's cool! AI ___ (be) more advanced soon and do many jobs.<br>Student B: Do you think AI ___ (learn) to understand feelings like people?<br>Student A: I don't know. AI still has some limits, but because of new ideas, it ___ (improve) a lot.<br>Student B: Yes. Also, AI ___ (control) by people to keep us safe and helpful.<br>Student A: I think people and technology ___ (grow) closer with AI.<br>Student B: Me too! AI ___ (create) many new chances for everyone."
                 },
                 {
                   "t": "reveal",
@@ -2218,6 +2294,10 @@ window.richLessonData = {
                   "html": "<b>Target language:</b> In the future robots will be used in many fields of life. Schoolwork will be checked by teacher robots."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>Target Vocabulary</b><br>Try to include at least 6 of these words in your paragraph."
+                },
+                {
                   "t": "chips",
                   "items": [
                     "Artificial Intelligence",
@@ -2243,6 +2323,10 @@ window.richLessonData = {
               "title": "Writing: Complete the email",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Writing</b><br>• Read and complete using the Passive Future form."
+                },
+                {
                   "t": "story",
                   "emoji": "✉️",
                   "text": "To: Sandy\nFrom: Nader\nSubject: The Future use of AI\n\nHi Sandy,\nHow are you?\nI'm pleased to write this email to you. I've discovered some interesting facts about the use of Artificial Intelligence (AI) in the future. In the future, many things will be done by AI: Cars will (drive) by computers. Deliveries will be made by drones. New medicines will (discover) by AI, and information will (protect) by special programs. Some people are worried. As they think mistakes will be made if humans are not involved. Rules will (create) so AI is used safely.\nI think AI will be used to help us, but it must be controlled by humans' creativity.\nWhat do you think?\nBest wishes,\nYours,\nNader",
@@ -2255,7 +2339,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "<b>Your task:</b> Write an email to your friend of about (110) words about the benefits of AI in the future."
+                  "html": "<b>Your task</b><br>• Write an email to your friend of about (110) words about the benefits of AI in the future."
                 }
               ]
             }
@@ -2267,6 +2351,10 @@ window.richLessonData = {
             {
               "title": "A. Vocabulary",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>1. Choose the correct answer from a, b, c or d.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. The word ___ means the point where something stops or cannot go further. a. advanced / b. limits / c. tasks / d. feelings",
@@ -2287,6 +2375,10 @@ window.richLessonData = {
             {
               "title": "B. Language",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>2. Read and complete the sentences with the correct form of the words between brackets.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. Driverless cars will ___ (use) everywhere.",
@@ -2314,7 +2406,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a paragraph of about (110) words about AI benefits."
+                  "html": "<b>3.</b> Write a paragraph of about (110) words about AI benefits."
                 }
               ]
             },
@@ -2335,6 +2427,10 @@ window.richLessonData = {
             {
               "title": "Complete the dialog (Sarah and Ahmed)",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Lesson 1</b><br><b>1. Complete the following dialog.</b><br>Sarah and her cousin Ahmed are discussing a school project about artificial intelligence and personal development."
+                },
                 {
                   "t": "teach",
                   "html": "Sarah: Hi Ahmed, how's your science project going?<br>Ahmed: (1) ______<br>Sarah: That's great! What exactly are you working on?<br>Ahmed: (2) ______<br>Sarah: (3) ______<br>Ahmed: I've been researching how AI can help students learn better.<br>Sarah: That sounds really good. Do you think people will understand AI easily?<br>Ahmed: (4) ______<br>Sarah: (5) ______?<br>Ahmed: I hope to present it at the national science fair next month."
@@ -2371,8 +2467,12 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "Match: 1. determination 2. misunderstood 3. customized",
+                  "q": "<b>2. Match the words with their correct meanings.</b><br>A: 1. determination 2. misunderstood 3. customized<br>B: made to suit a particular person's needs / strong decision to achieve something / not correctly interpreted",
                   "a": " (إجابة مقترحة) determination → strong decision to achieve something; misunderstood → not correctly interpreted; customized → made to suit a particular person's needs."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>3. Complete the sentences with the correct form of the word(s) in brackets.</b>"
                 },
                 {
                   "t": "reveal",
@@ -2401,7 +2501,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "Complete with: different – confidence – determination – confused – customize. Modern education requires students to develop strong personal (1) ___. Many successful learners show great (2) ___ when facing challenges. When teachers (3) ___ students' learning experience, they achieve better results. However, some students still feel (4) ___ about new technologies. Each student has (5) ___ talents that should be developed."
+                  "html": "<b>4. Read and complete the text with words from the following list.</b><br>different – confidence – determination – confused – customize<br>Modern education requires students to develop strong personal (1) ___. Many successful learners show great (2) ___ when facing challenges. When teachers (3) ___ students' learning experience, they achieve better results. However, some students still feel (4) ___ about new technologies. Each student has (5) ___ talents that should be developed."
                 },
                 {
                   "t": "reveal",
@@ -2413,6 +2513,10 @@ window.richLessonData = {
             {
               "title": "Listening: Egypt — Where the Past Meets the Future",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>Lesson 2</b><br><b>1. Listen to the following text, then answer the questions.</b><br><b>a.</b> Choose the correct answer."
+                },
                 {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/08-review-listen-egypt.mp3",
@@ -2440,6 +2544,10 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) b. overpopulation"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>b.</b> Answer the following questions."
+                },
+                {
                   "t": "reveal",
                   "q": "4. Why is Egypt investing in solar power?",
                   "a": " (إجابة مقترحة) To produce clean energy."
@@ -2454,6 +2562,10 @@ window.richLessonData = {
             {
               "title": "Reading: Innovation in education",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>2. Read the following text, then answer the questions.</b><br><b>a.</b> Choose the correct answer from a, b, c or d."
+                },
                 {
                   "t": "story",
                   "emoji": "📄",
@@ -2470,6 +2582,10 @@ window.richLessonData = {
                   "a": " (إجابة مقترحة) b. Customize lessons for individual students."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>b.</b> Answer the following questions."
+                },
+                {
                   "t": "reveal",
                   "q": "3. How might parents feel about technology in education? Why?",
                   "a": " (إجابة مقترحة) Worried, because technology might replace human connection in education."
@@ -2484,18 +2600,22 @@ window.richLessonData = {
                   "html": "5. What do you think will happen to traditional classrooms in the next ten years?"
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>3. Rewrite the sentences with the correct verb form.</b>"
+                },
+                {
                   "t": "reveal",
-                  "q": "Rewrite 1. If she had studied harder, she ___ (pass) the exam.",
+                  "q": "1. If she had studied harder, she ___ (pass) the exam.",
                   "a": " (إجابة مقترحة) would have passed"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 2. The new library ___ (build) next year.",
+                  "q": "2. The new library ___ (build) next year.",
                   "a": " (إجابة مقترحة) will be built"
                 },
                 {
                   "t": "reveal",
-                  "q": "Rewrite 3. Many books about AI have ___ (write).",
+                  "q": "3. Many books about AI have ___ (write).",
                   "a": " (إجابة مقترحة) been written"
                 }
               ]
@@ -2503,6 +2623,10 @@ window.richLessonData = {
             {
               "title": "Choose the correct answer",
               "blocks": [
+                {
+                  "t": "teach",
+                  "html": "<b>4. Choose the correct answer from a, b, c or d.</b>"
+                },
                 {
                   "t": "reveal",
                   "q": "1. She has always been ___ about new technology. She always wants to learn more. a. frustrated / b. curious / c. disappointed / d. confusing",
@@ -2551,25 +2675,36 @@ window.richLessonData = {
               ]
             },
             {
-              "title": "The Story (School Garden Project)",
+              "title": "The Story",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>5. A. Answer the following questions.</b>",
+                  "q": ""
+                },
+                {
                   "t": "think",
-                  "html": "A1. Why is it important to respect all opinions in a team?"
+                  "html": "1. Why is it important to respect all opinions in a team?",
+                  "q": ""
                 },
                 {
                   "t": "reveal",
-                  "q": "A2. How did Zeina try to get money for the project?",
+                  "q": "2. How did Zeina try to get money for the project?",
                   "a": " (إجابة مقترحة) She asked the local community for donations."
                 },
                 {
+                  "t": "teach",
+                  "html": "<b>B. Choose the correct answer from a, b, c or d.</b>",
+                  "q": ""
+                },
+                {
                   "t": "reveal",
-                  "q": "5B.1 Zeina felt ___ when students laughed at her. a. happy / b. tired / c. hurt / d. ignored",
+                  "q": "1. Zeina felt ___ when students laughed at her. a. happy / b. tired / c. hurt / d. ignored",
                   "a": " (إجابة مقترحة) c. hurt"
                 },
                 {
                   "t": "reveal",
-                  "q": "5B.2 The team could build a better watering ___. a. system / b. fence / c. garden / d. tools",
+                  "q": "2. The team could build a better watering ___. a. system / b. fence / c. garden / d. tools",
                   "a": " (إجابة مقترحة) a. system"
                 }
               ]
