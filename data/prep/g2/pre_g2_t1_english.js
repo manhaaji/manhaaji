@@ -2368,7 +2368,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 3. Youssef only works with clay for his sculptures.",
-                  "a": "False ✗ (clay, metal and paints)  (إجابة مقترحة)"
+                  "a": "False (he uses clay, metal and paints) (إجابة مقترحة)"
                 },
                 {
                   "t": "reveal",
@@ -2378,7 +2378,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 3. T/F 5. Youssef's next exhibit will not include interactive pieces.",
-                  "a": "False ✗  (إجابة مقترحة)"
+                  "a": "False (it will include interactive pieces) (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
