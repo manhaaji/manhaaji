@@ -109,11 +109,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: My identity</b><br>1. <b>Think:</b> Who you really are inside.<br>2. <b>Pair:</b> Ask your partner: How does other people's opinion affect you? How do you feel when you hear negative opinions?<br>3. <b>Share:</b> Your ideas with your classmates."
+                  "html": "<b>Topic: My identity</b><br>1. <b>Think:</b> Who you really are inside.<br>2. <b>Pair:</b> Ask your partner:<br>- How does other people's opinion affect you?<br>- How do you feel when you hear negative opinions?<br>3. <b>Share:</b> Your ideas with your classmates."
                 },
                 {
                   "t": "think",
-                  "html": "Speech-bubble prompt on the page: \"What do you think of hard work?\" — \"Hard work? It shapes our future.\""
+                  "html": "\"What do you think of hard work?\" — \"I value hard work. It shapes our future.\""
                 }
               ]
             }
