@@ -1,4 +1,4 @@
-window.richLessonData = {
+window.richLessonData = window.richLessonData = {
   "pageTitle": "الإعدادية | الصف الثالث | اللغة الإنجليزية | الترم الأول",
   "units": [
     {
@@ -17,6 +17,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> identify specific details in texts related to personal identity; use vocabulary related to personal identity.<br><b>Listening:</b> an interview with a teen discussing her personal journeys and influences.<br><b>Speaking:</b> talk about what makes you different; discuss how to respect personal identity.<br><b>Language:</b> use active and passive forms of the present perfect tense.<br><b>Writing:</b> write a descriptive paragraph about how values shape identity."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p13.webp",
+                  "alt": "الوحدة ١ — ص13 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -79,6 +85,12 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "4. What message is Ahmed trying to give from this text?",
                   "a": " (إجابة مقترحة) That identity is not what others see but who you really are inside, and that being real is more important than being popular. Ahmed accepts his simple background and his quiet strength as a listener, and he grows through self-discovery instead of changing himself to fit in."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p14.webp",
+                  "alt": "الوحدة ١ — ص14 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -141,6 +153,12 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "1. Do you think experiences help shape characters? Why?<br>2. What should you do when someone gives you his/her opinion?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p16.webp",
+                  "alt": "الوحدة ١ — ص16 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -383,6 +401,12 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "What does Leila think about Nour's portraits?",
                   "a": " (إجابة مقترحة) She liked them: she gave Nour a thumbs-up after she finished."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p18.webp",
+                  "alt": "الوحدة ١ — ص18 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -501,6 +525,12 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "Why wouldn't Zeina's idea be easy?",
                   "a": " (إجابة مقترحة) It would need time, hard work, help and maybe money, and she was a new student who did not know if anyone would listen."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p20.webp",
+                  "alt": "الوحدة ١ — ص20 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -633,6 +663,12 @@ window.richLessonData = {
                 {
                   "t": "think",
                   "html": "3. Can you give an example of how someone showed respect for your identity?<br>4. How can schools help students build self-respect and feel more accepted?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p22.webp",
+                  "alt": "الوحدة ١ — ص22 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -722,6 +758,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "Try to include at least 6 of these words in your descriptive paragraph."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p24.webp",
+                  "alt": "الوحدة ١ — ص24 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -770,6 +812,11 @@ window.richLessonData = {
                   "t": "reveal",
                   "q": "3. Being a talented programmer, Rodina soon became ...... in the world of digital technology. a. self-respect / b. unpopular / c. unknown / d. popular",
                   "a": " (إجابة مقترحة) d. popular"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p25.webp",
+                  "alt": "الوحدة ١ — ص25 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -827,6 +874,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listening:</b> I can answer questions related to personal identity in a listening text.<br><b>Speaking:</b> I can talk about what makes me unique. I can discuss how to respect personal identity.<br><b>Reading:</b> I can find specific details in texts related to personal identity. I can use new words related to personal identity.<br><b>Writing:</b> I can write a descriptive paragraph about how core values shape identity.<br><b>Vocabulary:</b> I can use the target vocabulary accurately when speaking and writing.<br><b>Language:</b> I can use the active and passive forms of present perfect tense.<br><b>Life Skills &amp; Values:</b> I can show self-awareness, respect for others, and show strength. I can think of ways to make positive changes."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u1-p26.webp",
+                  "alt": "الوحدة ١ — ص26 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
