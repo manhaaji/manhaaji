@@ -103,7 +103,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking, Ex. 5):</b> Topic: Digital Natives. 1. Think about your own life. 2. Ask your partner: What do you know about Gen Alpha? How often do you use technology? 3. Share two interesting things you learned about Gen Alpha today.<br>Model sentence from the book: <b>They're digital natives because they learn to use technology before they can read.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking, Ex. 5):</b> Topic: Digital Natives. 1. Think about your own life. 2. Ask your partner: What do you know about Gen Alpha? How often do you use technology? 3. Share two interesting things you learned about Gen Alpha today.<br>Model sentence: <b>They're digital natives because they learn to use technology before they can read.</b>"
                 }
               ]
             }
@@ -176,7 +176,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Gen Alpha's Digital Life. Think: What does Gen Alpha use social media for? Ask your partner: Does Gen Alpha use social media wisely? How bad is too much screen time for them? What is the role of teachers and parents towards Gen Alpha? Then tell the class one thing your partner told you.<br>Speech bubbles in the book: «How much screen time do you usually have each day?» / «I spend more than 8 hours using technology devices.»"
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: Gen Alpha's Digital Life. Think: What does Gen Alpha use social media for? Ask your partner: Does Gen Alpha use social media wisely? How bad is too much screen time for them? What is the role of teachers and parents towards Gen Alpha? Then tell the class one thing your partner told you.<br>Speech bubbles: «How much screen time do you usually have each day?» / «I spend more than 8 hours using technology devices.»"
                 }
               ]
             },
@@ -323,7 +323,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: the activities that both Gen Z and Gen Alpha do a lot. Think: How do popular trends or online creators affect what young people like or do? Ask your partner: How do memes and emojis help people show their feelings? What are some good and bad sides of using a lot of screen time? Share one interesting point from your group with the whole class.<br>Speech bubbles in the book: «What digital devices do you think both generations Z and Alpha use?» / <b>I think they both use smartphones, tablets, and computers every day.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking):</b> Topic: the activities that both Gen Z and Gen Alpha do a lot. Think: How do popular trends or online creators affect what young people like or do? Ask your partner: How do memes and emojis help people show their feelings? What are some good and bad sides of using a lot of screen time? Share one interesting point from your group with the whole class.<br>Speech bubbles: «What digital devices do you think both generations Z and Alpha use?» / <b>I think they both use smartphones, tablets, and computers every day.</b>"
                 }
               ]
             }
@@ -791,7 +791,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking, Ex. 5):</b> Topic: How to stay safe online. Think: Is it important to stay safe online? Ask your partner: Why is it important to stay safe online? What should you do to stay safe online? What shouldn't you do? Share some tips your friend told you.<br>Speech bubbles in the book: «Do you know how to keep your personal information safe online?» / <b>Yes, I don't share my personal data online. I also use strong passwords.</b>"
+                  "html": "<b>Think-Pair-Share (Speaking, Ex. 5):</b> Topic: How to stay safe online. Think: Is it important to stay safe online? Ask your partner: Why is it important to stay safe online? What should you do to stay safe online? What shouldn't you do? Share some tips your friend told you.<br>Speech bubbles: «Do you know how to keep your personal information safe online?» / <b>Yes, I don't share my personal data online. I also use strong passwords.</b>"
                 }
               ]
             }
@@ -888,7 +888,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speech bubbles in the book:</b> «What should you do before posting something online?» / «I should make sure it is respectful and won't hurt anyone.»"
+                  "html": "<b>Speech bubbles:</b> «What should you do before posting something online?» / «I should make sure it is respectful and won't hurt anyone.»"
                 }
               ]
             },
@@ -1054,8 +1054,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Ex. 7 Use online dictionaries to find synonyms and antonyms for: active, adult, forever, private, secure, trace, trusted (the book gives an empty table)",
-                  "a": "The book gives an empty table, so the pairs below are a model answer taken from a dictionary; other correct pairs are accepted. active - synonym: energetic, antonym: inactive | adult - synonym: grown-up, antonym: child | forever - synonym: always, antonym: never | private - synonym: personal, antonym: public | secure - synonym: safe, antonym: unsafe | trace - synonym: track, antonym: lose track of | trusted - synonym: reliable, antonym: unreliable. (إجابة مقترحة)"
+                  "q": "Ex. 7 Use online dictionaries to find synonyms and antonyms for: active, adult, forever, private, secure, trace, trusted",
+                  "a": "Model answer (other correct pairs are accepted): active - synonym: energetic, antonym: inactive | adult - synonym: grown-up, antonym: child | forever - synonym: always, antonym: never | private - synonym: personal, antonym: public | secure - synonym: safe, antonym: unsafe | trace - synonym: track, antonym: lose track of | trusted - synonym: reliable, antonym: unreliable. (إجابة مقترحة)"
                 }
               ]
             }
@@ -1243,7 +1243,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Writing:</b> Complete the list of dangers and the tips to stay safe. Example from the book: Danger: Sharing personal information. Tip to stay safe: Full name, address or school shouldn't be shared online."
+                  "html": "<b>Writing:</b> Complete the list of dangers and the tips to stay safe. Example: Danger: Sharing personal information. Tip to stay safe: Full name, address or school shouldn't be shared online."
                 },
                 {
                   "t": "think",
@@ -1251,8 +1251,8 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "Complete the list of dangers and tips (empty table in the book)",
-                  "a": "The book gives the first line only (Danger: sharing personal information - Tip: your full name, address or school should not be shared online). A model completion of the table: weak passwords - use a strong password of letters, numbers and symbols and never share it; posting private or angry words - think before you post, because what is online stays online; strange links and messages - do not click a link from someone you do not know; old apps without updates - keep your device and your apps updated; public Wi-Fi - avoid opening your important accounts on it. (إجابة مقترحة)"
+                  "q": "Complete the list of dangers and tips (empty table)",
+                  "a": "Example line: Danger: sharing personal information - Tip: your full name, address or school should not be shared online. Model completion of the table: weak passwords - use a strong password of letters, numbers and symbols and never share it; posting private or angry words - think before you post, because what is online stays online; strange links and messages - do not click a link from someone you do not know; old apps without updates - keep your device and your apps updated; public Wi-Fi - avoid opening your important accounts on it. (إجابة مقترحة)"
                 }
               ]
             }
@@ -1437,7 +1437,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking, Ex. 7:</b> In pairs. Take turn to tell your challenge and listen to suggestions or advice to overcome it. Use the following tables to help do the task.<br><b>Expressing Problems:</b> \"It's difficult to...\", \"I have trouble with...\" \"The problem is...\"<br><b>Suggesting Solutions/ Making Recommendations:</b> \"It might be a good idea to...\", \"How about...?\", \"Maybe we should...\", \"I suggest...\"<br>Speech bubbles in the book: «I'm always late for school.» / «You should go to bed early.»"
+                  "html": "<b>Speaking, Ex. 7:</b> In pairs. Take turn to tell your challenge and listen to suggestions or advice to overcome it. Use the following tables to help do the task.<br><b>Expressing Problems:</b> \"It's difficult to...\", \"I have trouble with...\" \"The problem is...\"<br><b>Suggesting Solutions/ Making Recommendations:</b> \"It might be a good idea to...\", \"How about...?\", \"Maybe we should...\", \"I suggest...\"<br>Speech bubbles: «I'm always late for school.» / «You should go to bed early.»"
                 }
               ]
             }
@@ -1510,7 +1510,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking), Ex. 5:</b> Ask and answer about a challenge you faced in class. Topic: A challenge you faced in class. 1. Think: How can you overcome a challenge? 2. Pair: Ask your partner: Do you think English is a difficult subject? / What skills should you practice well? / How could you speak English well? 3. Share: Discuss your ideas with the class. Speech bubbles in the book: «Did you face a challenge before?» / «Yes, I faced many challenges, but I stayed strong and determined.»"
+                  "html": "<b>Think-Pair-Share (Speaking), Ex. 5:</b> Ask and answer about a challenge you faced in class. Topic: A challenge you faced in class. 1. Think: How can you overcome a challenge? 2. Pair: Ask your partner: Do you think English is a difficult subject? / What skills should you practice well? / How could you speak English well? 3. Share: Discuss your ideas with the class. Speech bubbles: «Did you face a challenge before?» / «Yes, I faced many challenges, but I stayed strong and determined.»"
                 }
               ]
             },
@@ -1583,7 +1583,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Ex. 8 (4 sentences about your weekend)",
-                  "a": "The book asks for the student's own weekend, so the content is open; this is a model that uses both tenses. On Friday, while I was helping my mother in the kitchen, my friend called me. We went out and played football in the park. While we were playing, it started to rain, so we ran home. I was watching a film with my family when my father came back with sweets. (إجابة مقترحة)"
+                  "a": "Open task (your own weekend); model answer using both tenses: On Friday, while I was helping my mother in the kitchen, my friend called me. We went out and played football in the park. While we were playing, it started to rain, so we ran home. I was watching a film with my family when my father came back with sweets. (إجابة مقترحة)"
                 }
               ]
             }
@@ -2290,7 +2290,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer about art in our life. Topic: Art in our life. 1. Think: What kind of art do you like? 2. Pair: Is art important in our life? / What can we learn from it? / How can art bring people together? 3. Share: Tell the class your ideas about art.<br>Speech bubbles in the book: «Why is art considered a world language?» / «Because it expresses feelings and ideas that everyone can understand without words.»"
+                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer about art in our life. Topic: Art in our life. 1. Think: What kind of art do you like? 2. Pair: Is art important in our life? / What can we learn from it? / How can art bring people together? 3. Share: Tell the class your ideas about art.<br>Speech bubbles: «Why is art considered a world language?» / «Because it expresses feelings and ideas that everyone can understand without words.»"
                 }
               ]
             }
@@ -3079,7 +3079,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Think-Pair-Share (Speaking), Ex. 6:</b> Ask and answer about a visit to Luxor. Topic: A visit to Luxor. 1. Think: Have you ever visited Luxor? 2. Pair: Ask your partner: - How is the weather like in Luxor in winter? - What can you see in Luxor? - What can you do there? 3. Share: Tell your class about Luxor.<br>Speech bubbles in the book: «Have you ever visited Luxor ?» / «Yes, I have. It is famous for its amazing landmarks.»"
+                  "html": "<b>Think-Pair-Share (Speaking), Ex. 6:</b> Ask and answer about a visit to Luxor. Topic: A visit to Luxor. 1. Think: Have you ever visited Luxor? 2. Pair: Ask your partner: - How is the weather like in Luxor in winter? - What can you see in Luxor? - What can you do there? 3. Share: Tell your class about Luxor.<br>Speech bubbles: «Have you ever visited Luxor ?» / «Yes, I have. It is famous for its amazing landmarks.»"
                 }
               ]
             },
@@ -3663,7 +3663,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "teach",
-                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer about the biggest problem in your daily life. Topic: The biggest problem in my daily life. 1. Think: What is the biggest problem in your daily life? 2. Pair: Ask your partner: - How did you solve it? - How did you feel before and after solving the problem? 3. Share: Tell your class what you think about your biggest problem.<br>Speech bubbles in the book: «What is the biggest problem in your daily life ?» / «My biggest problem is managing time.»"
+                  "html": "<b>Speaking - Think-Pair-Share, Ex. 7:</b> Ask and answer about the biggest problem in your daily life. Topic: The biggest problem in my daily life. 1. Think: What is the biggest problem in your daily life? 2. Pair: Ask your partner: - How did you solve it? - How did you feel before and after solving the problem? 3. Share: Tell your class what you think about your biggest problem.<br>Speech bubbles: «What is the biggest problem in your daily life ?» / «My biggest problem is managing time.»"
                 }
               ]
             }
@@ -4190,7 +4190,7 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "C. Writing Ex. 3 (biography of 90-100 words)",
-                  "a": "Ahmed Idris was a Nubian soldier in the Egyptian army who served in the Border Guard in the 1970s. In 1973, before the October War, he had a smart idea: to use the Nubian language as a secret code for the army. His idea worked because the language was not written and only Nubian people knew it, so the enemy could not understand the messages and the army sent them safely and secretly. In 2017, President Abdel Fattah El-Sisi honoured him with the Order of the Sinai Star for his great role in the victory. (إجابة مقترحة — the book's own unit text about Ahmed Idris; another famous inventor may be chosen instead)"
+                  "a": "Ahmed Idris was a Nubian soldier in the Egyptian army who served in the Border Guard in the 1970s. In 1973, before the October War, he had a smart idea: to use the Nubian language as a secret code for the army. His idea worked because the language was not written and only Nubian people knew it, so the enemy could not understand the messages and the army sent them safely and secretly. In 2017, President Abdel Fattah El-Sisi honoured him with the Order of the Sinai Star for his great role in the victory. (إجابة مقترحة)"
                 },
                 {
                   "t": "teach",
