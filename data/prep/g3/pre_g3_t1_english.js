@@ -1685,6 +1685,10 @@ window.richLessonData = {
               "title": "Before you start",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>Think and discuss in pairs</b><br>1. Answer the following questions."
+                },
+                {
                   "t": "think",
                   "html": "1. What is Artificial Intelligence?<br>2. Would you like a robot to help you with homework? Why / why not?"
                 }
@@ -1694,6 +1698,10 @@ window.richLessonData = {
               "title": "Reading: Robots and AI",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "2. Read the following text about Artificial Intelligence."
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/prep/g3/pre_g3_t1_english/u3/01-reading-robots-and-ai.mp3",
                   "label": "🎧 Listen to the text"
@@ -1701,7 +1709,11 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🤖",
-                  "text": "Many people think robots and Artificial Intelligence (AI) are the same, but they are different. A robot is a machine that can move and do tasks. Some robots are very simple, like a machine in a factory that puts bottles in a box. Other robots are more advanced, like robot dogs that can walk, run, and even play with people.\n\nAI is the \"brain\" that can go inside a robot. AI allows the robot to make decisions, learn from actions, and change its behavior. For example, a robot vacuum cleaner with AI can learn the shape of your room and clean it better each time. Without AI, the robot can only follow basic orders.\n\nSome robots with AI are used in hospitals. They can bring medicine to patients or help during surgery. In schools, robots can help students learn new languages or solve math problems.\n\nStill, robots and AI have limits. They can't truly understand emotions, and they often need humans to help or program them. Also, making smart robots can be very expensive.\n\nAs technology improves, we will see more robots in our daily lives. But it's important to know: not all AI is in robots, and not all robots are smart."
+                  "text": "Many people think robots and Artificial Intelligence (AI) are the same, but they are different. A <b>robot</b> is a machine that can move and do <b>tasks</b>. Some robots are very simple, like a machine in a factory that puts bottles in a box. Other robots are more <b>advanced</b>, like robot dogs that can walk, run, and even play with people.\n\nAI is the \"brain\" that can go inside a robot. AI allows the robot to make decisions, learn from actions, and change its <b>behavior</b>. For example, a robot vacuum cleaner with AI can learn the shape of your room and clean it better each time. Without AI, the robot can only follow basic orders.\n\nSome robots with AI are used in hospitals. They can bring medicine to patients or help during surgery. In schools, robots can help students learn new languages or solve math problems.\n\nStill, robots and AI have <b>limits</b>. They can't truly understand <b>emotions</b>, and they often need <b>humans</b> to help or program them. Also, making smart robots can be very expensive.\n\nAs technology improves, we will see more robots in our daily lives. But it's important to know: not all AI is in robots, and not all robots are smart."
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>Think about this</b><br>3. Answer the following questions."
                 },
                 {
                   "t": "reveal",
@@ -1725,7 +1737,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "Write the words in bold from the text in front of their definitions."
+                  "html": "<b>4. Read the text again, then in pairs write the words in bold from the text in front of their definitions.</b>"
                 },
                 {
                   "t": "reveal",
@@ -1764,11 +1776,11 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "teach",
-                  "html": "<b>Topic: New Technology</b><br>1. <b>Think:</b> Do you think robots can help doctors in surgery?<br>2. <b>Pair:</b> Ask your partner: Do you think robots can do all human work? Do you think AI and robots can make our life better? Why or why not? Do you expect AI will control everything in the future?<br>3. <b>Share:</b> Discuss your ideas with your classmates."
+                  "html": "<b>5. With a partner, ask and answer the following questions.</b><br><b>Topic: New Technology</b><br>1. <b>Think:</b> Do you think robots can help doctors in surgery?<br><b>Pair:</b> Ask your partner:<br>1. Do you think robots can do all human work?<br>2. Do you think AI and robots can make our life better? Why or why not?<br>3. Do you expect AI will control everything in the future?<br><b>Share:</b> Discuss your ideas with your classmates."
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles on the page: \"Do you think AI will be able to replace humans?\" — \"No, I don't think so.\""
+                  "html": "\"Do you think AI will be able to replace humans?\" — \"No, I don't think so.\""
                 }
               ]
             }
@@ -2010,7 +2022,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles on the page: \"Do you think robots will replace teachers?\" — \"No, I don't think so.\""
+                  "html": "\"Do you think robots will replace teachers?\" — \"No, I don't think so.\""
                 }
               ]
             }
@@ -2104,7 +2116,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "1. How can failure help you learn something new?<br>2. If you were in Zeina's place, would you do the same thing? Why?<br>3. What do you think helped Zeina stay motivated when things were hard? (open)"
+                  "html": "1. How can failure help you learn something new?<br>2. If you were in Zeina's place, would you do the same thing? Why?<br>3. What do you think helped Zeina stay motivated when things were hard?"
                 }
               ]
             }
@@ -2162,7 +2174,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "4. Can you think of other places or jobs where AI will be used? Name them. (open)"
+                  "html": "4. Can you think of other places or jobs where AI will be used? Name them."
                 }
               ]
             },
@@ -2189,7 +2201,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "Speech bubbles: \"What do you think the risks are with AI making decisions instead of humans?\" — \"AI doesn't have real feelings, this can be a problem. But I believe humans will still control it to make sure we are safe.\""
+                  "html": "\"What do you think the risks are with AI making decisions instead of humans?\" — \"AI doesn't have real feelings, this can be a problem. But I believe humans will still control it to make sure we are safe.\""
                 }
               ]
             }
@@ -2302,7 +2314,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "Write a paragraph of about (110) words about AI benefits. (open)"
+                  "html": "Write a paragraph of about (110) words about AI benefits."
                 }
               ]
             },
@@ -2469,7 +2481,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "think",
-                  "html": "5. What do you think will happen to traditional classrooms in the next ten years? (open)"
+                  "html": "5. What do you think will happen to traditional classrooms in the next ten years?"
                 },
                 {
                   "t": "reveal",
@@ -2543,7 +2555,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "think",
-                  "html": "A1. Why is it important to respect all opinions in a team? (open)"
+                  "html": "A1. Why is it important to respect all opinions in a team?"
                 },
                 {
                   "t": "reveal",

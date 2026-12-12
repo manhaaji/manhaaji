@@ -54,3 +54,7 @@
 - **نصوص داخلية ظاهرة:** «Speech bubbles on the page:» في L1 Speaking، و«(open)» في ٣ مواضع — اتشالوا. و«Model paragraph» كان ملاحظة داخلية على نص L6 — اتحولت `_exp`.
 - **ملاحظات الكتاب على نصوص القراءة** (سؤال «قبل القراءة») كانت بتظهر جوه صندوق النص مكررة مع العنوان — اتحولت `_exp` في L1–L5.
 - **الكلمات البارزة:** L1 (communication · connection · misunderstood · respectful · supportive · bond · resolve)، L3 (silence · awkward · distractions · frustrated · meaningful gesture · reconnect)، L4 (researched · proposal · courage · deserves · determination · talents · shared) — اتقفلت `<b>`.
+
+## عيوب عرض — الوحدة ٣ (ص٤١–٥٨ + Review 1) — جاري
+- **L1 (ص٤٢–٤٣):** عناوين ١/٢/٣/٤/٥ اتضافت (منها «2. Read the following text about Artificial Intelligence.» و«4. Read the text again, then in pairs write the words in bold…»)، والكلمات البارزة (robot · tasks · advanced · behavior · limits · emotions · humans) اتقفلت `<b>`، وبلوك Speaking اتعاد ترتيبه زي الكتاب (Think / Pair بـ٣ أسئلة مرقّمة / Share).
+- **تنظيف عام في الوحدة ٣:** «Speech bubbles on the page:» و«Speech bubbles:» و«(open)» اتشالوا من ٨ بلوكات.
