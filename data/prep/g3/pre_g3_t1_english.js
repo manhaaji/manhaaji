@@ -2913,6 +2913,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> identify main ideas and details in texts about screen time; recognize the benefits and drawbacks of screen time.<br><b>Listening:</b> understand main ideas in conversations about managing screen time; identify examples of healthy screen habits in spoken texts.<br><b>Speaking:</b> express opinions about screen time and its impact on daily life; share personal strategies for managing screen time effectively.<br><b>Writing:</b> write a blog post about your screen time habits and goals; use target vocabulary related to screen time in context.<br><b>Language:</b> identify and use modal verbs for obligation, permission, and prohibition; apply connectors accurately in speaking and writing; use present simple and future forms accurately when discussing screen time habits and goals."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p59.webp",
+                  "alt": "الوحدة 4 — ص59 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -2931,6 +2937,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. How many hours do you spend on screens every day?<br>2. Do you think it is good to spend much time on screens? Why / Why not?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p60a.webp",
+                  "alt": "الوحدة 4 — ص60 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -2956,6 +2967,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "Is all screen time the same? Why?",
                   "a": " (إجابة مقترحة) No. Some is useful (schoolwork, learning a skill) and some, like hours of videos or games, may not be helpful."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p60b.webp",
+                  "alt": "الوحدة 4 — ص60 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3036,6 +3052,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "\"How much time should I spend using computers a day?\" — \"You shouldn't spend more than two hours.\""
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p61.webp",
+                  "alt": "الوحدة 4 — ص61 — المصدر: كتاب الطالب"
                 }
               ]
             }
@@ -3054,6 +3075,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. Are there smart cities in Egypt?<br>2. Is using technology for learning important?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p62.webp",
+                  "alt": "الوحدة 4 — ص62 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3229,6 +3255,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "1. How many hours do you spend online every day?<br>2. What activities do you usually do on screen?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p64.webp",
+                  "alt": "الوحدة 4 — ص64 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3333,6 +3364,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "How would you behave, if you were a leader?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p65.webp",
+                  "alt": "الوحدة 4 — ص65 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             },
@@ -3442,6 +3479,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "think",
                   "html": "• Do you think screen time affects your daily activities?"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p67.webp",
+                  "alt": "الوحدة 4 — ص67 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3589,6 +3631,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Hints — To write a blog post:</b> start with a title that gets people interested; give details about the topic; use images related to the topic; end with a call to action."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p69.webp",
+                  "alt": "الوحدة 4 — ص69 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3660,6 +3707,11 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                   "t": "reveal",
                   "q": "4. Young people are the ___ of Egypt.",
                   "a": " (إجابة مقترحة) future"
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p70.webp",
+                  "alt": "الوحدة 4 — ص70 — المصدر: كتاب الطالب"
                 }
               ]
             },
@@ -3702,6 +3754,12 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
                 {
                   "t": "teach",
                   "html": "<b>Reading:</b> I can find the main ideas and details in texts about screen time. I can explain why screen time can be helpful or harmful.<br><b>Listening:</b> I can understand conversations about managing screen time. I can find examples of good screen habits when I listen.<br><b>Speaking:</b> I can share my opinions about screen time and how it affects me. I can talk about ways to manage screen time in my daily life.<br><b>Writing:</b> I can write a blog post about my screen time habits and goals. I can use new words from this unit when writing about screen time.<br><b>Language:</b> I can use modals like must, can, and must not correctly when I speak and write. I can use connectors like although and while in speaking and writing."
+                },
+                {
+                  "t": "img",
+                  "src": "media/prep/g3/pre_g3_t1_english/u4-p71.webp",
+                  "alt": "الوحدة 4 — ص71 — المصدر: كتاب الطالب",
+                  "tall": true
                 }
               ]
             }
@@ -5481,4 +5539,4 @@ window.richLessonData = window.richLessonData = window.richLessonData = window.r
       ]
     }
   ]
-};
+}
