@@ -963,6 +963,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 2: My Family and I</b><br><br><b>Speaking</b><br>• Introduce family members and their jobs using possessive pronouns.<br>• Discuss celebrations and family traditions.<br>• Use simple sentences to describe how family helps one to grow.<br>• Pronounce the /f/ and /gz/ sounds in common English words correctly.<br><br><b>Listening</b><br>• Identify family members.<br>• Recognize celebrations and traditions.<br>• Recognize and identify different jobs.<br>• Recognize the /f/ and /gz/ sounds in common English words.<br><br><b>Reading</b><br>• Read simple sentences about family members and their jobs.<br>• Read descriptive sentences about celebrations and traditions.<br>• Read sentences describing how family helps one to grow.<br><br><b>Writing</b><br>• Label family members, celebrations, and jobs.<br>• Write simple sentences about family using possessive pronouns."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p27.webp",
+                  "alt": "صفحة غلاف الوحدة: أسرة المازن «My Family and I» — المصدر: كتاب الطالب، ص ٢٧",
+                  "tall": true
                 }
               ]
             }
@@ -984,9 +990,21 @@ window.richLessonData = {
                   "html": "<b>Meet My Family</b><br>This is my family.<br>father<br>mother<br>sister<br>brother<br>grandmother<br>grandfather<br>uncle<br>aunt<br>cousin"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p28.webp",
+                  "alt": "شجرة أفراد الأسرة بالتسميات: father · mother · grandfather · grandmother · uncle · aunt · sister · brother · cousin — المصدر: كتاب الطالب، ص ٢٨",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>Match each word with its correct picture</b><br>grandmother • sister • father • mother • grandfather",
                   "_exp": "(Picture exercise; teach-only, see the pictures in the book.)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p29.webp",
+                  "alt": "صورة العائلة الكبيرة + صور البنت والولد والجدة — المصدر: كتاب الطالب، ص ٢٩",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -1006,6 +1024,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Possessive pronouns: my, her, his</b><br>• My mother is a teacher.<br>• His brother is a student.<br>• My bag is heavy.<br>• His T-shirt is blue.<br>• Her cat is friendly.<br>• Her baby sister is cute."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p30.webp",
+                  "alt": "ست صور لتوضيح my / his / her — المصدر: كتاب الطالب، ص ٣٠",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -1128,6 +1152,12 @@ window.richLessonData = {
                   "html": "<b>Discuss your favorite celebration with your teacher</b><br>Eid Al-Fitr • Sham El-Nessim • Mother’s Day • 6th of October"
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p32.webp",
+                  "alt": "أربع صور للاحتفالات: عيد الفطر · شم النسيم · عيد الأم · ٦ أكتوبر — المصدر: كتاب الطالب، ص ٣٢",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>Listen and discuss</b><br>• “My favorite celebration is 6th of October. It reminds us how brave the Egyptian soldiers are.”<br>• “I love Sham El-Nessim as we go to the garden all day, play, and eat salted fish.”"
                 },
@@ -1135,6 +1165,17 @@ window.richLessonData = {
                   "t": "teach",
                   "html": "<b>Draw your favorite celebration</b>",
                   "_exp": "(Drawing activity; teach-only.)"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p33.webp",
+                  "alt": "صور الجنود وشجرة العيد وصور الاحتفالات — المصدر: كتاب الطالب، ص ٣٣"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p34.webp",
+                  "alt": "أربع صور للاحتفالات مع كلماتها — المصدر: كتاب الطالب، ص ٣٤",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -1276,9 +1317,21 @@ window.richLessonData = {
                   "html": "<b>Talk about how your family helps you grow</b><br>• My father takes me to school.<br>• My mother cooks us food every day.<br>• My brother helps me do my homework.<br>• My grandmother reads me a story."
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p36.webp",
+                  "alt": "أربع صور: الأب بيوصلني المدرسة · الأم بتطبخ · الأخ بيساعدني · الجدة بتقرأ لي — المصدر: كتاب الطالب، ص ٣٦",
+                  "tall": true
+                },
+                {
                   "t": "audio",
                   "src": "https://manhaaji.github.io/manhaaji-audio/audio/primary/g3/pri_g3_t1_english/u2/06-reading-nour.mp3",
                   "label": "🎧 Listen and read"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p37.webp",
+                  "alt": "صورة أسرة نور — المصدر: كتاب الطالب، ص ٣٧",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -1395,6 +1448,18 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Jobs</b><br>farmer • doctor • teacher • baker • pilot"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p39.webp",
+                  "alt": "خمس صور للمهن: farmer · doctor · teacher · baker · pilot — المصدر: كتاب الطالب، ص ٣٩",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u2-p40.webp",
+                  "alt": "أربع صور لمهن أفراد الأسرة — المصدر: كتاب الطالب، ص ٤٠",
+                  "tall": true
                 },
                 {
                   "t": "teach",

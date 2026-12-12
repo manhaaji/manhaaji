@@ -67,3 +67,23 @@ PDF ١٢٠ صفحة · أوفست ٠ · آخر صفحة مطبوعة اتراج�
 **صفحات الوحدة ١ اللي مافيهاش رسومات (نصوص وجداول بس):** ١١ · ١٢ · ١٤ · ١٥ · ١٦ · ١٧ · ٢٣ · ٢٦. صفحة ١٤ فيها صندوق فاضي للتلميذ يرسم فيه، وصفحة ١٥ فيها شبكة كلمات متقاطعة — دول تمارين مش رسومات، فمفيش صور ليهم.
 
 **ملاحظة عرض:** الصور الطويلة (بطاقات الحوار ص٩، عمود الصور الصغيرة ص١٣، شبكات ص١٩–٢١) متعلمة `tall: true` عشان تبان أكبر من غير ما تتقص.
+
+## باس الصور — الوحدة ٢ (ص٢٧–٤٢)
+
+| الصفحة | الملف | الموضع |
+|---|---|---|
+| ٢٧ (غلاف الوحدة) | `u2-p27.webp` | أهداف الوحدة · Learning Outcomes |
+| ٢٨ | `u2-p28.webp` | Lesson 1 · Vocabulary (Meet My Family) |
+| ٢٩ | `u2-p29.webp` | Lesson 1 · Vocabulary (Match each word + Write the correct word) |
+| ٣٠ | `u2-p30.webp` | Lesson 1 · Language in Use (my / his / her) |
+| ٣٢ | `u2-p32.webp` | Lesson 2 · Celebrations (Discuss your favorite celebration) |
+| ٣٣ | `u2-p33.webp` | Lesson 2 · Celebrations (Listen and discuss + Look at the pictures) |
+| ٣٤ | `u2-p34.webp` | Lesson 2 · Celebrations (Write the correct answer) |
+| ٣٦ | `u2-p36.webp` | Lesson 3 · Vocabulary and reading |
+| ٣٧ | `u2-p37.webp` | Lesson 3 · Read and answer the following questions |
+| ٣٩ | `u2-p39.webp` | Lesson 4 · Vocabulary (Jobs) |
+| ٤٠ | `u2-p40.webp` | Lesson 4 · Vocabulary (Discuss your family's jobs) |
+
+**صفحات الوحدة ٢ اللي مافيهاش رسومات:** ٣١ · ٣٥ · ٣٨ — نصوص وتمارين كتابة وألغاز (riddles) بس.
+
+**طريقة القص:** الصور اتجمعت صفحة-صفحة (كل رسومات الصفحة في صورة واحدة بترتيب الصفوف زي الكتاب) بدل صورة لكل رسمة، عشان الصفحات فيها رسومات كتير صغيرة جنب النص.
