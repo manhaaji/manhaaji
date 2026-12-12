@@ -256,7 +256,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "7.4 ___ (Has) you ever ___ (eat) falafel?",
-                  "a": " (إجابة مقترحة) Have you ever eaten falafel? (the book prints \"Has\" before \"you\")"
+                  "a": " (إجابة مقترحة) Have you ever eaten falafel?",
+                  "_exp": "الكتاب مطبوع فيه «Has» قبل «you» — الصيغة الصحيحة «Have»."
                 },
                 {
                   "t": "reveal",
@@ -266,12 +267,12 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "7.6 Have you ___ (never be) to Aswan?",
-                  "a": " (إجابة مقترحة) been (Have you never been to Aswan?)"
+                  "a": " (إجابة مقترحة) been"
                 },
                 {
                   "t": "reveal",
                   "q": "7.7 The window has ___ (broken).",
-                  "a": " (إجابة مقترحة) been broken (The window has been broken.)"
+                  "a": " (إجابة مقترحة) broken"
                 },
                 {
                   "t": "reveal",
