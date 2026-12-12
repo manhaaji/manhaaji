@@ -79,8 +79,9 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. background 2. identity 3. self-discovery 4. value. B (printed order): a. learning more about who you are / b. have a high opinion of someone or something / c. who a person is / d. where someone comes from",
-                  "a": " (إجابة مقترحة) 1 → d; 2 → c; 3 → a; 4 → b (letters follow the printed order of column B)."
+                  "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. background 2. identity 3. self-discovery 4. value. B: a. learning more about who you are / b. have a high opinion of someone or something / c. who a person is / d. where someone comes from",
+                  "a": " (إجابة مقترحة) 1 → d; 2 → c; 3 → a; 4 → b.",
+                  "_exp": "letters follow the printed order of column B"
                 },
                 {
                   "t": "reveal",
@@ -331,7 +332,7 @@ window.richLessonData = {
                 {
                   "t": "story",
                   "emoji": "🎨",
-                  "text": "On the first day of Grade 9, Nour stood in front of the mirror, adjusting her blazer for the fifth time. Her curls didn't sit right, and her glasses felt too big. \"Why can't I just fit in?\" she thought.\n\nAt school, Nour stayed quiet, blending into the background. Unlike the confident, outgoing students around her, she kept to herself, finding comfort only in her sketchbook. She loved drawing faces—not perfect ones, but real ones. She saw beauty where others didn't.\n\nThen one day, Ms. Hanan introduced a project: \"Create your Identity Map. Show us who you are — your dreams, values, and challenges.\"\n\nNour panicked. \"Who am I?\"\n\nThat night, going through her old sketches, something clicked. She began drawing again - this time, herself. The following week, while others shared colorful posters, Nour stood before the class with a board of hand-drawn portraits. At the center: her own face, glasses and curls included. Around it, she wrote: Strong. Creative. Curious.\n\nWhen she finished, the class clapped. Even Leila, the girl in the front row, gave her a thumbs-up.\n\nAfter class, Ms. Hanan said, \"You didn't just share who you are — you showed us that being different is your strength.\" And Nour believed her.",
+                  "text": "On the first day of Grade 9, Nour stood in front of the mirror, <b>adjusting</b> her blazer for the fifth time. Her curls didn't sit right, and her glasses felt too big. \"Why can't I just fit in?\" she thought.\n\nAt school, Nour stayed quiet, blending into the background. Unlike the <b>confident</b>, outgoing students around her, she kept to herself, finding comfort only in her sketchbook. She loved drawing faces—not perfect ones, but real ones. She saw beauty where others didn't.\n\nThen one day, Ms. Hanan introduced a project: \"Create your Identity Map. Show us who you are — your dreams, <b>values</b>, and challenges.\"\n\nNour panicked. \"Who am I?\"\n\nThat night, going through her old sketches, something clicked. She began drawing again - this time, herself. The following week, while others shared colorful posters, Nour stood before the class with a board of hand-drawn portraits. At the center: her own face, glasses and curls included. Around it, she wrote: <b>Strong</b>. <b>Creative</b>. <b>Curious</b>.\n\nWhen she finished, the class clapped. Even Leila, the girl in the front row, gave her a thumbs-up.\n\nAfter class, Ms. Hanan said, \"You didn't just share who you are — you showed us that being different is your <b>strength</b>.\" And Nour believed her.",
                   "note": "Question before reading: What does Leila think about Nour's portraits?"
                 },
                 {
@@ -345,38 +346,48 @@ window.richLessonData = {
               "title": "Tasks after reading",
               "blocks": [
                 {
+                  "t": "teach",
+                  "html": "<b>a.</b> Choose the correct answer from a, b, c or d."
+                },
+                {
                   "t": "reveal",
-                  "q": "3a.1 Nour stood in front of the mirror because she was trying to ...... a. draw her face / b. talk to herself / c. practice for a play / d. have a look at herself",
+                  "q": "1. Nour stood in front of the mirror because she was trying to ...... a. draw her face / b. talk to herself / c. practice for a play / d. have a look at herself",
                   "a": " (إجابة مقترحة) d. have a look at herself"
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.2 Nour loved drawing ...... a. perfect faces / b. real faces / c. animals / d. flowers",
+                  "q": "2. Nour loved drawing ...... a. perfect faces / b. real faces / c. animals / d. flowers",
                   "a": " (إجابة مقترحة) b. real faces"
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.3 When Ms. Hanan introduced the project, Nour felt ...... a. angry / b. happy but ashamed / c. confused / d. proud of herself",
-                  "a": " (إجابة مقترحة) c. confused (the text says she panicked: \"Who am I?\")"
+                  "q": "3. When Ms. Hanan introduced the project, Nour felt ...... a. angry / b. happy but ashamed / c. confused / d. proud of herself",
+                  "a": " (إجابة مقترحة) c. confused",
+                  "_exp": "the text says she panicked: \"Who am I?\""
+                },
+                {
+                  "t": "teach",
+                  "html": "<b>b.</b> In pairs, answer the following questions."
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.1 What does Nour like to do in her free time?",
+                  "q": "1. What does Nour like to do in her free time?",
                   "a": " (إجابة مقترحة) She likes drawing faces in her sketchbook."
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.2 What assignment did Ms. Hanan give the class?",
+                  "q": "2. What assignment did Ms. Hanan give the class?",
                   "a": " (إجابة مقترحة) To create an Identity Map showing who they are: their dreams, values and challenges."
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.3 What does Leila think of Nour's portrait?",
-                  "a": " (إجابة مقترحة) She gave her a thumbs-up (the class clapped)."
+                  "q": "3. What does Leila think of Nour's portrait?",
+                  "a": " (إجابة مقترحة) She gave her a thumbs-up.",
+                  "_exp": "the class clapped"
                 },
                 {
                   "t": "think",
-                  "html": "Have you ever felt unsure about your identity or talents? What helped you? (open answer)"
+                  "html": "4. Have you ever felt unsure about your identity or talents? What helped you?"
                 }
               ]
             },
@@ -385,8 +396,9 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. curious 2. values 3. adjusting 4. confident. B (printed order): a. interested in discovering new things / b. feeling sure about your abilities, qualities or decisions / c. the beliefs and principles that guide how we live / d. changing something a little to make it better",
-                  "a": " (إجابة مقترحة) 1 → a; 2 → c; 3 → d; 4 → b (letters follow the printed order of column B)."
+                  "q": "4. Match the words from column A with the suitable meanings from column B. A: 1. curious 2. values 3. adjusting 4. confident. B: a. interested in discovering new things / b. feeling sure about your abilities, qualities or decisions / c. the beliefs and principles that guide how we live / d. changing something a little to make it better",
+                  "a": " (إجابة مقترحة) 1 → a; 2 → c; 3 → d; 4 → b.",
+                  "_exp": "letters follow the printed order of column B"
                 },
                 {
                   "t": "reveal",
@@ -445,7 +457,7 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "3. Read and match the words to their meaning. A: 1. worth 2. proud 3. depressing 4. honest. B (printed order): a. always telling the truth / b. good enough to deserve the time, effort, or money / c. something that makes you feel sad / d. feeling good about success",
+                  "q": "3. Read and match the words to their meaning. A: 1. worth 2. proud 3. depressing 4. honest. B: a. always telling the truth / b. good enough to deserve the time, effort, or money / c. something that makes you feel sad / d. feeling good about success",
                   "a": " (إجابة مقترحة) 1 → b (good enough to deserve the time, effort, or money); 2 → d (feeling good about success); 3 → c (something that makes you feel sad); 4 → a (always telling the truth)."
                 },
                 {
@@ -1055,17 +1067,17 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "3a.1 What is the best title of the passage? a. Food traditions / b. Family discipline / c. Reconnecting / d. School stress",
+                  "q": "1. What is the best title of the passage? a. Food traditions / b. Family discipline / c. Reconnecting / d. School stress",
                   "a": " (إجابة مقترحة) c. Reconnecting"
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.2 Why did Omar and his parents become distant? a. They were spending too much money. / b. They moved to a new house. / c. They were busy and distracted. / d. They didn't enjoy meals anymore.",
+                  "q": "2. Why did Omar and his parents become distant? a. They were spending too much money. / b. They moved to a new house. / c. They were busy and distracted. / d. They didn't enjoy meals anymore.",
                   "a": " (إجابة مقترحة) c. They were busy and distracted."
                 },
                 {
                   "t": "reveal",
-                  "q": "3a.3 What helped Omar's family start talking again? a. A big family meeting / b. An honest and simple sentence / c. A written letter / d. A holiday trip",
+                  "q": "3. What helped Omar's family start talking again? a. A big family meeting / b. An honest and simple sentence / c. A written letter / d. A holiday trip",
                   "a": " (إجابة مقترحة) b. An honest and simple sentence"
                 },
                 {
@@ -1080,7 +1092,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "3b.6 What lesson do you think this story teaches us about communication?",
+                  "q": "6. What lesson do you think this story teaches us about communication?",
                   "a": " (إجابة مقترحة) That silence can grow between people who love each other, and one honest, simple sentence is enough to break it. Omar said he missed how they used to talk, and from that moment the family started talking again. The lesson is to say what you feel instead of staying silent."
                 }
               ]
@@ -1325,7 +1337,8 @@ window.richLessonData = {
                 {
                   "t": "reveal",
                   "q": "Match the phrases",
-                  "a": " (إجابة مقترحة) 1 → b; 2 → f; 3 → d; 4 → e; 5 → c; 6 → a (the book's Real-Talk tip confirms: That's cool = that's nice; For sure = no doubt)."
+                  "a": " (إجابة مقترحة) 1 → b; 2 → f; 3 → d; 4 → e; 5 → c; 6 → a.",
+                  "_exp": "the book's Real-Talk tip confirms: That's cool = that's nice; For sure = no doubt"
                 },
                 {
                   "t": "audio",
@@ -1768,17 +1781,17 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "a.1 Sara saw something ___ in the classroom. a. ordinary / b. surprising / c. dangerous / d. normal",
+                  "q": "1. Sara saw something ___ in the classroom. a. ordinary / b. surprising / c. dangerous / d. normal",
                   "a": " (إجابة مقترحة) b. surprising"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 Sara and her classmates ___ their real teacher. a. missed / b. lost / c. hated / d. congratulated",
+                  "q": "2. Sara and her classmates ___ their real teacher. a. missed / b. lost / c. hated / d. congratulated",
                   "a": " (إجابة مقترحة) a. missed"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3 We understand from the story that AI can't ___ humans. a. benefit / b. help / c. replace / d. wait",
+                  "q": "3. We understand from the story that AI can't ___ humans. a. benefit / b. help / c. replace / d. wait",
                   "a": " (إجابة مقترحة) c. replace"
                 },
                 {
@@ -2221,17 +2234,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1 What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
+                  "q": "1. What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
                   "a": " (إجابة مقترحة) b. Smart technology"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
+                  "q": "2. What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
                   "a": " (إجابة مقترحة) b. Solar power"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3 One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
+                  "q": "3. One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
                   "a": " (إجابة مقترحة) b. overpopulation"
                 },
                 {
@@ -2256,12 +2269,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.1 What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
+                  "q": "1. What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
                   "a": " (إجابة مقترحة) b. Technology in education has both benefits and downsides."
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.2 According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
+                  "q": "2. According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
                   "a": " (إجابة مقترحة) b. Customize lessons for individual students."
                 },
                 {
@@ -2685,22 +2698,22 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "a.1 Last weekend, the writer was surprised because he/she ___. a. lost their phone while they were at school / b. watched a movie for six hours / c. used their phone for six hours a day / d. had no internet connection",
+                  "q": "1. Last weekend, the writer was surprised because he/she ___. a. lost their phone while they were at school / b. watched a movie for six hours / c. used their phone for six hours a day / d. had no internet connection",
                   "a": " (إجابة مقترحة) c. used their phone for six hours a day"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 To focus better while studying, the writer decided to ___. a. listen to music before bedtime / b. keep their phone nearby / c. turn off social media notifications / d. text friends during breaks",
+                  "q": "2. To focus better while studying, the writer decided to ___. a. listen to music before bedtime / b. keep their phone nearby / c. turn off social media notifications / d. text friends during breaks",
                   "a": " (إجابة مقترحة) c. turn off social media notifications"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3 In the evening, the writer plans to ___. a. play games online / b. read a book / c. call friends / d. watch TV",
+                  "q": "3. In the evening, the writer plans to ___. a. play games online / b. read a book / c. call friends / d. watch TV",
                   "a": " (إجابة مقترحة) b. read a book"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.4 The underlined word \"stressed\" is the opposite of ___. a. worried / b. relaxed / c. angry / d. nervous",
+                  "q": "4. The underlined word \"stressed\" is the opposite of ___. a. worried / b. relaxed / c. angry / d. nervous",
                   "a": " (إجابة مقترحة) b. relaxed"
                 },
                 {
@@ -3291,7 +3304,7 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "6. Put the steps in order (printed lines, jumbled): 1. First, identify the problem by talking to users. 2. ___ brainstorm many different solutions. 3. ___ define the problem clearly. 4. ___ build a simple prototype to test. 5. ___ test the prototype with real users.",
+                  "q": "6. Put the steps in order: 1. First, identify the problem by talking to users. 2. ___ brainstorm many different solutions. 3. ___ define the problem clearly. 4. ___ build a simple prototype to test. 5. ___ test the prototype with real users.",
                   "a": " (إجابة مقترحة) 1. First, identify the problem by talking to users. 2. Next, define the problem clearly. 3. Then, brainstorm many different solutions. 4. After that, build a simple prototype to test. 5. Finally, test the prototype with real users. (The printed lines are jumbled, order derived from the design thinking process.)"
                 },
                 {
@@ -3381,22 +3394,22 @@ window.richLessonData = {
               "blocks": [
                 {
                   "t": "reveal",
-                  "q": "a.1 What was Omar's challenge? a. To make the break time longer / b. To help new students feel welcome / c. To draw a school map / d. To ask new students questions",
+                  "q": "1. What was Omar's challenge? a. To make the break time longer / b. To help new students feel welcome / c. To draw a school map / d. To ask new students questions",
                   "a": " (إجابة مقترحة) b. To help new students feel welcome"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 What did Omar do first? a. He started designing solutions. / b. He spent time with a new student. / c. He asked the teacher. / c. He started talking to his friends. (the book prints \"c\" twice)",
+                  "q": "2. What did Omar do first? a. He started designing solutions. / b. He spent time with a new student. / c. He asked the teacher. / c. He started talking to his friends. (the book prints \"c\" twice)",
                   "a": " (إجابة مقترحة) b. He spent time with a new student."
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3 How did Karim feel? a. Excited / b. Confident / c. Nervous and confused / d. Angry and curious",
+                  "q": "3. How did Karim feel? a. Excited / b. Confident / c. Nervous and confused / d. Angry and curious",
                   "a": " (إجابة مقترحة) c. Nervous and confused"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.4 What did Omar learn at the end? a. Design is hard for some people. / b. People don't want help. / c. Good design starts with real people. / d. We can't design solutions.",
+                  "q": "4. What did Omar learn at the end? a. Design is hard for some people. / b. People don't want help. / c. Good design starts with real people. / d. We can't design solutions.",
                   "a": " (إجابة مقترحة) c. Good design starts with real people."
                 },
                 {
@@ -4458,12 +4471,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1 What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
+                  "q": "1. What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
                   "a": " (إجابة مقترحة) b. Digital technology has both positive and negative effects on teenagers."
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
+                  "q": "2. According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
                   "a": " (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
                 },
                 {
@@ -4685,17 +4698,17 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1 What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
+                  "q": "1. What's special about Egypt's new capital? a. Underground pyramids / b. Smart technology / c. Oil fields / d. Old castles",
                   "a": " (إجابة مقترحة) b. Smart technology"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
+                  "q": "2. What energy is Egypt developing? a. Only oil / b. Solar power / c. Nuclear only / d. Oil and gas",
                   "a": " (إجابة مقترحة) b. Solar power"
                 },
                 {
                   "t": "reveal",
-                  "q": "a.3 One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
+                  "q": "3. One of the challenges in the text is ___. a. no history / b. overpopulation / c. empty cities / d. young people",
                   "a": " (إجابة مقترحة) b. overpopulation"
                 },
                 {
@@ -4720,12 +4733,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.1 What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
+                  "q": "1. What is the main idea of the passage? a. Artificial intelligence will replace teachers completely. / b. Technology in education has both benefits and downsides. / c. Students should stop using old learning methods. / d. Parents are happy with all educational changes.",
                   "a": " (إجابة مقترحة) b. Technology in education has both benefits and downsides."
                 },
                 {
                   "t": "reveal",
-                  "q": "2a.2 According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
+                  "q": "2. According to the passage, what can AI help teachers do? a. Replace teachers. / b. Customize lessons for individual students. / c. Solve all educational problems. / d. Make students feel stressed.",
                   "a": " (إجابة مقترحة) b. Customize lessons for individual students."
                 },
                 {
@@ -4894,12 +4907,12 @@ window.richLessonData = {
                 },
                 {
                   "t": "reveal",
-                  "q": "a.1 What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
+                  "q": "1. What is the main idea of the passage? a. Technology should be banned in schools completely. / b. Digital technology has both positive and negative effects on teenagers. / c. Parents should control all their children's online activities. / d. Students should only use old learning methods.",
                   "a": " (إجابة مقترحة) b. Digital technology has both positive and negative effects on teenagers."
                 },
                 {
                   "t": "reveal",
-                  "q": "a.2 According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
+                  "q": "2. According to the passage, what do experts warn about too much screen time? a. It improves mental health and sleep routines. / b. It can negatively impact mental health and sleep routines. / c. It has no effect on students' academic performance. / d. It helps students focus better on their studies.",
                   "a": " (إجابة مقترحة) b. It can negatively impact mental health and sleep routines."
                 },
                 {
