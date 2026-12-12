@@ -3163,6 +3163,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Unit 5: Together Is Better</b><br><br><b>Speaking</b><br>• Retell events from the short stories and dialogs.<br>• Pronounce words with hard and soft “g” sounds correctly.<br><br><b>Listening</b><br>• Identify different chores and teamwork actions.<br>• Recognize different action verbs.<br><br><b>Reading</b><br>• Read short stories and dialogs that include teamwork expressions, action verbs, and words with hard and soft “g” sounds.<br><br><b>Writing</b><br>• Write simple sentences about teamwork and how to help.<br>• Write simple sentences using action verbs and correct punctuation."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p82.webp",
+                  "alt": "صفحة غلاف الوحدة: أربع أطفال واقفين مع بعض «Together Is Better» — المصدر: كتاب الطالب، ص ٨٢",
+                  "tall": true
                 }
               ]
             }
@@ -3182,6 +3188,18 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Listen, repeat, and say</b><br>1. clean<br>2. tidy up the bed<br>3. share<br>4. care<br>5. win<br>6. cheer<br>7. plant<br>8. donate"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p83.webp",
+                  "alt": "أربع صور: clean · tidy up the bed · share · care — المصدر: كتاب الطالب، ص ٨٣",
+                  "tall": true
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p84.webp",
+                  "alt": "أربع صور: win · cheer · plant · donate — المصدر: كتاب الطالب، ص ٨٤",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -3225,6 +3243,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>Having Fun</b><br>Mona and Karim are at home. Their mother asks them to do some chores. First, they tidy up the living room. Then, they clean the table and the floor. Mona and Karim work together and share the chores. They are happy to help. Finally, the house looks clean. Their mother smiles and says, “Good job, team!”"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p85.webp",
+                  "alt": "رسمة منى وكريم بيساعدوا ماما في البيت لقصة Having Fun — المصدر: كتاب الطالب، ص ٨٥",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -3278,6 +3302,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "Omar, Youssef, and Ziad went to the park. There were green plants everywhere. They saw a big puddle. It was too big to jump over. Omar found a piece of wood. Youssef and Ziad helped him make a good bridge. They crossed over the bridge and played. A dog came by and wagged its tail. They were happy."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p87.webp",
+                  "alt": "رسمة عمر ويوسف وزياد والكوبري عند البركة — المصدر: كتاب الطالب، ص ٨٧",
+                  "tall": true
                 },
                 {
                   "t": "audio",
@@ -3359,6 +3389,11 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read and underline the problem and solution in the story</b><br><b>We Share, We Care</b><br>Salma and Youssef had a project at school. At first, they couldn’t agree on what to do. Then, they started to share ideas. Salma wrote, and Youssef drew. When Salma felt tired, Youssef helped her. They showed care and worked well together. Finally, they finished the project. Their teacher was happy and said, “Good job!”"
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p88.webp",
+                  "alt": "رسمة سلمى ويوسف بيتعاونوا على المشروع لقصة We Share, We Care — المصدر: كتاب الطالب، ص ٨٨"
                 }
               ]
             },
@@ -3454,6 +3489,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read the story and circle the action verbs</b><br><b>We win together!</b><br>Omar and his friends played football at school. At first, they all wanted to score. Then, their coach said, “Work as a team!” They started to pass the ball and help each other. Omar passed to Karim, and Karim scored. Everyone cheered. They didn’t win alone — they won together. Teamwork made the game fun and fair."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p91.webp",
+                  "alt": "رسمة مباراة كرة القدم لقصة We win together! — المصدر: كتاب الطالب، ص ٩١",
+                  "tall": true
                 },
                 {
                   "t": "teach",
@@ -3628,6 +3669,12 @@ window.richLessonData = {
                   "html": "• Ahmed and Mariam <b>donate</b> clothes to people.<br>• Laila <b>plants</b> a tree near her house."
                 },
                 {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p94.webp",
+                  "alt": "صورتان: أحمد ومريم بيتبرعوا بهدوم + لالة بتزرع شجرة — المصدر: كتاب الطالب، ص ٩٤",
+                  "tall": true
+                },
+                {
                   "t": "teach",
                   "html": "<b>1. Read the dialog in pairs</b><br><b>Sara:</b> Hello, Omar. What are you doing?<br><b>Omar:</b> I am helping clean the park.<br><b>Sara:</b> That is great! Can I help, too?<br><b>Omar:</b> Yes! Let’s work together.<br><b>Sara:</b> We can plant flowers.<br><b>Omar:</b> And we can donate books to the school library."
                 },
@@ -3649,6 +3696,12 @@ window.richLessonData = {
                 {
                   "t": "teach",
                   "html": "<b>1. Read the story and circle the action verbs</b><br><b>We Help Our Neighborhood!</b><br>Hady and Salma want to help their neighborhood. They work as a team. First, they clean the street. Then, they plant trees near the school. After that, they donate clothes and toys to children. Everyone is happy. Their teacher says, “Well done!” Teamwork makes the community better. Hady and Salma smile. They are proud to help."
+                },
+                {
+                  "t": "img",
+                  "src": "media/primary/g3/pri_g3_t1_english/u5-p96.webp",
+                  "alt": "رسمة هادي وسلمى بينضفوا الشارع لقصة We Help Our Neighborhood! — المصدر: كتاب الطالب، ص ٩٦",
+                  "tall": true
                 },
                 {
                   "t": "teach",

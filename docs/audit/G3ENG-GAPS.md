@@ -121,3 +121,19 @@ PDF ١٢٠ صفحة · أوفست ٠ · آخر صفحة مطبوعة اتراج�
 | ٧٨ | `u4-p78.webp` | Lesson 3 · A Big Win |
 
 **صفحات الوحدة ٤ اللي مافيهاش رسومات:** ٧١ · ٧٢ · ٧٣ · ٧٥ · ٧٦ · ٧٩ · ٨٠ · ٨١ — جداول زمن الفعل الماضي وفونكس وتمارين، وص٨٠ فيها صندوق رسم فاضي للتلميذ وصندوق إجابة مسطّر.
+
+## باس الصور — الوحدة ٥ (ص٨٢–٩٨)
+
+| الصفحة | الملف | الموضع |
+|---|---|---|
+| ٨٢ (غلاف الوحدة) | `u5-p82.webp` | أهداف الوحدة |
+| ٨٣ | `u5-p83.webp` | Lesson 1 · Listen, repeat, and say (clean/tidy up the bed/share/care) |
+| ٨٤ | `u5-p84.webp` | Lesson 1 · Listen, repeat, and say (win/cheer/plant/donate) |
+| ٨٥ | `u5-p85.webp` | Lesson 1 · Having Fun |
+| ٨٧ | `u5-p87.webp` | Lesson 2 · Listening and Speaking (عمر ويوسف وزياد) |
+| ٨٨ | `u5-p88.webp` | Lesson 2 · We Share, We Care |
+| ٩١ | `u5-p91.webp` | Lesson 3 · We win together! |
+| ٩٤ | `u5-p94.webp` | Lesson 4 · Listening and Speaking (donate + plant) |
+| ٩٦ | `u5-p96.webp` | Lesson 4 · We Help Our Neighborhood! |
+
+**صفحات الوحدة ٥ اللي مافيهاش رسومات:** ٨٦ · ٨٩ · ٩٠ · ٩٢ · ٩٣ · ٩٥ · ٩٧ · ٩٨ — تمارين وفونكس (hard/soft g) وص٩٨ فيها صندوق رسم فاضي + جدول تقييم.
