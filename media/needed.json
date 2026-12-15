@@ -1,5 +1,5 @@
 {
- "count": 41,
+ "count": 42,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -65,6 +65,22 @@
    "stepTitle": "Assessment Corner",
    "description": "A. Vocabulary 1. Read and complete using the words from the box: printer - speaker - keyboard - microphone 1. A ........ is a device that produces sound from a computer, phone, or music player. 2. A ........ is a device used to type letters, numbers, and commands into a computer. 3. A ........ is a device used for printing text or images on paper.",
    "prompt": "Clean educational illustration for an Egyptian preparatory grade 1 English language lesson. Show: Assessment Corner — A. Vocabulary 1. Read and complete using the words from the box: printer - speaker - keyboard - microphone 1. A ........ is a device that produces sound from a computer, phone, or music player. 2. A ........ is a device used to type letters, numbers, and commands into a computer. 3. A ........ is a . Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/prep/g2/pre_g2_t1_arabic/u2-l16-s2.webp",
+   "key": "prep/g2/pre_g2_t1_arabic",
+   "slot": "u2-l16-s2",
+   "subject": "اللغة العربية",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "unit": 2,
+   "lesson": 16,
+   "step": 2,
+   "lessonTitle": "📐✍️ تقييم الوحدة: النحو والإملاء والتعبير",
+   "stepTitle": "خامسًا-ثامنًا: التعبير والتحدث والإملاء والخط",
+   "description": "سادسًا: التَّحَدُّثُ أُلْقِي كَلِمَةً فِي نَدْوَةٍ بِعُنْوَانِ: «خُطُورَةُ التَّلَوُّثِ البِيئِيِّ» أَتَحَدَّثُ فِيهَا عَنْ دَوْرِنَا فِي كَيْفِيَّةِ التَّصَدِّي لِهَذِهِ الظَّاهِرَةِ، وَالحُلُولِ الَّتِي يُمْكِنُ تَقْدِيمُهَا.",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 2 Arabic language lesson. Show: خامسًا-ثامنًا: التعبير والتحدث والإملاء والخط — سادسًا: التَّحَدُّثُ أُلْقِي كَلِمَةً فِي نَدْوَةٍ بِعُنْوَانِ: «خُطُورَةُ التَّلَوُّثِ البِيئِيِّ» أَتَحَدَّثُ فِيهَا عَنْ دَوْرِنَا فِي كَيْفِيَّةِ التَّصَدِّي لِهَذِهِ الظَّاهِرَةِ، وَالحُلُولِ الَّتِي يُمْكِنُ تَقْدِيمُهَا.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/prep/g3/pre_g3_t1_arabic/u3-l10-s1.webp",
