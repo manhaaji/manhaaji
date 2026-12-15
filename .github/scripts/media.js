@@ -11,14 +11,16 @@ const BASE = 'https://manhaaji.github.io/manhaaji-audio/', refs = new Set();
 // steps that need an illustration (same rule as the app) -> media/needed.json for an AI image agent
 const strip = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/\$[^$]*\$/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 const clean = t => strip(t).replace(/^[\d٠-٩]+[\s.\-–:)]+/, '');
-const needImg = st => { const B = (st.blocks || []).filter(Boolean); return B.some(b => b.t === 'bigex' && !b.img) || /الشكل|الصورة|لاحظ الصور|انظر/.test(B.map(b => b.html || '').join(' ')) && !B.some(b => b.t === 'img' || b.img); };
+// نفس قايمة السايت: media/needsimg.json (١٨ سلوت متأكد إنه محتاج صورة من الكتاب)
+const NEEDIMG = new Set(require(path.join(R, 'media', 'needsimg.json')).real.map(r => r.key + '/' + r.slot));
+const needImg = (key, slot) => NEEDIMG.has(key + '/' + slot);
 const desc = st => { const B = (st.blocks || []).filter(Boolean); const b = B.find(b => b.t === 'bigex') || B.find(b => /الشكل|الصورة|انظر/.test(b.html || '')) || B.find(b => b.html); return strip(b && b.html) || clean(st.title) };
 const SUB = { arabic: ['اللغة العربية', 'Arabic language'], english: ['English', 'English language'], math: ['الرياضيات', 'Mathematics'], science: ['العلوم', 'Science'], social: ['الدراسات الاجتماعية', 'Social studies'], religion: ['التربية الدينية', 'Religious education'], ict: ['تكنولوجيا المعلومات', 'ICT'], discover: ['اكتشف', 'Discover'] };
 const needed = [];
 for (const f of walk(path.join(R, 'data'))) { if (!f.endsWith('.js') || f.endsWith('_revision.js')) continue; global.window = {}; try { eval(fs.readFileSync(f, 'utf8')) } catch (e) { continue } const L = window.richLessonData; if (!L) continue;
   const key = path.relative(path.join(R, 'data'), f).split(path.sep).join('/').replace(/\.js$/, ''), km = key.match(/(primary|prep)\/g(\d)\/\w+?_g\d_t(\d)_(\w+)$/);
   L.units.forEach((u, i) => (u.sections || []).forEach((s, j) => (s.steps || []).forEach((st, k) => { if (!st) return; (st.blocks || []).filter(Boolean).forEach(b => { if (b.t === 'audio' && b.src && b.src.startsWith(BASE)) refs.add(b.src.slice(BASE.length)); if (b.t === 'letter' && Array.isArray(b.snds)) b.snds.forEach(sd => sd && sd[1] && String(sd[1]).startsWith(BASE) && refs.add(sd[1].slice(BASE.length))) });
-    const slot = `u${i + 1}-l${j + 1}-s${k + 1}`; if (!km || !needImg(st) || (out.img[key] || {})[slot]) return; const sb = SUB[km[4]] || [km[4], km[4]], d = desc(st).slice(0, 600);
+    const slot = `u${i + 1}-l${j + 1}-s${k + 1}`; if (!km || !needImg(key, slot) || (out.img[key] || {})[slot]) return; const sb = SUB[km[4]] || [km[4], km[4]], d = desc(st).slice(0, 600);
     needed.push({ path: `media/${key}/${slot}.webp`, key, slot, subject: sb[0], stage: km[1] === 'prep' ? 'إعدادي' : 'ابتدائي', grade: +km[2], term: +km[3], unit: i + 1, lesson: j + 1, step: k + 1, lessonTitle: clean(s.title), stepTitle: clean(st.title), description: d,
       prompt: `Clean educational illustration for an Egyptian ${km[1] === 'prep' ? 'preparatory' : 'primary'} grade ${km[2]} ${sb[1]} lesson. Show: ${clean(st.title)} — ${d.slice(0, 300)}. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9.` }) })))
 }

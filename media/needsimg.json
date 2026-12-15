@@ -1,0 +1,349 @@
+{
+ "note": "مصدر الحقيقة: ١٨ سلوت محتاج صورة توضيحية من كتاب الوزارة (اتأكدت بالعين على الكتاب الكامل: PDF + folio + عنوان الدرس)، و٢٣ سلوت الـpredicate القديم كان بيطلبها بالغلط. الكورسات اللي مفاتيحها مش في classifiedKeys لسه على القاعدة القديمة لحد ما تتصنّف.",
+ "realCount": 18,
+ "excludedCount": 23,
+ "real": [
+  {
+   "key": "prep/g1/pre_g1_t1_english",
+   "slot": "u1-l2-s4",
+   "path": "media/prep/g1/pre_g1_t1_english/u1-l2-s4.webp",
+   "stepTitle": "Speaking: Think-Pair-Share",
+   "lessonTitle": "📖 Lesson 1: A Day in My Digital Life",
+   "book": "English_Prep1_T1.pdf",
+   "page": "PDF ١٦ / folio ١٥"
+  },
+  {
+   "key": "primary/g1/pri_g1_t1_math",
+   "slot": "u1-l14-s2",
+   "path": "media/primary/g1/pri_g1_t1_math/u1-l14-s2.webp",
+   "stepTitle": "استعدوا يا أصدقائي",
+   "lessonTitle": "‭١-١٣‬ العدد صفر",
+   "book": "Math_Ar_prim1_t1.pdf",
+   "page": "PDF ٣٠ / folio ٣٠"
+  },
+  {
+   "key": "primary/g1/pri_g1_t1_math",
+   "slot": "u2-l2-s3",
+   "path": "media/primary/g1/pri_g1_t1_math/u2-l2-s3.webp",
+   "stepTitle": "وقت المحاولة وهيا نتدرب",
+   "lessonTitle": "‭٢-٢‬ أين هو؟",
+   "book": "Math_Ar_prim1_t1.pdf",
+   "page": "PDF ٣٥ / folio ٣٥"
+  },
+  {
+   "key": "primary/g1/pri_g1_t1_religion",
+   "slot": "u1-l2-s3",
+   "path": "media/primary/g1/pri_g1_t1_religion/u1-l2-s3.webp",
+   "stepTitle": "الأنشطة والتدريبات",
+   "lessonTitle": "📖 القرآن والتفسير: سُورَةُ الْفَاتِحَةِ",
+   "book": "Islamic_religion_prim1_t1.pdf",
+   "page": "PDF ١٤–١٥ / folio ١٤–١٥"
+  },
+  {
+   "key": "primary/g1/pri_g1_t1_religion",
+   "slot": "u2-l2-s3",
+   "path": "media/primary/g1/pri_g1_t1_religion/u2-l2-s3.webp",
+   "stepTitle": "ما ترشد إليه السورة",
+   "lessonTitle": "📖 سُورَةُ الْمَسَدِ (تِلَاوَةٌ وَحِفْظٌ وَتَفْسِيرٌ)",
+   "book": "Islamic_religion_prim1_t1.pdf",
+   "page": "PDF ٤٢ / folio ٤٢"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u1-l3-s1",
+   "path": "media/primary/g2/pri_g2_t1_ar/u1-l3-s1.webp",
+   "stepTitle": "قصة «أحب أصدقائي»",
+   "lessonTitle": "📖 قصة «أحب أصدقائي»",
+   "book": "Arabic_language_prim2_t1.pdf",
+   "page": "ص ٢٧ + ٢٩"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u1-l7-s1",
+   "path": "media/primary/g2/pri_g2_t1_ar/u1-l7-s1.webp",
+   "stepTitle": "التحدث: كلمات ومواقف تسعد الآخرين",
+   "lessonTitle": "🗣️ التحدث والكتابة",
+   "book": "Arabic_language_prim2_t1.pdf",
+   "page": "ص ٢٠ + ٣٣"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u2-l3-s1",
+   "path": "media/primary/g2/pri_g2_t1_ar/u2-l3-s1.webp",
+   "stepTitle": "قصة «طعامي الصحي»",
+   "lessonTitle": "📖 قصة «طعامي الصحي»",
+   "book": "Arabic_language_prim2_t1.pdf",
+   "page": "ص ٦٣ + ٦٤"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u2-l7-s1",
+   "path": "media/primary/g2/pri_g2_t1_ar/u2-l7-s1.webp",
+   "stepTitle": "التحدث: صديقتي الفرشاة / أهتم بغذائي",
+   "lessonTitle": "🗣️ التحدث والكتابة",
+   "book": "Arabic_language_prim2_t1.pdf",
+   "page": "ص ٥٦ + ٦٩"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u3-l3-s1",
+   "path": "media/primary/g2/pri_g2_t1_ar/u3-l3-s1.webp",
+   "stepTitle": "قصة «في النادي»",
+   "lessonTitle": "📖 قصة «في النادي»",
+   "book": "Arabic_language_prim2_t1.pdf",
+   "page": "ص ١٠٠"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_ar",
+   "slot": "u3-l7-s1",
+   "path": "media/primary/g2/pri_g2_t1_ar/u3-l7-s1.webp",
+   "stepTitle": "أتحدث: أنشطتي المميزة",
+   "lessonTitle": "🗣️ أتحدث وأكتب",
+   "book": "Arabic_language_prim2_t1.pdf",
+   "page": "ص ٩٣ + ١٠٦"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u1-l2-s3",
+   "path": "media/primary/g4/pri_g4_t1_science/u1-l2-s3.webp",
+   "stepTitle": "نشاط: لنلاحظ عن قرب!",
+   "lessonTitle": "📖 الدرس الثاني: كيف نلاحظ؟",
+   "book": "Science_Ar_prim4_t1.pdf",
+   "page": "PDF ١٠ / folio ٩"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u2-l3-s2",
+   "path": "media/primary/g4/pri_g4_t1_science/u2-l3-s2.webp",
+   "stepTitle": "نشاط: لنلاحظ أجسام الحشرات",
+   "lessonTitle": "📖 الدرس الثالث: تركيب جسم الحشرات البالغة",
+   "book": "Science_Ar_prim4_t1.pdf",
+   "page": "PDF ٣٤ / folio ٣٣"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u9-l1-s1",
+   "path": "media/primary/g4/pri_g4_t1_science/u9-l1-s1.webp",
+   "stepTitle": "إتقان بطاقة تسجيل الملاحظة",
+   "lessonTitle": "📋 الملاحق",
+   "book": "Science_Ar_prim4_t1.pdf",
+   "page": "PDF ١٠١ / folio ١٠٠"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_social",
+   "slot": "u1-l5-s5",
+   "path": "media/primary/g4/pri_g4_t1_social/u1-l5-s5.webp",
+   "stepTitle": "الصور الجوية والصور الفضائية",
+   "lessonTitle": "📖 الدرس الثالث: تطور الخريطة",
+   "book": "Social_studies_prim4_t1.pdf",
+   "page": "PDF ٣٠ / folio ٢٩"
+  },
+  {
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u5-l2-s5",
+   "path": "media/primary/g5/pri_g5_t1_science/u5-l2-s5.webp",
+   "stepTitle": "حاول (ص٥٩)",
+   "lessonTitle": "📖 الدرس الثاني: كيف نستخدم المجهر؟",
+   "book": "Science_Ar_prim5_t1.pdf",
+   "page": "PDF ٦٢ / folio ٥٩"
+  },
+  {
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u5-l2-s6",
+   "path": "media/primary/g5/pri_g5_t1_science/u5-l2-s6.webp",
+   "stepTitle": "تدرب (ص٥٩)",
+   "lessonTitle": "📖 الدرس الثاني: كيف نستخدم المجهر؟",
+   "book": "Science_Ar_prim5_t1.pdf",
+   "page": "PDF ٦٢ / folio ٥٩"
+  },
+  {
+   "key": "primary/g6/pri_g6_t1_science",
+   "slot": "u6-l4-s1",
+   "path": "media/primary/g6/pri_g6_t1_science/u6-l4-s1.webp",
+   "stepTitle": "«المصنع الأخضر» الذي يحوِّل ضوء الشمس إلى طاقة",
+   "lessonTitle": "🏺 ركن إثرائي الفصل ٦: خيرات النيل - إستراتيجيات بقاء النباتات",
+   "book": "Science_Primary6_T1.pdf",
+   "page": "PDF ٦١ / folio ٦٠"
+  }
+ ],
+ "excluded": [
+  {
+   "key": "prep/g1/pre_g1_t1_english",
+   "slot": "u1-l4-s3",
+   "path": "media/prep/g1/pre_g1_t1_english/u1-l4-s3.webp",
+   "stepTitle": "Word-building skills",
+   "reason": "صفحة الكتاب PDF ٢٠/folio ١٩ فيها diagrams وفراغات بس، صفر صور فوتوغرافية؛ والخطوة ٤ بلوكس نص + bigex يتكمّل + reveal"
+  },
+  {
+   "key": "prep/g1/pre_g1_t1_english",
+   "slot": "u1-l6-s2",
+   "path": "media/prep/g1/pre_g1_t1_english/u1-l6-s2.webp",
+   "stepTitle": "Punctuation Marks: Capital letters",
+   "reason": "نص قواعد (Punctuation) — مفيش صورة مطلوبة"
+  },
+  {
+   "key": "prep/g1/pre_g1_t1_english",
+   "slot": "u1-l8-s1",
+   "path": "media/prep/g1/pre_g1_t1_english/u1-l8-s1.webp",
+   "stepTitle": "Assessment Corner",
+   "reason": "Assessment Corner — نص بس"
+  },
+  {
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l10-s1",
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l10-s1.webp",
+   "stepTitle": "تقييم الوحدة: أنا والمستقبل",
+   "reason": "تقييم وحدة — نص"
+  },
+  {
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l11-s1",
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l11-s1.webp",
+   "stepTitle": "أُسَجِّلُ مَا تَعَلَّمْتُهُ",
+   "reason": "أُسجّل ما تعلّمته — نص"
+  },
+  {
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l4-s2",
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l4-s2.webp",
+   "stepTitle": "الهمزة المتطرفة + التحدث والتعبير",
+   "reason": "همزة متطرفة + تحدث — نص"
+  },
+  {
+   "key": "prep/g3/pre_g3_t1_arabic",
+   "slot": "u3-l7-s2",
+   "path": "media/prep/g3/pre_g3_t1_arabic/u3-l7-s2.webp",
+   "stepTitle": "تطبيقات الهمزة المتطرفة + التحدث والتعبير",
+   "reason": "تطبيقات همزة + تحدث — نص"
+  },
+  {
+   "key": "primary/g1/pri_g1_t1_math",
+   "slot": "u5-l3-s3",
+   "path": "media/primary/g1/pri_g1_t1_math/u5-l3-s3.webp",
+   "stepTitle": "طريقة الحل وهيا نتدرب",
+   "reason": "طريقة الحل — خطوات نصية"
+  },
+  {
+   "key": "primary/g1/pri_g1_t1_religion",
+   "slot": "u2-l8-s1",
+   "path": "media/primary/g1/pri_g1_t1_religion/u2-l8-s1.webp",
+   "stepTitle": "قصة «إِتْقَانُ الْعَمَلِ»",
+   "reason": "قصة «إتقان العمل» — نص"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_religion",
+   "slot": "u3-l9-s1",
+   "path": "media/primary/g2/pri_g2_t1_religion/u3-l9-s1.webp",
+   "stepTitle": "التَّقْيِيمُ الْأَوَّلُ",
+   "reason": "تقييم — نص"
+  },
+  {
+   "key": "primary/g2/pri_g2_t1_religion",
+   "slot": "u3-l9-s2",
+   "path": "media/primary/g2/pri_g2_t1_religion/u3-l9-s2.webp",
+   "stepTitle": "التَّقْيِيمُ الثَّانِي",
+   "reason": "تقييم — نص"
+  },
+  {
+   "key": "primary/g3/pri_g3_t1_religion",
+   "slot": "u3-l8-s1",
+   "path": "media/primary/g3/pri_g3_t1_religion/u3-l8-s1.webp",
+   "stepTitle": "تقييمات (١) الفصل الدراسي الأول",
+   "reason": "تقييمات — نص"
+  },
+  {
+   "key": "primary/g3/pri_g3_t1_religion",
+   "slot": "u3-l8-s2",
+   "path": "media/primary/g3/pri_g3_t1_religion/u3-l8-s2.webp",
+   "stepTitle": "تقييمات (٢) الفصل الدراسي الأول",
+   "reason": "تقييمات — نص"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_ar",
+   "slot": "u1-l3-s2",
+   "path": "media/primary/g4/pri_g4_t1_ar/u1-l3-s2.webp",
+   "stepTitle": "علامات الاسم",
+   "reason": "علامات الاسم — نص"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_math",
+   "slot": "u1-l5-s2",
+   "path": "media/primary/g4/pri_g4_t1_math/u1-l5-s2.webp",
+   "stepTitle": "استكشف وتعلّم",
+   "reason": "استكشف وتعلّم — نص/خطوات"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_math",
+   "slot": "u1-l9-s2",
+   "path": "media/primary/g4/pri_g4_t1_math/u1-l9-s2.webp",
+   "stepTitle": "هيا نتدرب",
+   "reason": "هيا نتدرب — تمارين نصية"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_math",
+   "slot": "u3-l2-s2",
+   "path": "media/primary/g4/pri_g4_t1_math/u3-l2-s2.webp",
+   "stepTitle": "تعلّم",
+   "reason": "تعلّم — نص"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u1-l2-s4",
+   "path": "media/primary/g4/pri_g4_t1_science/u1-l2-s4.webp",
+   "stepTitle": "حاول",
+   "reason": "«حاول» — أسئلة نصية"
+  },
+  {
+   "key": "primary/g4/pri_g4_t1_science",
+   "slot": "u2-l2-s3",
+   "path": "media/primary/g4/pri_g4_t1_science/u2-l2-s3.webp",
+   "stepTitle": "حاول",
+   "reason": "«حاول» — أسئلة نصية"
+  },
+  {
+   "key": "primary/g5/pri_g5_t1_ar",
+   "slot": "u1-l2-s2",
+   "path": "media/primary/g5/pri_g5_t1_ar/u1-l2-s2.webp",
+   "stepTitle": "هيّا نكتب ونُبدع: الرسالة الرسمية",
+   "reason": "الرسالة الرسمية — نص"
+  },
+  {
+   "key": "primary/g5/pri_g5_t1_religion",
+   "slot": "u3-l8-s1",
+   "path": "media/primary/g5/pri_g5_t1_religion/u3-l8-s1.webp",
+   "stepTitle": "التقييم النهائي (١)",
+   "reason": "تقييم نهائي — نص"
+  },
+  {
+   "key": "primary/g5/pri_g5_t1_religion",
+   "slot": "u3-l8-s2",
+   "path": "media/primary/g5/pri_g5_t1_religion/u3-l8-s2.webp",
+   "stepTitle": "التقييم النهائي (٢)",
+   "reason": "تقييم نهائي — نص"
+  },
+  {
+   "key": "primary/g5/pri_g5_t1_science",
+   "slot": "u9-l4-s3",
+   "path": "media/primary/g5/pri_g5_t1_science/u9-l4-s3.webp",
+   "stepTitle": "حاول (ص١٠٠)",
+   "reason": "«حاول» ص١٠٠ — أسئلة نصية"
+  }
+ ],
+ "classifiedKeys": [
+  "prep/g1/pre_g1_t1_english",
+  "prep/g3/pre_g3_t1_arabic",
+  "primary/g1/pri_g1_t1_math",
+  "primary/g1/pri_g1_t1_religion",
+  "primary/g2/pri_g2_t1_ar",
+  "primary/g2/pri_g2_t1_religion",
+  "primary/g3/pri_g3_t1_religion",
+  "primary/g4/pri_g4_t1_ar",
+  "primary/g4/pri_g4_t1_math",
+  "primary/g4/pri_g4_t1_science",
+  "primary/g4/pri_g4_t1_social",
+  "primary/g5/pri_g5_t1_ar",
+  "primary/g5/pri_g5_t1_religion",
+  "primary/g5/pri_g5_t1_science",
+  "primary/g6/pri_g6_t1_science"
+ ]
+}

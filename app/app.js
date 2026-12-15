@@ -194,7 +194,48 @@ window.seek = (e, wv) => { const pl = wv.parentNode; if (!AUD || AUD.pl !== pl) 
 window.zoom = img => { const z = document.createElement('div'); z.className = 'lb'; z.innerHTML = `<img src="${img.src}"><p>${esc(img.alt)}</p>`; z.onclick = () => z.remove(); document.body.append(z) };
 const strip = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/\$[^$]*\$/g, ' ').replace(/\s+/g, ' ').trim();
 const blocksOf = st => (st.blocks || []).filter(Boolean);
-const needImg = st => blocksOf(st).some(b => b.t === 'bigex' && !b.img) || /الشكل|الصورة|لاحظ الصور|انظر/.test(blocksOf(st).map(b => b.html || '').join(' ')) && !blocksOf(st).some(b => b.t === 'img' || b.img);
+// سلوتات محتاجة صورة توضيحية فعليًا من كتاب الوزارة — كل واحدة اتأكدت بالعين على الكتاب الكامل (PDF + folio).
+// القايمة الكاملة (١٨ حقيقي + ٢٣ إيجابية كاذبة) في media/needsimg.json
+const NEEDIMG = new Set([
+  'prep/g1/pre_g1_t1_english/u1-l2-s4',
+  'primary/g1/pri_g1_t1_math/u1-l14-s2',
+  'primary/g1/pri_g1_t1_math/u2-l2-s3',
+  'primary/g1/pri_g1_t1_religion/u1-l2-s3',
+  'primary/g1/pri_g1_t1_religion/u2-l2-s3',
+  'primary/g2/pri_g2_t1_ar/u1-l3-s1',
+  'primary/g2/pri_g2_t1_ar/u1-l7-s1',
+  'primary/g2/pri_g2_t1_ar/u2-l3-s1',
+  'primary/g2/pri_g2_t1_ar/u2-l7-s1',
+  'primary/g2/pri_g2_t1_ar/u3-l3-s1',
+  'primary/g2/pri_g2_t1_ar/u3-l7-s1',
+  'primary/g4/pri_g4_t1_science/u1-l2-s3',
+  'primary/g4/pri_g4_t1_science/u2-l3-s2',
+  'primary/g4/pri_g4_t1_science/u9-l1-s1',
+  'primary/g4/pri_g4_t1_social/u1-l5-s5',
+  'primary/g5/pri_g5_t1_science/u5-l2-s5',
+  'primary/g5/pri_g5_t1_science/u5-l2-s6',
+  'primary/g6/pri_g6_t1_science/u6-l4-s1'
+]);
+// الكورسات اللي اتفحصت بالكامل؛ أي كورس برّه القايمة دي لسه على القاعدة القديمة (مفيش تغيير غير متحقَّق)
+const CLASSIFIED = new Set([
+  'prep/g1/pre_g1_t1_english',
+  'prep/g3/pre_g3_t1_arabic',
+  'primary/g1/pri_g1_t1_math',
+  'primary/g1/pri_g1_t1_religion',
+  'primary/g2/pri_g2_t1_ar',
+  'primary/g2/pri_g2_t1_religion',
+  'primary/g3/pri_g3_t1_religion',
+  'primary/g4/pri_g4_t1_ar',
+  'primary/g4/pri_g4_t1_math',
+  'primary/g4/pri_g4_t1_science',
+  'primary/g4/pri_g4_t1_social',
+  'primary/g5/pri_g5_t1_ar',
+  'primary/g5/pri_g5_t1_religion',
+  'primary/g5/pri_g5_t1_science',
+  'primary/g6/pri_g6_t1_science'
+]);
+const legacyNeedImg = st => blocksOf(st).some(b => b.t === 'bigex' && !b.img) || /الشكل|الصورة|لاحظ الصور|انظر/.test(blocksOf(st).map(b => b.html || '').join(' ')) && !blocksOf(st).some(b => b.t === 'img' || b.img);
+const needImg = (st, key, slot) => NEEDIMG.has(key + '/' + slot) || (!CLASSIFIED.has(key) && legacyNeedImg(st));
 const imgDesc = st => { const B = blocksOf(st); const b = B.find(b => b.t === 'bigex') || B.find(b => /الشكل|الصورة|انظر/.test(b.html || '')) || B.find(b => b.html); const t = strip(b && b.html) || clean(st.title); return t.length > 220 ? t.slice(0, 217) + '…' : t };
 const imgSlot = (key, slot, st) => `<figure class="blk imgslot" data-slot="${slot}"><div class="isv"><i class="fa">&#xf03e;</i><span>${I('f544')} مكان صورة توضيحية — يولّدها الذكاء الاصطناعي</span></div><figcaption><b>وصف الصورة</b><p>${esc(imgDesc(st))}</p><code>media/${key}/${slot}.webp</code></figcaption></figure>`;
 // ---- in-site viewers: YouTube player + PDF reader in the site's own style
@@ -219,7 +260,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape') vClose() });
 addEventListener('hashchange', () => vClose());
 function stepHtml(n) {
   const { key, u, s, sec, start } = LS, st = sec.steps[n], slot = slotName(u, s, n), im = mediaFile(key, slot, 'img'), au = mediaFile(key, slot, 'aud');
-  return `<div class="stp" data-n="${n}"><span class="node">${AR(n + 1)}</span><div class="scard"><div class="sth"><em>خطوة ${AR(n + 1)} <i>من ${AR(LS.n)}</i></em><h2>${esc(clean(st.title))}</h2></div>${im ? `<figure class="blk fig loading"><img src="${im}" alt="${esc(clean(st.title))}" decoding="async"${n === 0 ? ' fetchpriority="high"' : ''} onload="this.closest('figure').classList.remove('loading')" onerror="imgRetry(this)" onclick="zoom(this)"><span class="zm">${I('f00e')}</span></figure>` : needImg(st) ? imgSlot(key, slot, st) : ''}${au ? `<div class="blk"><span class="lbl">${I('f025')} استمع للشرح</span>${player(au)}</div>` : ''}${blocksOf(st).map(b => blk(b, st)).join('')}</div></div>`
+  return `<div class="stp" data-n="${n}"><span class="node">${AR(n + 1)}</span><div class="scard"><div class="sth"><em>خطوة ${AR(n + 1)} <i>من ${AR(LS.n)}</i></em><h2>${esc(clean(st.title))}</h2></div>${im ? `<figure class="blk fig loading"><img src="${im}" alt="${esc(clean(st.title))}" decoding="async"${n === 0 ? ' fetchpriority="high"' : ''} onload="this.closest('figure').classList.remove('loading')" onerror="imgRetry(this)" onclick="zoom(this)"><span class="zm">${I('f00e')}</span></figure>` : needImg(st, key, slot) ? imgSlot(key, slot, st) : ''}${au ? `<div class="blk"><span class="lbl">${I('f025')} استمع للشرح</span>${player(au)}</div>` : ''}${blocksOf(st).map(b => blk(b, st)).join('')}</div></div>`
 }
 async function lesson(key, u, s) {
   u = +u; s = +s; const c = find(key); if (!c) return home(); if (CACHE[key] === undefined) shell(spin('بنجهّز الدرس…'), '#/', { notab: 1, bare: 1 });
@@ -499,7 +540,7 @@ async function mediaPage(key) {
   const rows = []; L.units.forEach((u, i) => u.sections.forEach((s, j) => s.steps.forEach((st, k) => {
     const slot = slotName(i, j, k), where = `الوحدة ${AR(i + 1)} • الدرس ${AR(j + 1)} • الخطوة ${AR(k + 1)}`, href = `#/l/${key}/${i}/${j}`;
     const img = mediaFile(key, slot, 'img'), au = mediaFile(key, slot, 'aud');
-    if (img || needImg(st)) rows.push({ k: 'i', ok: !!img, t: clean(st.title), d: imgDesc(st), where, href, path: `media/${key}/${slot}.webp` });
+    if (img || needImg(st, key, slot)) rows.push({ k: 'i', ok: !!img, t: clean(st.title), d: imgDesc(st), where, href, path: `media/${key}/${slot}.webp` });
     if (au) rows.push({ k: 'a', ok: true, t: clean(st.title), where, href, path: `media/${key}/${slot}.mp3` });
     blocksOf(st).forEach(b => { if (b.t === 'audio' && b.src.startsWith(AUDIO_BASE)) rows.push({ k: 'a', ok: audioOk(b.src), t: clean(b.label) || clean(st.title), where, href, path: b.src.slice(AUDIO_BASE.length), repo: 'manhaaji-audio' }) })
   })));
