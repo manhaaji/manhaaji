@@ -1,5 +1,5 @@
 {
- "count": 38,
+ "count": 41,
  "size": "1600x900 webp (16:9)",
  "items": [
   {
@@ -78,9 +78,9 @@
    "lesson": 10,
    "step": 1,
    "lessonTitle": "🎯 تقييم الوحدة الثالثة",
-   "stepTitle": "تقييم الوحدة: أنا والمستقبل (ص١٤٤-١٤٦)",
-   "description": "١) أتخير الإجابة الصحيحة مما بين القوسين: معنى «يصقلها»: (يتهمها - يحسنها - يبدلها - يطلقها).",
-   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تقييم الوحدة: أنا والمستقبل (ص١٤٤-١٤٦) — ١) أتخير الإجابة الصحيحة مما بين القوسين: معنى «يصقلها»: (يتهمها - يحسنها - يبدلها - يطلقها).. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "stepTitle": "تقييم الوحدة: أنا والمستقبل",
+   "description": "❶ أتخيّر الإجابة الصحيحة مما بين القوسين: معنى «يصقلها»: (يُنَمِّيها - يحميها - يبدّلها - يطلقها).",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تقييم الوحدة: أنا والمستقبل — ❶ أتخيّر الإجابة الصحيحة مما بين القوسين: معنى «يصقلها»: (يُنَمِّيها - يحميها - يبدّلها - يطلقها).. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/prep/g3/pre_g3_t1_arabic/u3-l11-s1.webp",
@@ -93,7 +93,7 @@
    "unit": 3,
    "lesson": 11,
    "step": 1,
-   "lessonTitle": "🌾 حَصَادُ الْوَحْدَةِ (ص١٤٧)",
+   "lessonTitle": "🌾 حَصَادُ الْوَحْدَةِ",
    "stepTitle": "أُسَجِّلُ مَا تَعَلَّمْتُهُ",
    "description": "حَصَادُ الْوَحْدَةِ: أُسَجِّلُ مَا تَعَلَّمْتُهُ مِنْ مَعَارِفَ وَمَهَارَاتٍ وَخِبْرَاتٍ وَقِيَمٍ اكْتَسَبْتُهَا: • تَعْبِيرَاتٌ أَعْجَبَتْنِي. • مَعْلُومَاتٌ جَدِيدَةٌ تَعَرَّفْتُهَا. • مَهَارَاتٌ اكْتَسَبْتُهَا. • تَسَاؤُلَاتٌ أَطْرَحُهَا عَمَّا وَرَدَ بِالْوَحْدَةِ. • قِيَمٌ وَدُرُوسٌ مُسْتَفَادَةٌ.",
    "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: أُسَجِّلُ مَا تَعَلَّمْتُهُ — حَصَادُ الْوَحْدَةِ: أُسَجِّلُ مَا تَعَلَّمْتُهُ مِنْ مَعَارِفَ وَمَهَارَاتٍ وَخِبْرَاتٍ وَقِيَمٍ اكْتَسَبْتُهَا: • تَعْبِيرَاتٌ أَعْجَبَتْنِي. • مَعْلُومَاتٌ جَدِيدَةٌ تَعَرَّفْتُهَا. • مَهَارَاتٌ اكْتَسَبْتُهَا. • تَسَاؤُلَاتٌ أَطْرَحُهَا عَمَّا وَرَدَ بِالْوَحْدَةِ. • قِيَمٌ وَدُرُوسٌ مُسْتَفَادَ. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
@@ -110,9 +110,9 @@
    "lesson": 4,
    "step": 2,
    "lessonTitle": "✏️ الدرس الثاني: النحو (اسم الزمان) والإملاء (الهمزة المتطرفة)",
-   "stepTitle": "الهمزة المتطرفة + التحدث والتعبير (ص١١٩-١٢٢)",
-   "description": "نشاط (١): أملأ الفراغ بالكلمة المناسبة: ١. للتكنولوجيا دور بارز في تحقيق ...... (الرخاء - الرخاي). ٢. تحمل مسؤوليتك من دون تردد أو ...... (تلكُّؤ - تلكِّي). ٣. ...... الأمل النفس. (ملأً - ملئً). ٤. ...... المجتمع المبدعين. (يُكافِئ - يُكافيء).",
-   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: الهمزة المتطرفة + التحدث والتعبير (ص١١٩-١٢٢) — نشاط (١): أملأ الفراغ بالكلمة المناسبة: ١. للتكنولوجيا دور بارز في تحقيق ...... (الرخاء - الرخاي). ٢. تحمل مسؤوليتك من دون تردد أو ...... (تلكُّؤ - تلكِّي). ٣. ...... الأمل النفس. (ملأً - ملئً). ٤. ...... المجتمع المبدعين. (يُكافِئ - يُكافيء).. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "stepTitle": "الهمزة المتطرفة + التحدث والتعبير",
+   "description": "نشاط (١): أملأ الفراغ بالكلمة المناسبة: ١. للتكنولوجيا دور بارز في تحقيق ...... (الرخاء - الرخاي). ٢. تحمل مسؤوليتك من دون تردد أو ...... (تلكُّؤ - تلكِّي). ٣. ...... الأمل النفس. (مَلَأ - مَلِئ). ٤. ...... المجتمع المبدعين. (يُكافِئ - يُكافيء).",
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: الهمزة المتطرفة + التحدث والتعبير — نشاط (١): أملأ الفراغ بالكلمة المناسبة: ١. للتكنولوجيا دور بارز في تحقيق ...... (الرخاء - الرخاي). ٢. تحمل مسؤوليتك من دون تردد أو ...... (تلكُّؤ - تلكِّي). ٣. ...... الأمل النفس. (مَلَأ - مَلِئ). ٤. ...... المجتمع المبدعين. (يُكافِئ - يُكافيء).. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/prep/g3/pre_g3_t1_arabic/u3-l7-s2.webp",
@@ -126,9 +126,57 @@
    "lesson": 7,
    "step": 2,
    "lessonTitle": "✏️ الدرس الثالث: النحو (اسم الآلة) والإملاء",
-   "stepTitle": "تطبيقات الهمزة المتطرفة + التحدث والتعبير (ص١٣٣-١٣٥)",
+   "stepTitle": "تطبيقات الهمزة المتطرفة + التحدث والتعبير",
    "description": "نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( )",
-   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تطبيقات الهمزة المتطرفة + التحدث والتعبير (ص١٣٣-١٣٥) — نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "prompt": "Clean educational illustration for an Egyptian preparatory grade 3 Arabic language lesson. Show: تطبيقات الهمزة المتطرفة + التحدث والتعبير — نشاط (١): أضع علامة (✓) أمام العبارة الصحيحة إملائيًّا، وعلامة (✗) أمام العبارة التي تحوي خطأً إملائيًّا: ١. التباطؤ في العمل ليس من صفات المجتهدين. ( ) ٢. يحرص المسلم على الوضوء لكل صلاة. ( ) ٣. الشاطئ هادئ وجميل في الصباح. ( ) ٤. يجزأ الشجاع على قول الحق دائمًا. ( ). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g1/pri_g1_t1_math/u1-l14-s2.webp",
+   "key": "primary/g1/pri_g1_t1_math",
+   "slot": "u1-l14-s2",
+   "subject": "الرياضيات",
+   "stage": "ابتدائي",
+   "grade": 1,
+   "term": 1,
+   "unit": 1,
+   "lesson": 14,
+   "step": 2,
+   "lessonTitle": "‭١-١٣‬ العدد صفر",
+   "stepTitle": "استعدوا يا أصدقائي",
+   "description": "طريقة الحل: نشير إلى الصورة، ونعدّ: «واحد، اثنان، ثلاثة، أربعة، خمسة». إذا لم يوجد شيء، نكتب «٠».",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 1 Mathematics lesson. Show: استعدوا يا أصدقائي — طريقة الحل: نشير إلى الصورة، ونعدّ: «واحد، اثنان، ثلاثة، أربعة، خمسة». إذا لم يوجد شيء، نكتب «٠».. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g1/pri_g1_t1_math/u2-l2-s3.webp",
+   "key": "primary/g1/pri_g1_t1_math",
+   "slot": "u2-l2-s3",
+   "subject": "الرياضيات",
+   "stage": "ابتدائي",
+   "grade": 1,
+   "term": 1,
+   "unit": 2,
+   "lesson": 2,
+   "step": 3,
+   "lessonTitle": "‭٢-٢‬ أين هو؟",
+   "stepTitle": "وقت المحاولة وهيا نتدرب",
+   "description": "ننظر إلى الصورة، ونجيب.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 1 Mathematics lesson. Show: وقت المحاولة وهيا نتدرب — ننظر إلى الصورة، ونجيب.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g1/pri_g1_t1_math/u5-l3-s3.webp",
+   "key": "primary/g1/pri_g1_t1_math",
+   "slot": "u5-l3-s3",
+   "subject": "الرياضيات",
+   "stage": "ابتدائي",
+   "grade": 1,
+   "term": 1,
+   "unit": 5,
+   "lesson": 3,
+   "step": 3,
+   "lessonTitle": "‭٥-٢‬ كيف يمكننا القياس؟",
+   "stepTitle": "طريقة الحل وهيا نتدرب",
+   "description": "طريقة الحل: (١) • نستخدم شريطًا لقياس الطول. • نستخدم أصابعنا لقياس الطول، ونعدّ كم مسافة إصبع يساويها طول الشيء. • نستخدم قلم رصاص أو أي شيء آخر لمعرفة عدد المرات التي تتساوى مع الطول. (٢) نطوي الورقة كما بالصورة ونضعها فوق بعضها لمقارنة الطول والعرض.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 1 Mathematics lesson. Show: طريقة الحل وهيا نتدرب — طريقة الحل: (١) • نستخدم شريطًا لقياس الطول. • نستخدم أصابعنا لقياس الطول، ونعدّ كم مسافة إصبع يساويها طول الشيء. • نستخدم قلم رصاص أو أي شيء آخر لمعرفة عدد المرات التي تتساوى مع الطول. (٢) نطوي الورقة كما بالصورة ونضعها فوق بعضها لمقارنة الطول والعرض.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g1/pri_g1_t1_religion/u1-l2-s3.webp",
@@ -414,9 +462,9 @@
    "lesson": 2,
    "step": 3,
    "lessonTitle": "📖 الدرس الثاني: كيف نلاحظ؟",
-   "stepTitle": "نشاط: لنلاحظ عن قرب! (ص١٠)",
-   "description": "١ هيا نستخدم العدسة المكبّرة. • الحشرات: انظر إلى شكل الحشرة وأجزائها (مثل الشعيرات الصغيرة أو مفاصل الأرجل). • النباتات: انظر إلى شكل النبات وأجزائه (مثل الورقة، والخطوط (العروق) الموجودة عليها). ٢ هيا نُعِدّ بطاقة تسجيل الملاحظات. (اذهب لصفحة ١٠٠)",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: نشاط: لنلاحظ عن قرب! (ص١٠) — ١ هيا نستخدم العدسة المكبّرة. • الحشرات: انظر إلى شكل الحشرة وأجزائها (مثل الشعيرات الصغيرة أو مفاصل الأرجل). • النباتات: انظر إلى شكل النبات وأجزائه (مثل الورقة، والخطوط (العروق) الموجودة عليها). ٢ هيا نُعِدّ بطاقة تسجيل الملاحظات. (اذهب لصفحة ١٠٠). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "stepTitle": "نشاط: لنلاحظ عن قرب!",
+   "description": "نشاط: لنلاحظ عن قُرب! ١ هيا نستخدم العدسة المكبّرة. • الحشرات: انظر إلى شكل الحشرة وأجزائها (مثل الشعيرات الصغيرة أو مفاصل الأرجل). • النباتات: انظر إلى شكل النبات وأجزائه (مثل الورقة، والخطوط (العروق) الموجودة عليها). ٢ هيا نُعِدّ بطاقة تسجيل الملاحظات. (اذهب لصفحة ١٠٠)",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: نشاط: لنلاحظ عن قرب! — نشاط: لنلاحظ عن قُرب! ١ هيا نستخدم العدسة المكبّرة. • الحشرات: انظر إلى شكل الحشرة وأجزائها (مثل الشعيرات الصغيرة أو مفاصل الأرجل). • النباتات: انظر إلى شكل النبات وأجزائه (مثل الورقة، والخطوط (العروق) الموجودة عليها). ٢ هيا نُعِدّ بطاقة تسجيل الملاحظات. (اذهب لصفحة ١٠٠). Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g4/pri_g4_t1_science/u1-l2-s4.webp",
@@ -430,9 +478,9 @@
    "lesson": 2,
    "step": 4,
    "lessonTitle": "📖 الدرس الثاني: كيف نلاحظ؟",
-   "stepTitle": "حاول (ص١٠)",
+   "stepTitle": "حاول",
    "description": "(٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول (ص١٠) — (٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول — (٢) اختر الطريقة الصحيحة للرسم التوضيحي للرسم الذي تراه من الآتي: أ: أضف ظلالًا ليبدو الرسم جميلًا. ب: ارسم الشكل كما تراه تمامًا باستخدام خطوط رفيعة وواضحة. ج: إذا لم تستطع رؤية جزء جيدًا فتخيله، ثم ارسمه.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g4/pri_g4_t1_science/u2-l2-s3.webp",
@@ -446,9 +494,9 @@
    "lesson": 2,
    "step": 3,
    "lessonTitle": "📖 الدرس الثاني: الشّرنقة والحشرات البالغة",
-   "stepTitle": "حاول (ص٣٠)",
+   "stepTitle": "حاول",
    "description": "(٢) اختر الإجابة الصحيحة عن مرحلة الشرنقة مما يأتي: أ: داخل هذه المرحلة، تستعد لتتحول إلى حشرة بالغة. ب: خلال هذه المرحلة، تأكل أوراقًا أكثر مما كانت تأكله عندما كانت يرقة. ج: تبقى الشرنقة تتحرك بهذا الشكل طوال بقية حياتها.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول (ص٣٠) — (٢) اختر الإجابة الصحيحة عن مرحلة الشرنقة مما يأتي: أ: داخل هذه المرحلة، تستعد لتتحول إلى حشرة بالغة. ب: خلال هذه المرحلة، تأكل أوراقًا أكثر مما كانت تأكله عندما كانت يرقة. ج: تبقى الشرنقة تتحرك بهذا الشكل طوال بقية حياتها.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: حاول — (٢) اختر الإجابة الصحيحة عن مرحلة الشرنقة مما يأتي: أ: داخل هذه المرحلة، تستعد لتتحول إلى حشرة بالغة. ب: خلال هذه المرحلة، تأكل أوراقًا أكثر مما كانت تأكله عندما كانت يرقة. ج: تبقى الشرنقة تتحرك بهذا الشكل طوال بقية حياتها.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g4/pri_g4_t1_science/u2-l3-s2.webp",
@@ -477,10 +525,10 @@
    "unit": 9,
    "lesson": 1,
    "step": 1,
-   "lessonTitle": "📋 الملاحق (ص١٠٠-١٠٣)",
-   "stepTitle": "إتقان بطاقة تسجيل الملاحظة (ص١٠٠)",
+   "lessonTitle": "📋 الملاحق",
+   "stepTitle": "إتقان بطاقة تسجيل الملاحظة",
    "description": "العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على الأرض، أو بين الحشائش، أو بالقرب من النهر، أو حديقة بالقرب من المدرسة. ما لاحظته وأفكارك: اكتب ما تعلمته من الملاحظة، أو الأسئلة والأفكار التي خطرت لك أثناءها.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: إتقان بطاقة تسجيل الملاحظة (ص١٠٠) — العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على ا. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "prompt": "Clean educational illustration for an Egyptian primary grade 4 Science lesson. Show: إتقان بطاقة تسجيل الملاحظة — العناصر الأساسية للتسجيل: العنوان (ما الذي قمت بدراسته؟): اكتب عنوانًا يوضح ما لاحظته من النظرة الأولى. التاريخ، والوقت، والاسم: سجّل تاريخ ووقت إجراء الملاحظة، واسم الشخص الذي قام بها. الحجم، واللون، والشكل: دوّن خصائص الشيء الذي لاحظته. مكان العثور عليه: اكتب المكان الذي وجدته فيه بدقة، مثل: على ا. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g4/pri_g4_t1_social/u1-l5-s5.webp",
@@ -497,6 +545,22 @@
    "stepTitle": "الصور الجوية والصور الفضائية",
    "description": "تُعد الصور الجوية والصور الفضائية من أهم مصادر رسم الخرائط. • الصور الجوية: يتم التقاطها من الجو بواسطة الطائرات، وتغطي مساحة محدودة من سطح الأرض. • الصور الفضائية: يتم التقاطها من الفضاء خارج الكرة الأرضية بواسطة الأقمار الصناعية، وتغطي مساحات أوسع من الصور الجوية.",
    "prompt": "Clean educational illustration for an Egyptian primary grade 4 Social studies lesson. Show: الصور الجوية والصور الفضائية — تُعد الصور الجوية والصور الفضائية من أهم مصادر رسم الخرائط. • الصور الجوية: يتم التقاطها من الجو بواسطة الطائرات، وتغطي مساحة محدودة من سطح الأرض. • الصور الفضائية: يتم التقاطها من الفضاء خارج الكرة الأرضية بواسطة الأقمار الصناعية، وتغطي مساحات أوسع من الصور الجوية.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+  },
+  {
+   "path": "media/primary/g5/pri_g5_t1_ar/u1-l2-s2.webp",
+   "key": "primary/g5/pri_g5_t1_ar",
+   "slot": "u1-l2-s2",
+   "subject": "ar",
+   "stage": "ابتدائي",
+   "grade": 5,
+   "term": 1,
+   "unit": 1,
+   "lesson": 2,
+   "step": 2,
+   "lessonTitle": "📕 قصة القراءة الأولى «لَمْ أُلَوِّثْ مَاءَ النَّهْر»",
+   "stepTitle": "هيّا نكتب ونُبدع: الرسالة الرسمية",
+   "description": "بِطَاقَةُ الشُّكْرِ وَالتَّقْيِيمِ: أَسْتَخْدِمُ بِطَاقَةَ الشُّكْرِ وَالتَّقْيِيمِ؛ لِأُقَدِّمَ لِزَمِيلِي مُلَاحَظَاتِي الْإِيجَابِيَّةَ وَنَصَائِحِي الْمُفِيدَةَ. صَدِيقِي / تِي الْعَزِيزُ / ةَ ......................، قَدَّمْتَ عَرْضًا يَحْمِلُ الْكَثِيرَ مِنَ الْإِبْدَاعِ، أَشْكُرُكَ عَلَى هَذَا الْعَرْضِ.. • لَقَدْ أَبْدَعْتَ فِي: ...................................................... • وَأَقْتَرِحُ عَلَيْكَ أَنْ: ...................................................... وَخِتَامًا فَقَدْ أَحْسَنْتَ، وَأَتَمَنَّى لَكَ الْمَزِيدَ مِنَ النَّجَاحِ وَالتَّطَوُّرِ.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 5 ar lesson. Show: هيّا نكتب ونُبدع: الرسالة الرسمية — بِطَاقَةُ الشُّكْرِ وَالتَّقْيِيمِ: أَسْتَخْدِمُ بِطَاقَةَ الشُّكْرِ وَالتَّقْيِيمِ؛ لِأُقَدِّمَ لِزَمِيلِي مُلَاحَظَاتِي الْإِيجَابِيَّةَ وَنَصَائِحِي الْمُفِيدَةَ. صَدِيقِي / تِي الْعَزِيزُ / ةَ ......................، قَدَّمْتَ عَرْضًا يَحْمِلُ الْكَثِيرَ مِنَ الْإِبْدَاعِ، أَشْكُرُكَ عَلَى هَذَا. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
    "path": "media/primary/g5/pri_g5_t1_religion/u3-l8-s1.webp",
@@ -579,22 +643,6 @@
    "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: حاول (ص١٠٠) — (٢) اختر: عندما يصعد الماء من البحار والأنهار إلى السماء، فما الشكل الذي يكون عليه؟ أ: يبقى ماءً مرئيًّا. ب: يكون ثلجًا صلبًا. ج: يصبح بخار ماء غير مرئي.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   },
   {
-   "path": "media/primary/g5/pri_g5_t1_science/u9-l6-s2.webp",
-   "key": "primary/g5/pri_g5_t1_science",
-   "slot": "u9-l6-s2",
-   "subject": "العلوم",
-   "stage": "ابتدائي",
-   "grade": 5,
-   "term": 1,
-   "unit": 9,
-   "lesson": 6,
-   "step": 2,
-   "lessonTitle": "🔬 مهارات العلم: صفحات نهاية الكتاب",
-   "stepTitle": "كيفية استخدام أدوات الملاحظة: المِجهر (مراجعة)",
-   "description": "١ ضع المجهر على سطح مستوٍ وفي مكان مضيء بعيدًا عن أشعة الشمس المباشرة . ٢ اضبط العدسة الشيئية على أقل قوة تكبير. ٣ انظر من خلال العدسة العينية، ثم اضبط زاوية المرآة العاكسة حتى تصبح الرؤية واضحة ومضيئة. ٤ ضع الشريحة المُحضَّرة على منصة المجهر. ٥ أثناء النظر من الجانب، أدِر مقبض الضبط حتى تقترب الشريحة المُحضَّرة والعدسة الشيئية من بعضهما قدر الإمكان. ٦ انظر من خلال العدسة العينية، ثم اضبط البؤرة بتحريك العدسة الشيئية بعيدًا عن الشريحة المُحضَّرة.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 5 Science lesson. Show: كيفية استخدام أدوات الملاحظة: المِجهر (مراجعة) — ١ ضع المجهر على سطح مستوٍ وفي مكان مضيء بعيدًا عن أشعة الشمس المباشرة . ٢ اضبط العدسة الشيئية على أقل قوة تكبير. ٣ انظر من خلال العدسة العينية، ثم اضبط زاوية المرآة العاكسة حتى تصبح الرؤية واضحة ومضيئة. ٤ ضع الشريحة المُحضَّرة على منصة المجهر. ٥ أثناء النظر من الجانب، أدِر مقبض الضبط حتى تقترب الشري. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
-  },
-  {
    "path": "media/primary/g6/pri_g6_t1_science/u6-l4-s1.webp",
    "key": "primary/g6/pri_g6_t1_science",
    "slot": "u6-l4-s1",
@@ -607,8 +655,8 @@
    "step": 1,
    "lessonTitle": "🏺 ركن إثرائي الفصل ٦: خيرات النيل - إستراتيجيات بقاء النباتات",
    "stepTitle": "«المصنع الأخضر» الذي يحوِّل ضوء الشمس إلى طاقة",
-   "description": "زهرة اللوتس المائية: تتميز أوراق اللوتس (زنبق الماء) الطافية على نهر النيل بشكلها المسطح والكبير، ويساعدها هذا الشكل على التقاط أكبر قدر ممكن من أشعة الشمس القوية في مصر؛ لكي تتمكن من إنتاج المواد الغذائية (السكر/النشا) بكفاءة.",
-   "prompt": "Clean educational illustration for an Egyptian primary grade 6 Science lesson. Show: «المصنع الأخضر» الذي يحوِّل ضوء الشمس إلى طاقة — زهرة اللوتس المائية: تتميز أوراق اللوتس (زنبق الماء) الطافية على نهر النيل بشكلها المسطح والكبير، ويساعدها هذا الشكل على التقاط أكبر قدر ممكن من أشعة الشمس القوية في مصر؛ لكي تتمكن من إنتاج المواد الغذائية (السكر/النشا) بكفاءة.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
+   "description": "• ١ المصنع الأخضر» الذي يحوِّل ضوء الشمس إلى طاقة: زهرة اللوتس المائية: تتميز أوراق اللوتس (زنبق الماء) الطافية على نهر النيل بشكلها المسطح والكبير، ويساعدها هذا الشكل على التقاط أكبر قدر ممكن من أشعة الشمس القوية في مصر؛ لكي تتمكن من إنتاج المواد الغذائية (السكر/النشا) بكفاءة.",
+   "prompt": "Clean educational illustration for an Egyptian primary grade 6 Science lesson. Show: «المصنع الأخضر» الذي يحوِّل ضوء الشمس إلى طاقة — • ١ المصنع الأخضر» الذي يحوِّل ضوء الشمس إلى طاقة: زهرة اللوتس المائية: تتميز أوراق اللوتس (زنبق الماء) الطافية على نهر النيل بشكلها المسطح والكبير، ويساعدها هذا الشكل على التقاط أكبر قدر ممكن من أشعة الشمس القوية في مصر؛ لكي تتمكن من إنتاج المواد الغذائية (السكر/النشا) بكفاءة.. Flat vector style, soft blue and sky palette (#0a5bd8, #12a5f0, #eef5ff), white background, friendly and accurate, no text or letters in the image, 16:9."
   }
  ]
 }
