@@ -1,7 +1,7 @@
 {
  "note": "مصدر الحقيقة: ١٨ سلوت محتاج صورة توضيحية من كتاب الوزارة (اتأكدت بالعين على الكتاب الكامل: PDF + folio + عنوان الدرس)، و٢٣ سلوت الـpredicate القديم كان بيطلبها بالغلط. الكورسات اللي مفاتيحها مش في classifiedKeys لسه على القاعدة القديمة لحد ما تتصنّف.",
  "realCount": 18,
- "excludedCount": 23,
+ "excludedCount": 24,
  "real": [
   {
    "key": "prep/g1/pre_g1_t1_english",
@@ -327,10 +327,18 @@
    "path": "media/primary/g5/pri_g5_t1_science/u9-l4-s3.webp",
    "stepTitle": "حاول (ص١٠٠)",
    "reason": "«حاول» ص١٠٠ — أسئلة نصية"
+  },
+  {
+   "key": "prep/g2/pre_g2_t1_arabic",
+   "slot": "u2-l16-s2",
+   "path": "media/prep/g2/pre_g2_t1_arabic/u2-l16-s2.webp",
+   "stepTitle": "خامسًا-ثامنًا: التعبير والتحدث والإملاء والخط",
+   "reason": "صفحة الكتاب المطبوعة ١٠٣ (PDF ١٠٤) في «تقييم على الوحدة الثانية» نص خالص: خامسًا التعبير الكتابي، سادسًا التحدث، سابعًا الإملاء، ثامنًا الخط — صفر صور. واتأكدت كمان إن ص١٠٢ (PDF ١٠٣) نص خالص. الخطوة ٣ بلوكات bigex كلها نص."
   }
  ],
  "classifiedKeys": [
   "prep/g1/pre_g1_t1_english",
+  "prep/g2/pre_g2_t1_arabic",
   "prep/g3/pre_g3_t1_arabic",
   "primary/g1/pri_g1_t1_math",
   "primary/g1/pri_g1_t1_religion",

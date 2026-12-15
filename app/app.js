@@ -219,6 +219,7 @@ const NEEDIMG = new Set([
 // الكورسات اللي اتفحصت بالكامل؛ أي كورس برّه القايمة دي لسه على القاعدة القديمة (مفيش تغيير غير متحقَّق)
 const CLASSIFIED = new Set([
   'prep/g1/pre_g1_t1_english',
+  'prep/g2/pre_g2_t1_arabic',
   'prep/g3/pre_g3_t1_arabic',
   'primary/g1/pri_g1_t1_math',
   'primary/g1/pri_g1_t1_religion',

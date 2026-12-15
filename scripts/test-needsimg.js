@@ -1,4 +1,4 @@
-// اختبار سلوتات الصور: بعد الاعتماد على media/needsimg.json لازم ١٨ سلوت بس، والـ٢٣ المستبعدة تختفي.
+// اختبار سلوتات الصور: بعد الاعتماد على media/needsimg.json لازم ١٨ سلوت بس، والـ٢٤ المستبعدة تختفي.
 // usage: node scripts/test-needsimg.js <repoRoot>
 const fs = require('fs'), path = require('path');
 const R = path.resolve(process.argv[2] || path.join(__dirname, '..'));
@@ -31,7 +31,7 @@ for (const f of walk(path.join(R, 'data'))) {
 }
 const fail = [];
 if (ref.real.length !== ref.realCount || ref.excluded.length !== ref.excludedCount) fail.push('realCount/excludedCount مش مطابقين لطول القوايم');
-if (ref.realCount !== 18 || ref.excludedCount !== 23) fail.push(`الأرقام المعتمدة ١٨/٢٣، الموجود ${ref.realCount}/${ref.excludedCount}`);
+if (ref.realCount !== 18 || ref.excludedCount !== 24) fail.push(`الأرقام المعتمدة ١٨/٢٤، الموجود ${ref.realCount}/${ref.excludedCount}`);
 if (missing.size) fail.push(`مفاتيح في needsimg.json مش موجودة في الداتا: ${[...missing].join(', ')}`);
 // ٦٢ = عدد البلاسهولدر اللي الموقع كان بيعرضها قبل رفع صور الـ١٨ (اتأكدت ١٥ ديسمبر ٢٠٢٦)؛
 // بيتحسب هنا كـ(البلاسهولدر الحالية) + (سلوتات الـ١٨ اللي بقى ليها صورة) عشان الاختبار ميعتمدش على وجود الملفات.
