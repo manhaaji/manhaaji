@@ -373,7 +373,7 @@ function renderBlock(b){
         dots+=`<circle cx="${x}" cy="${Y}" r="8" fill="#ff6b6b"/>`;
         labels+=`<text x="${x}" y="${Y+22}" font-size="${n>15?9:11}" font-weight="800" fill="#ff6b6b" text-anchor="middle">${ad(marks[i])}</text>`; }
       return `<div class="numline"><svg viewBox="0 0 340 62" style="width:100%"><line x1="14" y1="${Y}" x2="326" y2="${Y}" stroke="#0056b3" stroke-width="3" stroke-linecap="round"/>${dots}${labels}</svg></div>`; }
-    case 'chips': return `<div class="chip-row">${b.items.map((c,i)=>`<span class="chip${b.alt&&b.alt.includes(i)?' alt':''}">${c}</span>`).join('')}</div>`;
+    case 'chips': return `${b.html?`<div class="teach">${b.html}</div>`:''}<div class="chip-row">${b.items.map((c,i)=>`<span class="chip${b.alt&&b.alt.includes(i)?' alt':''}">${c}</span>`).join('')}</div>`;
     case 'story': return `<div class="story-card"><div class="s-emoji">${b.emoji||'📖'}</div><div class="s-text">${b.text}</div>${b.note?`<div class="s-note">💡 ${b.note}</div>`:''}</div>`;
     case 'nasheed': return `<div class="nasheed-card"><div class="n-emoji">${b.emoji||'🎵'}</div>${b.lines.map(l=>`<div class="n-line">${l}</div>`).join('')}${b.note?`<div class="s-note">${b.note}</div>`:''}</div>`;
     case 'letter': return `<div class="letter-hero"><div class="letter-big">${b.letter}</div><div class="letter-sound"><div class="ls-l">صوت الحرف</div><div class="ls-s">${b.word}</div></div></div>` +
